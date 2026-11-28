@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Layered terrain MapSpec v1",
+  "type": "object",
+  "required": [
+    "name",
+    "width",
+    "depth",
+    "tileSize",
+    "seed",
+    "layers"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "depth": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "tileSize": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "seed": {
+      "type": "number"
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "baseHeight",
+              "heights",
+              "tiles"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "terrain"
+              },
+              "baseHeight": {
+                "type": "number"
+              },
+              "heights": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "tiles": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              },
+              "profile": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "roughness",
+                  "strata",
+                  "bevel"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "rock"
+                  },
+                  "roughness": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Geometric cliff relief, not PBR roughness"
+                  },
+                  "strata": {
+                    "type": "integer",
+                    "minimum": 5,
+                    "maximum": 10
+                  },
+                  "bevel": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.45,
+                    "description": "Legacy contour=0 corner cleanup as cell fraction"
+                  },
+                  "contour": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0,
+                    "description": "0 retains legacy cut outline; >0 interpolates connected cell-centre occupancy, strength controls linear-to-cubic blend"
+                  },
+                  "wallMaterial": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "edgeScale": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 100,
+                    "description": "Experimental fairing rejected in target-02 actual normals; omit from current authored maps. World-unit window."
+                  },
+                  "edgeStrength": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Paired rejected fairing experiment; retained for reproduction only."
+                  },
+                  "section": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 12,
+                    "description": "Ascending descent fraction/world-offset knots; endpoints exactly(0,0),(1,0); semantic clearance clamps protect narrow features",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "at",
+                        "offset"
+                      ],
+                      "properties": {
+                        "at": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "offset": {
+                          "type": "number",
+                          "minimum": -2,
+                          "maximum": 2
+                        }
+                      }
+                    }
+                  },
+                  "selectiveSection": {
+                    "type": "object",
+                    "required": [
+                      "span",
+                      "coverage"
+                    ],
+                    "description": "Opt-in broad semantic-run section events. coverage=0 keeps plain nonvertical descent; offsets blend to authored section locally.",
+                    "properties": {
+                      "span": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 100,
+                        "description": "World-unit event width"
+                      },
+                      "coverage": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1,
+                        "description": "Upper bound on event-support arclength / total perimeter"
+                      },
+                      "maxEvents": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 16,
+                        "default": 1
+                      },
+                      "baseInset": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 2,
+                        "default": 0
+                      },
+                      "minRunLength": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 100
+                      }
+                    }
+                  },
+                  "rim": {
+                    "type": "object",
+                    "required": [
+                      "width",
+                      "drop"
+                    ],
+                    "description": "Opt-in physical inward rim rounding for contour>0. Shared top/cliff displacement preserves footprint. Outer soil-to-rock lip geometry; no texture blending.",
+                    "properties": {
+                      "width": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 2,
+                        "description": "World-unit inward rounding band"
+                      },
+                      "drop": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 2,
+                        "description": "World-unit rim lowering, locally limited by cliff height"
+                      },
+                      "variation": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1,
+                        "default": 0,
+                        "description": "Bounded continuous rim drop variation"
+                      }
+                    }
+                  }
+                },
+                "dependentRequired": {
+                  "edgeScale": [
+                    "edgeStrength"
+                  ],
+                  "edgeStrength": [
+                    "edgeScale"
+                  ],
+                  "selectiveSection": [
+                    "section"
+                  ],
+                  "rim": [
+                    "contour"
+                  ]
+                },
+                "allOf": [
+                  {
+                    "if": {
+                      "required": [
+                        "rim"
+                      ]
+                    },
+                    "then": {
+                      "properties": {
+                        "contour": {
+                          "exclusiveMinimum": 0
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "level",
+              "tiles"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "water"
+              },
+              "level": {
+                "type": "number"
+              },
+              "tiles": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "objects"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "objects"
+              },
+              "objects": {
+                "type": "array",
+                "maxItems": 1024,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "kind",
+                    "x",
+                    "z",
+                    "y",
+                    "width",
+                    "depth",
+                    "height"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kind": {
+                      "enum": [
+                        "bridge",
+                        "stairs",
+                        "lantern",
+                        "crystal",
+                        "pillar",
+                        "crate",
+                        "stalactite"
+                      ]
+                    },
+                    "x": {
+                      "type": "number"
+                    },
+                    "z": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "width": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "depth": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "height": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "rotation": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

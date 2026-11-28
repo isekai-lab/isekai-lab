@@ -1,0 +1,16 @@
+# Experiment artifacts and recovery
+
+Git keeps the compiler/viewer source, schema, authored map JSON, tests, research/decisions and representative images. Large generated meshes, OBJ files, standalone HTML and raw captures are retained locally and registered with the experiment backup workflow. No generated original is deleted by this cleanup.
+
+| Study | Artifact directory (repository relative) |
+| --- | --- |
+| Bootstrap evidence/exports | `.local/artifacts/terrain-shape-history-01-02/evidence` |
+| target01/02 | `.local/artifacts/terrain-shape-history-01-02/target-01` and `target-02` |
+| target03 | `.local/artifacts/terrain-shape-target-03-preserved` |
+| target04 | `.local/artifacts/terrain-shape-target-04` |
+| target05 | `.local/artifacts/terrain-shape-target-05` |
+| target06 accepted checkpoint | `.local/artifacts/terrain-shape-target-06` |
+
+Each later archive contains an executable standalone viewer, input JSON, source snapshot, source/input hashes, commands, validation and decisions. The early archive keeps the original directories. Legacy study reports may link to ignored derived files: restore their study directory from these archives to follow those links. The current target06 report uses committed representative PNGs.
+
+Check availability with `npm run backup:experiments -- status`. Use the repository [backup workflow](../../docs/experiment-backups.md) for verification and restore. A queued entry is not proof that the external copy has completed. Current source and JSON rebuild the latest scene using the commands in [README](README.md); historical artifacts are evidence, not build inputs. The frozen reference image is available in later archives as `reference.png` with its hash in each identity record.
