@@ -52,3 +52,21 @@ Preserve broad cut faces and deliberate masonry edges. Keep edge width in world 
 A rounded top can carry soil geometry down an exposed rock lip. Distinguish that from color/texture blending between coplanar top materials. Exported input heightmaps remain the design field; the mesh contains the derived rounding. Keep geometry and appearance ownership explicit.
 
 For a small edge change, retain aligned closeups in normal and material modes and provide an accessible preview URL. Iteration06 introduced this comparison after the user could not locate the previous change in a full scene. Its desktop/portrait page and toggle were verified, but user comprehension and generalization remain unmeasured.
+
+## 08: camera-space descent and ceiling — experimental, not adopted
+
+[Final review](../../../terrain-pipeline/iterations/target-08/review.json) compares a fixed authored camera with the previous rising ground, a broad descending variant, and a repaired set of thin staggered shelves. Lowering far height samples alone left broad upper faces blocking the vista; continuous tall sidewalls made a box. Narrowing shelves and ending walls near the camera revealed at least three depth groups while retaining the route. The result still read as stacked horizontal plates, so default adoption was deferred.
+
+Use the camera ground-depth direction, projected visible gaps, lateral support, and route visibility as separate checks. A numeric descending sequence is insufficient. Variable lower fields and stable-footprint caps can describe hanging ceilings; conservative camera cutaway removes only designated chunks and retains full exported geometry. These are tested capabilities, not proof of target art quality or cross-keyword generalization. Skill0.8 adds this failure guard; no new-keyword validation has been run.
+
+## 09: cave-specific upstream voids before tiled output
+
+User feedback identified missing walls and slab repetition as a representation issue. [Study09](../../../terrain-pipeline/iterations/target-09/review.json) authors six chambers and three rifts in a shared scalar rock/air field; a common isosurface is generated before role/material/chunk classification. Actual combined cavity output has one connected surface, zero open/nonmanifold edges and no degenerate triangles. Column projection retains up to three air intervals per location; TMJ stores floor/ceiling properties, and the original source remains necessary.
+
+This validates structure, not target art. Independent images still showed smooth box-like masses, obscured distant recession, lower plate-like volumes and sawtooth camera cuts. Do not promote a negative-space model merely because it is manifold. Next evaluate a coherent view section under fixed physical geometry, then deliberate geological profiles. Skill0.9 changes the upstream representation choice; no fresh-keyword generalization is claimed.
+
+## 10: source geometry and display policy are separate
+
+User inspection exposed unintuitive disappearing banks and black river ends in09. Code used role-from-normal selection followed by projected AABB whole-chunk hiding; it was not exact occlusion. The water rectangle also missed known negative-field locations. [Study10](../../../terrain-pipeline/iterations/target-10/review.json) kept the cave mesh digest exact, locked the view, used a continuous world section and filled the connected river slice plus under-bank padding. Independent review adopted the diagnostic view and water repair only. A sampled rock cap made a large board obscuring the route and was rejected as default.
+
+The fixed view revealed remaining source problems: a round-box cave, lower plate-like body and far comb-pattern. Do not treat a nicer visibility policy as proof of a better cave generator. Keep an approved visual reference, test visible supports and fluid coverage, and diagnose source extraction before adding detail. Skill0.10 adds this evaluation guard; no new-keyword generalization is claimed.

@@ -2,7 +2,7 @@
 name: hd2d-background-map
 description: Create or improve original HD-2D game background maps from place and mood keywords such as 街, 村, 森, or 洞窟, using art direction, navigable layout, rendered scenes, and visual feedback. Use for background-map production in isekai-lab, not character art or a standalone illustration.
 metadata:
-  version: "0.7"
+  version: "0.11"
 ---
 
 # Make a background map from keywords
@@ -43,9 +43,9 @@ Choose texture detail at the final camera scale. Compare stones, planks, dirt ma
 
 Keep macro form and texture scale separate. A cave trial with fewer texture repeats turned a large floor into giant repeating rectangular slabs; this did not create authored geological masses. Establish the broad form/value arrangement through geometry and deliberate regions, then map quiet irregular material marks at compatible physical scale. Check a large floor and a vertical wall together: UVs normalized per arbitrary face can turn the same painter into oversized floor blocks or fine vertical grain. Inspect rendered pixels before spending the full independent-review pass.
 
-## Generate shape from semantic cells
+## Choose the source representation before output cells
 
-For a tiled/heightfield geometry pipeline, read [cell-boundary shape decisions](references/cell-boundary-shapes.md). Use cell connectivity, height differences and region boundaries to derive continuous surfaces and cliff sections. Preserve deliberate architectural edges; do not use arbitrary object scatter to conceal the grid. When geometry and material work have different owners, keep texture/light changes outside the geometry comparison.
+For enclosed caves with shafts or overhangs, consider connected air chambers and fractures inside rock as the upstream data, then derive the common boundary and only later project to tiled columns. Keep that source: a planar export loses spatial information. A manifold boundary proves continuity, while rounded-box masses and coarse camera cuts can still fail the art target. Define a fixed game view or free inspection view before judging that source. When the intended shot is inside the cave, first extend the cavity around and behind the actual camera eye. Check eye/near-plane clearance and the foreground through the complete viewport: a cut-open exterior view can expose the river's underside and the model's outside. Interior perspective corrected that exposure in target11, but the broad rear wall still flattened the distant vista; require visible successive gaps and descending ledges before adopting the cave art. Whole mixed-height chunks selected by normals and projected bounds can remove route banks; compare visibility policies under the same physical geometry. Derive water coverage from the connected carved channel rather than a separate finite rectangle. For a tiled/heightfield geometry pipeline, read [cell-boundary shape decisions](references/cell-boundary-shapes.md). Use cell connectivity, height differences and region boundaries to derive continuous surfaces and cliff sections. Preserve deliberate architectural edges; do not use arbitrary object scatter to conceal the grid. For a receding cave vista, measure depth along the authored camera and inspect the projected gaps: lower numeric heights can still create broad occluding upper faces, while repeated thin shelves can read as stacked plates. Require visible depth groups and convincing lateral support in actual oblique views before adoption. When geometry and material work have different owners, keep texture/light changes outside the geometry comparison.
 
 ## Render, decide, and teach the next attempt
 
