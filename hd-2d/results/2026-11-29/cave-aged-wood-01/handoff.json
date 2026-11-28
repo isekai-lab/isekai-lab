@@ -1,0 +1,17 @@
+{
+  "cycleId": "cave-aged-wood-01",
+  "status": "completed",
+  "judgment": "adopt",
+  "baselineId": "cfa66e8bfa42d8b1",
+  "candidateId": "3b7da1668b45ca14",
+  "reviewPage": "hd-2d/results/2026-11-29/cave-aged-wood-01/index.html",
+  "nextAction": "利用者が好んだ煉瓦と今回の枯れた木の配色を保持する。次に木を磨く場合は、木口や接合部など一つの理由ある表面表現を選び、全体の静かな量を保って比較する。直線と接合を維持し、色や歪みを際限なく強めない。",
+  "automaticRunner": "stopped",
+  "sharedOutputAction": "shared-output-action.json",
+  "limitations": [
+    "木口の年輪、接合部の割れ、踏む面の摩耗などを専用に描き分けた段階ではありません。元画像の繊維模様を繰り返す場所では同じ模様が反復します。",
+    "新しい角の丸みと画像の加工を同時に加えた局所比較です。各要素の寄与を独立に定量化した結果ではありません。",
+    "画像には描かれた材質の明暗が含まれます。厳密なアルベド分離や物理的な経年変化、樹種・年数の再現は主張しません。",
+    "別の地形への再現性、スマホ実機・Safari・GPU性能と独立した美術採点は未検証です。目標全体と同等の品質に到達したという判断ではありません。"
+  ]
+}

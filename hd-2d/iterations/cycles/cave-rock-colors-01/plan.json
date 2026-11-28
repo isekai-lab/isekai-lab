@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-rock-colors-01",
+  "owner": "parent art/assets/review; terra scoped rock binding",
+  "question": "Can coherent gray/brown mineral-face groups improve rocks while leaving broad quiet areas and the approved floor unchanged?",
+  "baseline": "5c68eb70e1e91d1f floorStudy=palette and fixed lit; source checkpoint a00d490.",
+  "evaluationBasis": "rock-face-color-v1/fixedfloor-geometry-UV-light-camera/nativeMetal/static0-DPR1/protocol3",
+  "decisionRule": "Edit existing original-photo-derived UV atlases only, preserve islands/padding/cleavage locations. Dominant quiet gray, selected muted brown groups and rare lighter faces, not uniform bright crack tracing/confetti. At most1 visual repair. Parent actual wholemap two views and raw atlas plates, stable actor/floor focus; no normals/gloss/geometry/placement/light. Verify fixedfloor-only2/raw2/noncave4/legacy2 exactpixels, source+geometry/UV/light invariants, build/type/tests and offline PC/mobile. No parity score and no automatic restart.",
+  "nextAction": "Use builtin imagegen to make photo-derived atlas-preserving RockFace/Boulder palette candidates, integrate opt-in rockStudy=palette only with surfaceStudy=lit and floorStudy=palette, inspect actual render and adopt/reject/defer."
+}

@@ -1,0 +1,41 @@
+{
+  "recordedAt": "2026-11-28T12:38:02.021495+00:00",
+  "contentId": "b15a287c86bcbef9",
+  "pages": {
+    "maps": {
+      "path": ".local/artifacts/cave-rock-colors-01/final/maps.html",
+      "contentId": "b15a287c86bcbef9",
+      "bytes": 63212300,
+      "sha256": "7fdddf79cafb19f328e82bdbcdd7e95d7cd998d97d7df62a30db9bd69ff239c0"
+    },
+    "index": {
+      "path": ".local/artifacts/cave-rock-colors-01/final/index.html",
+      "contentId": "744b97c40c39391a",
+      "bytes": 63212301,
+      "sha256": "b699e640284572081f79d94ddec38b663ba9a19fd28d9f111a632f5ba47413d8"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-rock-colors-01/final/characters.html",
+      "contentId": "ad3e1ec77db61292",
+      "bytes": 63212306,
+      "sha256": "34e77e6b799786083846d68407bf73dc8f42edc01b6a3d32903a4818bc055c1c"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "dbbc12407fec74257ea37c3d98a55ca43d19c731778d61aa74aae7ea592145a2",
+    "hd-2d/src/maps/cave-floor-relief.ts": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd",
+    "hd-2d/src/maps/cave-rock-colors.ts": "c91a0b730204249d58e065ad93b36f134243a6209ed4502bd3c86f9d48c302c4",
+    "hd-2d/src/maps/cave-normal-study.ts": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30",
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-rock-colors/boulder-colors-v2.png": "54f7cc5b79ac04c74f49f19aed0c16a4647c083a85c2209a4b863c64fd222159",
+    "hd-2d/src/maps/assets/cave-rock-colors/PROVENANCE.json": "b9f4be1cb00240fdf62c83c9916d4b01aa7285a2e49e3497e552551159b1b200",
+    "hd-2d/src/maps/assets/cave-rock-colors/boulder-colors-v1.png": "54770650219f39a172eaa255877c0fe6d478d0d4bddd62a92a64a246553f56fa",
+    "hd-2d/src/maps/assets/cave-rock-colors/rock-face-colors-v1.png": "270315631a7f0ad2fd877208c9c2b32af3b146e3d00bfabbf613d776ba7c36df",
+    "hd-2d/src/maps/assets/cave-rock-colors/rock-face-colors-v2.png": "df50e8ee83f27329b29b0d5ad6207b27d32a4b7661c8847407e7c404773ff443"
+  },
+  "baselineId": "5c68eb70e1e91d1f",
+  "artFamily": "quiet gray and selected brown rock faces, approved floor fixed",
+  "selectedVersion": 2,
+  "previousVersion": "b09b66a746be8629",
+  "testScope": "Implementation HD65 passed before one asset-only repair. Final imports/SHA literals verified as only implementation difference; final build/type/native12/UI required."
+}

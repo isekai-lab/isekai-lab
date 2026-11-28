@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "mapId": "cave",
+    "preset": "cave-standard-landscape",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "b15a287c86bcbef9",
+    "buildId": "b15a287c86bcbef9",
+    "htmlBytes": 63212300
+  },
+  "viewport": {
+    "css": [
+      1280,
+      720
+    ],
+    "render": [
+      1280,
+      720
+    ],
+    "dpr": 1,
+    "quality": "standard"
+  },
+  "settings": {
+    "mapId": "cave",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": false,
+    "shadows": false,
+    "effects": false,
+    "paused": true
+  },
+  "rendering": {
+    "stage": "unlit-albedo-form",
+    "geometryInvariant": {
+      "passed": true,
+      "version": 1,
+      "beforeHash": "b95c7217916f0743",
+      "afterHash": "b95c7217916f0743",
+      "meshCount": 89,
+      "nodeCount": 94,
+      "geometryCount": 18
+    },
+    "note": "素材と形のみ。lighting, shadows, fog, postprocessing, and anti-aliasing effects are disabled; baked source-texture marks remain."
+  },
+  "camera": {
+    "alpha": -1.1,
+    "beta": 1.08,
+    "target": [
+      -0.2,
+      1.15,
+      0.35
+    ],
+    "ortho": [
+      -11.733333333333333,
+      11.733333333333333,
+      6.6,
+      -6.6
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 423,
+  "frameIntervalMs": {
+    "p50": 17,
+    "p95": 56.29999999701977
+  },
+  "cpuSceneRenderMs": {
+    "p50": 1.4000000059604645,
+    "p95": 3.4000000059604645
+  },
+  "drawCalls": 19,
+  "activeMeshes": 80,
+  "triangles": 924466,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HD-2D背景マップ制作"
+  short_description: "キーワードから構図・通路・材質を設計し、実画面の評価で育てる背景制作スキル"
+  default_prompt: "Use $hd2d-background-map to create an original background map from 村・川沿い・夕暮れ, then render and review it."

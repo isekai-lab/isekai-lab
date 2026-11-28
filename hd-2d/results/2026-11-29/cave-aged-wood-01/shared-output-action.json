@@ -1,0 +1,5 @@
+{
+  "entrySnapshot": ".local/artifacts/cave-aged-wood-01/entry-dist/identity.json",
+  "restored": true,
+  "reason": "entry build restored under builder lock; no intervening output mutation"
+}

@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "frozenHashes": {
+    "stone": "101c52014964adf033d52e858a2c92112ed5ecc2542ceed42c4568bbec4ef058",
+    "wood": "23a0e82b7a8ac85d8c24acc00122d88f6a4b3c35e352c552a86bc16d87fd7452"
+  },
+  "baselineHashes": {
+    "stone": "101c52014964adf033d52e858a2c92112ed5ecc2542ceed42c4568bbec4ef058",
+    "wood": "23a0e82b7a8ac85d8c24acc00122d88f6a4b3c35e352c552a86bc16d87fd7452"
+  },
+  "agedHashes": {
+    "stone": "101c52014964adf033d52e858a2c92112ed5ecc2542ceed42c4568bbec4ef058",
+    "wood": "014b0daa1875b8b619446464e1edfb3f2d1e73a9b48b8987d35d475b569f703a"
+  },
+  "baselineAllocationDelta": { "materials": 0, "textures": 0 },
+  "geometry": {
+    "meshCount": 25,
+    "triangleCount": 3600,
+    "cornerProfilePoints": 12,
+    "fixedEndRingMaxDelta": 0,
+    "deckWidth": 1.45,
+    "supportPiers": {
+      "sourceLocal": { "min": [-1.428, -1.86, -0.58], "max": [1.428, 0.18, 0.58] },
+      "outputLocal": { "min": [-1.428295, -1.86, -0.590425], "max": [1.436811, 0.18, 0.588817] }
+    }
+  },
+  "topology": {
+    "degenerateTriangles": 0,
+    "degenerateUvs": 0,
+    "openGeometricEdges": 0,
+    "windingConventionMismatches": 0,
+    "inwardStoredNormals": 0,
+    "referenceCrossStoredSign": -1
+  },
+  "lifecycleWithNullTexture": {
+    "ownedDelta": { "materials": 1, "textures": 0 },
+    "ownedAfterDispose": { "materials": 0, "textures": 0 }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "name": "hd2d:typecheck",
+      "status": "pass",
+      "log": "hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd2d:test",
+      "status": "pass",
+      "log": "hd-test.log",
+      "sha256": "c327847ca39da5c6b5bb4696ea4339a39cc9ed2313e661e492e781518b5c3c5c"
+    },
+    {
+      "name": "hd2d:build",
+      "status": "pass",
+      "log": "hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    }
+  ]
+}

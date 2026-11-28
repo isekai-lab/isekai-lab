@@ -1,0 +1,12 @@
+
+> build
+> node 3min-rpg/scripts/build.mjs
+
+(node:19800) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+index.html   30.0 KiB · self-contained
+game1.html   62.2 KiB · self-contained
+game2.html   250.0 KiB · self-contained
+game3.html   41.1 KiB · self-contained
+fullscreen-mock.html 30.9 KiB · self-contained
+effect-catalog.html 9800.9 KiB · self-contained

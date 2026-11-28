@@ -1,4 +1,38 @@
-# Active background priority — 2026-11-28 JST
+# Active background priority — 2026-11-29 JST
+
+## User-approved checkpoint and terrain handoff — 2026-11-29 JST
+
+The user reviewed cave-aged-wood-01 and confirmed improvement, then requested a commit, progress report and handoff for the terrain team. Preserve the muted aged bridge wood, praised rear masonry, accepted floor and rock palettes. Next task is integration preparation, not another art iteration. The terrain geometry/layout and this material/parts branch have not yet been integrated. Automatic runner remains stopped and study modes remain opt-in. Exact feedback: `results/2026-11-29/cave-aged-wood-01/user-feedback-2026-11-29.json`.
+
+## Latest aged wood result — cave-aged-wood-01
+
+Adopt the local muted gray-brown bridge wood direction from the native landscape comparison. Broad planes and straight worked members remain; small rounded corner profiles supplement the color change. Existing tiny warp is not increased. User-approved rear masonry, stair/floor/rock/light/camera/layout stay fixed. The material remains opt-in through woodStudy=aged nested under the existing craft mode. No ordinary/default or automatic-runner promotion. Native portrait covers only part of the bridge.
+
+Next material work should preserve this palette and the rear masonry, then select one reasoned cut-end/join/wear expression if needed. Do not keep desaturating or increasing curvature. Report and full prompt/lineage: `results/2026-11-29/cave-aged-wood-01/index.html`; learning: [material-color-direction.md](material-color-direction.md).
+
+## Latest user review — rear masonry retained, wood surface next
+
+User feedback on cave-crafted-parts-01: 「まあでも全般的にはいいトライじゃない？ 木の質感がいまいち。奥の煉瓦はとてもいい。」 Treat the overall trial as positive and preserve the rear masonry as a user-approved working direction. This supersedes the parent's blanket defer **for that component**; do not keep redesigning the praised wall to satisfy the old irregular-stone hypothesis. No new specific stair judgment was given.
+
+Next production focus is wood surface/material quality. Hold current wood form, rear masonry, floor/rocks, scene layout and light fixed for that comparison. Do not add more warp or props as a substitute for improving wood appearance. The feedback does not identify which masonry mechanism caused the preference or establish a universal recipe. Keep the automatic runner stopped. Exact feedback: `results/2026-11-28/cave-crafted-parts-01/user-feedback-2026-11-29.json`.
+
+## Standing material direction — user accepted
+
+Read [material-color-direction.md](material-color-direction.md) before the next art decision. The user adopts the photographed paving’s coherent off-white/gray/ochre groups as the model for whole-scene improvement: rich enough to read material differences, quiet enough to avoid confetti and visual competition. Preserve quiet broad planes and group accents by stone/face, not pixel noise. Checkpoint before new work: `a00d490`. Rock groups have now been tested in cave-rock-colors-01; preserve floor and rocks before the next material family. No geometry/light/gloss or automatic-runner change.
+
+## Historical parent review before user feedback — cave-crafted-parts-01
+
+**Defer overall art adoption.** Candidate adds coursed chipped stone and mildly warped wood on the same existing stairs/ruin/bridge anchors, while accepted floor+rock/light stay fixed. Wood end/side planes and stair units read better, but regular stone grid and uniform broad shapes remain too prominent. One stone-only art repair did not establish a convincing aged target appearance. Keep candidate opt-in at `results/2026-11-28/cave-crafted-parts-01/index.html`; no ordinary/default promotion, no automatic runner restart.
+
+Next bounded art task: improve one representative stone part's medium face/edge shapes and actor-relative proportions against the fixed reference before applying it to the whole wall/stair. Do not repeat color/chip-strength tuning. Learning, including the native winding/normal failure and source-derived support measurements, is recorded in [material-color-direction.md](material-color-direction.md). Frozen comparison includes the trial failures.
+
+Current shared output note: after closure, `hd-2d/dist` was observed as build `cfa66e8bfa42d8b1`, matching the frozen final candidate bundle. No caller was established; do not overwrite it. Original09ab remains archived, raw controls match, and craft remains opt-in. Use the frozen comparison links. See `results/2026-11-28/cave-crafted-parts-01/post-close-dist-note.json`.
+
+## Latest restrained rock color result — cave-rock-colors-01
+
+Adopt the **gray/brown face groups** as the next local material basis while keeping the accepted floor fixed. Large quiet gray rock planes coexist with selected coherent warmer brown fractures/faces; rock color units stay larger and less frequent than floor-stone variations. Native landscape and portrait show the distinction after one bounded repair. Same models reuse the same colored faces, so repetition remains; do not keep raising color strength or imply target parity. Rock diffuse images only: 2 materials/25 meshes, geometry/UV/light unchanged. Original raw and other modes are unchanged; no default promotion. Use the frozen comparison at `results/2026-11-28/cave-rock-colors-01/index.html`. The automatic runner remains stopped.
+
+Next: preserve floor+rocks; examine restrained plank/cut-end or masonry color groups as one family per comparison. Keep broad quiet regions and judge actor-scale whole-map images. Read the durable [material direction](material-color-direction.md). Do not restart the obsolete continuous contract.
 
 ## Latest intrinsic stone color result — cave-stone-colors-01
 

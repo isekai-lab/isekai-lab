@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "cycleId": "cave-stone-colors-01",
+  "cycleId": "cave-aged-wood-01",
   "owner": "parent-art-review",
-  "question": "Can intrinsic color variation by stone (offwhite/gray/ochre) approach the fixed target more clearly than normal-map or lighting adjustments?",
-  "baseline": "d81b1030ed5b5f2b color-only photo floor; preserved09ab default and fixedlight controls.",
-  "evaluationBasis": "stone-cell-color-v1/fixedgeometry-UV-light-camera/nativeMetal/static0/DPR1/protocol3",
-  "decisionRule": "One floor-family imagegen edit of originalCC0 photo, at most1 visual repair. Distinguishable stone-sized colors, medium value/temperature variation, preserve cracks/shape/scale and irregular adjacency; avoid confetti, repeated colored spots, checkerboard, painted light. Compare samephoto color vs palette under same lighting, rawtexture plate and wholemap both orientations. No normals/gloss/parallax/newobjects. Verify old color2+raw2+noncave4+legacyfixedlit2 byteidentity, geometry/UV/sourcefreeze, build/tests and offlinePC/mobile. Adopt only from visible art evidence; no automatic runner restart. Rock palette follows after floor gain, separate atlas-preserving work.",
-  "nextAction": "次は岩の灰色・茶色と明暗のまとまりへ広げる。岩のUVアトラスと既存の断面位置を保ち、色を細かな汚れではなく断面単位で変える。床の成果を固定した上で岩だけの前後を比較する。艶・物体配置・光の追加や自動ループ再開は行わない。",
+  "question": "Can muted weathered wood color and limited rounded exposed corners remove the new-varnished look while preserving straight worked members?",
+  "baseline": "cfa66e8bfa42d8b1 craftStudy=worn; user likes rear masonry and finds wood too fresh/vivid",
+  "evaluationBasis": "aged-wood-v1/fixed-masonry-floor-rock-layout-light-camera/nativeMetal/static0-DPR1/protocol3",
+  "decisionRule": "Bridge wood only, opt-in woodStudy=aged nested under existing craft/floor/rock/lit gates. New original-derived aged diffuse, muted gray/brown warm-cool fibers; no gloss. Slight cross-section corner rounding retains broad flat faces and straight join anchors; existing tiny warp not increased. Stone vertex buffers/materials, other scene geometry, walk/camera/light remain fixed. Native cave2 plus craft2/raw2/noncave4/legacy2 exact controls; actual native judgment, at most1 art repair. Root/HD build/type/tests, geometry+resource/offline PC/mobile checks; no parity/generalization or automatic restart.",
+  "nextAction": "利用者が好んだ煉瓦と今回の枯れた木の配色を保持する。次に木を磨く場合は、木口や接合部など一つの理由ある表面表現を選び、全体の静かな量を保って比較する。直線と接合を維持し、色や歪みを際限なく強めない。",
   "status": "finished",
-  "startedAt": "2026-11-28T11:26:18.036Z",
+  "startedAt": "2026-11-28T15:20:52.713Z",
   "events": [
     {
       "type": "started",
-      "at": "2026-11-28T11:26:18.036Z",
-      "owner": "parent art/assets/research; terra scoped palette integration",
-      "operation": "Edit original CC0 floor photo using builtin imagegen into cell-level offwhite/gray/ochre palette; integrate opt-in floorStudy=palette and capture actual images."
+      "at": "2026-11-28T15:20:52.713Z",
+      "owner": "parent art/assets/review; sol scoped wood binding/profile",
+      "operation": "Author original aged wood from project-owned wood-v2 bitmap, integrate owned bridge-only material and limited rounded profile, inspect actual native views then adopt/reject/defer."
     },
     {
       "type": "finished",
-      "at": "2026-11-28T11:57:58.347Z",
-      "operation": "石ごとの白・灰・黄土色を写真由来の素材で描き分け、同じ光・形で実描画比較。両画角で色のまとまりが読めるため次の床制作基準に採用。配置・照明・法線・艶は変更せず、旧10画面との一致を確認。",
+      "at": "2026-11-28T15:57:06.920Z",
+      "operation": "木橋の鮮やかな赤橙色を抑え、灰褐色の古い木へ寄せました。広い平面と加工された直線を保ち、角だけを小さく丸めています。煉瓦・階段・床・岩・配置・照明を維持した、この木の色の方向を次の比較基準にします。",
       "verdict": "adopt"
     }
   ],
-  "finishedAt": "2026-11-28T11:57:58.347Z",
+  "finishedAt": "2026-11-28T15:57:06.920Z",
   "verdict": "adopt"
 }

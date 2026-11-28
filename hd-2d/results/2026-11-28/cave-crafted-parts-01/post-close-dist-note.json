@@ -1,0 +1,32 @@
+{
+  "recordedAt": "2026-11-28T14:51:04.103938+00:00",
+  "kind": "post-close shared-output observation",
+  "experimentUnchanged": true,
+  "observation": "Freeze logs verify original09ab restored immediately after each owned build. Final cleanup found shared dist now matches the frozen final candidate bundle. No frozen source changed. A later shared-output update occurred; its caller and mechanism are not established. Do not overwrite shared output based on this experiment.",
+  "sharedDist": [
+    {
+      "page": "maps",
+      "contentId": "cfa66e8bfa42d8b1",
+      "sha256": "324d6b773fa54c4995e2d9fa1753ba0f48223e5f9b3323f67fc169b3768fb9de",
+      "matchesFrozenCandidate": true
+    },
+    {
+      "page": "index",
+      "contentId": "956d7d89f7dc601e",
+      "sha256": "1088ca6a56fb9c5aa9385e0b9316c170668b10157331a2a26adf948430c5267a",
+      "matchesFrozenCandidate": true
+    },
+    {
+      "page": "characters",
+      "contentId": "ef8c7c495d1e161b",
+      "sha256": "0522633ab87ced8f5933b31b650bff61d7c10ea966f8b6dd7e1043835ae42fc2",
+      "matchesFrozenCandidate": true
+    }
+  ],
+  "original09abArchive": {
+    "path": ".local/artifacts/cave-normal-contrast-01/maps.html",
+    "sha256": "98cb89575d2f5dd1d4efb4420498c8b1bed2887d1bb2518bab33a717966af62d"
+  },
+  "meaning": "Opt-in craft mode remains required; default behavior was not promoted. The actual raw/other controls match old pixels. For review use the immutable candidate-v3 links in index.html.",
+  "supersedesCurrentLocationClaim": "handoff.json ordinaryDistRetained identifies the retained original archive; it must not be read as a guarantee that shared dist remains that build after completion."
+}

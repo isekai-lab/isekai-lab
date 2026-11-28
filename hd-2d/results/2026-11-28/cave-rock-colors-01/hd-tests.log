@@ -1,0 +1,94 @@
+
+> hd2d:test
+> node --disable-warning=ExperimentalWarning --test hd-2d/tests/*.test.ts
+
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+BJS - [21:23:55]: Babylon.js v9.37.2 - Null engine
+(node:99699) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ material rebinding preserves the cave geometry invariant and returns a small proof (51.732333ms)
+✔ added or moved cave nodes fail the invariant (16.458ms)
+✔ moving or externally reparenting the world root fails the invariant (13.778417ms)
+✔ position and UV buffer mutations fail the invariant (25.409834ms)
+✔ material alpha hiding fails while color and texture identity changes remain allowed (7.998458ms)
+(node:99700) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ cave top and side indices face their explicit normals in Babylon left-handed space (21.291875ms)
+✔ converted Rock Face 01 front winding agrees with its mirrored normals (153.402666ms)
+✔ Boulder 01 retains UInt32-range streams and a closed manifold surface (1216.966708ms)
+✔ cave rock counts and route contact supports stay fixed (11.22125ms)
+✔ art invocation uses live search and automatic review without conflicting or unsafe sandbox flags (10.572167ms)
+✔ read-only checks retain the explicit sandbox and never request automatic approval (0.347334ms)
+✔ one bounded interval records separate operational and art outcomes with hashed fresh evidence (673.98275ms)
+✔ art prompt protects only outer controller state and requires the tracked iteration workflow (275.252666ms)
+✔ policy stamps art intervals, makes the third review due, and requires fresh research after three non-improvements (1340.630541ms)
+✔ a no-improvement policy window rejects a completed result without fresh research evidence (391.474ms)
+✔ policy target drift prevents a child launch (116.831625ms)
+✔ three consecutive unimproved policy receipts pause before a fourth launch and explicit resume permits one new attempt (1091.2475ms)
+✔ frozen policy file drift prevents launch without restoring the file (96.810625ms)
+✔ frozen drift during a child makes its result unaccepted and prevents continuation (215.894875ms)
+✔ live owner blocks overlap while a reused PID fingerprint is safely reclaimed (326.863917ms)
+✔ graceful stop targets the active session and never interrupts its child (36.809625ms)
+✔ an interrupted receipt requires explicit reconciliation and is never blindly relaunched (450.619291ms)
+✔ hard blockers wait and repeated execution failures back off only twice before failing (106.431209ms)
+✔ a child failure after launch waits for reconciliation without an automatic retry (880.206375ms)
+✔ a custom read-only task runs once and cannot fall through into art continuation (128.583083ms)
+✔ every completed art outcome requires fresh durable evidence and invalid output is not retried (411.660667ms)
+✔ published structured-output schema declares const and enum types (84.6085ms)
+✔ status CLI honors an isolated root and stop preserves an orphan live child (2972.866792ms)
+✔ fast CLI failure is captured while spawn receipt publication is delayed (252.238583ms)
+✔ competing stale-owner recoveries produce only one active child (379.979709ms)
+✔ completed receipt crash recovery preserves its next action without replaying it (187.803459ms)
+✔ crash recovery after the bounded non-improvement receipt pauses without launching a fourth child (93.396084ms)
+✔ fresh stop during startup wins before the first expensive child (52.981666ms)
+(node:99702) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all three maps retain meaningful deterministic structure (6.881583ms)
+✔ walk course distinguishes road, stairs, platform, bridge, water, and obstacle (1.857708ms)
+✔ map query blocks water, returns valid fixed spawn, and only links real surfaces (7.304167ms)
+✔ map art contracts keep continuous routes and map-specific landmarks (1.379916ms)
+✔ joined path front faces match Babylon ground orientation (2.161458ms)
+✔ solid buildings and stair tops meet their declared terrain (2.481375ms)
+✔ raised forest route climbs the visible stair and remains on the terrace (0.609041ms)
+✔ settings reject NaN, unknown maps, partial and malformed JSON (0.809083ms)
+✔ benchmark waits for readiness, separates samples, and aborts mixed conditions (0.879334ms)
+✔ build validates flags, refuses contention, and selected page preserves others (76871.414ms)
+✔ all standalone pages are offline and contain parseable inline JavaScript (190212.370583ms)
+✔ iteration refuses overlap and a duplicate finished cycle identity (589.133625ms)
+✔ resume records owner and never launches tools (516.853ms)
+✔ finish without measurement is unknown and rejects missing or mismatched evidence (731.049792ms)
+✔ halt and resume retain append-only history (263.395583ms)
+✔ scorecard separates actual evaluation bases and preserves final handoff (544.395ms)
+✔ concurrent starts cannot acquire two active identities (23.920375ms)
+✔ latest comparable result follows completion time rather than cycle name (519.2185ms)
+(node:99704) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ path UVs keep one effective tile per 1.25 world units (4.145167ms)
+✔ progress renderer shows waiting captures safely and never treats a missing comparison as scored (438.750917ms)
+✔ policy panel ignores a newer non-policy candidate and falls back to the initial capture (808.123958ms)
+✔ progress renderer excludes symlink images and writes only its injected output root (534.918958ms)
+✔ empty active child result remains a newest unknown row (771.149125ms)
+✔ default lifecycle hooks regenerate only the fixture repository progress page (533.733208ms)
+✔ outer interval state hook regenerates a fixture page after a completed child (722.477708ms)
+✔ a rejected policy candidate is labeled as rejected and does not replace the selected working image (1053.799959ms)
+✔ visual comparison rejects rubric/reference/condition changes and flags criterion regressions (74.071833ms)
+✔ structured-output schema declares property types including const and enum fields (7.206958ms)
+✔ visual evaluator creates deterministic labels and dry-run plan without invoking Codex (128.962167ms)
+✔ visual evaluator rejects invalid packet attachments and duplicate labels (47.56275ms)
+✔ visual evaluator requires exact candidate coverage and bounded numeric scores (44.474042ms)
+✔ visual evaluator constructs a constrained Codex invocation with a mock executable (6613.61975ms)
+ℹ tests 65
+ℹ suites 0
+ℹ pass 65
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 292615.1925

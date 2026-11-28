@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-11-28T14:35:47.770012+00:00",
+  "queries": [
+    "site.area.autodesk.jp 背景 モデリング 面取り カメラ 歪み 階段",
+    "site.blankcoin.com 石 岩 描き方 色 面"
+  ],
+  "sources": [
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/background-modeling/02-high-model/",
+      "finding": "Reconfirmed native-camera bevel scale; same method, not a new principle."
+    },
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "author": "出雲寺ぜんすけ / original Japanese creator lesson",
+      "finding": "The free text separates broad rock forms and value groups from smaller surface marks, uses lighter/darker gray variations, and discusses cutting corners.",
+      "adaptation": "A single stone-only repair: readable selected inward chips and coherent block-sized value/temperature families under the unchanged light. The numerical caps and vertex palettes are our implementation choice.",
+      "limits": "Paid continuation not read; no artwork or brush assets reused."
+    }
+  ],
+  "observedDefect": [
+    "../cave-crafted-parts-01/parts-v2/cave-standard-landscape.png",
+    "../cave-crafted-parts-01/parts-v2/cave-light-portrait.png"
+  ],
+  "selected": "Larger selective stone chips and grouped intrinsic color differences; wood fixed.",
+  "repairCount": 1,
+  "rejected": [
+    "Uniform brighter edges",
+    "More random grime/pixel noise",
+    "Further light changes or new props"
+  ]
+}

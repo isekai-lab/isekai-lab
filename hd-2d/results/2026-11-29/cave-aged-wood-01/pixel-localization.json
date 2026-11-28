@@ -1,0 +1,39 @@
+{
+  "method": "Read-only RGB/RGBA equality analysis of native screenshots. No image edited or saved. Envelopes are generous bridge screen regions, not per-object segmentation or a beauty score.",
+  "views": [
+    {
+      "image": "cave-standard-landscape.png",
+      "expectedBridgeEnvelopePx": [
+        790,
+        345,
+        1000,
+        580
+      ],
+      "changedPixels": 13739,
+      "changedBoundsPx": [
+        808,
+        360,
+        969,
+        520
+      ],
+      "changedPixelsOutsideEnvelope": 0
+    },
+    {
+      "image": "cave-light-portrait.png",
+      "expectedBridgeEnvelopePx": [
+        325,
+        390,
+        393,
+        610
+      ],
+      "changedPixels": 2952,
+      "changedBoundsPx": [
+        348,
+        413,
+        393,
+        536
+      ],
+      "changedPixelsOutsideEnvelope": 0
+    }
+  ]
+}

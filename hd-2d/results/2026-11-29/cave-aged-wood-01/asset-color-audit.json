@@ -1,0 +1,13 @@
+{
+  "before": {
+    "meanHsvSaturation": 0.6587535738945007,
+    "lumaP10": 0.26268157103955747,
+    "lumaP90": 0.3379058972746134
+  },
+  "after": {
+    "meanHsvSaturation": 0.2914615273475647,
+    "lumaP10": 0.2673811892598867,
+    "lumaP90": 0.38052471300363544
+  },
+  "method": "Read-only RGB analysis of source PNGs, HSV saturation and display-RGB luma; diagnostic, not art score or physically linear luminance. No images written/modified."
+}

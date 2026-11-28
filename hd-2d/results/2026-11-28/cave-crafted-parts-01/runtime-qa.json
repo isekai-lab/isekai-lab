@@ -1,0 +1,139 @@
+{
+  "checks": [
+    {
+      "name": "crafted mode visible",
+      "passed": true
+    },
+    {
+      "name": "fixed light controls",
+      "passed": true
+    },
+    {
+      "name": "zoom/reset retains crafted parts mode",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains crafted parts true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains crafted parts false",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains crafted parts true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains crafted parts false",
+      "passed": true
+    },
+    {
+      "name": "live textures stable after4 rebuilds",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 86,
+          "deleted": 43,
+          "live": 43,
+          "liveBuffers": 757
+        },
+        "after": {
+          "created": 258,
+          "deleted": 215,
+          "live": 43,
+          "liveBuffers": 757
+        }
+      }
+    },
+    {
+      "name": "live buffers stable after4 rebuilds",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 86,
+          "deleted": 43,
+          "live": 43,
+          "liveBuffers": 757
+        },
+        "after": {
+          "created": 258,
+          "deleted": 215,
+          "live": 43,
+          "liveBuffers": 757
+        }
+      }
+    },
+    {
+      "name": "restore retains fixed guards",
+      "passed": true
+    },
+    {
+      "name": "town ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "return to cave retains crafted parts",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: raw",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: no floor",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: other floor",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: other surface",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: no rock",
+      "passed": true
+    },
+    {
+      "name": "craft ignored: invalid",
+      "passed": true
+    },
+    {
+      "name": "mobile fits",
+      "passed": true
+    },
+    {
+      "name": "mobile collapsed controls",
+      "passed": true
+    },
+    {
+      "name": "mobile crafted mode visible",
+      "passed": true
+    },
+    {
+      "name": "characters ignores crafted parts query",
+      "passed": true
+    },
+    {
+      "name": "characters no map controls",
+      "passed": true
+    },
+    {
+      "name": "no page/console errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "runtime": "http://127.0.0.1:4330/.local/artifacts/cave-crafted-parts-01/candidate-v3/maps.html",
+  "reportUrl": "http://127.0.0.1:4330/hd-2d/results/2026-11-28/cave-crafted-parts-01/index.html",
+  "expectedId": "cfa66e8bfa42d8b1"
+}

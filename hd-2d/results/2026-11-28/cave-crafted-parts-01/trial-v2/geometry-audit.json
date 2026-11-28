@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "craftedMeshes": 133,
+  "triangleCount": 7152,
+  "degenerateTriangles": 0,
+  "degenerateUvs": 0,
+  "openGeometricEdges": 0,
+  "windingConventionMismatches": 0,
+  "inwardStoredNormals": 0,
+  "materialConvention": {
+    "sceneRightHanded": true,
+    "backFaceCulling": true,
+    "referenceCrossStoredSign": -1,
+    "referenceSideOrientation": 0,
+    "craftedSideOverrides": [0]
+  },
+  "maxDeformations": {
+    "intendedCaps": { "stone": 0.02, "wood": 0.02 },
+    "measured": { "stone": 0.018656, "wood": 0.014997 }
+  },
+  "bridge": {
+    "deckSpan": 3.633957,
+    "deckWidth": 1.45,
+    "deckCenterY": 0.003898,
+    "deckTopY": 0.097796,
+    "pierCenterY": -0.84
+  },
+  "supportPiers": {
+    "sourceLocal": { "min": [-1.428, -1.86, -0.58], "max": [1.428, 0.18, 0.58] },
+    "outputLocal": { "min": [-1.428295, -1.86, -0.590425], "max": [1.436811, 0.18, 0.588817] },
+    "sourceWorld": { "min": [-3.98, -1.48, -4.828], "max": [-2.82, 0.56, -1.972] },
+    "outputWorld": { "min": [-3.990425, -1.48, -4.836811], "max": [-2.811183, 0.56, -1.971705] }
+  },
+  "sourceTransformMaxDelta": { "groups": 0, "woodMembers": 0 },
+  "generatedCounts": { "materials": 0, "textures": 0, "lights": 0 },
+  "sourceEnabledDuringStudy": [],
+  "notRestored": []
+}

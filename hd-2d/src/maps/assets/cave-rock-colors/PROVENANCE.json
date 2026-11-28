@@ -1,0 +1,44 @@
+{
+  "role": "Runtime diffuse UV-atlas derivatives for the opt-in cave rock palette study.",
+  "method": "Built-in ImageGen outputs installed unchanged; no programmatic raster editing or resizing.",
+  "promptEvidence": "hd-2d/results/2026-11-28/cave-rock-colors-01/image-prompts.json",
+  "files": [
+    {
+      "name": "rock-face-colors-v1.png",
+      "sha256": "270315631a7f0ad2fd877208c9c2b32af3b146e3d00bfabbf613d776ba7c36df",
+      "bytes": 2574888,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "input": "cave-surface/rock-face-facets-v2.png (photo-derived CC0)"
+    },
+    {
+      "name": "boulder-colors-v1.png",
+      "sha256": "54770650219f39a172eaa255877c0fe6d478d0d4bddd62a92a64a246553f56fa",
+      "bytes": 2850306,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "input": "cave-surface/boulder-facets-v2.png (photo-derived CC0)"
+    }
+  ],
+  "limits": "These are project-owned generated paintover derivatives, not original CC0 source textures. Normalized UV islands are largely preserved, but microdetail and bleed padding may shift; no exact seam or pixel-preservation claim is made.",
+  "selectedVersion": 2,
+  "repairEvidence": "hd-2d/results/2026-11-28/cave-rock-colors-01/repair-prompts.json",
+  "selectedFiles": [
+    {
+      "name": "rock-face-colors-v2.png",
+      "sha256": "df50e8ee83f27329b29b0d5ad6207b27d32a4b7661c8847407e7c404773ff443",
+      "input": "rock-face-colors-v1.png",
+      "method": "One intrinsic color repair via built-in imagegen; original generated PNG bytes installed unchanged"
+    },
+    {
+      "name": "boulder-colors-v2.png",
+      "sha256": "54f7cc5b79ac04c74f49f19aed0c16a4647c083a85c2209a4b863c64fd222159",
+      "input": "boulder-colors-v1.png",
+      "method": "One intrinsic color repair via built-in imagegen; original generated PNG bytes installed unchanged"
+    }
+  ]
+}

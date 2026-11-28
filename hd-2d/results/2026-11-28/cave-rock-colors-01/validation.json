@@ -1,0 +1,54 @@
+{
+  "recordedAt": "2026-11-28T13:18:08.929167+00:00",
+  "status": "pass",
+  "checks": [
+    {
+      "name": "root-build",
+      "status": "pass",
+      "sha256": "7fd23cf64edfbaf3c71b8f9bf2bfdb95584808ed3fc339e45e384e3701669c7f",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/root-build.log"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/root-typecheck.log"
+    },
+    {
+      "name": "root-tests",
+      "status": "pass",
+      "sha256": "68ae6c6feba430068067acf3ab2dd400a15a58db4036df2a4c62fd98571a4f48",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/root-tests.log"
+    },
+    {
+      "name": "hd-tests",
+      "status": "pass",
+      "sha256": "523c65265a916a15b3922ae2ee14400d27bac846eb4ba6baa0128e37115591ab",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/hd-tests.log"
+    },
+    {
+      "name": "hd-typecheck-final",
+      "status": "pass",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/hd-typecheck-final.log"
+    },
+    {
+      "name": "hd-build-final",
+      "status": "pass",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c",
+      "log": "hd-2d/results/2026-11-28/cave-rock-colors-01/hd-build-final.log"
+    }
+  ],
+  "rootTestsPassed": 42,
+  "hdTestsPassed": 65,
+  "testScope": "Implementation passed HD65; v2 changes only2 atlas filenames/SHA literals (verified normalized code equality), so finaldata repair uses build/typecheck/native12/UI without repeating the CLI foundation suite.",
+  "independentArtScore": false,
+  "realPhoneSafariGPU": "unmeasured",
+  "automaticRunner": "stopped",
+  "actualNativeViews": 12,
+  "unchangedControlViews": 10,
+  "runtimeChecksPassed": 23,
+  "reportChecksPassed": 10,
+  "sourceGeometryUVLightFixed": true,
+  "defaultPromotion": false
+}

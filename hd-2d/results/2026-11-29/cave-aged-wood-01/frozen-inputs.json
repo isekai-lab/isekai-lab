@@ -1,0 +1,44 @@
+{
+  "recordedAt": "2026-11-28T15:20:33.919262+00:00",
+  "files": [
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "48022cb285729f0ee6a7f869d6627643adde53c9f136d577d9e82262abec1d96"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-crafted-parts.ts",
+      "sha256": "ff9dafaa6f3f223c6a2af1c394d130ce874371b91ed2fa34c9a2110662d5283e"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-normal-study.ts",
+      "sha256": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-floor-relief.ts",
+      "sha256": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-rock-colors.ts",
+      "sha256": "c91a0b730204249d58e065ad93b36f134243a6209ed4502bd3c86f9d48c302c4"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    }
+  ],
+  "baselineId": "cfa66e8bfa42d8b1",
+  "baselineHtml": ".local/artifacts/cave-crafted-parts-01/candidate-v3/maps.html",
+  "baselineHtmlSha256": "324d6b773fa54c4995e2d9fa1753ba0f48223e5f9b3323f67fc169b3768fb9de"
+}

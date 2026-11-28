@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-11-28T12:28:53.372827+00:00",
+  "contentId": "b09b66a746be8629",
+  "pages": {
+    "maps": {
+      "path": ".local/artifacts/cave-rock-colors-01/maps.html",
+      "contentId": "b09b66a746be8629",
+      "bytes": 63351600,
+      "sha256": "93dfa593d62aaf807bd50ab6ab90c5bc1ee7fb483995373f2d4f3bdd74d60efa"
+    },
+    "index": {
+      "path": ".local/artifacts/cave-rock-colors-01/index.html",
+      "contentId": "f1dd6ac75273072f",
+      "bytes": 63351601,
+      "sha256": "1258ecb0320a028c53fefebb1b9d5c869da0636196f00a7e9e1184c07e44136e"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-rock-colors-01/characters.html",
+      "contentId": "988645f63f6a83e8",
+      "bytes": 63351606,
+      "sha256": "e77cdae28acfe1c9175fb5e6cbc493ae4f0f1fb22fffc6fd22e39499c2819d98"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "dbbc12407fec74257ea37c3d98a55ca43d19c731778d61aa74aae7ea592145a2",
+    "hd-2d/src/maps/cave-floor-relief.ts": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd",
+    "hd-2d/src/maps/cave-rock-colors.ts": "0ea1f729c30297f5e7019ec731b36df411ad1f0f6df76a84a1c03cc0e3b55527",
+    "hd-2d/src/maps/cave-normal-study.ts": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30",
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-rock-colors/PROVENANCE.json": "d7b738f9e586de27e3b4453929725f5994cfb7887f8e95319a53f00a4cd620d2",
+    "hd-2d/src/maps/assets/cave-rock-colors/boulder-colors-v1.png": "54770650219f39a172eaa255877c0fe6d478d0d4bddd62a92a64a246553f56fa",
+    "hd-2d/src/maps/assets/cave-rock-colors/rock-face-colors-v1.png": "270315631a7f0ad2fd877208c9c2b32af3b146e3d00bfabbf613d776ba7c36df"
+  },
+  "baselineId": "5c68eb70e1e91d1f",
+  "artFamily": "quiet gray and selected brown rock faces, approved floor fixed"
+}

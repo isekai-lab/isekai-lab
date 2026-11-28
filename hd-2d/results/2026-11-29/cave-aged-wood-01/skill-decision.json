@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-11-28T15:49:52.115854+00:00",
+  "decision": "retain frozen skill0.12; local wood learning added to project memo",
+  "reason": "Native landscape supports muted aged color with straight construction; corner rounding is visually secondary. No isolated component-effect score or held-out layout validates a general skill improvement.",
+  "evidence": [
+    "art-review.json",
+    "material-direction-snapshot.md"
+  ],
+  "independentArtScore": false
+}

@@ -1,0 +1,5 @@
+
+> hd2d:build
+> node hd-2d/scripts/build.mjs
+
+index, maps, characters · standalone HD-2D pages

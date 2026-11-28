@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "name": "aged wood mode visible",
+      "passed": true
+    },
+    {
+      "name": "fixed light controls",
+      "passed": true
+    },
+    {
+      "name": "zoom/reset retains aged wood mode",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains aged wood true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains aged wood false",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains aged wood true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains aged wood false",
+      "passed": true
+    },
+    {
+      "name": "live textures stable after4 rebuilds",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 88,
+          "deleted": 44,
+          "live": 44,
+          "liveBuffers": 757
+        },
+        "after": {
+          "created": 264,
+          "deleted": 220,
+          "live": 44,
+          "liveBuffers": 757
+        }
+      }
+    },
+    {
+      "name": "live buffers stable after4 rebuilds",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 88,
+          "deleted": 44,
+          "live": 44,
+          "liveBuffers": 757
+        },
+        "after": {
+          "created": 264,
+          "deleted": 220,
+          "live": 44,
+          "liveBuffers": 757
+        }
+      }
+    },
+    {
+      "name": "restore retains fixed guards",
+      "passed": true
+    },
+    {
+      "name": "town ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "return to cave retains aged wood",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: raw",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: no floor",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: other floor",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: other surface",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: no rock",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: no craft",
+      "passed": true
+    },
+    {
+      "name": "wood ignored: invalid",
+      "passed": true
+    },
+    {
+      "name": "mobile fits",
+      "passed": true
+    },
+    {
+      "name": "mobile collapsed controls",
+      "passed": true
+    },
+    {
+      "name": "mobile aged wood mode visible",
+      "passed": true
+    },
+    {
+      "name": "characters ignores aged wood query",
+      "passed": true
+    },
+    {
+      "name": "characters no map controls",
+      "passed": true
+    },
+    {
+      "name": "no page/console errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "runtime": "http://127.0.0.1:4331/.local/artifacts/cave-aged-wood-01/candidate-v1/maps.html",
+  "reportUrl": "http://127.0.0.1:4331/hd-2d/results/2026-11-29/cave-aged-wood-01/index.html",
+  "expectedId": "3b7da1668b45ca14"
+}

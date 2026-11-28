@@ -1,0 +1,294 @@
+{
+  "recordedAt": "2026-11-28T13:00:17.870794+00:00",
+  "allPassed": true,
+  "baselineId": "5c68eb70e1e91d1f",
+  "candidateId": "b15a287c86bcbef9",
+  "selectedDir": "rock-v2",
+  "actualRockViews": [
+    {
+      "orientation": "landscape",
+      "sameFloorCameraUVLightSettingsTime": true,
+      "geometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      },
+      "rockColorCoverage": {
+        "variant": "palette",
+        "sourceImages": [
+          {
+            "material": "caveModuleRock",
+            "input": "cave-surface/rock-face-facets-v2.png (photo-derived CC0)",
+            "inputSha256": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf",
+            "output": "rock-face-colors-v2.png",
+            "outputSha256": "df50e8ee83f27329b29b0d5ad6207b27d32a4b7661c8847407e7c404773ff443"
+          },
+          {
+            "material": "caveBoulderRock",
+            "input": "cave-surface/boulder-facets-v2.png (photo-derived CC0)",
+            "inputSha256": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e",
+            "output": "boulder-colors-v2.png",
+            "outputSha256": "54f7cc5b79ac04c74f49f19aed0c16a4647c083a85c2209a4b863c64fd222159"
+          }
+        ],
+        "textureState": [
+          {
+            "material": "caveModuleRock",
+            "uv": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "samplingMode": 3,
+            "wrap": [
+              1,
+              1,
+              1
+            ],
+            "gammaSpace": true,
+            "level": 1
+          },
+          {
+            "material": "caveBoulderRock",
+            "uv": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "samplingMode": 3,
+            "wrap": [
+              1,
+              1,
+              1
+            ],
+            "gammaSpace": true,
+            "level": 1
+          }
+        ],
+        "materialCount": 2,
+        "meshCount": 25,
+        "meshes": [
+          "polyhaven-rock-face-01-source",
+          "polyhaven-rock-face-01-left-frame-lower",
+          "polyhaven-rock-face-01-left-frame-middle",
+          "polyhaven-rock-face-01-left-frame-upper",
+          "polyhaven-rock-face-01-right-frame-lower",
+          "polyhaven-rock-face-01-right-frame-deep-a",
+          "polyhaven-rock-face-01-right-frame-deep-b",
+          "polyhaven-rock-face-01-right-frame-middle",
+          "polyhaven-rock-face-01-right-frame-upper",
+          "polyhaven-rock-face-01-south-shelf-face-left",
+          "polyhaven-rock-face-01-south-shelf-face-right",
+          "polyhaven-rock-face-01-middle-shelf-face",
+          "polyhaven-rock-face-01-destination-face-left",
+          "polyhaven-rock-face-01-destination-face-right",
+          "polyhaven-boulder-01-source",
+          "polyhaven-boulder-01-middle-route-hero",
+          "polyhaven-boulder-01-raised-landing-hero",
+          "polyhaven-boulder-01-south-shelf-hero",
+          "polyhaven-boulder-01-deep-ledge-near-upper",
+          "polyhaven-boulder-01-deep-ledge-near-middle",
+          "polyhaven-boulder-01-deep-ledge-near-lower",
+          "polyhaven-boulder-01-deep-ledge-far-upper",
+          "polyhaven-boulder-01-deep-ledge-far-middle-a",
+          "polyhaven-boulder-01-deep-ledge-far-middle-b",
+          "polyhaven-boulder-01-deep-ledge-far-lower"
+        ]
+      }
+    },
+    {
+      "orientation": "portrait",
+      "sameFloorCameraUVLightSettingsTime": true,
+      "geometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      },
+      "rockColorCoverage": {
+        "variant": "palette",
+        "sourceImages": [
+          {
+            "material": "caveModuleRock",
+            "input": "cave-surface/rock-face-facets-v2.png (photo-derived CC0)",
+            "inputSha256": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf",
+            "output": "rock-face-colors-v2.png",
+            "outputSha256": "df50e8ee83f27329b29b0d5ad6207b27d32a4b7661c8847407e7c404773ff443"
+          },
+          {
+            "material": "caveBoulderRock",
+            "input": "cave-surface/boulder-facets-v2.png (photo-derived CC0)",
+            "inputSha256": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e",
+            "output": "boulder-colors-v2.png",
+            "outputSha256": "54f7cc5b79ac04c74f49f19aed0c16a4647c083a85c2209a4b863c64fd222159"
+          }
+        ],
+        "textureState": [
+          {
+            "material": "caveModuleRock",
+            "uv": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "samplingMode": 3,
+            "wrap": [
+              1,
+              1,
+              1
+            ],
+            "gammaSpace": true,
+            "level": 1
+          },
+          {
+            "material": "caveBoulderRock",
+            "uv": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "samplingMode": 3,
+            "wrap": [
+              1,
+              1,
+              1
+            ],
+            "gammaSpace": true,
+            "level": 1
+          }
+        ],
+        "materialCount": 2,
+        "meshCount": 25,
+        "meshes": [
+          "polyhaven-rock-face-01-source",
+          "polyhaven-rock-face-01-left-frame-lower",
+          "polyhaven-rock-face-01-left-frame-middle",
+          "polyhaven-rock-face-01-left-frame-upper",
+          "polyhaven-rock-face-01-right-frame-lower",
+          "polyhaven-rock-face-01-right-frame-deep-a",
+          "polyhaven-rock-face-01-right-frame-deep-b",
+          "polyhaven-rock-face-01-right-frame-middle",
+          "polyhaven-rock-face-01-right-frame-upper",
+          "polyhaven-rock-face-01-south-shelf-face-left",
+          "polyhaven-rock-face-01-south-shelf-face-right",
+          "polyhaven-rock-face-01-middle-shelf-face",
+          "polyhaven-rock-face-01-destination-face-left",
+          "polyhaven-rock-face-01-destination-face-right",
+          "polyhaven-boulder-01-source",
+          "polyhaven-boulder-01-middle-route-hero",
+          "polyhaven-boulder-01-raised-landing-hero",
+          "polyhaven-boulder-01-south-shelf-hero",
+          "polyhaven-boulder-01-deep-ledge-near-upper",
+          "polyhaven-boulder-01-deep-ledge-near-middle",
+          "polyhaven-boulder-01-deep-ledge-near-lower",
+          "polyhaven-boulder-01-deep-ledge-far-upper",
+          "polyhaven-boulder-01-deep-ledge-far-middle-a",
+          "polyhaven-boulder-01-deep-ledge-far-middle-b",
+          "polyhaven-boulder-01-deep-ledge-far-lower"
+        ]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "directory": "floor-control",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "floor-control",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    }
+  ],
+  "unchangedSources": [
+    {
+      "path": "hd-2d/src/maps/cave-floor-relief.ts",
+      "sha256": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "23d540a69f32be2124413018f1a0edbf863b5da8edc4091c15a0058d39cf5189"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "5fd035fe17aa668d0f3096c0d1ea8a98646fe9d21377a64b689650edd3363c23"
+    }
+  ],
+  "artScore": "not measured"
+}

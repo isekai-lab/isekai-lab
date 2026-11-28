@@ -1,0 +1,5 @@
+{
+  "onlyRuntimeChanges": "two atlas import/output filenames and their outputSHA constants",
+  "implementationUnchanged": true,
+  "testScope": "HD65 passed implementation; final art-only data repair receives build/typecheck/native12 and UI checks, no repeated CLI foundation suite"
+}

@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-11-28T15:44:13.252416+00:00",
+  "contentId": "3b7da1668b45ca14",
+  "pages": {
+    "maps": {
+      "path": ".local/artifacts/cave-aged-wood-01/candidate-v1/maps.html",
+      "contentId": "3b7da1668b45ca14",
+      "bytes": 65749433,
+      "sha256": "412c0f22e46057dc8d5c0458044db507b944e47fb282145b70282fb84272984a"
+    },
+    "index": {
+      "path": ".local/artifacts/cave-aged-wood-01/candidate-v1/index.html",
+      "contentId": "35c56ffcb2852b87",
+      "bytes": 65749434,
+      "sha256": "d3f2c07ef75acabc9c784772f8f438dadd4d2e48a57a676d1d775b1980c54d0e"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-aged-wood-01/candidate-v1/characters.html",
+      "contentId": "a36d83636de65a1c",
+      "bytes": 65749439,
+      "sha256": "d29d544a3a2ec1dad3d3f07ba5beb7c001e4ce1f345b2c8b8ad2d6b0651c8acf"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "6d4fe9ea540a34cfc0b22acb27e6a6d4bb898ae647b7fef0f59c2801d9935e8c",
+    "hd-2d/src/maps/cave-crafted-parts.ts": "c44bb2094290cd65efc4a539c255035634a20ec9eac2a535061de68ae5dfd8b4",
+    "hd-2d/src/maps/world.ts": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57",
+    "hd-2d/src/maps/definitions.ts": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4",
+    "hd-2d/src/maps/walk.ts": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18",
+    "hd-2d/src/maps/cave-normal-study.ts": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30",
+    "hd-2d/src/maps/cave-floor-relief.ts": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd",
+    "hd-2d/src/maps/cave-rock-colors.ts": "c91a0b730204249d58e065ad93b36f134243a6209ed4502bd3c86f9d48c302c4",
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-aged-wood/PROVENANCE.json": "56f881a520f1186fc0f7d45c9fffce560fac68f8253082b1d87fd8cf0e1bb31f",
+    "hd-2d/src/maps/assets/cave-aged-wood/wood-aged-v1.png": "bdc6866081a92ec8616de719324d58f006f63722497d28c8db02074af6141771"
+  },
+  "baselineId": "cfa66e8bfa42d8b1",
+  "variant": "woodStudy=aged",
+  "hypothesis": "muted aged wood diffuse and limited rounded corners preserve worked straight members"
+}

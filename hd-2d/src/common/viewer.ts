@@ -27,6 +27,8 @@ import type { CaveImageAssets } from "../maps/materials.ts";
 import { applyCaveSurfaceMaterials } from "../maps/cave-surface-materials.ts";
 import { applyCaveSurfaceStudy, type CaveNormalMapCoverage, type CaveSurfaceStudyMode } from "../maps/cave-normal-study.ts";
 import type { CaveFloorReliefCoverage, CaveFloorStudyMode } from "../maps/cave-floor-relief.ts";
+import type { CaveRockColorCoverage, CaveRockStudyMode } from "../maps/cave-rock-colors.ts";
+import { applyCaveCraftStudy, type CaveCraftCoverage, type CaveWoodAgingCoverage, type CaveWoodStudyMode } from "../maps/cave-crafted-parts.ts";
 import caveFloorAlbedoUrl from "../cave-study/assets/cave-floor-albedo-v1.png";
 import slateAlbedoUrl from "../cave-study/assets/slate-albedo-v1.png";
 import wornStepStoneAlbedoUrl from "../cave-study/assets/worn-step-stone-albedo-v1.png";
@@ -36,6 +38,7 @@ import caveScaleTravelerUrl from "../maps/assets/cave-scale-traveler-v1.png";
 import rockFaceDiffuseUrl from "../maps/assets/polyhaven-rock-face-01/textures/rock_face_01_diff_1k.jpg";
 import rockFaceNormalUrl from "../maps/assets/polyhaven-rock-face-01/textures/rock_face_01_nor_gl_1k.jpg";
 import boulderDiffuseUrl from "../maps/assets/polyhaven-boulder-01/textures/boulder_01_diff_1k.jpg";
+import caveAgedWoodUrl from "../maps/assets/cave-aged-wood/wood-aged-v1.png";
 import { createCharacterFixture } from "../characters/visual.ts";
 import { createCharacterController } from "../characters/controller.ts";
 import { createWalkCourseWorld } from "../fixtures/walk-course-visual.ts";
@@ -150,10 +153,25 @@ function caveFloorStudy(page: Page, mapId: MapId): CaveFloorStudyMode | undefine
     const requested = new URLSearchParams(location.search).get("floorStudy");
     return requested === "color" || requested === "normal" || requested === "parallax" || requested === "palette" ? requested : undefined;
 }
+function caveRockStudy(page: Page, mapId: MapId): CaveRockStudyMode | undefined {
+    if (caveSurfaceStudy(page, mapId) !== "lit" || caveFloorStudy(page, mapId) !== "palette") return undefined;
+    return new URLSearchParams(location.search).get("rockStudy") === "palette" ? "palette" : undefined;
+}
+function caveCraftStudy(page: Page, mapId: MapId): "worn" | undefined {
+    if (caveSurfaceStudy(page, mapId) !== "lit" || caveFloorStudy(page, mapId) !== "palette" || caveRockStudy(page, mapId) !== "palette") return undefined;
+    return new URLSearchParams(location.search).get("craftStudy") === "worn" ? "worn" : undefined;
+}
+function caveWoodStudy(page: Page, mapId: MapId): CaveWoodStudyMode | undefined {
+    if (caveCraftStudy(page, mapId) !== "worn") return undefined;
+    return new URLSearchParams(location.search).get("woodStudy") === "aged" ? "aged" : undefined;
+}
 function caveStatus(page: Page, mapId: MapId): string {
     const study = caveSurfaceStudy(page, mapId);
     const floor = caveFloorStudy(page, mapId);
-    return study ? `${caveStudyStatus[study]}${study === "lit" ? ` · floor: ${floor ?? "off"}` : ""}` : caveUnlitStatus;
+    const rock = caveRockStudy(page, mapId);
+    const craft = caveCraftStudy(page, mapId);
+    const wood = caveWoodStudy(page, mapId);
+    return study ? `${caveStudyStatus[study]}${study === "lit" ? ` · floor: ${floor ?? "off"}${rock ? ` · rock: ${rock}` : ""}${craft ? ` · craft: ${craft}` : ""}${wood ? ` · wood: ${wood}` : ""}` : ""}` : caveUnlitStatus;
 }
 function download(blob: Blob, name: string): void { const url = URL.createObjectURL(blob); const anchor = document.createElement("a"); anchor.href = url; anchor.download = name; anchor.click(); URL.revokeObjectURL(url); }
 function downloadUrl(url: string, name: string): void {
@@ -183,6 +201,10 @@ export function startViewer(page: Page): void {
     let disposeCaveSurfaceMaterials: (() => void) | undefined;
     let caveNormalMapCoverage: CaveNormalMapCoverage | undefined;
     let caveFloorRelief: CaveFloorReliefCoverage | undefined;
+    let caveRockColorCoverage: CaveRockColorCoverage | undefined;
+    let disposeCaveCraft: (() => void) | undefined;
+    let caveCraftCoverage: CaveCraftCoverage | undefined;
+    let caveWoodAgingCoverage: CaveWoodAgingCoverage | undefined;
     let controller: ReturnType<typeof createCharacterController> | undefined;
     let benchmark: BenchmarkState | undefined;
     let report: Record<string, unknown> | undefined;
@@ -313,10 +335,15 @@ export function startViewer(page: Page): void {
         cancelBenchmark("マップまたは描画条件が変わりました");
         disposeCaveActorVisual?.();
         disposeCaveActorVisual = undefined;
+        disposeCaveCraft?.();
+        disposeCaveCraft = undefined;
         disposeCaveSurfaceMaterials?.();
         disposeCaveSurfaceMaterials = undefined;
         caveNormalMapCoverage = undefined;
         caveFloorRelief = undefined;
+        caveRockColorCoverage = undefined;
+        caveCraftCoverage = undefined;
+        caveWoodAgingCoverage = undefined;
         actor?.dispose();
         world?.dispose();
         world = page === "characters"
@@ -325,6 +352,9 @@ export function startViewer(page: Page): void {
         const caveDiagnostic = page !== "characters" && settings.mapId === "cave";
         const study = caveSurfaceStudy(page, settings.mapId);
         const floorStudy = caveFloorStudy(page, settings.mapId);
+        const rockStudy = caveRockStudy(page, settings.mapId);
+        const craftStudy = caveCraftStudy(page, settings.mapId);
+        const woodStudy = caveWoodStudy(page, settings.mapId);
         const unlitCave = caveDiagnostic && !study;
         if (caveDiagnostic) {
             // The world data still owns its ordinary lantern/crystal lights, but
@@ -336,14 +366,23 @@ export function startViewer(page: Page): void {
         }
         controller = createCharacterController(world.walk);
         actor = createCharacterFixture(scene, world.walk);
+        // Craft meshes must enter before the material guard so the fixed lit
+        // surface binding sees their original material roles as ordinary cave geometry.
+        if (craftStudy) {
+            const craft = applyCaveCraftStudy(world, woodStudy, woodStudy === "aged" ? caveAgedWoodUrl : null);
+            disposeCaveCraft = craft.dispose;
+            caveCraftCoverage = craft.coverage;
+            caveWoodAgingCoverage = craft.woodAgingCoverage;
+        }
         if (unlitCave) {
             disposeCaveSurfaceMaterials = applyCaveUnlitMaterials(world);
         }
         else if (study) {
-            const guarded = guardCaveMaterialBinding(world.root, () => applyCaveSurfaceStudy(world, study, floorStudy));
+            const guarded = guardCaveMaterialBinding(world.root, () => applyCaveSurfaceStudy(world, study, floorStudy, rockStudy));
             disposeCaveSurfaceMaterials = guarded.value.dispose;
             caveNormalMapCoverage = guarded.value.normalMapCoverage;
             caveFloorRelief = guarded.value.floorRelief;
+            caveRockColorCoverage = guarded.value.rockColorCoverage;
             const metadata = world.root.metadata && typeof world.root.metadata === "object" ? world.root.metadata : {};
             world.root.metadata = { ...metadata, caveGeometryInvariant: guarded.proof };
         }
@@ -412,14 +451,23 @@ export function startViewer(page: Page): void {
                 ? (() => {
                     const study = caveSurfaceStudy(page, settings.mapId);
                     const floorStudy = caveFloorStudy(page, settings.mapId);
+                    const rockStudy = caveRockStudy(page, settings.mapId);
+                    const craftStudy = caveCraftStudy(page, settings.mapId);
+                    const woodStudy = caveWoodStudy(page, settings.mapId);
                     return study
                         ? {
-                            stage: floorStudy ? `surface-study-${study}-floor-${floorStudy}` : `surface-study-${study}`,
+                            stage: craftStudy ? `surface-study-${study}-floor-${floorStudy}-rock-${rockStudy}-craft-${craftStudy}${woodStudy ? `-wood-${woodStudy}` : ""}` : rockStudy ? `surface-study-${study}-floor-${floorStudy}-rock-${rockStudy}` : floorStudy ? `surface-study-${study}-floor-${floorStudy}` : `surface-study-${study}`,
                             mode: study,
                             floorStudy: floorStudy ?? "off",
                             lighting: caveStudyLighting,
                             normalMapCoverage: caveNormalMapCoverage,
                             floorRelief: caveFloorRelief,
+                            rockStudy: rockStudy ?? "off",
+                            rockColorCoverage: caveRockColorCoverage,
+                            craftStudy: craftStudy ?? "off",
+                            craftCoverage: caveCraftCoverage,
+                            woodStudy: woodStudy ?? "off",
+                            woodAgingCoverage: caveWoodAgingCoverage,
                             geometryInvariant: world.root.metadata?.caveGeometryInvariant as CaveGeometryInvariantProof | undefined,
                             note: "Fixed directional plus hemispheric light; local cave lights, fog, shadows, outlines, postprocessing, bloom, depth of field, and anti-aliasing effects are disabled.",
                         }

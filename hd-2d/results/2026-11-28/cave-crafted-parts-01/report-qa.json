@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "name": "report images load",
+      "passed": true
+    },
+    {
+      "name": "local links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "research links HTTPS",
+      "passed": true
+    },
+    {
+      "name": "frozen map identity",
+      "passed": true
+    },
+    {
+      "name": "comparison slider",
+      "passed": true
+    },
+    {
+      "name": "portrait actual images",
+      "passed": true
+    },
+    {
+      "name": "grayscale toggle",
+      "passed": true
+    },
+    {
+      "name": "mobile report fits",
+      "passed": true
+    },
+    {
+      "name": "no page/console errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "runtime": "http://127.0.0.1:4330/.local/artifacts/cave-crafted-parts-01/candidate-v3/maps.html",
+  "reportUrl": "http://127.0.0.1:4330/hd-2d/results/2026-11-28/cave-crafted-parts-01/index.html",
+  "expectedId": "cfa66e8bfa42d8b1"
+}

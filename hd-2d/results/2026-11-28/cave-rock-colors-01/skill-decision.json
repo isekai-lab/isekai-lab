@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-11-28T13:06:35.910465+00:00",
+  "decision": "retain frozen skill; record observed local material technique in project memo",
+  "snapshot": "skill-snapshot",
+  "reason": "One fixed cave material study supports broader coherent color units for rocks and quiet planes. It does not establish transfer to other maps or a general skill improvement. Other sessions changed the canonical skill during this cycle; their revisions are outside this experiment.",
+  "evidence": [
+    "art-review.json",
+    "material-color-direction-snapshot.md"
+  ],
+  "independentArtScore": false
+}

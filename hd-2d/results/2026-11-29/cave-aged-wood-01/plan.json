@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-aged-wood-01",
+  "owner": "parent art/assets/review; sol scoped wood binding/profile",
+  "question": "Can muted weathered wood color and limited rounded exposed corners remove the new-varnished look while preserving straight worked members?",
+  "baseline": "cfa66e8bfa42d8b1 craftStudy=worn; user likes rear masonry and finds wood too fresh/vivid",
+  "evaluationBasis": "aged-wood-v1/fixed-masonry-floor-rock-layout-light-camera/nativeMetal/static0-DPR1/protocol3",
+  "decisionRule": "Bridge wood only, opt-in woodStudy=aged nested under existing craft/floor/rock/lit gates. New original-derived aged diffuse, muted gray/brown warm-cool fibers; no gloss. Slight cross-section corner rounding retains broad flat faces and straight join anchors; existing tiny warp not increased. Stone vertex buffers/materials, other scene geometry, walk/camera/light remain fixed. Native cave2 plus craft2/raw2/noncave4/legacy2 exact controls; actual native judgment, at most1 art repair. Root/HD build/type/tests, geometry+resource/offline PC/mobile checks; no parity/generalization or automatic restart.",
+  "nextAction": "Author original aged wood from project-owned wood-v2 bitmap, integrate owned bridge-only material and limited rounded profile, inspect actual native views then adopt/reject/defer.",
+  "reviewPage": "hd-2d/results/2026-11-29/cave-aged-wood-01/index.html",
+  "allowedFiles": [
+    "hd-2d/src/maps/cave-crafted-parts.ts",
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/src/maps/assets/cave-aged-wood/*"
+  ],
+  "excluded": [
+    "stone/ruin geometry or materials",
+    "floor/rock assets",
+    "world/definitions/walk/camera",
+    "other maps/NN/editor",
+    "new lights/post/gloss"
+  ]
+}

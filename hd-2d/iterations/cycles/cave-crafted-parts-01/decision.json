@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-crafted-parts-01",
+  "completedAt": "2026-11-28T14:48:19.385Z",
+  "operation": {
+    "status": "completed",
+    "summary": "木橋に板の厚み・端面と軽い反りを加え、階段と壁を石の単位へ分割しました。組み立てを読むための土台はできましたが、石積みには規則的な格子がまだ目立ちます。改良候補として保存し、人工物全体の美術的な採用は保留にします。"
+  },
+  "nextAction": "床と岩の採用基準を維持し、この人工物案は比較用に保つ。次は石の代表的な一部品で、目標の縦横比・大きな面・不規則な縁を先に合わせ、通常画角で明確な改善が出てから階段と壁へ広げる。追加の色・汚れ・強度調整をこの試作へ際限なく重ねない。",
+  "owner": "parent-art-review",
+  "uncertainty": "Parent qualitative review; no independent art score, target parity or held-out map generalization. Existing image microdetail is reused; small fixed-screen details can disappear. Real phone/Safari/GPU/load time unmeasured. Original09ab dist retained, opt-in comparison only; automatic runner stopped.",
+  "baselineId": "b15a287c86bcbef9",
+  "candidateId": "cfa66e8bfa42d8b1",
+  "measurement": {
+    "metrics": {
+      "actualViews": 12,
+      "trialViews": 4,
+      "technicalVisibilityCorrections": 1,
+      "partsViews": 2,
+      "rockOnlyPngIdentical": 2,
+      "rawPngIdentical": 2,
+      "noncavePngIdentical": 4,
+      "legacyLitPngIdentical": 2,
+      "worldWalkCameraLightSourcesFixed": true,
+      "floorRockSurfaceFixed": true,
+      "normalAndParallaxOff": true,
+      "rootTestsPassed": 42,
+      "hdTestsPassedBeforeVisibilityFix": 65,
+      "finalGeometryAudit": true,
+      "runtimeChecksPassed": 25,
+      "reportChecksPassed": 10,
+      "imagegenCalls": 0,
+      "artRepairs": 1,
+      "defaultPromotion": false,
+      "targetParity": false,
+      "htmlBytes": 63222606
+    },
+    "judgment": "defer",
+    "rationale": "Actual native views show clearer wood member/end planes and block-sized stair color units. Stone still reads as regular manufactured blocks at whole-map scale; a convincing aged, irregular appearance close to the fixed target is not yet demonstrated. Preserve opt-in candidate and the accepted floor/rock basis; do not promote default or claim target parity."
+  },
+  "verdict": "defer",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/index.html",
+      "sha256": "8f0ae783815b5cd5d7ce00b45716d082ee5b7f6b58e20d573b59322189752f46",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/report.md",
+      "sha256": "cb5ecd05d891415b35bf7125f36bf27dc5f5b86deef06049eff485d512547de8",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/plan.json",
+      "sha256": "c6ba9586baa8fecff16a2cbd69451f21d7bf6a81e1198923e972522fc66f43ba",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/frozen-inputs.json",
+      "sha256": "49575e4ae27dc3df1d030c6a23005e2e5b5edf7deccffec830aad90e976d1636",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/identity.json",
+      "sha256": "55033ef8a3cc162fb8ecd6c1017731d11233e6e387863d925e41c50dc123b900",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/research.json",
+      "sha256": "22f24237164ac007cf1e2ab3a4e6998cb6b5dc78da89f8540b2e13c025b05f62",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/art-review.json",
+      "sha256": "25e3fa169490f84ef42bd86a97cf8d8a54f3f382c462d32e525a3df4be84126e",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/comparison.json",
+      "sha256": "5328360cd6f0609f45fd8abc53ff8bc5d7b88e3821d5400f57d878eb3178a04f",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/validation.json",
+      "sha256": "e0d98fb0fa64e899cb09816404cca832babb890f68d84d3dd25ed11a6791a479",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/asset-provenance.json",
+      "sha256": "b8eb0e183ce42f5baa3127d9c6286736c7fa5ce232cfd0e9f649ea5a4ba67979",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/asset-provenance.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/skill-decision.json",
+      "sha256": "798d85a5ed2f2ef98c20302706cf57bc7cd6c30a8494b3455ba851b482299d4d",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/skill-decision.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/handoff.json",
+      "sha256": "5c6e4a081c1631627789223515fceb965a0efabc1e8a4570ec5354ce8d2b3537",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/handoff.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/material-direction-snapshot.md",
+      "sha256": "c21831ae06835adb387137d8a8e62f39441e55628cc14ad325859ccc17512c90",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/material-direction-snapshot.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/runtime-qa.json",
+      "sha256": "44d687b55bb5e87c46cefbb72cb908ab241351ffd010849d98c0388b1f77841c",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/runtime-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/report-qa.json",
+      "sha256": "95c41e713a3884ca9af3dd65b01689e8ecaa84363a88f4cfdacea7858395492a",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/report-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/capture-evidence.json",
+      "sha256": "f2d38ca8308e990ada2b1e39a17063a02e311dd021fef65a874fc0c9ba7c6581",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/capture-evidence.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/geometry-audit.json",
+      "sha256": "36ca1ad3055f8712b5f6a1284c37241878a2d4a059c15a7f5a4a44bfc11bafc7",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/geometry-audit.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/repair-research.json",
+      "sha256": "0479d8743060a194f23ccf44e52cc662066074cac0a7d4d15d7ba4ca44fbd4c4",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/repair-research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/repair-source-audit.json",
+      "sha256": "5d3284afebdc38a12318bdd7c391ea922071d3f9d899e5a1f3bce0ae162da629",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/repair-source-audit.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/trial-v1/review.json",
+      "sha256": "47948567c302e528ccdf4a7b60234bc024583e847ab3ab955f0d00727c109aa2",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/trial-v1/review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-crafted-parts-01/trial-v2/review.json",
+      "sha256": "d0d152300016d340d8611770492df767a28f9e9c24d1bea84241738fea4b7695",
+      "scorecardPath": "../results/2026-11-28/cave-crafted-parts-01/trial-v2/review.json"
+    }
+  ]
+}

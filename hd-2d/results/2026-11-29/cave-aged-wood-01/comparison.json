@@ -1,0 +1,377 @@
+{
+  "recordedAt": "2026-11-28T15:53:40.853542+00:00",
+  "allPassed": true,
+  "baselineId": "cfa66e8bfa42d8b1",
+  "candidateId": "3b7da1668b45ca14",
+  "actualWoodViews": [
+    {
+      "orientation": "landscape",
+      "sameFloorRockCameraLightSettingsTime": true,
+      "materialBindingGeometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "da184ca2e84da40e",
+        "afterHash": "da184ca2e84da40e",
+        "meshCount": 222,
+        "nodeCount": 230,
+        "geometryCount": 151
+      },
+      "craftCoverage": {
+        "roles": [
+          "stairs",
+          "wood bridge",
+          "masonry ruin"
+        ],
+        "replacedNames": [
+          "stair-step-0",
+          "stair-step-1",
+          "stair-step-2",
+          "stair-step-3",
+          "stair-step-4",
+          "bridge-deck-5",
+          "bridge-deck-6",
+          "bridge-deck-7",
+          "bridge-deck-8",
+          "bridge-deck-9",
+          "bridge-deck-10",
+          "bridge-deck-11",
+          "bridge-deck-12",
+          "bridge-deck-13",
+          "bridge-deck-14",
+          "bridge-deck-15",
+          "bridge-rail-16",
+          "bridge-post-17",
+          "bridge-post-18",
+          "bridge-post-19",
+          "bridge-post-20",
+          "bridge-post-21",
+          "bridge-rail-22",
+          "bridge-post-23",
+          "bridge-post-24",
+          "bridge-post-25",
+          "bridge-post-26",
+          "bridge-post-27",
+          "bridge-pier-28",
+          "bridge-pier-29",
+          "broken-wall-44",
+          "ruin-column-45",
+          "ruin-column-46",
+          "fallen-stone-47"
+        ],
+        "meshCount": 133,
+        "triangleCount": 8352,
+        "maxDeformations": {
+          "intendedCaps": {
+            "stone": 0.05,
+            "wood": 0.02
+          },
+          "measured": {
+            "stone": 0.042204,
+            "wood": 0.015114
+          }
+        },
+        "measuredGeometry": {
+          "stairTopHeights": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "bridge": {
+            "deckSpan": 3.633957,
+            "deckWidth": 1.45,
+            "deckCenterY": 0.003898,
+            "deckTopY": 0.097796,
+            "pierCenterY": -0.84
+          },
+          "supportPiers": {
+            "sourceLocal": {
+              "min": [
+                -1.428,
+                -1.86,
+                -0.58
+              ],
+              "max": [
+                1.428,
+                0.18,
+                0.58
+              ]
+            },
+            "outputLocal": {
+              "min": [
+                -1.428295,
+                -1.86,
+                -0.590425
+              ],
+              "max": [
+                1.436811,
+                0.18,
+                0.588817
+              ]
+            },
+            "sourceWorld": {
+              "min": [
+                -3.98,
+                -1.48,
+                -4.828
+              ],
+              "max": [
+                -2.82,
+                0.56,
+                -1.972
+              ]
+            },
+            "outputWorld": {
+              "min": [
+                -3.990425,
+                -1.48,
+                -4.836811
+              ],
+              "max": [
+                -2.811183,
+                0.56,
+                -1.971705
+              ]
+            }
+          },
+          "sourceTransformMaxDelta": {
+            "groups": 0,
+            "woodMembers": 0
+          }
+        },
+        "invariants": {
+          "footprint": "replacement bounds are measured against the original stair, bridge, and ruin parents",
+          "supports": "bridge members derive from original support transforms and keep fixed end rings",
+          "walk": "walk data and source parent transforms are not modified"
+        }
+      }
+    },
+    {
+      "orientation": "portrait",
+      "sameFloorRockCameraLightSettingsTime": true,
+      "materialBindingGeometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "da184ca2e84da40e",
+        "afterHash": "da184ca2e84da40e",
+        "meshCount": 222,
+        "nodeCount": 230,
+        "geometryCount": 151
+      },
+      "craftCoverage": {
+        "roles": [
+          "stairs",
+          "wood bridge",
+          "masonry ruin"
+        ],
+        "replacedNames": [
+          "stair-step-0",
+          "stair-step-1",
+          "stair-step-2",
+          "stair-step-3",
+          "stair-step-4",
+          "bridge-deck-5",
+          "bridge-deck-6",
+          "bridge-deck-7",
+          "bridge-deck-8",
+          "bridge-deck-9",
+          "bridge-deck-10",
+          "bridge-deck-11",
+          "bridge-deck-12",
+          "bridge-deck-13",
+          "bridge-deck-14",
+          "bridge-deck-15",
+          "bridge-rail-16",
+          "bridge-post-17",
+          "bridge-post-18",
+          "bridge-post-19",
+          "bridge-post-20",
+          "bridge-post-21",
+          "bridge-rail-22",
+          "bridge-post-23",
+          "bridge-post-24",
+          "bridge-post-25",
+          "bridge-post-26",
+          "bridge-post-27",
+          "bridge-pier-28",
+          "bridge-pier-29",
+          "broken-wall-44",
+          "ruin-column-45",
+          "ruin-column-46",
+          "fallen-stone-47"
+        ],
+        "meshCount": 133,
+        "triangleCount": 8352,
+        "maxDeformations": {
+          "intendedCaps": {
+            "stone": 0.05,
+            "wood": 0.02
+          },
+          "measured": {
+            "stone": 0.042204,
+            "wood": 0.015114
+          }
+        },
+        "measuredGeometry": {
+          "stairTopHeights": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "bridge": {
+            "deckSpan": 3.633957,
+            "deckWidth": 1.45,
+            "deckCenterY": 0.003898,
+            "deckTopY": 0.097796,
+            "pierCenterY": -0.84
+          },
+          "supportPiers": {
+            "sourceLocal": {
+              "min": [
+                -1.428,
+                -1.86,
+                -0.58
+              ],
+              "max": [
+                1.428,
+                0.18,
+                0.58
+              ]
+            },
+            "outputLocal": {
+              "min": [
+                -1.428295,
+                -1.86,
+                -0.590425
+              ],
+              "max": [
+                1.436811,
+                0.18,
+                0.588817
+              ]
+            },
+            "sourceWorld": {
+              "min": [
+                -3.98,
+                -1.48,
+                -4.828
+              ],
+              "max": [
+                -2.82,
+                0.56,
+                -1.972
+              ]
+            },
+            "outputWorld": {
+              "min": [
+                -3.990425,
+                -1.48,
+                -4.836811
+              ],
+              "max": [
+                -2.811183,
+                0.56,
+                -1.971705
+              ]
+            }
+          },
+          "sourceTransformMaxDelta": {
+            "groups": 0,
+            "woodMembers": 0
+          }
+        },
+        "invariants": {
+          "footprint": "replacement bounds are measured against the original stair, bridge, and ruin parents",
+          "supports": "bridge members derive from original support transforms and keep fixed end rings",
+          "walk": "walk data and source parent transforms are not modified"
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "directory": "craft-control",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "craft-control",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    }
+  ],
+  "unchangedSources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-normal-study.ts",
+      "sha256": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-floor-relief.ts",
+      "sha256": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-rock-colors.ts",
+      "sha256": "c91a0b730204249d58e065ad93b36f134243a6209ed4502bd3c86f9d48c302c4"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    }
+  ],
+  "artScore": "not measured"
+}

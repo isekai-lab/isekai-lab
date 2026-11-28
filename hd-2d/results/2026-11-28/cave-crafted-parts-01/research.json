@@ -1,0 +1,58 @@
+{
+  "recordedAt": "2026-11-28T13:42:34.750541+00:00",
+  "queries": [
+    "site.3dtotal.jp 木 樽 石 欠け スカルプト メイキング 背景",
+    "site.cgworld.jp 背景 石 階段 木材 モデリング 摩耗",
+    "site.area.autodesk.jp 木材 歪み モデリング テクスチャ",
+    "site.cgworld.jp 木材 木目 モデリング 古い メイキング"
+  ],
+  "sources": [
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/background-modeling/02-high-model/",
+      "author": "SAFEHOUSE 鈴木; original Japanese creator tutorial on Autodesk AREA Japan",
+      "observed": "Start with camera-visible outline, use appropriate small hard-edged bevels rather than smoothing all forms. A block-built stair line can be slightly distorted to convey assembly/use.",
+      "adaptation": "Tiny chipped masonry bevels and selected stair-block offsets under fixed anchors; thin lengthwise timber warp. Keep native camera scale as the acceptance view. This code translation is our hypothesis.",
+      "limits": "Page text and images described, not linked videos; their assets are not reused. Specular rationale in article is not adopted: fixed diffuse lighting/no gloss remains."
+    },
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/background-modeling/04-texture/",
+      "author": "SAFEHOUSE 鈴木",
+      "observed": "Material appearance communicates exposure and history; mark location and scale relative to people matter. Uniform texture repeats can become noise.",
+      "adaptation": "Quiet broad faces, piece-size color differences, limited dark joints and worn exposed edges; retain actor scale. No uniform grime or extra scattered props."
+    },
+    {
+      "url": "https://cgworld.jp/regular/202105-colobito17-swall.html",
+      "author": "大島夏雄 / コロビト, original authored column",
+      "observed": "Stonework has construction and coursing rules; horizontal courses and irregular masonry are different choices.",
+      "adaptation": "Roughly coursed stair and ruin blocks with offset vertical seams, same block visible across top/side. Avoid arbitrary stones scattered on a solid stair."
+    }
+  ],
+  "negativeFindings": [
+    {
+      "url": "https://academy.cgworld.jp/contents/827",
+      "finding": "Only paid-course outline accessible; no claim to have watched or learned unseen steps."
+    },
+    {
+      "url": "https://help.autodesk.com/cloudhelp/2022/JPN/Alias-Rendering/files/Understanding-rendering/GUID-509B991E-6941-4B35-AF63-1E33323A0F56.html",
+      "finding": "Technical localized docs on solid textures, not evidence of a Japanese artist method; not selected for new renderer implementation."
+    }
+  ],
+  "characterTransfer": {
+    "readOnly": [
+      "hd-2d/art-rsi/skills/character-art/SKILL.md",
+      "hd-2d/art-rsi/runs/loop-04/parent-review.json"
+    ],
+    "observed": "Current character instructions prioritize weight-bearing construction, broad quiet value/color masses, and selective detail at game scale. Previous contour study was deferred and does not establish universal success.",
+    "adaptation": "Show supporting joints and block thickness before aging detail; judge actual whole-map images. Do not import character anatomy, generation quotas or its scores.",
+    "selectedImage": "hd-2d/art-rsi/runs/loop-03/candidate/hero.png",
+    "actualImageObservation": "Broad warm hair/red cloth/blue clothing masses stay legible; detail concentrated on face and functional overlaps, with quiet cloth planes. Our background transfer is quiet material faces and readable construction, not the pixel outline or character proportions."
+  },
+  "selectedHypothesis": "Existing artificial objects become convincing when their material-sized assembly and selective deformation are visible; change parts in place and preserve floor/rock palette.",
+  "rejectedAlternatives": [
+    "Uniform dirt/noise over every face",
+    "New props or layout to hide weak parts",
+    "New gloss/normal/POM/lighting escalation"
+  ],
+  "fixedTarget": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "independentReview": "Prior external independent image-review route was rejected by approval review. Do not retry or bypass; this cycle records parent qualitative review and unknown independent art score."
+}

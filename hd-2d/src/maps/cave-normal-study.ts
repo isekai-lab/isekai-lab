@@ -2,6 +2,7 @@ import { Color3, InstancedMesh, Material, StandardMaterial } from "@babylonjs/co
 import type { WorldHandle } from "./world.ts";
 import { applyCaveSurfaceMaterials } from "./cave-surface-materials.ts";
 import { applyCaveFloorReliefStudy, type CaveFloorReliefCoverage, type CaveFloorStudyMode } from "./cave-floor-relief.ts";
+import { applyCaveRockColorStudy, type CaveRockColorCoverage, type CaveRockStudyMode } from "./cave-rock-colors.ts";
 
 export type CaveSurfaceStudyMode = "clay" | "lit" | "normal";
 
@@ -16,6 +17,7 @@ export type CaveSurfaceStudyHandle = Readonly<{
   dispose: () => void;
   normalMapCoverage: CaveNormalMapCoverage;
   floorRelief: CaveFloorReliefCoverage | undefined;
+  rockColorCoverage: CaveRockColorCoverage | undefined;
 }>;
 
 function cloneMaterialSharingTextures(source: StandardMaterial, name: string): StandardMaterial {
@@ -77,12 +79,15 @@ export function applyCaveSurfaceStudy(
   world: WorldHandle,
   mode: CaveSurfaceStudyMode,
   floorStudy?: CaveFloorStudyMode,
+  rockStudy?: CaveRockStudyMode,
 ): CaveSurfaceStudyHandle {
   const disposeAcceptedSurfaceMaterials = applyCaveSurfaceMaterials(world);
   const activeFloorStudy = mode === "lit" ? floorStudy : undefined;
+  const activeRockStudy = mode === "lit" && activeFloorStudy === "palette" ? rockStudy : undefined;
   // The floor pass receives the accepted cave bindings first; its owned
   // materials are then safely cloned with the rest of this diagnostic stage.
   const floorReliefHandle = activeFloorStudy ? applyCaveFloorReliefStudy(world, activeFloorStudy) : undefined;
+  const rockColorHandle = activeRockStudy ? applyCaveRockColorStudy(world, activeRockStudy) : undefined;
   // Snapshot before assigning any clone. InstancedMesh.material proxies its
   // source mesh, so reading and writing in one pass otherwise creates a
   // clone-of-clone chain after the source mesh is changed.
@@ -137,6 +142,7 @@ export function applyCaveSurfaceStudy(
       // Texture wrappers created during cloning were detached and disposed
       // immediately; shared source textures stay with the world/surface owner.
       for (const material of clones.values()) material.dispose();
+      rockColorHandle?.dispose();
       floorReliefHandle?.dispose();
       disposeAcceptedSurfaceMaterials();
     },
@@ -147,5 +153,6 @@ export function applyCaveSurfaceStudy(
       excluded: ["Boulder_01 (no supplied normal map)"],
     },
     floorRelief: floorReliefHandle?.coverage,
+    rockColorCoverage: rockColorHandle?.coverage,
   };
 }

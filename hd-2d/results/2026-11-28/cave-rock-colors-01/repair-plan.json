@@ -1,0 +1,7 @@
+{
+  "artRepair": 1,
+  "reason": "Native v1 retains quiet gray slabs, but selected brown groups are less readable than the accepted floor palette.",
+  "change": "One atlas-only color repair: selected muted brown groups warmer/more distinct in value from quiet cool-gray planes; no global light/tint, no extra speckles or edge tracing.",
+  "limits": "No further tuning this cycle; compare actual2 orientations then adopt/reject/defer.",
+  "preserve": "v1 PNGs/source/HTML and actual2 views retained"
+}

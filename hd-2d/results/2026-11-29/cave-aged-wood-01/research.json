@@ -1,0 +1,50 @@
+{
+  "recordedAt": "2026-11-28T15:28:25.836560+00:00",
+  "queries": [
+    "site.area.autodesk.jp 木材 古い テクスチャ 彩度 摩耗",
+    "site.cgworld.jp 木材 古びた 木目 テクスチャ メイキング",
+    "site.area.autodesk.jp テクスチャー 年月 鈴木",
+    "site.cgworld.jp 木製家具 山口"
+  ],
+  "sources": [
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/background-modeling/04-texture/",
+      "author": "SAFEHOUSE 鈴木, original Japanese creator tutorial",
+      "observed": "Material appearance conveys history and environmental exposure; meaningful mark locations and actor-relative scale matter.",
+      "adaptation": "Age bridge wood intrinsic color and fibers; preserve cut member direction and fixed light instead of using new shine or global grading."
+    },
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/background-modeling/10-texture/",
+      "author": "SAFEHOUSE 鈴木",
+      "observed": "Visible detail and texture density depend on camera distance; excessive information/repeats become noise.",
+      "adaptation": "Quiet medium-scale gray/brown fibers in the actual map, broad flat member faces retained with small rounded corners."
+    },
+    {
+      "url": "https://www.pakutaso.com/20201142317post-31772.html",
+      "author": "Original Japanese photographer すしぱく; photo publisher primary page",
+      "observed": "Own weathered board photograph and its page identify brown-to-gray appearance and longitudinal grain.",
+      "adaptation": "Appearance-only appreciation: residual brown with gray weathering. Photo not downloaded, embedded, or passed to imagegen; no license entitlement inferred for derived assets."
+    }
+  ],
+  "negativeFindings": [
+    {
+      "url": "https://academy.cgworld.jp/contents/827",
+      "finding": "Paid-course outline only, not viewed."
+    },
+    {
+      "url": "https://cgworld.jp/special-feature/2505-Jaakko-Substance.html",
+      "finding": "Japanese publication of non-Japanese artist; not treated as Japanese-origin method evidence."
+    },
+    {
+      "url": "https://cgworld.jp/article/202210-cgwviz-hlt.html",
+      "finding": "Furniture reverse-engineering conference report not selected as a game-weathering recipe."
+    }
+  ],
+  "characterTransfer": {
+    "readOnly": "hd-2d/art-rsi/skills/character-art/SKILL.md and loop-04 parent review; selected loop-03 hero already inspected in this session",
+    "hypothesis": "Retain broad quiet color masses and selective material detail at game scale; do not import character outlines or count its results as renderer proof."
+  },
+  "selectedHypothesis": "Muted aged gray-brown diffuse plus small rounded cross-section corners preserves worked straight members while reducing the new-orange/plastic impression.",
+  "independentArtScore": "unknown; prior external reviewer route rejected by approval review, not retried",
+  "assetInput": "Only existing project-generated wood-v2; no third-party photo/art or proprietary game pixels."
+}

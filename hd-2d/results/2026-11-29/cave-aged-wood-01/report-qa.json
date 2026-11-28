@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "name": "report images load",
+      "passed": true
+    },
+    {
+      "name": "local links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "research links HTTPS",
+      "passed": true
+    },
+    {
+      "name": "frozen map identity",
+      "passed": true
+    },
+    {
+      "name": "comparison slider",
+      "passed": true
+    },
+    {
+      "name": "portrait actual images",
+      "passed": true
+    },
+    {
+      "name": "grayscale toggle",
+      "passed": true
+    },
+    {
+      "name": "mobile report fits",
+      "passed": true
+    },
+    {
+      "name": "no page/console errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "runtime": "http://127.0.0.1:4331/.local/artifacts/cave-aged-wood-01/candidate-v1/maps.html",
+  "reportUrl": "http://127.0.0.1:4331/hd-2d/results/2026-11-29/cave-aged-wood-01/index.html",
+  "expectedId": "3b7da1668b45ca14"
+}

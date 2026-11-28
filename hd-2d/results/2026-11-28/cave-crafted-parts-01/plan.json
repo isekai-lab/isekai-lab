@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-crafted-parts-01",
+  "owner": "parent art/review; terra scoped crafted parts",
+  "question": "Can joined chipped masonry and subtly warped wood improve existing artificial parts without changing the cave layout or accepted floor/rock surfaces?",
+  "baseline": "b15a287c86bcbef9 fixed-lit floor+rock palette",
+  "evaluationBasis": "crafted-parts-v1/fixedlayout-floor-rock-light-camera/nativeMetal/static0-DPR1/protocol3",
+  "decisionRule": "Opt-in local stair/ruin/bridge replacement only. Same anchors, stair count/rise/run/width and walk data. Stone block seams continue from top to side, selected chipped bevels; wood has restrained lengthwise bow/twist, end faces and joins. No new props/scatter, gloss/fog/DoF/light/NN. Preserve ordinary and old modes exactly. Parent actual cave landscape/portrait against baseline and fixed target, at most one art repair. Required build/type/tests and offline PC/mobile; no parity or independent-score claim.",
+  "nextAction": "Build existing part replacements under craftStudy=worn only with fixed-lit accepted floor+rock palette; compare actual views before choosing adopt/reject/defer.",
+  "reviewPage": "hd-2d/results/2026-11-28/cave-crafted-parts-01/index.html",
+  "allowedFiles": [
+    "hd-2d/src/maps/cave-crafted-parts.ts",
+    "hd-2d/src/common/viewer.ts"
+  ],
+  "excluded": [
+    "map definitions/walk/camera",
+    "floor/rock source assets",
+    "other maps",
+    "NN/editor",
+    "light/post/gloss"
+  ]
+}

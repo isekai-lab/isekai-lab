@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "name": "rock mode visible",
+      "passed": true
+    },
+    {
+      "name": "fixed light controls",
+      "passed": true
+    },
+    {
+      "name": "zoom/reset retains rock mode",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains rock true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains rock false",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains rock true",
+      "passed": true
+    },
+    {
+      "name": "rebuild retains rock false",
+      "passed": true
+    },
+    {
+      "name": "live textures stable after4 rebuilds",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 86,
+          "deleted": 43,
+          "live": 43
+        },
+        "after": {
+          "created": 258,
+          "deleted": 215,
+          "live": 43
+        }
+      }
+    },
+    {
+      "name": "restore retains fixed guards",
+      "passed": true
+    },
+    {
+      "name": "town ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "return to cave retains rock",
+      "passed": true
+    },
+    {
+      "name": "rock ignored: raw",
+      "passed": true
+    },
+    {
+      "name": "rock ignored: no floor",
+      "passed": true
+    },
+    {
+      "name": "rock ignored: other floor",
+      "passed": true
+    },
+    {
+      "name": "rock ignored: other surface",
+      "passed": true
+    },
+    {
+      "name": "rock ignored: invalid",
+      "passed": true
+    },
+    {
+      "name": "mobile fits",
+      "passed": true
+    },
+    {
+      "name": "mobile collapsed controls",
+      "passed": true
+    },
+    {
+      "name": "mobile rock mode visible",
+      "passed": true
+    },
+    {
+      "name": "characters ignores rock query",
+      "passed": true
+    },
+    {
+      "name": "characters no map controls",
+      "passed": true
+    },
+    {
+      "name": "no page/console errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "runtime": "http://127.0.0.1:4329/.local/artifacts/cave-rock-colors-01/final/maps.html",
+  "reportUrl": "http://127.0.0.1:4329/hd-2d/results/2026-11-28/cave-rock-colors-01/index.html",
+  "expectedId": "b15a287c86bcbef9"
+}

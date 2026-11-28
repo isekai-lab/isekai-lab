@@ -1,0 +1,316 @@
+{
+  "files": [
+    {
+      "path": "candidate/manifest.json",
+      "sha256": "5c90f7e00c264b878001f944079df7ed2c0813d1d2a80dd089a1af877605e765"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.png",
+      "sha256": "2c6e88de75b558d85ada03fd3dd9c33b7de24d4b578ea57939b9aa22d8252bdb"
+    },
+    {
+      "path": "candidate/cave-standard-landscape-raw.png",
+      "sha256": "5797cbdd3534266a0063a24ab59f804f8c6a5a55b904e2a1f909fc9b47c69de2"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.json",
+      "sha256": "83a0b845920c5ed587e5b69b7765273b55c2b23175409a0aa3614d062dfb25c8"
+    },
+    {
+      "path": "candidate/cave-light-portrait.png",
+      "sha256": "79c8736365bbb15bc242f1c9ff991e6b1931db97f816af9d91286463cf6d9d3d"
+    },
+    {
+      "path": "candidate/cave-light-portrait-raw.png",
+      "sha256": "7bc113c267e711a798d9801a0ce0715afa61c51940e0749b239362a650b8fcd9"
+    },
+    {
+      "path": "candidate/cave-light-portrait.json",
+      "sha256": "f595b1ec8722aa7b6c5737783c6c95ce1f9bda2d80a0aa8eab32a1af965c9421"
+    },
+    {
+      "path": "candidate/town-standard-landscape.png",
+      "sha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    },
+    {
+      "path": "candidate/town-standard-landscape-raw.png",
+      "sha256": "15040b97f6b94a028ebb5f158e7a13aaa9c27a47533adc323b31114ec57f102f"
+    },
+    {
+      "path": "candidate/town-standard-landscape.json",
+      "sha256": "477683ea90cbb3794a07c00d9d636f74cd6a49b893e4177212a54b572eec12fa"
+    },
+    {
+      "path": "candidate/town-light-portrait.png",
+      "sha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa"
+    },
+    {
+      "path": "candidate/town-light-portrait-raw.png",
+      "sha256": "4c343b4d30881348094bb122d3b8b8de589a6e5e978e4a04e3eecbf612d372f7"
+    },
+    {
+      "path": "candidate/town-light-portrait.json",
+      "sha256": "29307d148c7bcc978231a5c2c1d4b7e2f098c5a29e80714d6fc435cd4b53073e"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.png",
+      "sha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    {
+      "path": "candidate/forest-standard-landscape-raw.png",
+      "sha256": "5899e2eb14301e17b9672c7d32d5ef3fe79edd09b4ed0aa147b5b11bef3d552d"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.json",
+      "sha256": "573f2c070f3bda6ec044617c2ca09088b3780964303e31ad59dfa6f918a49cfd"
+    },
+    {
+      "path": "candidate/forest-light-portrait.png",
+      "sha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8"
+    },
+    {
+      "path": "candidate/forest-light-portrait-raw.png",
+      "sha256": "5a213d77beafbf1fb6aa36e9e978758bad2f2354a37618421a809248d59f1f09"
+    },
+    {
+      "path": "candidate/forest-light-portrait.json",
+      "sha256": "0483447a3577f48d9949646319fe7eb5c16a9d242146e653354e43abc249991f"
+    },
+    {
+      "path": "baseline/manifest.json",
+      "sha256": "e59844f3c19cc8942d5434c5afd7813414bf5e32ef2724c2b50d014e48439192"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.png",
+      "sha256": "b6befa3b10d21b83e8517ffc106b3741aa9f613a0b21bf10458df62d3cfcdb72"
+    },
+    {
+      "path": "baseline/cave-standard-landscape-raw.png",
+      "sha256": "e2cc2e88aea428738d48b3023bf1a0ba61d2e83c088d56f5cdb54c66728b4324"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.json",
+      "sha256": "af5b0877571d6c20ffc5fc3a17902c7bf4af78e81350cd6ab828806f0fdb137b"
+    },
+    {
+      "path": "baseline/cave-light-portrait.png",
+      "sha256": "dc41a6d3b740a77e42bcdc537a866c37fd1c7f25d6096ff7b3a77ee9bf017f5a"
+    },
+    {
+      "path": "baseline/cave-light-portrait-raw.png",
+      "sha256": "6c8f436104b811080d588aa4705c67c199ff49d1fd3e37d42011d25125896f42"
+    },
+    {
+      "path": "baseline/cave-light-portrait.json",
+      "sha256": "860a2ab05be9b849fa4a21ad7fb790c9450feb657b800d27d467c569b74c8381"
+    },
+    {
+      "path": "baseline/town-standard-landscape.png",
+      "sha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    },
+    {
+      "path": "baseline/town-standard-landscape-raw.png",
+      "sha256": "15040b97f6b94a028ebb5f158e7a13aaa9c27a47533adc323b31114ec57f102f"
+    },
+    {
+      "path": "baseline/town-standard-landscape.json",
+      "sha256": "66aa09285b78c940a15089da5f106923f1a02abe00ca7d74db6eddd4e8aac96c"
+    },
+    {
+      "path": "baseline/town-light-portrait.png",
+      "sha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa"
+    },
+    {
+      "path": "baseline/town-light-portrait-raw.png",
+      "sha256": "4c343b4d30881348094bb122d3b8b8de589a6e5e978e4a04e3eecbf612d372f7"
+    },
+    {
+      "path": "baseline/town-light-portrait.json",
+      "sha256": "1c92e378d1e7b5b96c119b96f3543569c0e931980526a63d3c8d7e7b9e5fc005"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.png",
+      "sha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    {
+      "path": "baseline/forest-standard-landscape-raw.png",
+      "sha256": "5899e2eb14301e17b9672c7d32d5ef3fe79edd09b4ed0aa147b5b11bef3d552d"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.json",
+      "sha256": "8bb8dfb7b99420cd309cf3f1c4d0d376fb4f29519a672191f8c6e0d07dfd22e6"
+    },
+    {
+      "path": "baseline/forest-light-portrait.png",
+      "sha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8"
+    },
+    {
+      "path": "baseline/forest-light-portrait-raw.png",
+      "sha256": "5a213d77beafbf1fb6aa36e9e978758bad2f2354a37618421a809248d59f1f09"
+    },
+    {
+      "path": "baseline/forest-light-portrait.json",
+      "sha256": "26de20f72cd7741e17de0f3c8e6c0ff4ea6809cd4b1d511a7b55012dde5da7b0"
+    },
+    {
+      "path": "aged/manifest.json",
+      "sha256": "0571628011cf76173ed19b0f066fc283dd7666d8c1a8fdaca3cb06b6657f424f"
+    },
+    {
+      "path": "aged/cave-standard-landscape.png",
+      "sha256": "2c6e88de75b558d85ada03fd3dd9c33b7de24d4b578ea57939b9aa22d8252bdb"
+    },
+    {
+      "path": "aged/cave-standard-landscape-raw.png",
+      "sha256": "5797cbdd3534266a0063a24ab59f804f8c6a5a55b904e2a1f909fc9b47c69de2"
+    },
+    {
+      "path": "aged/cave-standard-landscape.json",
+      "sha256": "83a0b845920c5ed587e5b69b7765273b55c2b23175409a0aa3614d062dfb25c8"
+    },
+    {
+      "path": "aged/cave-light-portrait.png",
+      "sha256": "79c8736365bbb15bc242f1c9ff991e6b1931db97f816af9d91286463cf6d9d3d"
+    },
+    {
+      "path": "aged/cave-light-portrait-raw.png",
+      "sha256": "7bc113c267e711a798d9801a0ce0715afa61c51940e0749b239362a650b8fcd9"
+    },
+    {
+      "path": "aged/cave-light-portrait.json",
+      "sha256": "f595b1ec8722aa7b6c5737783c6c95ce1f9bda2d80a0aa8eab32a1af965c9421"
+    },
+    {
+      "path": "craft-control/manifest.json",
+      "sha256": "d5212067b0710a345baec3d6390d13b5a597a4059af555c4d0b2a9b2ce7c81a1"
+    },
+    {
+      "path": "craft-control/cave-standard-landscape.png",
+      "sha256": "b6befa3b10d21b83e8517ffc106b3741aa9f613a0b21bf10458df62d3cfcdb72"
+    },
+    {
+      "path": "craft-control/cave-standard-landscape-raw.png",
+      "sha256": "e2cc2e88aea428738d48b3023bf1a0ba61d2e83c088d56f5cdb54c66728b4324"
+    },
+    {
+      "path": "craft-control/cave-standard-landscape.json",
+      "sha256": "5cdeeda6d2d099ab2f18f64335d773ed75ad42e0f0c753d9d8d59043285a8eb2"
+    },
+    {
+      "path": "craft-control/cave-light-portrait.png",
+      "sha256": "dc41a6d3b740a77e42bcdc537a866c37fd1c7f25d6096ff7b3a77ee9bf017f5a"
+    },
+    {
+      "path": "craft-control/cave-light-portrait-raw.png",
+      "sha256": "6c8f436104b811080d588aa4705c67c199ff49d1fd3e37d42011d25125896f42"
+    },
+    {
+      "path": "craft-control/cave-light-portrait.json",
+      "sha256": "eaf62b0ab51b041b9c0925ff6fd683f8d17eef4bbfabf43579c075ab77dbb544"
+    },
+    {
+      "path": "controls/manifest.json",
+      "sha256": "c29c7229ef03f896cebf0e59e3b22d4493bb5baf0b6365238bb6f8ef6add0dc4"
+    },
+    {
+      "path": "controls/cave-standard-landscape.png",
+      "sha256": "f5ee9ca600919f7a0c73d1e37cd306f450d6962c8c5489ccbd987f279bd93a4e"
+    },
+    {
+      "path": "controls/cave-standard-landscape-raw.png",
+      "sha256": "91918933e4489770ea3e34af8e1cbaba84291e29908e8b11147f213200dbccbb"
+    },
+    {
+      "path": "controls/cave-standard-landscape.json",
+      "sha256": "dfd351fb279be071a474e0c48e4ac9da1309c8f0980a99a65aa823ed9a1ef145"
+    },
+    {
+      "path": "controls/cave-light-portrait.png",
+      "sha256": "8c9e63ed681767b5c78a612721b87f69a0327da974cd58047df1e7bb1fb655f8"
+    },
+    {
+      "path": "controls/cave-light-portrait-raw.png",
+      "sha256": "bb223de147c752c148769993d748e48713b8386bbe5f1901d4457a0a2b0747d3"
+    },
+    {
+      "path": "controls/cave-light-portrait.json",
+      "sha256": "9bc197a837f862645cd5a559474a651de6cf92e23cc9ab9ff2e2dd6884158c71"
+    },
+    {
+      "path": "controls/town-standard-landscape.png",
+      "sha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    },
+    {
+      "path": "controls/town-standard-landscape-raw.png",
+      "sha256": "15040b97f6b94a028ebb5f158e7a13aaa9c27a47533adc323b31114ec57f102f"
+    },
+    {
+      "path": "controls/town-standard-landscape.json",
+      "sha256": "477683ea90cbb3794a07c00d9d636f74cd6a49b893e4177212a54b572eec12fa"
+    },
+    {
+      "path": "controls/town-light-portrait.png",
+      "sha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa"
+    },
+    {
+      "path": "controls/town-light-portrait-raw.png",
+      "sha256": "4c343b4d30881348094bb122d3b8b8de589a6e5e978e4a04e3eecbf612d372f7"
+    },
+    {
+      "path": "controls/town-light-portrait.json",
+      "sha256": "29307d148c7bcc978231a5c2c1d4b7e2f098c5a29e80714d6fc435cd4b53073e"
+    },
+    {
+      "path": "controls/forest-standard-landscape.png",
+      "sha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    {
+      "path": "controls/forest-standard-landscape-raw.png",
+      "sha256": "5899e2eb14301e17b9672c7d32d5ef3fe79edd09b4ed0aa147b5b11bef3d552d"
+    },
+    {
+      "path": "controls/forest-standard-landscape.json",
+      "sha256": "573f2c070f3bda6ec044617c2ca09088b3780964303e31ad59dfa6f918a49cfd"
+    },
+    {
+      "path": "controls/forest-light-portrait.png",
+      "sha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8"
+    },
+    {
+      "path": "controls/forest-light-portrait-raw.png",
+      "sha256": "5a213d77beafbf1fb6aa36e9e978758bad2f2354a37618421a809248d59f1f09"
+    },
+    {
+      "path": "controls/forest-light-portrait.json",
+      "sha256": "0483447a3577f48d9949646319fe7eb5c16a9d242146e653354e43abc249991f"
+    },
+    {
+      "path": "legacy/manifest.json",
+      "sha256": "a684a313bd1a236090ffa3d196023ce8df17cf89fe4a5758dfd6a0a63e3c4fda"
+    },
+    {
+      "path": "legacy/cave-standard-landscape.png",
+      "sha256": "780fcba98ea581f051e75ea218731f3f25dc434c99ae332d7ac4e2ea6a236c61"
+    },
+    {
+      "path": "legacy/cave-standard-landscape-raw.png",
+      "sha256": "7c9c956f875ce1d10253c406e7d28be092c57c2a3cff45f302205bc9b0a97018"
+    },
+    {
+      "path": "legacy/cave-standard-landscape.json",
+      "sha256": "19195f5be9f6996d012522d56a05c80516c86e54a316cf8cc870b0dccf2d2aa7"
+    },
+    {
+      "path": "legacy/cave-light-portrait.png",
+      "sha256": "05e66b62f1609996b26a316514a57b00ebc2fdae6d995ad556fa5cb46f9b57b5"
+    },
+    {
+      "path": "legacy/cave-light-portrait-raw.png",
+      "sha256": "2bb122557aa6d549c4042222c647e3ac5a362bad16df2f21059842f7cecbe69b"
+    },
+    {
+      "path": "legacy/cave-light-portrait.json",
+      "sha256": "21efcd46db443c092aa005d93e5664cb0b69ea3c5289701e41869f299254fe9a"
+    }
+  ]
+}

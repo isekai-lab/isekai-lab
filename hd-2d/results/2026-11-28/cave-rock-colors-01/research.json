@@ -1,0 +1,32 @@
+{
+  "recordedAt": "2026-11-28T12:16:53.198640+00:00",
+  "queries": [
+    "岩 テクスチャ 色 むら 固有色 メイキング 背景 日本",
+    "site.cgworld.jp 背景 マテリアル 色 バリエーション 大中小 ノイズ",
+    "site.blankcoin.com 岩 色 塗り 分け"
+  ],
+  "sources": [
+    {
+      "url": "https://c1upp.info/how-to-drawing-rock-2",
+      "creator": "0.1 / 0.1up project",
+      "read": true,
+      "method": "Group coherent faces before finer edges; one block can establish the value relationship before applying it to others.",
+      "adaptation": "Keep larger gray planes quiet and group selected brown faces instead of coloring every tiny chip independently. Lighting remains fixed; this is an intrinsic-material adaptation.",
+      "limits": "Reread known primary source after fresh search; no novel palette recipe or direct proof of this atlas operation."
+    },
+    {
+      "url": "https://cgworld.jp/regular/2024-whosnext-2-bg.html",
+      "creator": "CGWORLD background judging panel",
+      "read": "Accessible page outline; palette-specific passages from search snippet not located with find",
+      "used": false,
+      "reason": "Do not attribute unread critique techniques or use submitted artwork as a texture."
+    }
+  ],
+  "negativeFindings": [
+    "Broad query mostly returned procedural noise nodes, paid brushes and mineral-pigment articles rather than applicable creator process. No assets purchased or reused."
+  ],
+  "selectedHypothesis": "Accepted user direction, now test restrained coherent gray/brown fracture-face groups with quiet broad planes; keep approved floor fixed.",
+  "characterTransfer": "Existing coherent-color-mass/actor-scale check only, read-only prior evidence, no character modifications.",
+  "novelFinding": "none beyond application of accepted local floor result; no universal skill gain claimed",
+  "independentReview": "Prior automatic external-review denial not retried; parent qualitative actual images only."
+}

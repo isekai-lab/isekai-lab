@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "mapId": "forest",
+    "preset": "forest-standard-landscape",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "5c68eb70e1e91d1f",
+    "buildId": "5c68eb70e1e91d1f",
+    "htmlBytes": 56115374
+  },
+  "viewport": {
+    "css": [
+      1280,
+      720
+    ],
+    "render": [
+      1280,
+      720
+    ],
+    "dpr": 1,
+    "quality": "standard"
+  },
+  "settings": {
+    "mapId": "forest",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": false,
+    "shadows": true,
+    "effects": true,
+    "paused": true
+  },
+  "camera": {
+    "alpha": -1.16,
+    "beta": 1.08,
+    "target": [
+      -0.8,
+      1,
+      0.4
+    ],
+    "ortho": [
+      -16,
+      16,
+      9,
+      -9
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 588,
+  "frameIntervalMs": {
+    "p50": 16.69999999552965,
+    "p95": 22.299999997019768
+  },
+  "cpuSceneRenderMs": {
+    "p50": 5.299999997019768,
+    "p95": 12.899999998509884
+  },
+  "drawCalls": 36,
+  "activeMeshes": 343,
+  "triangles": 64872,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

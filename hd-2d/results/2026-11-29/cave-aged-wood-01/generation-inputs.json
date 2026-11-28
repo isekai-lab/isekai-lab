@@ -1,0 +1,7 @@
+{
+  "mode": "built-in image_gen edit",
+  "input": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+  "role": "project-owned edit target",
+  "newAsset": "hd-2d/src/maps/assets/cave-aged-wood/wood-aged-v1.png",
+  "constraints": "Horizontal grain, aged muted gray/brown, quiet medium fibers, no image boards/light/gloss."
+}

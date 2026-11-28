@@ -1,0 +1,18 @@
+{
+  "recordedAt": "2026-11-28T15:12:54.972578+00:00",
+  "dateJST": "2026-11-29",
+  "kind": "post-completion human feedback",
+  "authority": "user",
+  "cycleId": "cave-crafted-parts-01",
+  "candidateId": "cfa66e8bfa42d8b1",
+  "originalUserText": "まあでも全般的にはいいトライじゃない？　木の質感がいまいち。奥の煉瓦はとてもいい。",
+  "overall": "positive trial",
+  "components": {
+    "rearMasonry": "User strongly likes it. Preserve as the working masonry direction.",
+    "wood": "Surface/material quality remains insufficient. Next focus is wood appearance; hold existing form/layout for comparison.",
+    "stairs": "No new specific judgment; do not infer approval or rejection."
+  },
+  "supersedes": "The parent blanket defer is superseded for the rear masonry. Do not use that prior critique to keep redesigning the praised wall. Historical parent records remain unchanged.",
+  "limits": "No cause-specific attribution, universal material recipe, default promotion or target parity is inferred.",
+  "nextAction": "Preserve rear masonry, accepted floor/rocks and scene layout/light. Next bounded production study should address wood surface quality. Automatic runner remains stopped."
+}

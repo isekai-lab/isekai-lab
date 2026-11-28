@@ -1,0 +1,58 @@
+{
+  "recordedAt": "2026-11-28T14:47:51.214674+00:00",
+  "status": "pass",
+  "checks": [
+    {
+      "name": "hd2d:typecheck",
+      "status": "pass",
+      "log": "hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd2d:build",
+      "status": "pass",
+      "log": "hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    },
+    {
+      "name": "hd2d:test",
+      "status": "pass",
+      "log": "hd-test.log",
+      "sha256": "c327847ca39da5c6b5bb4696ea4339a39cc9ed2313e661e492e781518b5c3c5c",
+      "scope": "65 tests passed before the visibility-convention correction; final winding correction and one bounded stone art repair verified by focused geometry audit, final typecheck/build, native12 and UI"
+    },
+    {
+      "name": "root-build",
+      "status": "pass",
+      "log": "root-build.log",
+      "sha256": "9ebd5559c7e0f631dff4ba9aa213aaa268705af335d9f0427124fa163e5e2a24"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass",
+      "log": "root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f"
+    },
+    {
+      "name": "root-test",
+      "status": "pass",
+      "log": "root-test.log",
+      "sha256": "5314e7f1b5eb3a6cf92d3cffc15bee02bbbf53fde289c9873a0113b3d5ba2d7f"
+    }
+  ],
+  "rootTestsPassed": 42,
+  "hdTestsPassedBeforeVisibilityFix": 65,
+  "finalCorrectionTestScope": "Focused engine-convention geometry audit; final typecheck/build; native12; UI25+report10. Full HD65 not repeated after the visibility fix and one bounded stone art repair; final focused geometry/native/UI checks cover them.",
+  "actualNativeViews": 12,
+  "trialNativeViews": 4,
+  "totalNativeViews": 16,
+  "unchangedControlViews": 10,
+  "runtimeChecksPassed": 25,
+  "reportChecksPassed": 10,
+  "fixedFloorRockLightCamera": true,
+  "geometryChangeScope": "Only artificial-part replacements; world definitions/walk/camera unchanged. Material-binding guard proves no further geometry mutation.",
+  "defaultPromotion": false,
+  "independentArtScore": false,
+  "realPhoneSafariGPU": "unmeasured",
+  "automaticRunner": "stopped"
+}

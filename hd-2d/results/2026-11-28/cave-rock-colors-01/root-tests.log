@@ -1,0 +1,54 @@
+
+> test
+> node --disable-warning=ExperimentalWarning --test 3min-rpg/tests/*.test.ts
+
+✔ shared assets use a complete palette and small, reusable pixel grids (13.98275ms)
+✔ index: distribution is standalone, has no network dependencies and parses (18.348625ms)
+✔ game1: distribution is standalone, has no network dependencies and parses (149.411791ms)
+✔ game2: distribution is standalone, has no network dependencies and parses (111.014875ms)
+✔ game3: distribution is standalone, has no network dependencies and parses (8.829417ms)
+✔ 33 embedded CC0 sheets agree with their manifest hashes and timing (119.174667ms)
+✔ sprite-sheet drawer uses elapsed time, source-grid coordinates, opacity, and a final-frame clamp (12.383667ms)
+✔ effect emitter is a finite, self-contained stationary sprite emitter (0.711709ms)
+✔ catalog distribution is self-contained, licensed, and parseable (475.644709ms)
+✔ 鐘の村: start, scenery and interactions agree with the field model (66.177083ms)
+✔ 鐘の村: water is solid except for bridges and both banks connect (0.779125ms)
+✔ 魔法研究所: start, scenery and interactions agree with the field model (2.216291ms)
+✔ 魔法研究所: water is solid except for bridges and both banks connect (0.17525ms)
+✔ こもれび防衛線: start, scenery and interactions agree with the field model (3.289834ms)
+✔ こもれび防衛線: water is solid except for bridges and both banks connect (0.210792ms)
+✔ story: complete a full route using light and cloth (64.729834ms)
+✔ story: death retains discoveries but not inventory on the next life (9.817458ms)
+✔ story: missing-item choices cannot change the state (0.3135ms)
+✔ story: every displayed branch advances once when its required prop is carried (15.295083ms)
+✔ battle: wet and spark combine, and the winning hit prevents retaliation (71.70125ms)
+✔ battle: resource limits, defense and restoration (2.885208ms)
+✔ battle UI phases keep action, hit, and retaliation state in order (23.799833ms)
+✔ battle UI defeat frame delays recovery and guard reports actual restoration (12.040166ms)
+✔ battle: a considered strategy can clear all three encounters (2.193708ms)
+✔ battle: reckless attacks can lose; finished battles cannot be continued (0.602ms)
+✔ arena: point movement stays in bounds and seeds are repeatable (78.369875ms)
+✔ arena: growth pauses the clock and cannot grant free repeated upgrades (0.298542ms)
+✔ arena: 180 seconds clears and zero health loses (0.176917ms)
+✔ arena: a complete three-minute moving run is survivable with earned upgrades (577.181792ms)
+✔ leaves: export roundtrip and idempotent merge keep records and discoveries (28.461417ms)
+✔ leaves: invalid and oversized imports are rejected without replacing the archive (0.67125ms)
+✔ scene routes reach props and distinguish bridge boards from the ford (11.7635ms)
+✔ game-one sprites use palette rows, large scene originals, and two butterfly frames (24.716416ms)
+✔ scene locks an action, aborts it while hidden, and reduced idle frames are static (34.175708ms)
+✔ both failure kinds return the standing hero to the forest, while success retains the bell scene (137.046958ms)
+✔ serve: reports an occupied port without an unhandled error (1035.317542ms)
+✔ serve: rejects an invalid PORT before listening (571.482958ms)
+✔ game2 VFX presets cover every battle state with bounded one-shot bursts (83.9395ms)
+✔ tsParticles 4.6 interprets every preset colour through paint (116.389917ms)
+✔ vendored full bundle renders finite emitters when initialized like game2 (1355.201958ms)
+✔ vendored tsParticles bundle is the recorded immutable 4.6.0 browser build (2.687167ms)
+✔ game2 distribution contains the vendor but the other games do not (3.221042ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13671.407792

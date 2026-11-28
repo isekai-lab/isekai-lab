@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-aged-wood-01",
+  "completedAt": "2026-11-28T15:57:06.920Z",
+  "operation": {
+    "status": "completed",
+    "summary": "木橋の鮮やかな赤橙色を抑え、灰褐色の古い木へ寄せました。広い平面と加工された直線を保ち、角だけを小さく丸めています。煉瓦・階段・床・岩・配置・照明を維持した、この木の色の方向を次の比較基準にします。"
+  },
+  "nextAction": "利用者が好んだ煉瓦と今回の枯れた木の配色を保持する。次に木を磨く場合は、木口や接合部など一つの理由ある表面表現を選び、全体の静かな量を保って比較する。直線と接合を維持し、色や歪みを際限なく強めない。",
+  "owner": "parent-art-review",
+  "uncertainty": "Parent qualitative native-image review only, no independent score, target parity or held-out map generalization. Generated albedo not physically pure/seamless guaranteed. Real phone/Safari/GPU/load time unmeasured. Mode remains opt-in, runner stopped. Shared output action recorded explicitly.",
+  "baselineId": "cfa66e8bfa42d8b1",
+  "candidateId": "3b7da1668b45ca14",
+  "measurement": {
+    "metrics": {
+      "actualViews": 12,
+      "agedWoodViews": 2,
+      "craftBaselinePngIdentical": 2,
+      "rawPngIdentical": 2,
+      "noncavePngIdentical": 4,
+      "legacyLitPngIdentical": 2,
+      "stoneGeometryIdentical": true,
+      "floorRockLightCameraFixed": true,
+      "rootTestsPassed": 42,
+      "hdTestsPassed": 65,
+      "runtimeChecksPassed": 26,
+      "reportChecksPassed": 10,
+      "imagegenCalls": 1,
+      "artRepairs": 0,
+      "defaultPromotion": false,
+      "targetParity": false,
+      "htmlBytes": 65749433
+    },
+    "judgment": "adopt",
+    "rationale": "The actual landscape view visibly reduces the fresh orange/varnished impression while retaining worked board/beam directions and wood value variation. Small corner rounding is a supporting cue rather than the dominant change. Adopt this local wood authoring basis, not default promotion or target parity."
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/index.html",
+      "sha256": "b1824c9ee32809ffd05014ea4d52179cb4168889cb436e7cf632b6b5864a55d3",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/report.md",
+      "sha256": "e1d18aaeb75262d4c1f740e99ea10f052d4cad7c981c95e2c34b041870019cc6",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/plan.json",
+      "sha256": "34b1de306f2d178c3b1fddddd8bdac44262c61bfedfcdcf0513d4e45850362b8",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/frozen-inputs.json",
+      "sha256": "2a1604b45c9dc7967d329ce207a10f5194a381da0d9b55a17ef94e3198938ffc",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/identity.json",
+      "sha256": "8502842d78bd945de6d428ca139dac1668e3b8038c569983c8ad84a7bc016d03",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/research.json",
+      "sha256": "42ede326445d934cb4736ce8cf4e6af7bc062ede0e7e42a2dd24154ba3a10b1c",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/image-prompts.json",
+      "sha256": "d29bf14d45c6b707b5ba83e932f31501337d0c401884f6f76c50193a526d4671",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/image-prompts.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/asset-provenance.json",
+      "sha256": "56f881a520f1186fc0f7d45c9fffce560fac68f8253082b1d87fd8cf0e1bb31f",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/asset-provenance.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/art-review.json",
+      "sha256": "c5130dd5ee4b59ec2336842dbed267a7c21fef0040a5d52f49dbfc0a9f4afb30",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/comparison.json",
+      "sha256": "4f94b3f2ae224385fc8368235daf6612b7b82fb1cef6839d01d500695d5c55a8",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/geometry-audit.json",
+      "sha256": "16b6ec93e2cc740175c12c1885f19c51a8babb7619ffaa775e362e5784c6cc8f",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/geometry-audit.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/asset-color-audit.json",
+      "sha256": "3e578bacbf4b565871c9bf3791ede2bcc2b8a1b336b74f658bb0bf5126bd37cf",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/asset-color-audit.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/validation.json",
+      "sha256": "7697161f45454f470a3ad46df2a617f264ea643875a9ce7dd5a2cfdf9814232c",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/runtime-qa.json",
+      "sha256": "b5695bb750434f2f4f36c82cf84d01a6594166c80593570fefbebd0cd7a4e8f9",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/runtime-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/report-qa.json",
+      "sha256": "5b35948e8e466426c293fe8096173f154732af437319f43e021d97b1b454d4a9",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/report-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/skill-decision.json",
+      "sha256": "47111face82398516d9cdfeec6639702c74650e8973e7a41d35438171c901e43",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/skill-decision.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/material-direction-snapshot.md",
+      "sha256": "fe440c4fe5ca68a5d14d857a7ba1afe066480350c34aa042e089c3fecf42d159",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/material-direction-snapshot.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/handoff.json",
+      "sha256": "fb171dd28221e0fb828284115e9e0ad5cc90f4fae74112041d076a82d4d236dd",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/handoff.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/capture-evidence.json",
+      "sha256": "536338c60cc30ef2077da358f689c278df31af1d7be9fe1cd36a7b32f708081e",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/capture-evidence.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/shared-output-action.json",
+      "sha256": "e0fbe02f58413a7177870652181d5bb6d69e928de767636d49370a19dad61f36",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/shared-output-action.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/user-direction.json",
+      "sha256": "9bb2dec9c4503a2dfe789cf1e8ca2ae5131c99824c235fb8a456a6b005f70569",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/user-direction.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-29/cave-aged-wood-01/pixel-localization.json",
+      "sha256": "3b12874596e43317f885006447f84ad199d90e8e736201671f247e5185c7022e",
+      "scorecardPath": "../results/2026-11-29/cave-aged-wood-01/pixel-localization.json"
+    }
+  ]
+}

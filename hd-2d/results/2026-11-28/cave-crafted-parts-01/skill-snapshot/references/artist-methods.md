@@ -1,0 +1,17 @@
+# Human artist methods and project adaptations
+
+Reviewed 2026-11-27 JST. These are primary artist publications and a conference's speaker overview. The observations below come from their accessible written pages; linked videos, paid lessons, and complete courses were not watched or purchased. No source artwork is bundled. The HD-2D implementation choices are our adaptations, not those artists' prescriptions or endorsements.
+
+| Author / primary source | Observed teaching | Adaptation to this project | Inspectable evidence |
+| --- | --- | --- | --- |
+| Matt Kohr, [Imaginary Landscape Thumbnails](https://www.ctrlpaint.com/videos/imaginary-landscape-thumbnails), 2012-08-30 | Small landscape studies allow low-cost exploration of compositions; photos can inform color and materials without supplying the layout. | Before a new map's detail pass, compare rough arrangements of landmark, approach, and terrain. Keep original geometry. | Retained thumbnail/blockout alternatives and a stated selection reason. |
+| James Gurney, [Breaking the foreground line](https://gurneyjourney.blogspot.com/2013/08/breaking-foreground-line.html), 2013-08-08 | Cropped near elements can create depth and a sense of entering the picture; an open foreground is also a valid choice. | Try a bank, roof edge, or rock as near framing; decide from the game view rather than enforcing foreground clutter. | Both aspect ratios show the destination and travel band with the chosen framing. |
+| Pedro Medeiros (Saint11), [Consistency](https://saint11.art/blog/consistency/), 2023-04-19 | Resolution, palette, and style need intentional consistency within a visual world; mixed presentation can work when boundaries are deliberate. | Compare material detail and the actor at the same final camera scale. Investigate compressed path texture before adding more noise. | Before/after PNGs, physical texture repeat definition, and a mapping invariant check. A 3D UV rule is our inference, not a rule given in the article. |
+| Pedro Medeiros, [Using 3d models as pixel art reference](https://saint11.art/blog/3d-ref/), 2023-07-18 | A simple 3D mockup can help with difficult perspective or rotating pixel-art forms. | Use the existing 3D engine as a compositional scaffold, then judge the actual rendered pixels. | Blockout and final view; no claim that a 3D scaffold automatically yields finished pixel art. |
+| Harvey Smith and Matthias Worch, [What Happened Here? Environmental Storytelling](https://www.gdcvault.com/play/1012647), GDC 2010 | The public overview describes history and implied events conveyed through environment, props, texture, light, and composition. | Start with a place's purpose and a trace of use, then choose connected structures and a few meaningful props. | Brief→layout→visible storytelling trace, rather than random object count. Only the overview was reviewed. |
+
+## What is being tested here
+
+This is an initial production skill, not a proven automatic art method. Cycle 02 tests one local translation of consistency into world-distance path UVs on existing town/forest/cave maps. It does not test all of the compositional teachings above or demonstrate new-keyword generation. Keep those confidence levels separate.
+
+For later cycles, use a fresh brief (for example, a riverside village rather than another town paving change), retain composition alternatives, and inspect whether an implementer using only the skill produces a coherent original scene. Keep skill-version comparisons separate from map-version comparisons.

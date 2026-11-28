@@ -1,0 +1,17 @@
+{
+  "recordedAt": "2026-11-28T16:11:18.675515+00:00",
+  "dateJST": "2026-11-29",
+  "kind": "post-completion human feedback",
+  "authority": "user",
+  "cycleId": "cave-aged-wood-01",
+  "candidateId": "3b7da1668b45ca14",
+  "originalUserText": "ああ、良くなったね。一旦コミットして、ここまでをレポートにして。他のテラインチームの成果と合流させたい。引き継ぎ文章を作って",
+  "decision": "User accepts the latest improvement as a checkpoint and requests a report and terrain-team handoff.",
+  "preserve": [
+    "Muted aged bridge wood with broad worked planes and limited rounded edges",
+    "Previously user-approved rear masonry",
+    "Accepted per-stone floor palette and larger gray/brown rock face groups"
+  ],
+  "nextAction": "Commit the scoped material/parts work, then prepare progress report and terrain integration handoff. Actual integration is not performed by this request.",
+  "limits": "No target parity, universal recipe, automatic runner restart, default promotion or separate stair beauty approval inferred."
+}

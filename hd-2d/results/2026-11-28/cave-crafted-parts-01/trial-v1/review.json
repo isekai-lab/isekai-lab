@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-11-28T14:15:16.904482+00:00",
+  "judgment": "technical display failure, art judgment deferred",
+  "actualEvidence": [
+    "../parts/cave-standard-landscape.png",
+    "../parts/cave-light-portrait.png"
+  ],
+  "observed": "Missing/cut-facing planes on masonry/stairs and wooden deck, suggesting wrong generated winding/normal convention relative to actual Babylon RH material culling. Physical closed/outward audit alone did not catch it.",
+  "next": "Minimal engine-convention repair; no new material/deformation tuning."
+}

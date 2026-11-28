@@ -1,0 +1,55 @@
+{
+  "recordedAt": "2026-11-28T15:56:50.983673+00:00",
+  "status": "pass",
+  "checks": [
+    {
+      "name": "hd2d:typecheck",
+      "status": "pass",
+      "log": "hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd2d:test",
+      "status": "pass",
+      "log": "hd-test.log",
+      "sha256": "8871b0981935ce523b402329b72d09565a71d9c36317aea764a5bd235a032fe8"
+    },
+    {
+      "name": "hd2d:build",
+      "status": "pass",
+      "log": "hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    },
+    {
+      "name": "root-build",
+      "status": "pass",
+      "log": "root-build.log",
+      "sha256": "fa04b931b35f7eda4be97995a6316905343ba3b2737c290b45cd99fb07149438"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass",
+      "log": "root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f"
+    },
+    {
+      "name": "root-test",
+      "status": "pass",
+      "log": "root-test.log",
+      "sha256": "9fcdd5371718306cc83b5f0e7a50569ddfcc077c0037332353ce1eef5293347b"
+    }
+  ],
+  "rootTestsPassed": 42,
+  "hdTestsPassed": 65,
+  "finalActualViews": 12,
+  "unchangedControlViews": 10,
+  "runtimeChecksPassed": 26,
+  "reportChecksPassed": 10,
+  "fixedMasonryFloorRockLightCamera": true,
+  "stoneGeometry": "frozen/default/aged hashes match focused audit",
+  "defaultPromotion": false,
+  "independentArtScore": false,
+  "realPhoneSafariGPU": "unmeasured",
+  "automaticRunner": "stopped",
+  "sharedOutputAction": "shared-output-action.json"
+}

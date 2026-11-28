@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-11-28T14:34:42.642589+00:00",
+  "judgment": "one bounded stone art repair",
+  "evidence": [
+    "../parts-v2/cave-standard-landscape.png",
+    "../parts-v2/cave-light-portrait.png"
+  ],
+  "observations": [
+    "Culling is fixed; wooden board caps, thickness and member alignment are now readable. Keep wood fixed.",
+    "Stone planes remain very uniform and dark/brown, chip bevels too small to read at native scale; wall reads as regular outlined blocks, steps still slab-like."
+  ],
+  "repair": "One final stone-only attempt: coherent neutral/light/warm value groups, selective larger inward upper-corner chips (~.025-.03 cut depth; geometric displacement cap.05). Keep broad faces and original nominal envelopes/top heights, joint placement, wood, all images, scene floor/rock/light/camera unchanged. No noise, bright edge-tracing, scatter or global light changes.",
+  "repairCount": 1
+}

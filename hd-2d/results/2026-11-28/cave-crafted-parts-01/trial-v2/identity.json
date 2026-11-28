@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-11-28T14:28:52.146737+00:00",
+  "contentId": "70fbf93cdde38ee1",
+  "pages": {
+    "maps": {
+      "path": ".local/artifacts/cave-crafted-parts-01/candidate-v2/maps.html",
+      "contentId": "70fbf93cdde38ee1",
+      "bytes": 63222335,
+      "sha256": "845fe7d2f03b937b4b99afce2354f5b71ee4ac10df8a621ac67b69c38e0f14b8"
+    },
+    "index": {
+      "path": ".local/artifacts/cave-crafted-parts-01/candidate-v2/index.html",
+      "contentId": "90c19501582a1441",
+      "bytes": 63222336,
+      "sha256": "b046d92ec77bdfc19b413b1b3a33261b352befe583354bbc157b2de5e6238a83"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-crafted-parts-01/candidate-v2/characters.html",
+      "contentId": "1d6e6635c7866ceb",
+      "bytes": 63222341,
+      "sha256": "79c17150fdf0007c2ab362746e1a0028c7087b970a0138095ffcc739cec5ce85"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "48022cb285729f0ee6a7f869d6627643adde53c9f136d577d9e82262abec1d96",
+    "hd-2d/src/maps/cave-crafted-parts.ts": "9ef024944b03007f6c716082d2412e65e55eb0df7a0cbbbe09e201c9281fd1b7",
+    "hd-2d/src/maps/world.ts": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57",
+    "hd-2d/src/maps/definitions.ts": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4",
+    "hd-2d/src/maps/walk.ts": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18",
+    "hd-2d/src/maps/cave-normal-study.ts": "444fcf2d9d66dcb05d56d69fd37e3f57295980179db9cfae66afce8c15067c30",
+    "hd-2d/src/maps/cave-floor-relief.ts": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd",
+    "hd-2d/src/maps/cave-rock-colors.ts": "c91a0b730204249d58e065ad93b36f134243a6209ed4502bd3c86f9d48c302c4",
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+  },
+  "baselineId": "b15a287c86bcbef9",
+  "hypothesis": "joined chipped masonry and subtly warped wood on existing artificial parts",
+  "variant": "craftStudy=worn",
+  "technicalCorrections": 1,
+  "testScope": "HD65 passed pre-cull correction; winding-only final correction verified by builtin-box normal/winding audit, final typecheck/build, native12 and UI. Full HD65 not repeated for the isolated convention correction."
+}

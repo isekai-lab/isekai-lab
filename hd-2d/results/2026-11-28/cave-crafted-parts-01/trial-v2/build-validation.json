@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "name": "hd2d:typecheck",
+      "status": "pass",
+      "log": "hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd2d:build",
+      "status": "pass",
+      "log": "hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    }
+  ]
+}
