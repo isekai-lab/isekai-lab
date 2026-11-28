@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "round": "round-001",
+  "summary": "16案を実際に描画し、48枚の時刻別画像と16枚の側面画像を記録。固定時刻へ戻す検査は16件一致したが、絵素材が見えない、比較案の形が同じ、氷が白飛びする問題があり、美術面は不採用として第2版へ進めた。",
+  "findings": [
+    {
+      "id": "sigil-vector",
+      "status": "修正して再検証",
+      "observation": "同心円と星線は出たが、人形の腰付近に浮き、床の詠唱陣としての配置が不適切。",
+      "next": "床へ固定し、遠景でも読める線の階層を作る。"
+    },
+    {
+      "id": "sigil-ink",
+      "status": "修正して再検証",
+      "observation": "生成した図柄が主画面で見えず、幾何版との差が色程度にとどまった。",
+      "next": "面の向き・裏面・アルファ・描画順を診断する。"
+    },
+    {
+      "id": "fire-orb",
+      "status": "修正して再検証",
+      "observation": "橙色の球の列が見えるが、炎の輪郭や射出・着弾の構成が弱い。",
+      "next": "局所座標の火炎マスクと軌道・尾・着弾を分ける。"
+    },
+    {
+      "id": "fire-flipbook",
+      "status": "修正して再検証",
+      "observation": "同時刻の火球コアとほぼ同じ球の列で、連番素材の輪郭を確認しにくい。",
+      "next": "コアを抑え、実際のシート再生が見える構図へ変更する。"
+    },
+    {
+      "id": "lightning-branch",
+      "status": "修正して再検証",
+      "observation": "小さな細線の塊となり、雷の発生源・分岐・接地点が読みづらい。",
+      "next": "主幹と枝の太さ・長さ・時間を分ける。"
+    },
+    {
+      "id": "lightning-cage",
+      "status": "修正して再検証",
+      "observation": "分岐稲妻と似た平面的な線の塊で、空間を囲む檻になっていない。",
+      "next": "上下リングと立体的な稲妻の縦桟を構成する。"
+    },
+    {
+      "id": "ice-burst",
+      "status": "修正して再検証",
+      "observation": "白飛びした大きな面が画面をはみ出し、結晶の硬い形が失われた。",
+      "next": "寸法・放射方向・発光量を正し、面の色を残す。"
+    },
+    {
+      "id": "ice-shatter",
+      "status": "修正して再検証",
+      "observation": "破片が白くつながり、氷の成長版との違いも見分けにくい。",
+      "next": "破片のサイズ・間隔・飛散軌道と陰影を調整する。"
+    },
+    {
+      "id": "heal-helix",
+      "status": "修正して再検証",
+      "observation": "粒が肩付近の白い塊へ集中し、螺旋の空間構造が見えない。",
+      "next": "各要素へ別の位相を持たせ、上昇する経路を分散する。"
+    },
+    {
+      "id": "heal-petals",
+      "status": "修正して再検証",
+      "observation": "螺旋版とほぼ同じ塊となり、花弁らしい形がない。",
+      "next": "花弁メッシュと開く・舞う動きを別に設計する。"
+    },
+    {
+      "id": "portal-vortex",
+      "status": "修正して再検証",
+      "observation": "水平の同心円だけで、奥へ開く門には見えない。",
+      "next": "縦向きの開口と奥行き層を作る。"
+    },
+    {
+      "id": "portal-runes",
+      "status": "修正して再検証",
+      "observation": "渦版と形が同じ水平リングで、周回するルーンを確認できない。",
+      "next": "ルーン部品と周回軌道を実装する。"
+    },
+    {
+      "id": "shield-fresnel",
+      "status": "修正して再検証",
+      "observation": "薄い球面と輪が見え、防壁の輪郭はあるが表面の密度は弱い。",
+      "next": "視点に応じた縁の発光を正しく計算し、複数視点で確認する。"
+    },
+    {
+      "id": "shield-impact",
+      "status": "修正して再検証",
+      "observation": "球面が大きくなるが、局所的な被弾点とそこから伝わる波が不明瞭。",
+      "next": "球面上の命中位置を固定し、局所の波として広げる。"
+    },
+    {
+      "id": "slash-ribbon",
+      "status": "修正して再検証",
+      "observation": "直線の細い筋になり、曲がった帯としての面積と方向性が不足。",
+      "next": "先細りする曲面の帯を作る。"
+    },
+    {
+      "id": "slash-ink",
+      "status": "修正して再検証",
+      "observation": "筆描きの三日月が見え、素材固有のシルエットは伝わる。直線の筋との重なりは整理が必要。",
+      "next": "独立した筆の弧と消え方を作り、側面でも確認する。"
+    }
+  ],
+  "checks": {
+    "sameSceneSeek": "16/16 matched",
+    "rebuildRoundtrip": "not tested by this exporter",
+    "resourceCycle": "not tested by this exporter",
+    "browserErrors": [],
+    "capturePhases": [
+      0.65,
+      1.25,
+      2.25
+    ],
+    "physicalPhone": "not tested"
+  }
+}

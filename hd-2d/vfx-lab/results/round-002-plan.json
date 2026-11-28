@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "vfx-round-002",
+  "date": "2026-11-28",
+  "question": "Can explicit per-element shapes, local coordinates and absolute timing resolve the collapsed, invisible and overexposed first-round effects while preserving reproducible switching and bounded resources?",
+  "baseline": "round-001/evidence.json",
+  "acceptance": {
+    "rendering": ["All 16 methods visibly express their advertised construction", "No clipped white ice polygon or collapsed healing blob", "Painted sigil and crescent masks visibly contribute", "Portal and sigil use different spatial structures", "Neutral fixture remains matte and supports depth inspection"],
+    "repeatability": ["Identical pixels after seeking away and back", "Identical pixels after switching to another effect and rebuilding", "Effect-owned resources return to baseline after repeated switching", "Resource counts return after 1/8/16/1 concurrency cycle"],
+    "delivery": ["Local offline HTML", "Inline asset and license notices", "Current source hash independent of review metadata and thumbnails", "Readable desktop and narrow viewport controls"]
+  },
+  "capture": {"phases": [0.65, 1.25, 2.25], "primaryView": "game", "diagnosticView": "side", "seed": 31415},
+  "productionCostMeasurement": {"imageGenerationCallsThisPilot": 2, "agentExecutionTimePerAdoptedEffect": null, "humanCorrectionMinutesPerEffect": null, "note": "This pilot tests methods and iteration infrastructure; it does not establish mass-production throughput or cost."},
+  "artDecision": "pending-capture-and-review"
+}

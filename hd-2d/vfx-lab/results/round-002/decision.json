@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "round": "round-002",
+  "executionStatus": "rendered-and-reviewed",
+  "artDecision": "continue-prototypes-not-production-approved",
+  "observedBrowser": "Brave, Chromium WebGL2, native CUA interaction",
+  "capturedBuild": "45b0c5b12819",
+  "capturedRenderSourceHash": "dc1ce0669b6ff71af58e98a6c742f620867d90d41504255e90ab515fee3b4786",
+  "recordedViewer": "viewer.html",
+  "packagedCatalogBuild": "6194dafe9830",
+  "afterCaptureChanges": [
+    "Embedded the current thumbnails and research findings",
+    "Prevent gallery and pair-button interactions during export",
+    "Restore the original location hash after export",
+    "Synchronize the replay/pause button label"
+  ],
+  "captureApplicability": "The archived viewer is the exact captured build. Later package changes affect metadata and UI handlers, not geometry, shaders or analytic effect sampling.",
+  "technicalChecks": {"entries": 16, "phaseImages": 48, "sideImages": 16, "seekAndRebuildMatched": 16, "resourceCyclesRestored": 16, "exportErrors": 0, "finalBuild": "passed", "finalTypecheck": "passed", "finalTimingTests": "4/4 passed", "finalPackageCheck": "passed"},
+  "priorities": ["Fresnel shield and localized hit response", "Analytic ribbon and painted crescent", "Procedural sigil, lightning cage and healing motion"],
+  "remainingIssues": ["Painted sigil is overexposed", "Flipbook flame reveals a rectangle and low-resolution limitations", "Portal shapes need clearer openings and real symbolic detail", "Some ice shards and petals need stronger shape/value hierarchy"],
+  "verificationLimits": ["No physical-phone test", "Narrow viewport browser QA was not completed because native preview reconnection timed out", "No production-throughput or GPU-time measurement", "No Effekseer, Blender or Niagara implementation comparison in this pilot", "Existing character GS/NN integration and transparency ordering were not tested"]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "round": "round-001",
+  "htmlBuild": "cb3c1c0e63c5",
+  "capturePhases": [
+    0.65,
+    1.25,
+    2.25
+  ],
+  "nativeBrowser": "Chrome",
+  "artDecision": "revise",
+  "technicalCoverage": {
+    "sameSceneSeek": "16/16 matched",
+    "rebuildSeek": "not covered in v1 exporter",
+    "resourceCycle": "not covered in v1 exporter",
+    "browserErrors": []
+  },
+  "archivedViewerSha256": "de264e2016684f9d0d74020849547b768e3e5b75590a7d0ef3d2b851cb3fb032",
+  "reason": "Distinct methods often collapsed to similar geometry; several images were invisible or overexposed. Preserve this round and repair the renderer before evaluating production suitability."
+}

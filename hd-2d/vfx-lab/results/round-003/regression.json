@@ -1,0 +1,104 @@
+{
+  "baseline": "round-002",
+  "candidate": "round-003",
+  "baselineBuild": "45b0c5b12819",
+  "candidateBuild": "fb8c9d863748",
+  "sameBrowserGeometry": true,
+  "unchangedEntries": [
+    {
+      "id": "sigil-vector",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "sigil-ink",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "heal-helix",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "heal-petals",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "portal-vortex",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "portal-runes",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "shield-fresnel",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "shield-impact",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "slash-ribbon",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    },
+    {
+      "id": "slash-ink",
+      "phasesMatch": [
+        true,
+        true,
+        true
+      ],
+      "sideMatches": true
+    }
+  ],
+  "phaseImagesMatched": 30,
+  "sideImagesMatched": 10,
+  "deterministic": 16,
+  "resourcesRestored": 16,
+  "errors": []
+}

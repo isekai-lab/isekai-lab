@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "round": "round-003",
+  "queries": ["site.realtimevfx.com fire breakdown stylized smoke shapes", "site:jangafx.com fire smoke game VFX tutorial"],
+  "sources": [
+    {
+      "url": "https://realtimevfx.com/t/marina-vfx-50-weeks-of-stylized-vfx-between-art-emotion-code/29826",
+      "author": "MarinaVFX本人の制作解説",
+      "adopt": "大きく遅い歪みと細かく速い歪みを分け、核から縁への明暗変化と炎の流れを設計する。",
+      "scope": "制作原理の参考。画像・コードの転載や素材流用は行わない。"
+    },
+    {
+      "url": "https://docs.jangafx.com/index.html",
+      "author": "JangaFX公式ドキュメント",
+      "adopt": "EmberGenの流体→flipbook、IlluGenのノイズ・マスク・flowmap生成を将来の制作経路として区別する。",
+      "defer": "今回のブラウザ試作では各ツールを導入・操作しておらず、品質・速度・コストの実測比較は保留。"
+    }
+  ],
+  "inference": "図形が支配的な魔法陣と、流れ・輪郭・消滅が支配的な自然現象では、AI agentが調整する部品と評価基準を分ける。今回の試作で適否を観察する。"
+}

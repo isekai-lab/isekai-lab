@@ -1,0 +1,1436 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>魔法VFX研究 — 初回16案の記録</title><style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0c1019;color:#e7edf5;font:16px/1.8 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:40px 24px}a{color:#9cceef}header{padding:20px 0 36px;border-bottom:1px solid #304050}h1{font-size:clamp(26px,4vw,42px);line-height:1.4;margin:12px 0}.eyebrow{letter-spacing:.16em;color:#a8bfcb;font-size:14px}p{max-width:85ch}.notice{border-left:3px solid #d8c08d;padding:12px 20px;background:#19212e}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}.summary div{padding:16px;background:#151c28;border:1px solid #293547}.summary b{display:block;font-size:26px}.summary span{color:#a4b3c6}article{padding:26px 0;border-top:1px solid #304050}.title{display:flex;gap:16px;align-items:center;flex-wrap:wrap}h2{font-size:23px;margin:0}.tag{font-size:14px;color:#a5c1d2}.open{margin-left:auto;padding:8px 16px;border:1px solid #58718b;border-radius:6px;text-decoration:none}.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}img{display:block;width:100%;border-radius:8px;background:#171d28}figcaption{font-size:14px;color:#a4b3c6}.checks{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:#aabbd0}details{margin:30px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111a27;padding:16px;font-size:13px}footer{border-top:1px solid #304050;padding:24px 0;color:#a4b3c6}@media(max-width:650px){main{padding:20px 14px}.summary{gap:8px}.summary div{padding:10px}.summary b{font-size:22px}.summary span{font-size:14px}.frames{grid-template-columns:1fr}.open{margin-left:0}}
+</style><main><header><div class="eyebrow">TENSEI MAGIC LAB / VFX RESEARCH</div><h1>初回16案の実画面と検証記録</h1><p>8系統16案を2回制作し、各版の48枚の時刻別画像と16枚の側面画像を保存しました。第2版は16件すべてで再シーク・再構築の画像が一致し、1→8→16→1個と魔法切り替え後の資源数も復元しました。技術基盤として継続し、美術面では盾・斬撃などを優先候補、白飛びする魔法陣・炎・門を追加改善の対象とします。継続候補は利用者による採用決定ではありません。</p><p><a href="../../index.html">操作できる魔法カタログを開く</a> · <a href="../../../../docs/3d-magic-vfx-agent-survey-2026-11.md">制作方式の調査</a></p></header><div class="summary"><div><b>16</b><span>制作した試作</span></div><div><b>16 / 16</b><span>固定時刻の再現</span></div><div><b>評価待ち</b><span>利用者による美術採用</span></div></div><div class="notice">同一ブラウザ・描画設定で記録した実画面です。技術検査の通過と美術品質の採用を分けています。細い画面幅の確認は実機スマホの性能測定ではありません。Effekseer・Blender・Niagaraの実制作比較は次の研究対象です。</div><article><h2>初版の確認から直したこと</h2><p>魔法の中心ずれ、背景人形の過剰な発光、魔法陣素材の向きを実画面で確認し、配置・材質・視点を修正しました。複数の変更を含む改善例であり、単一パラメーターの効果測定ではありません。</p><div class="frames"><figure><a href="../preflight-001/sigil-ink-phase-1.25.png"><img src="../preflight-001/sigil-ink-phase-1.25.png" alt="初版：中心がずれ、絵素材が立っていた魔法陣" loading="lazy"></a><figcaption>初版・1.25秒</figcaption></figure><figure><a href="sigil-ink-phase-1.png"><img src="sigil-ink-phase-1.png" alt="修正後の魔法陣" loading="lazy"></a><figcaption>修正後・1.25秒</figcaption></figure></div><p><a href="../preflight-001/index.html">修正前の3D試作</a> · <a href="../preflight-001/observations.json">初版の指摘と修正方針</a></p></article><article id="sigil-vector"><div class="title"><span class="tag">結界 / Sigil</span><h2>ベクター刻印</h2><a class="open" href="viewer.html#sigil-vector">この版を3Dで再生</a></div><p>薄い発光リングと解析的な星形ポリゴン</p><div class="frames"><figure><a href="sigil-vector-phase-0.png"><img src="sigil-vector-phase-0.png" alt="ベクター刻印 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="sigil-vector-phase-1.png"><img src="sigil-vector-phase-1.png" alt="ベクター刻印 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="sigil-vector-phase-2.png"><img src="sigil-vector-phase-2.png" alt="ベクター刻印 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>遠距離でも詠唱の開始点が読める</p><p><b>観察：</b>床面の円・星線・方位の印が分離して見え、詠唱位置が読める。第1版の腰付近への浮きは修正できた。</p><p><b>次の検証：</b>線幅を距離で保ち、出現順序と層ごとの回転を強める。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="sigil-vector-side.png">側面の記録</a></div></article><article id="sigil-ink"><div class="title"><span class="tag">結界 / Sigil</span><h2>墨のルーン</h2><a class="open" href="viewer.html#sigil-ink">この版を3Dで再生</a></div><p>透明インク画像を重ねる芸術的ビットマップ</p><div class="frames"><figure><a href="sigil-ink-phase-0.png"><img src="sigil-ink-phase-0.png" alt="墨のルーン 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="sigil-ink-phase-1.png"><img src="sigil-ink-phase-1.png" alt="墨のルーン 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="sigil-ink-phase-2.png"><img src="sigil-ink-phase-2.png" alt="墨のルーン 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>手描きの不均一さで儀式感を出す</p><p><b>観察：</b>生成した細密な絵が床に表示された。ただし中心が白飛びし、筆致と線の階層が失われる。</p><p><b>次の検証：</b>発光とアルファを分離し、画像の輝度マスク・にじみ・縮小時の線密度を比較する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="sigil-ink-side.png">側面の記録</a></div></article><article id="fire-orb"><div class="title"><span class="tag">炎 / Fire</span><h2>火球コア</h2><a class="open" href="viewer.html#fire-orb">この版を3Dで再生</a></div><p>局所ノイズの多層火炎と飛翔・着弾火の粉</p><div class="frames"><figure><a href="fire-orb-phase-0.png"><img src="fire-orb-phase-0.png" alt="火球コア 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="fire-orb-phase-1.png"><img src="fire-orb-phase-1.png" alt="火球コア 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="fire-orb-phase-2.png"><img src="fire-orb-phase-2.png" alt="火球コア 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>ため→飛翔→衝突で中心の質量を保てる</p><p><b>観察：</b>球の列だけの第1版から、飛翔する核・火の粉・着弾の輪へ分離した。炎の輪郭と厚みはまだ弱い。</p><p><b>次の検証：</b>球の重なりを抑え、流れる舌状の輪郭と着弾時の面積変化を作る。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="fire-orb-side.png">側面の記録</a></div></article><article id="fire-flipbook"><div class="title"><span class="tag">炎 / Fire</span><h2>火炎フリップブック</h2><a class="open" href="viewer.html#fire-flipbook">この版を3Dで再生</a></div><p>CC0 64コマ火炎シートを30fpsで面に再生</p><div class="frames"><figure><a href="fire-flipbook-phase-0.png"><img src="fire-flipbook-phase-0.png" alt="火炎フリップブック 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="fire-flipbook-phase-1.png"><img src="fire-flipbook-phase-1.png" alt="火炎フリップブック 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="fire-flipbook-phase-2.png"><img src="fire-flipbook-phase-2.png" alt="火炎フリップブック 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>手描き火炎の輪郭を保つ</p><p><b>観察：</b>CC0の連番が3D空間の面として再生できた。四角い切れ目や低解像度の拡大が目立つ。</p><p><b>次の検証：</b>シートのUV・余白・アルファと上下方向を見直し、小粒子での利用も比較する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="fire-flipbook-side.png">側面の記録</a></div></article><article id="lightning-branch"><div class="title"><span class="tag">雷 / Lightning</span><h2>分岐稲妻</h2><a class="open" href="viewer.html#lightning-branch">この版を3Dで再生</a></div><p>シード固定の折れ線メッシュ</p><div class="frames"><figure><a href="lightning-branch-phase-0.png"><img src="lightning-branch-phase-0.png" alt="分岐稲妻 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="lightning-branch-phase-1.png"><img src="lightning-branch-phase-1.png" alt="分岐稲妻 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="lightning-branch-phase-2.png"><img src="lightning-branch-phase-2.png" alt="分岐稲妻 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>一瞬の枝分かれを再現可能にする</p><p><b>観察：</b>主幹と枝が広がり、平面的な小さな線の塊だった第1版より方向が読みやすい。</p><p><b>次の検証：</b>主幹を太くし、枝の遅れ・接地点・短い閃光を組み合わせる。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="lightning-branch-side.png">側面の記録</a></div></article><article id="lightning-cage"><div class="title"><span class="tag">雷 / Lightning</span><h2>雷檻</h2><a class="open" href="viewer.html#lightning-cage">この版を3Dで再生</a></div><p>解析リングと稲妻の格子</p><div class="frames"><figure><a href="lightning-cage-phase-0.png"><img src="lightning-cage-phase-0.png" alt="雷檻 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="lightning-cage-phase-1.png"><img src="lightning-cage-phase-1.png" alt="雷檻 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="lightning-cage-phase-2.png"><img src="lightning-cage-phase-2.png" alt="雷檻 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>敵の拘束範囲が読みやすい</p><p><b>観察：</b>縦の稲妻と横の輪で対象を囲む空間構造ができ、分岐版との差が出た。</p><p><b>次の検証：</b>線の強弱と発光量を調整し、背景が明るい場合の視認性を検証する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="lightning-cage-side.png">側面の記録</a></div></article><article id="ice-burst"><div class="title"><span class="tag">氷 / Ice</span><h2>氷晶バースト</h2><a class="open" href="viewer.html#ice-burst">この版を3Dで再生</a></div><p>結晶メッシュを放射配置</p><div class="frames"><figure><a href="ice-burst-phase-0.png"><img src="ice-burst-phase-0.png" alt="氷晶バースト 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="ice-burst-phase-1.png"><img src="ice-burst-phase-1.png" alt="氷晶バースト 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="ice-burst-phase-2.png"><img src="ice-burst-phase-2.png" alt="氷晶バースト 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>着弾時の硬い放射シルエット</p><p><b>観察：</b>画面をはみ出す白い面は解消し、地面から放射状に伸びる尖った形が読める。面の陰影は弱い。</p><p><b>次の検証：</b>結晶の面ごとの色と成長の時間差を加え、硬さと冷たさを出す。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="ice-burst-side.png">側面の記録</a></div></article><article id="ice-shatter"><div class="title"><span class="tag">氷 / Ice</span><h2>砕氷の尾</h2><a class="open" href="viewer.html#ice-shatter">この版を3Dで再生</a></div><p>結晶片の時間固定サンプル</p><div class="frames"><figure><a href="ice-shatter-phase-0.png"><img src="ice-shatter-phase-0.png" alt="砕氷の尾 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="ice-shatter-phase-1.png"><img src="ice-shatter-phase-1.png" alt="砕氷の尾 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="ice-shatter-phase-2.png"><img src="ice-shatter-phase-2.png" alt="砕氷の尾 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>破砕後も方向性を残せる</p><p><b>観察：</b>成長版とは異なる飛散の構成になったが、着弾付近の破片が重なって塊に見えやすい。</p><p><b>次の検証：</b>破片の大小・離れる方向・明暗を整理し、飛散後の余韻を確認する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="ice-shatter-side.png">側面の記録</a></div></article><article id="heal-helix"><div class="title"><span class="tag">回復 / Heal</span><h2>回復螺旋</h2><a class="open" href="viewer.html#heal-helix">この版を3Dで再生</a></div><p>解析ヘリックス粒子</p><div class="frames"><figure><a href="heal-helix-phase-0.png"><img src="heal-helix-phase-0.png" alt="回復螺旋 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="heal-helix-phase-1.png"><img src="heal-helix-phase-1.png" alt="回復螺旋 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="heal-helix-phase-2.png"><img src="heal-helix-phase-2.png" alt="回復螺旋 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>上昇と回復の方向性を両立</p><p><b>観察：</b>白い塊への集中が解消し、緑の光が対象の周囲へ分散して上昇する。</p><p><b>次の検証：</b>大きな螺旋の流れと小さな光を分け、回復の収束点を明確にする。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="heal-helix-side.png">側面の記録</a></div></article><article id="heal-petals"><div class="title"><span class="tag">回復 / Heal</span><h2>花弁の祈り</h2><a class="open" href="viewer.html#heal-petals">この版を3Dで再生</a></div><p>回転する花弁メッシュ</p><div class="frames"><figure><a href="heal-petals-phase-0.png"><img src="heal-petals-phase-0.png" alt="花弁の祈り 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="heal-petals-phase-1.png"><img src="heal-petals-phase-1.png" alt="花弁の祈り 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="heal-petals-phase-2.png"><img src="heal-petals-phase-2.png" alt="花弁の祈り 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>単なる緑粒子より固有性がある</p><p><b>観察：</b>角のある花弁状の面と床の輪が見え、螺旋の点群とは違う形になった。</p><p><b>次の検証：</b>花弁の曲がり・裏面・開閉と大小のリズムを改善する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="heal-petals-side.png">側面の記録</a></div></article><article id="portal-vortex"><div class="title"><span class="tag">門 / Portal</span><h2>深度渦</h2><a class="open" href="viewer.html#portal-vortex">この版を3Dで再生</a></div><p>縦向きの同心円を奥行きに分散</p><div class="frames"><figure><a href="portal-vortex-phase-0.png"><img src="portal-vortex-phase-0.png" alt="深度渦 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="portal-vortex-phase-1.png"><img src="portal-vortex-phase-1.png" alt="深度渦 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="portal-vortex-phase-2.png"><img src="portal-vortex-phase-2.png" alt="深度渦 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>奥へ吸い込む入口に見える</p><p><b>観察：</b>水平の同心円から縦の奥行き層へ変わった。重なる楕円が中心を横切り、開口の読みやすさが弱い。</p><p><b>次の検証：</b>入口の輪と奥へ続く層を整理し、中心の抜けと吸引の方向を作る。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="portal-vortex-side.png">側面の記録</a></div></article><article id="portal-runes"><div class="title"><span class="tag">門 / Portal</span><h2>軌道ルーン</h2><a class="open" href="viewer.html#portal-runes">この版を3Dで再生</a></div><p>縦向きの門を周回する抽象ルーン</p><div class="frames"><figure><a href="portal-runes-phase-0.png"><img src="portal-runes-phase-0.png" alt="軌道ルーン 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="portal-runes-phase-1.png"><img src="portal-runes-phase-1.png" alt="軌道ルーン 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="portal-runes-phase-2.png"><img src="portal-runes-phase-2.png" alt="軌道ルーン 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>開門の意図を示せる</p><p><b>観察：</b>縦の門と周回位置の骨格ができた。現状の記号は短冊状で、完成したルーン模様ではない。</p><p><b>次の検証：</b>図像・紋章の部品を組み込み、周回する記号と門の出現順序を比較する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：要改善</span><a href="portal-runes-side.png">側面の記録</a></div></article><article id="shield-fresnel"><div class="title"><span class="tag">盾 / Shield</span><h2>フレネル盾</h2><a class="open" href="viewer.html#shield-fresnel">この版を3Dで再生</a></div><p>視線方向を使う半透明球面の縁発光</p><div class="frames"><figure><a href="shield-fresnel-phase-0.png"><img src="shield-fresnel-phase-0.png" alt="フレネル盾 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="shield-fresnel-phase-1.png"><img src="shield-fresnel-phase-1.png" alt="フレネル盾 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="shield-fresnel-phase-2.png"><img src="shield-fresnel-phase-2.png" alt="フレネル盾 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>正面以外でも防壁の輪郭が残る</p><p><b>観察：</b>対象を囲む球面の縁が読みやすく、透過して人形が見える。第1版より防壁の形が明確。</p><p><b>次の検証：</b>明背景・斜め視点・複数被弾でも縁と対象を読めるか確認する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="shield-fresnel-side.png">側面の記録</a></div></article><article id="shield-impact"><div class="title"><span class="tag">盾 / Shield</span><h2>衝撃波シールド</h2><a class="open" href="viewer.html#shield-impact">この版を3Dで再生</a></div><p>拡大する命中リング</p><div class="frames"><figure><a href="shield-impact-phase-0.png"><img src="shield-impact-phase-0.png" alt="衝撃波シールド 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="shield-impact-phase-1.png"><img src="shield-impact-phase-1.png" alt="衝撃波シールド 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="shield-impact-phase-2.png"><img src="shield-impact-phase-2.png" alt="衝撃波シールド 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>ヒット位置を瞬時に伝える</p><p><b>観察：</b>局所の命中点から輪が広がり、常時の球面シールドと違う反応が見える。</p><p><b>次の検証：</b>波を球面へ沿わせる方法と、複数の連続命中への対応を試す。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="shield-impact-side.png">側面の記録</a></div></article><article id="slash-ribbon"><div class="title"><span class="tag">斬撃 / Slash</span><h2>軌跡リボン</h2><a class="open" href="viewer.html#slash-ribbon">この版を3Dで再生</a></div><p>解析曲線に沿う帯メッシュ</p><div class="frames"><figure><a href="slash-ribbon-phase-0.png"><img src="slash-ribbon-phase-0.png" alt="軌跡リボン 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="slash-ribbon-phase-1.png"><img src="slash-ribbon-phase-1.png" alt="軌跡リボン 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="slash-ribbon-phase-2.png"><img src="slash-ribbon-phase-2.png" alt="軌跡リボン 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>速度と方向を面積で見せる</p><p><b>観察：</b>直線の筋から先細りする曲線の帯へ変わり、斬撃の面積と方向が読める。</p><p><b>次の検証：</b>武器先端の軌跡へ接続し、横から見た厚みと速度感を検査する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="slash-ribbon-side.png">側面の記録</a></div></article><article id="slash-ink"><div class="title"><span class="tag">斬撃 / Slash</span><h2>墨裂き</h2><a class="open" href="viewer.html#slash-ink">この版を3Dで再生</a></div><p>インク板と鋭角スパイク</p><div class="frames"><figure><a href="slash-ink-phase-0.png"><img src="slash-ink-phase-0.png" alt="墨裂き 0.65秒" loading="lazy"></a><figcaption>0.65秒</figcaption></figure><figure><a href="slash-ink-phase-1.png"><img src="slash-ink-phase-1.png" alt="墨裂き 1.25秒" loading="lazy"></a><figcaption>1.25秒</figcaption></figure><figure><a href="slash-ink-phase-2.png"><img src="slash-ink-phase-2.png" alt="墨裂き 2.25秒" loading="lazy"></a><figcaption>2.25秒</figcaption></figure></div><p><b>仮説：</b>和風の強い一撃に向く</p><p><b>観察：</b>生成した筆の三日月が固有の強いシルエットを作る。幾何の帯とは輪郭の表情が異なる。</p><p><b>次の検証：</b>板としての側面の弱さと、明るい背景での筆先の見え方を比較する。</p><div class="checks"><span>固定時刻の再現：一致</span><span>美術判断：継続候補</span><a href="slash-ink-side.png">側面の記録</a></div></article><details><summary>描画条件・資源数・検査の原記録</summary><p><a href="evidence.json">証拠JSON</a></p><pre>{
+  &quot;schema&quot;: &quot;vfx-lab-evidence/v1&quot;,
+  &quot;source&quot;: &quot;vfx-lab/index.html&quot;,
+  &quot;build&quot;: &quot;45b0c5b12819&quot;,
+  &quot;renderSourceHash&quot;: &quot;dc1ce0669b6ff71af58e98a6c742f620867d90d41504255e90ab515fee3b4786&quot;,
+  &quot;renderSourceVersion&quot;: &quot;vfx-lab-r2&quot;,
+  &quot;browser&quot;: {
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36&quot;,
+    &quot;renderer&quot;: &quot;WebGL2&quot;,
+    &quot;innerWidth&quot;: 1145,
+    &quot;innerHeight&quot;: 441,
+    &quot;devicePixelRatio&quot;: 2
+  },
+  &quot;canvas&quot;: {
+    &quot;width&quot;: 1182,
+    &quot;height&quot;: 738,
+    &quot;clientWidth&quot;: 591,
+    &quot;clientHeight&quot;: 369
+  },
+  &quot;entries&quot;: [
+    {
+      &quot;id&quot;: &quot;sigil-vector&quot;,
+      &quot;title&quot;: &quot;ベクター刻印&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;sigil-vector-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;a1fde3d2b9e9fd6cdebb7f90262e39c09bd3851b9c4c67e934c1853c4b9c866d&quot;,
+          &quot;bytes&quot;: 42253
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;sigil-vector-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;bbe09072e3e2b735a11b631092eae1bca832cd22a32aa792fb48e7934bfc1008&quot;,
+          &quot;bytes&quot;: 45455
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;sigil-vector-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;0ecc7ee16d1b7bdbd436da5767c6f58ede4d2f0e1492bac3edc0f81f62cf4ad5&quot;,
+          &quot;bytes&quot;: 45277
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 69,
+          &quot;materials&quot;: 69,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 61,
+          &quot;effectParts&quot;: 64,
+          &quot;effectMaterials&quot;: 56,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 133,
+          &quot;materials&quot;: 133,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 107,
+          &quot;effectParts&quot;: 128,
+          &quot;effectMaterials&quot;: 112,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;sigil-vector-side.png&quot;,
+        &quot;sha256&quot;: &quot;2bcd49187aa552d45fd96a022e5ff2c15c102b81664923990514ae610819c984&quot;,
+        &quot;bytes&quot;: 42684
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/sigil-vector.png&quot;,
+        &quot;sha256&quot;: &quot;bbe09072e3e2b735a11b631092eae1bca832cd22a32aa792fb48e7934bfc1008&quot;,
+        &quot;bytes&quot;: 45455,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;sigil-ink&quot;,
+      &quot;title&quot;: &quot;墨のルーン&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;sigil-ink-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;7b79bd27952a9281cbefbd2e7dc50823c60122ed82f01d6fe99ab53bb68293a6&quot;,
+          &quot;bytes&quot;: 36776
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;sigil-ink-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;786fead6738d566bf03beafe8953b214ba8fefa01403108aab7fc1d242a8f7c3&quot;,
+          &quot;bytes&quot;: 48470
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;sigil-ink-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;121993a887c51d2e3349f8e477b08461af08af93030457846caa5d75547517b8&quot;,
+          &quot;bytes&quot;: 50232
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 61,
+          &quot;materials&quot;: 61,
+          &quot;textures&quot;: 11,
+          &quot;activeMeshes&quot;: 54,
+          &quot;effectParts&quot;: 56,
+          &quot;effectMaterials&quot;: 56,
+          &quot;effectTextures&quot;: 8
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 117,
+          &quot;materials&quot;: 117,
+          &quot;textures&quot;: 19,
+          &quot;activeMeshes&quot;: 86,
+          &quot;effectParts&quot;: 112,
+          &quot;effectMaterials&quot;: 112,
+          &quot;effectTextures&quot;: 16
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;sigil-ink-side.png&quot;,
+        &quot;sha256&quot;: &quot;3a02cbebc4516cde15a881c7bb6bf84b28f0e71d3829a81e8faeedc41eb8cd11&quot;,
+        &quot;bytes&quot;: 44669
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/sigil-ink.png&quot;,
+        &quot;sha256&quot;: &quot;786fead6738d566bf03beafe8953b214ba8fefa01403108aab7fc1d242a8f7c3&quot;,
+        &quot;bytes&quot;: 48470,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;fire-orb&quot;,
+      &quot;title&quot;: &quot;火球コア&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;fire-orb-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;a69d41ab0b5b354db35cccd1ca95c1dc3ada72078810094e285d41527edd7983&quot;,
+          &quot;bytes&quot;: 19039
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;fire-orb-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;9296b6c7ae1be46006aa8bc5b71e213661ce650731e3fc1e80300e2ecbecdbc3&quot;,
+          &quot;bytes&quot;: 34238
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;fire-orb-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;066de88963dcefbec33e9787ba4def5135d21fb507aa5ccb9f92786bbd49d8dc&quot;,
+          &quot;bytes&quot;: 45588
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 22,
+          &quot;materials&quot;: 22,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 21,
+          &quot;effectParts&quot;: 17,
+          &quot;effectMaterials&quot;: 17,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 141,
+          &quot;materials&quot;: 141,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 124,
+          &quot;effectParts&quot;: 136,
+          &quot;effectMaterials&quot;: 136,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 277,
+          &quot;materials&quot;: 277,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 213,
+          &quot;effectParts&quot;: 272,
+          &quot;effectMaterials&quot;: 272,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 22,
+          &quot;materials&quot;: 22,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 21,
+          &quot;effectParts&quot;: 17,
+          &quot;effectMaterials&quot;: 17,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 22,
+          &quot;materials&quot;: 22,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 21,
+          &quot;effectParts&quot;: 17,
+          &quot;effectMaterials&quot;: 17,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;fire-orb-side.png&quot;,
+        &quot;sha256&quot;: &quot;d438f2392bc8827b27676632f9a736d16bc018cc16cdb4f8109542fc43fe1cbc&quot;,
+        &quot;bytes&quot;: 35861
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/fire-orb.png&quot;,
+        &quot;sha256&quot;: &quot;9296b6c7ae1be46006aa8bc5b71e213661ce650731e3fc1e80300e2ecbecdbc3&quot;,
+        &quot;bytes&quot;: 34238,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;fire-flipbook&quot;,
+      &quot;title&quot;: &quot;火炎フリップブック&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;fire-flipbook-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;fe094db673973df320b23d4d29f0b93d06bbe43abd804505f26afa2cfe6ac78b&quot;,
+          &quot;bytes&quot;: 21393
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;fire-flipbook-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;e899f9ffc83a812e30039ff4725b3590342352cc53f739ee3ef0b7bd08688f8b&quot;,
+          &quot;bytes&quot;: 29901
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;fire-flipbook-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;6b57159bc83f9d5a730d50a9b3be9ac471ffc12e1aeb7a1039ebeef535efa9b8&quot;,
+          &quot;bytes&quot;: 33073
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 77,
+          &quot;materials&quot;: 77,
+          &quot;textures&quot;: 11,
+          &quot;activeMeshes&quot;: 60,
+          &quot;effectParts&quot;: 72,
+          &quot;effectMaterials&quot;: 72,
+          &quot;effectTextures&quot;: 8
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 149,
+          &quot;materials&quot;: 149,
+          &quot;textures&quot;: 19,
+          &quot;activeMeshes&quot;: 107,
+          &quot;effectParts&quot;: 144,
+          &quot;effectMaterials&quot;: 144,
+          &quot;effectTextures&quot;: 16
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;fire-flipbook-side.png&quot;,
+        &quot;sha256&quot;: &quot;43fcec5e91783668c81dc467def4c34d884f4999b3e1bcbd35b60e708600fd74&quot;,
+        &quot;bytes&quot;: 29033
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/fire-flipbook.png&quot;,
+        &quot;sha256&quot;: &quot;e899f9ffc83a812e30039ff4725b3590342352cc53f739ee3ef0b7bd08688f8b&quot;,
+        &quot;bytes&quot;: 29901,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;lightning-branch&quot;,
+      &quot;title&quot;: &quot;分岐稲妻&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;lightning-branch-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;07c6c829659edce9cd664f17cb697fd2b70fa1dfb189cdb1129601d37da6e544&quot;,
+          &quot;bytes&quot;: 17474
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;lightning-branch-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;29b37fee75e8081889c370938ffeca94b71155682b88ace1ed1e11d245bba563&quot;,
+          &quot;bytes&quot;: 17595
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;lightning-branch-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;548f90498ca26639a514ef8ea423d716392e5dd9a2de95ed134854512c7b8e73&quot;,
+          &quot;bytes&quot;: 17551
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 69,
+          &quot;materials&quot;: 69,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 57,
+          &quot;effectParts&quot;: 64,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 133,
+          &quot;materials&quot;: 133,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 102,
+          &quot;effectParts&quot;: 128,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;lightning-branch-side.png&quot;,
+        &quot;sha256&quot;: &quot;9b502367745dc2bafe2db7cf942402f988fd4608317e543d2b352c85f80e6bfd&quot;,
+        &quot;bytes&quot;: 13567
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/lightning-branch.png&quot;,
+        &quot;sha256&quot;: &quot;29b37fee75e8081889c370938ffeca94b71155682b88ace1ed1e11d245bba563&quot;,
+        &quot;bytes&quot;: 17595,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;lightning-cage&quot;,
+      &quot;title&quot;: &quot;雷檻&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;lightning-cage-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;e0add4e6183f295b0564811148c2b00426b6fdc40f2a02ab279923a506dcb793&quot;,
+          &quot;bytes&quot;: 22549
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;lightning-cage-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;38dd0304b496db5471d545c3ef6be6c9d04f6859181b6240a1f5bcce57f6a2db&quot;,
+          &quot;bytes&quot;: 27007
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;lightning-cage-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;0e2656bca0791c477352be84760ddae788cd1f6f50d845168257f5d9136d1abe&quot;,
+          &quot;bytes&quot;: 27234
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 15,
+          &quot;materials&quot;: 15,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 14,
+          &quot;effectParts&quot;: 10,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 85,
+          &quot;materials&quot;: 85,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 81,
+          &quot;effectParts&quot;: 80,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 165,
+          &quot;materials&quot;: 165,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 143,
+          &quot;effectParts&quot;: 160,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 15,
+          &quot;materials&quot;: 15,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 14,
+          &quot;effectParts&quot;: 10,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 15,
+          &quot;materials&quot;: 15,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 14,
+          &quot;effectParts&quot;: 10,
+          &quot;effectMaterials&quot;: 0,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;lightning-cage-side.png&quot;,
+        &quot;sha256&quot;: &quot;651c60ee600a260f8b20048108b6365fa7a0fecb368e8f7d947ccf4b8c5d9fc8&quot;,
+        &quot;bytes&quot;: 25664
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/lightning-cage.png&quot;,
+        &quot;sha256&quot;: &quot;38dd0304b496db5471d545c3ef6be6c9d04f6859181b6240a1f5bcce57f6a2db&quot;,
+        &quot;bytes&quot;: 27007,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ice-burst&quot;,
+      &quot;title&quot;: &quot;氷晶バースト&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;ice-burst-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;a03821bead7dafd20ef11e35bb6c5a4d07772d16b532ff429c20fa239bcfa760&quot;,
+          &quot;bytes&quot;: 14572
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;ice-burst-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;8cbccf29615ab48bf8adb2abd0748e17e65e454d1f2c69725aa651c5e298ea2b&quot;,
+          &quot;bytes&quot;: 40254
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;ice-burst-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;25d16b6ec64de2b10c224ef1822444d413bc0888dea4514134b83eecdd6734e0&quot;,
+          &quot;bytes&quot;: 42026
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 109,
+          &quot;materials&quot;: 109,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 98,
+          &quot;effectParts&quot;: 104,
+          &quot;effectMaterials&quot;: 104,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 213,
+          &quot;materials&quot;: 213,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 165,
+          &quot;effectParts&quot;: 208,
+          &quot;effectMaterials&quot;: 208,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;ice-burst-side.png&quot;,
+        &quot;sha256&quot;: &quot;b144b584740649a3a3e51261a532dfbd3589b05d1c88b7682908a93310bf387b&quot;,
+        &quot;bytes&quot;: 34798
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/ice-burst.png&quot;,
+        &quot;sha256&quot;: &quot;8cbccf29615ab48bf8adb2abd0748e17e65e454d1f2c69725aa651c5e298ea2b&quot;,
+        &quot;bytes&quot;: 40254,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ice-shatter&quot;,
+      &quot;title&quot;: &quot;砕氷の尾&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;ice-shatter-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;9f073643c58b69f7b8d00aa8a552b5ad3c9e59ceec1893f2c75e8ddd9c32329e&quot;,
+          &quot;bytes&quot;: 14051
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;ice-shatter-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;790a40c27fa8fee1e6ee18cee3a1d56a62e58e0e630d09f21ef66cb1c4525e92&quot;,
+          &quot;bytes&quot;: 24651
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;ice-shatter-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;7facbc0d7021574c047ac1165e4995155d7f0f2c96e16f9822fcda44ec6d9848&quot;,
+          &quot;bytes&quot;: 67685
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 23,
+          &quot;materials&quot;: 23,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 22,
+          &quot;effectParts&quot;: 18,
+          &quot;effectMaterials&quot;: 18,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 149,
+          &quot;materials&quot;: 149,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 129,
+          &quot;effectParts&quot;: 144,
+          &quot;effectMaterials&quot;: 144,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 293,
+          &quot;materials&quot;: 293,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 230,
+          &quot;effectParts&quot;: 288,
+          &quot;effectMaterials&quot;: 288,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 23,
+          &quot;materials&quot;: 23,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 22,
+          &quot;effectParts&quot;: 18,
+          &quot;effectMaterials&quot;: 18,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 23,
+          &quot;materials&quot;: 23,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 22,
+          &quot;effectParts&quot;: 18,
+          &quot;effectMaterials&quot;: 18,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;ice-shatter-side.png&quot;,
+        &quot;sha256&quot;: &quot;c6c4ad1e1ea524f58f5006efebed3efa9bf434f2363626127147701333ed727a&quot;,
+        &quot;bytes&quot;: 24066
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/ice-shatter.png&quot;,
+        &quot;sha256&quot;: &quot;790a40c27fa8fee1e6ee18cee3a1d56a62e58e0e630d09f21ef66cb1c4525e92&quot;,
+        &quot;bytes&quot;: 24651,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;heal-helix&quot;,
+      &quot;title&quot;: &quot;回復螺旋&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;heal-helix-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;cd150e6feabe06fae9e250fbbfa34af414889f2970a6e22be0c86e1623e213d5&quot;,
+          &quot;bytes&quot;: 30619
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;heal-helix-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;52934a08c7ef4aa4d05b8e1f69391abc32b9a8c4cbe5a3f5357e27e93a632278&quot;,
+          &quot;bytes&quot;: 32012
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;heal-helix-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;bbdeb372f1b0d3767474f5883ed2141edab9b06a7aeaf46a5b2de7cf42db705f&quot;,
+          &quot;bytes&quot;: 31299
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 27,
+          &quot;materials&quot;: 27,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 26,
+          &quot;effectParts&quot;: 22,
+          &quot;effectMaterials&quot;: 22,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 181,
+          &quot;materials&quot;: 181,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 140,
+          &quot;effectParts&quot;: 176,
+          &quot;effectMaterials&quot;: 176,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 357,
+          &quot;materials&quot;: 357,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 248,
+          &quot;effectParts&quot;: 352,
+          &quot;effectMaterials&quot;: 352,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 27,
+          &quot;materials&quot;: 27,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 26,
+          &quot;effectParts&quot;: 22,
+          &quot;effectMaterials&quot;: 22,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 27,
+          &quot;materials&quot;: 27,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 26,
+          &quot;effectParts&quot;: 22,
+          &quot;effectMaterials&quot;: 22,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;heal-helix-side.png&quot;,
+        &quot;sha256&quot;: &quot;f65d5fbed4aeebfaf0fb74122a89d4b99233abdbae9ac06f5837b1a3a9a6a5c8&quot;,
+        &quot;bytes&quot;: 30561
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/heal-helix.png&quot;,
+        &quot;sha256&quot;: &quot;52934a08c7ef4aa4d05b8e1f69391abc32b9a8c4cbe5a3f5357e27e93a632278&quot;,
+        &quot;bytes&quot;: 32012,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;heal-petals&quot;,
+      &quot;title&quot;: &quot;花弁の祈り&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;heal-petals-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;c52184cfc8d5c7cecc8d83cbdd589ad87e06bd5ece167232727e17f44227a574&quot;,
+          &quot;bytes&quot;: 31890
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;heal-petals-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;5a72974ce0a41625a3f748839da97986d1aa3e408d9e76273dcebfeddd6ab204&quot;,
+          &quot;bytes&quot;: 35511
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;heal-petals-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;6a815a8457a50188aa0040885dc434aba79b5b2b6960a97d6cd776a938c5ecb5&quot;,
+          &quot;bytes&quot;: 36102
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 21,
+          &quot;materials&quot;: 21,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 20,
+          &quot;effectParts&quot;: 16,
+          &quot;effectMaterials&quot;: 16,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 133,
+          &quot;materials&quot;: 133,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 112,
+          &quot;effectParts&quot;: 128,
+          &quot;effectMaterials&quot;: 128,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 261,
+          &quot;materials&quot;: 261,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 196,
+          &quot;effectParts&quot;: 256,
+          &quot;effectMaterials&quot;: 256,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 21,
+          &quot;materials&quot;: 21,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 20,
+          &quot;effectParts&quot;: 16,
+          &quot;effectMaterials&quot;: 16,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 21,
+          &quot;materials&quot;: 21,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 20,
+          &quot;effectParts&quot;: 16,
+          &quot;effectMaterials&quot;: 16,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;heal-petals-side.png&quot;,
+        &quot;sha256&quot;: &quot;7894b73458af865a1f59075ba861f265a494319c0dca1a8a146c5f146488f1f8&quot;,
+        &quot;bytes&quot;: 32840
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/heal-petals.png&quot;,
+        &quot;sha256&quot;: &quot;5a72974ce0a41625a3f748839da97986d1aa3e408d9e76273dcebfeddd6ab204&quot;,
+        &quot;bytes&quot;: 35511,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;portal-vortex&quot;,
+      &quot;title&quot;: &quot;深度渦&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;portal-vortex-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;78a0eb807090cd7ccc8607ff7b944632902a72a39ff5a56e68457df24d65d642&quot;,
+          &quot;bytes&quot;: 28145
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;portal-vortex-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;1fc8b8414fb9127f12e23a5954e61317f192ab361b0ac7e505549fd53bff2dc3&quot;,
+          &quot;bytes&quot;: 40173
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;portal-vortex-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;b8e8487dbd46b397e9e86ca2a0bc5c66f1841d42e7fd80ad62f1791285029b0b&quot;,
+          &quot;bytes&quot;: 36964
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 77,
+          &quot;materials&quot;: 77,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 76,
+          &quot;effectParts&quot;: 72,
+          &quot;effectMaterials&quot;: 72,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 149,
+          &quot;materials&quot;: 149,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 127,
+          &quot;effectParts&quot;: 144,
+          &quot;effectMaterials&quot;: 144,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 14,
+          &quot;materials&quot;: 14,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 13,
+          &quot;effectParts&quot;: 9,
+          &quot;effectMaterials&quot;: 9,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;portal-vortex-side.png&quot;,
+        &quot;sha256&quot;: &quot;174a1c0a83a802be18ffcce6a0685d39fc610b4ecef5a3d2dceffc9398e54dab&quot;,
+        &quot;bytes&quot;: 38388
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/portal-vortex.png&quot;,
+        &quot;sha256&quot;: &quot;1fc8b8414fb9127f12e23a5954e61317f192ab361b0ac7e505549fd53bff2dc3&quot;,
+        &quot;bytes&quot;: 40173,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;portal-runes&quot;,
+      &quot;title&quot;: &quot;軌道ルーン&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;portal-runes-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;0ecee111df43c2a4069e92deb0401b365748d0783c3ade650a9f23f67e24e622&quot;,
+          &quot;bytes&quot;: 47285
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;portal-runes-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;98415a694a185ee712f76b058c3e36b6f152e3a7a801872cb9afb0910b52047f&quot;,
+          &quot;bytes&quot;: 54977
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;portal-runes-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;387916be235099f739bf1f3f7cf7bc59ea128223dc6c53a338d0ac1c9cb628ee&quot;,
+          &quot;bytes&quot;: 55026
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 109,
+          &quot;materials&quot;: 109,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 91,
+          &quot;effectParts&quot;: 104,
+          &quot;effectMaterials&quot;: 104,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 213,
+          &quot;materials&quot;: 213,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 157,
+          &quot;effectParts&quot;: 208,
+          &quot;effectMaterials&quot;: 208,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 18,
+          &quot;materials&quot;: 18,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 17,
+          &quot;effectParts&quot;: 13,
+          &quot;effectMaterials&quot;: 13,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;portal-runes-side.png&quot;,
+        &quot;sha256&quot;: &quot;cff84b0e7eb324442b624a631b6aac7a8c6694491ed0ed346286fa37c5ac2077&quot;,
+        &quot;bytes&quot;: 15073
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/portal-runes.png&quot;,
+        &quot;sha256&quot;: &quot;98415a694a185ee712f76b058c3e36b6f152e3a7a801872cb9afb0910b52047f&quot;,
+        &quot;bytes&quot;: 54977,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;shield-fresnel&quot;,
+      &quot;title&quot;: &quot;フレネル盾&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;shield-fresnel-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;d5a53de8ec980d508daba03b919afd6a87b071fbfb4456da21d2448d052fe25a&quot;,
+          &quot;bytes&quot;: 30857
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;shield-fresnel-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;daa350ad04ffca37e11e6c7f12089d04f47c4938f517510ff92b81d416c280f8&quot;,
+          &quot;bytes&quot;: 45687
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;shield-fresnel-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;8535356f377b9c29b8689ceae16995e290bcbfff5e4a3747014f868ae3b5b64c&quot;,
+          &quot;bytes&quot;: 45715
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 9,
+          &quot;materials&quot;: 9,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 8,
+          &quot;effectParts&quot;: 4,
+          &quot;effectMaterials&quot;: 4,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 37,
+          &quot;materials&quot;: 37,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 35,
+          &quot;effectParts&quot;: 32,
+          &quot;effectMaterials&quot;: 32,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 69,
+          &quot;materials&quot;: 69,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 58,
+          &quot;effectParts&quot;: 64,
+          &quot;effectMaterials&quot;: 64,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 9,
+          &quot;materials&quot;: 9,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 8,
+          &quot;effectParts&quot;: 4,
+          &quot;effectMaterials&quot;: 4,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 9,
+          &quot;materials&quot;: 9,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 8,
+          &quot;effectParts&quot;: 4,
+          &quot;effectMaterials&quot;: 4,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;shield-fresnel-side.png&quot;,
+        &quot;sha256&quot;: &quot;cd7b4e80dce40e3d384b77aea9995f90288786e4d2cb6e0423ae8f35757bb1de&quot;,
+        &quot;bytes&quot;: 43448
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/shield-fresnel.png&quot;,
+        &quot;sha256&quot;: &quot;daa350ad04ffca37e11e6c7f12089d04f47c4938f517510ff92b81d416c280f8&quot;,
+        &quot;bytes&quot;: 45687,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;shield-impact&quot;,
+      &quot;title&quot;: &quot;衝撃波シールド&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;shield-impact-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;005f4dabc984aa309dd2d59851d5cae67f9b5955e93064abc790663165944514&quot;,
+          &quot;bytes&quot;: 12401
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;shield-impact-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;d61e42982cb98b4a2666186f6a8b69eab2746f279638f1bde626acf0f60e39f2&quot;,
+          &quot;bytes&quot;: 38169
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;shield-impact-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;005f4dabc984aa309dd2d59851d5cae67f9b5955e93064abc790663165944514&quot;,
+          &quot;bytes&quot;: 12401
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 16,
+          &quot;materials&quot;: 16,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 15,
+          &quot;effectParts&quot;: 11,
+          &quot;effectMaterials&quot;: 11,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 93,
+          &quot;materials&quot;: 93,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 87,
+          &quot;effectParts&quot;: 88,
+          &quot;effectMaterials&quot;: 88,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 181,
+          &quot;materials&quot;: 181,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 154,
+          &quot;effectParts&quot;: 176,
+          &quot;effectMaterials&quot;: 176,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 16,
+          &quot;materials&quot;: 16,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 15,
+          &quot;effectParts&quot;: 11,
+          &quot;effectMaterials&quot;: 11,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 16,
+          &quot;materials&quot;: 16,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 15,
+          &quot;effectParts&quot;: 11,
+          &quot;effectMaterials&quot;: 11,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;shield-impact-side.png&quot;,
+        &quot;sha256&quot;: &quot;5ee45718357910095a9f20e4370a810a8048a076a7f18793337e9809d0a13561&quot;,
+        &quot;bytes&quot;: 61629
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/shield-impact.png&quot;,
+        &quot;sha256&quot;: &quot;d61e42982cb98b4a2666186f6a8b69eab2746f279638f1bde626acf0f60e39f2&quot;,
+        &quot;bytes&quot;: 38169,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;slash-ribbon&quot;,
+      &quot;title&quot;: &quot;軌跡リボン&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;slash-ribbon-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;a74d145b22b19a377cdfb9b8ca067f803d419b311d39ec4063ddbf1c8ae18256&quot;,
+          &quot;bytes&quot;: 22217
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;slash-ribbon-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;9d72627dba65c20787988d9147e588eb6e63431580ad32670e17cc6f46710536&quot;,
+          &quot;bytes&quot;: 41184
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;slash-ribbon-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;7f28fc567b91bc9ea1695b94303504123062520b17a798b54983bf25f2bd53d4&quot;,
+          &quot;bytes&quot;: 43622
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 61,
+          &quot;materials&quot;: 61,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 49,
+          &quot;effectParts&quot;: 56,
+          &quot;effectMaterials&quot;: 56,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 117,
+          &quot;materials&quot;: 117,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 87,
+          &quot;effectParts&quot;: 112,
+          &quot;effectMaterials&quot;: 112,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 12,
+          &quot;materials&quot;: 12,
+          &quot;textures&quot;: 3,
+          &quot;activeMeshes&quot;: 11,
+          &quot;effectParts&quot;: 7,
+          &quot;effectMaterials&quot;: 7,
+          &quot;effectTextures&quot;: 0
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;slash-ribbon-side.png&quot;,
+        &quot;sha256&quot;: &quot;97990c47dfd48828bab1dcc289fabb3f6e12d68e8e59342bdad0f500b940a795&quot;,
+        &quot;bytes&quot;: 20277
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/slash-ribbon.png&quot;,
+        &quot;sha256&quot;: &quot;9d72627dba65c20787988d9147e588eb6e63431580ad32670e17cc6f46710536&quot;,
+        &quot;bytes&quot;: 41184,
+        &quot;phase&quot;: 1.25
+      }
+    },
+    {
+      &quot;id&quot;: &quot;slash-ink&quot;,
+      &quot;title&quot;: &quot;墨裂き&quot;,
+      &quot;phases&quot;: [
+        {
+          &quot;time&quot;: 0.65,
+          &quot;file&quot;: &quot;slash-ink-phase-0.png&quot;,
+          &quot;sha256&quot;: &quot;e61f75d6456fd0675462114ab641ca4a793d9bcbfb64363707a4d187986e6f5d&quot;,
+          &quot;bytes&quot;: 26134
+        },
+        {
+          &quot;time&quot;: 1.25,
+          &quot;file&quot;: &quot;slash-ink-phase-1.png&quot;,
+          &quot;sha256&quot;: &quot;34003becc92ff2bb71c89f2eb7bcc62bbf0e76f4ee8bbb7692d0b6ad5e7680d2&quot;,
+          &quot;bytes&quot;: 40909
+        },
+        {
+          &quot;time&quot;: 2.25,
+          &quot;file&quot;: &quot;slash-ink-phase-2.png&quot;,
+          &quot;sha256&quot;: &quot;d0d18072c2601124c3fa632daf66813a639db03752c7d9cf91c0bbc2ba6f355e&quot;,
+          &quot;bytes&quot;: 41539
+        }
+      ],
+      &quot;deterministic&quot;: true,
+      &quot;determinism&quot;: {
+        &quot;afterArbitrarySeek&quot;: true,
+        &quot;afterRebuild&quot;: true
+      },
+      &quot;resources&quot;: {
+        &quot;one&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 8,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;eight&quot;: {
+          &quot;meshes&quot;: 69,
+          &quot;materials&quot;: 69,
+          &quot;textures&quot;: 11,
+          &quot;activeMeshes&quot;: 54,
+          &quot;effectParts&quot;: 64,
+          &quot;effectMaterials&quot;: 64,
+          &quot;effectTextures&quot;: 8
+        },
+        &quot;sixteen&quot;: {
+          &quot;meshes&quot;: 133,
+          &quot;materials&quot;: 133,
+          &quot;textures&quot;: 19,
+          &quot;activeMeshes&quot;: 93,
+          &quot;effectParts&quot;: 128,
+          &quot;effectMaterials&quot;: 128,
+          &quot;effectTextures&quot;: 16
+        },
+        &quot;backToOne&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 8,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;repeated&quot;: {
+          &quot;meshes&quot;: 13,
+          &quot;materials&quot;: 13,
+          &quot;textures&quot;: 4,
+          &quot;activeMeshes&quot;: 12,
+          &quot;effectParts&quot;: 8,
+          &quot;effectMaterials&quot;: 8,
+          &quot;effectTextures&quot;: 1
+        },
+        &quot;restoredExactly&quot;: true
+      },
+      &quot;sideCapture&quot;: {
+        &quot;file&quot;: &quot;slash-ink-side.png&quot;,
+        &quot;sha256&quot;: &quot;e9c74d65cb22a4b5b0f47eeeae92f84be2241cb4a1eea158587f58409741a53d&quot;,
+        &quot;bytes&quot;: 14870
+      },
+      &quot;thumbnailCapture&quot;: {
+        &quot;file&quot;: &quot;../thumbnails/slash-ink.png&quot;,
+        &quot;sha256&quot;: &quot;34003becc92ff2bb71c89f2eb7bcc62bbf0e76f4ee8bbb7692d0b6ad5e7680d2&quot;,
+        &quot;bytes&quot;: 40909,
+        &quot;phase&quot;: 1.25
+      }
+    }
+  ],
+  &quot;errors&quot;: [],
+  &quot;importedAt&quot;: &quot;2026-11-28T08:28:44.927Z&quot;,
+  &quot;round&quot;: &quot;round-002&quot;,
+  &quot;exportSha256&quot;: &quot;268e5a130e048e772dba5767ef71fbd34d7184417245e3c480ca1e1cf5be72e6&quot;
+}</pre></details><footer>初回研究 / 2026-11-28 · 新しい試行は別のroundへ保存し、採用済みの証拠を上書きしません。</footer></main></html>

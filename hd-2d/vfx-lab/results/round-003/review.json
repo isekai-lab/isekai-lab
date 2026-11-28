@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "round": "round-003",
+  "summary": "自然系6案を重点改修しました。火球は球の重なりから、流れる尾と小さい核を持つ交差面へ変更。連番の炎は上下・コマ境界・四角い縁を修正し、雷は主幹と枝、氷は明暗のある結晶を強めました。途中の2候補を実画面で棄却・修正しています。全16案の再現性と資源数復元を確認し、変更対象外10案の30時刻画像＋10側面画像は旧版と完全一致しました。煙の厚みと破砕初期の見せ場は次の課題です。",
+  "findings": [
+    {
+      "id": "sigil-vector",
+      "status": "利用者好評・維持",
+      "observation": "利用者から魔法陣系への好評。今回は描画を維持し、3時刻と側面の画像は旧版と完全一致した。",
+      "next": "現在の意匠を保ち、自然系の改善を先行する。"
+    },
+    {
+      "id": "sigil-ink",
+      "status": "利用者好評・維持",
+      "observation": "利用者から魔法陣系への好評。細密な絵と発光を変更せず、3時刻と側面の画像は旧版と完全一致した。",
+      "next": "今回の自然系修正をこの絵の材質へ波及させない。"
+    },
+    {
+      "id": "fire-orb",
+      "status": "継続原型・追加改善あり",
+      "observation": "0.65秒に炎の尾を引いて飛翔し、1.25秒には丸い明るい頭部と波打つ尾が読める。卵形の中間試作と面の端での切れは解消。側面では尾が短縮し核が見える。2.25秒の煙はかなり弱い。",
+      "next": "煙の輪郭と濃淡、着弾時の噴き上がりを強める。側面の交差面感と複数表示時の核・尾の整合も改善する。"
+    },
+    {
+      "id": "fire-flipbook",
+      "status": "表示不具合を修正・継続原型",
+      "observation": "炎が下から上へ伸び、旧版の明るい矩形と直線の底辺が消えた。大小3層の炎と上昇する火の粉を分けて読める。人形の下半身を囲む小さな炎になり、素材の解像度と厚みには限界がある。",
+      "next": "上昇する煙を見える濃さにする。噴出・燃焼・消滅の差と、より大きな炎素材を比較する。"
+    },
+    {
+      "id": "lightning-branch",
+      "status": "継続原型・太さを改善",
+      "observation": "太い白い主幹、細い青い枝、右端の火花が分離した。旧版の細い線画より方向と強弱が読める。3時刻を通して幹が長く残り、瞬間的な落雷の切れ味は弱い。",
+      "next": "短い発光の山と暗い間隔を設計し、接地点の反応を加える。側面では弾道に沿って短く見えることをゲーム視点で評価する。"
+    },
+    {
+      "id": "lightning-cage",
+      "status": "継続原型・空間構造を改善",
+      "observation": "白紫の柱と輪で人形を囲む構造が、GameとSideの両方で読める。明暗の強弱と火花を加えた。柱が均等なので、まだ整った檻の印象が強い。",
+      "next": "柱ごとの放電の時間差、途切れと再接続、明背景での視認性を比較する。"
+    },
+    {
+      "id": "ice-burst",
+      "status": "継続原型・結晶を改善",
+      "observation": "白く重なる平たい棘から、高さと面の明暗がある氷柱へ変化した。0.65秒から1.25秒へ成長し、2.25秒は霜の破片が周囲へ離れる。側面でも主結晶が見える。",
+      "next": "結晶の根元を地面へなじませ、表面のひびと冷気を追加する。光らせすぎず面の硬さを維持する。"
+    },
+    {
+      "id": "ice-shatter",
+      "status": "部分改善・初期演出は要改善",
+      "observation": "2.25秒の破片は大小と面の色が分かれ、旧版の白い塊から離れた。0.65秒の予備結晶は人形に隠れて読みにくく、1.25秒も腰周りに密集している。",
+      "next": "前方へ成長する結晶と、破砕の瞬間を見える位置・時間へ分ける。飛散の改善を保ち、出現側を次に直す。"
+    },
+    {
+      "id": "heal-helix",
+      "status": "維持（前回評価）",
+      "observation": "白い塊への集中が解消し、緑の光が対象の周囲へ分散して上昇する。",
+      "next": "大きな螺旋の流れと小さな光を分け、回復の収束点を明確にする。"
+    },
+    {
+      "id": "heal-petals",
+      "status": "維持（前回評価）",
+      "observation": "角のある花弁状の面と床の輪が見え、螺旋の点群とは違う形になった。",
+      "next": "花弁の曲がり・裏面・開閉と大小のリズムを改善する。"
+    },
+    {
+      "id": "portal-vortex",
+      "status": "維持（前回評価）",
+      "observation": "水平の同心円から縦の奥行き層へ変わった。重なる楕円が中心を横切り、開口の読みやすさが弱い。",
+      "next": "入口の輪と奥へ続く層を整理し、中心の抜けと吸引の方向を作る。"
+    },
+    {
+      "id": "portal-runes",
+      "status": "維持（前回評価）",
+      "observation": "縦の門と周回位置の骨格ができた。現状の記号は短冊状で、完成したルーン模様ではない。",
+      "next": "図像・紋章の部品を組み込み、周回する記号と門の出現順序を比較する。"
+    },
+    {
+      "id": "shield-fresnel",
+      "status": "維持（前回評価）",
+      "observation": "対象を囲む球面の縁が読みやすく、透過して人形が見える。第1版より防壁の形が明確。",
+      "next": "明背景・斜め視点・複数被弾でも縁と対象を読めるか確認する。"
+    },
+    {
+      "id": "shield-impact",
+      "status": "維持（前回評価）",
+      "observation": "局所の命中点から輪が広がり、常時の球面シールドと違う反応が見える。",
+      "next": "波を球面へ沿わせる方法と、複数の連続命中への対応を試す。"
+    },
+    {
+      "id": "slash-ribbon",
+      "status": "維持（前回評価）",
+      "observation": "直線の筋から先細りする曲線の帯へ変わり、斬撃の面積と方向が読める。",
+      "next": "武器先端の軌跡へ接続し、横から見た厚みと速度感を検査する。"
+    },
+    {
+      "id": "slash-ink",
+      "status": "維持（前回評価）",
+      "observation": "生成した筆の三日月が固有の強いシルエットを作る。幾何の帯とは輪郭の表情が異なる。",
+      "next": "板としての側面の弱さと、明るい背景での筆先の見え方を比較する。"
+    }
+  ],
+  "checks": {
+    "capturedBuild": "fb8c9d863748",
+    "nativeBrowser": "Brave / Chromium WebGL2, offline file://",
+    "experiments": 16,
+    "capturePhases": [
+      0.65,
+      1.25,
+      2.25
+    ],
+    "phaseImages": 48,
+    "sideImages": 16,
+    "seekAndRebuildMatched": "16/16",
+    "resourceCyclesRestored": "16/16",
+    "captureErrors": 0,
+    "unchangedImageMatches": "40/40 across 10 entries",
+    "timingAndUvTests": "6/6 passed",
+    "rootTests": "42/42 passed",
+    "rootBuild": "passed",
+    "rootTypecheck": "passed",
+    "capturedViewerBuildAndPackage": "passed",
+    "physicalPhone": "not tested",
+    "productionThroughput": "not measured",
+    "limits": "Live narrow viewport, physical smartphone, light background, GPU time, character GS/NN integration and external-engine comparisons not validated this round"
+  }
+}

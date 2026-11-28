@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "vfx-round-001",
+  "date": "2026-11-28",
+  "executionStatus": "in-progress",
+  "artDecision": "pending-user-review",
+  "question": "Which combinations of analytic 3D motion, procedural geometry, shaders, existing flipbooks and newly generated painted masks produce distinct, editable RPG magic effects?",
+  "basis": {
+    "engine": "Babylon.js 9.37.2",
+    "delivery": "Offline standalone HTML opened from file://",
+    "durationSeconds": 3,
+    "fixedSeed": 42,
+    "views": ["game", "side", "front"],
+    "backgrounds": ["dark", "light"],
+    "concurrency": [1, 8, 16],
+    "acceptance": ["Distinct shape and motion per family", "Deterministic seek within the same browser/render configuration", "Depth interaction with the neutral fixture", "Clean effect switching and resource disposal", "Desktop and narrow-window readable controls", "No runtime external requests"]
+  },
+  "comparisons": [
+    {"family": "sigil", "entries": ["sigil-vector", "sigil-ink"], "question": "Exact geometric construction versus generated painted linework"},
+    {"family": "fire", "entries": ["fire-orb", "fire-flipbook"], "question": "Procedural shader fire versus existing 2D animation placed in 3D"},
+    {"family": "lightning", "entries": ["lightning-branch", "lightning-cage"], "question": "Directed branching discharge versus spatial enclosure"},
+    {"family": "ice", "entries": ["ice-burst", "ice-shatter"], "question": "Directed crystal growth versus outward fragmentation"},
+    {"family": "healing", "entries": ["heal-helix", "heal-petals"], "question": "Analytic spiral motion versus petal-like mesh choreography"},
+    {"family": "portal", "entries": ["portal-vortex", "portal-runes"], "question": "Depth layers and vortex motion versus glyph ring construction"},
+    {"family": "shield", "entries": ["shield-fresnel", "shield-impact"], "question": "Continuous shell silhouette versus localized hit-wave response"},
+    {"family": "slash", "entries": ["slash-ribbon", "slash-ink"], "question": "Analytic 3D ribbon versus generated painted crescent mask"}
+  ],
+  "scopeLimits": ["No Effekseer, Blender or Niagara runtime was installed in this round", "Narrow desktop viewport is not a physical-phone performance test", "Generated image quality is not equivalent to approved game art", "No connection to existing character GS/NN or background iteration source"]
+}

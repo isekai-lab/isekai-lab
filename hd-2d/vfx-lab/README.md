@@ -1,0 +1,59 @@
+# 魔法 VFX 試作標本
+
+Babylon.js で8系統×2方式、合計16件のRPG魔法VFXを比較するオフライン研究カタログです。`index.html` はスクリプト、スタイル、テクスチャ、サムネイル、ライセンスを埋め込んだ単体ファイルで、`file://` から外部通信なしで開けます。
+
+## ビルドと検査
+
+リポジトリルートで実行します。
+
+```sh
+npm run vfx:build
+npm run vfx:typecheck
+npm run vfx:test
+npm run vfx:check
+```
+
+`vfx:check` は単体HTMLの構文、16標本、素材の出自と埋め込み、個人端末の絶対パスが混入していないことを検査します。描画の見た目やGPU性能はブラウザで別途確認します。
+
+## ブラウザでの研究手順
+
+1. `hd-2d/vfx-lab/index.html` をChromeまたはBraveで開きます。
+2. 時刻スライダー、Seed、同時表示数、視点、明暗背景、Bloomを変えて比較します。スライダー操作時は再生を一時停止します。
+3. `研究チェックを書き出す` を一度押します。撮影中はこのタブを表示したままにします。固定Seedで各標本の0.65 / 1.25 / 2.25秒と側面を撮影し、任意シーク後・別標本を経由した再構築後の再現性、1→8→16→1件と再選択後の資源数を検査します。
+4. ダウンロードされたJSONを次のコマンドで取り込みます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <evidence.json> round-003
+node hd-2d/vfx-lab/scripts/build-research.mjs round-003
+npm run vfx:build
+```
+
+`results/review.json` があれば、次のビルドで要約、`findings`（`id`, `status`, `observation`, `next`）、`checks` を研究パネルへ埋め込みます。生成済みの `results/round-003/index.html` から過去の版も比較できます。証拠の撮影前に、そのビルドの `index.html` を対象roundの `viewer.html` へ保存してください。
+
+## 記録する値
+
+- Recipe JSON: 時刻、Seed、表示数、視点、カメラ、canvasとブラウザ寸法、シーン資源数、`renderSourceHash`
+- Evidence JSON: 16件の固定時刻PNG、側面PNG、シークと再構築の再現性、表示数ごとの資源数、ブラウザ情報
+- Benchmark: 同期的な `scene.render()` のCPU wall time。GPU時間ではありません
+
+`renderSourceHash` は `src/` と採用テクスチャの内容から計算し、サムネイルやレビュー更新では変わりません。
+
+## 素材と制限
+
+- `arcane-ink.png` と `brush-slash.png`: この研究用に生成したオリジナルAI素材。プロンプトと制限は同名の `.provenance.json` に記録しています。
+- `fire-sheet.png`: Para「Animated particle effects #2」、CC0-1.0、8×8 / 64コマ / 30fps。原典URLと変換内容は `fire-sheet.provenance.json` に記録しています。
+- Babylon.js: Apache License 2.0。ビルドしたHTMLに `node_modules/@babylonjs/core/license.md` の全文を埋め込みます。
+
+これは方式比較用の試作です。実機スマートフォンでの性能・操作、実ゲーム内での被写界深度や半透明ソートは未検証です。物理流体、画面空間屈折、破片衝突も実装していません。視覚品質の採否は固定画像と実ブラウザ再生を観察して判断します。
+
+## 初回の結果
+
+[第1版](results/round-001/index.html)では16案を撮影し、画像が見えない、粒が塊になる、方式の違いが出ない問題を記録しました。[第2版](results/round-002/index.html)では形・配置・絶対時刻の扱いを作り直し、16案すべてで再シーク・再構築後の画像一致と資源数の復元を確認しました。各版の48枚の時刻別画像、16枚の側面画像、再生できるスナップショットを保存しています。
+
+「継続候補」は次の改善に使う原型の候補です。本番アセットとしての採用や、量産速度を実証したという意味ではありません。
+
+## 自然系の改善
+
+[第3版の比較](results/round-003/index.html)は、利用者から好評だった魔法陣を保ち、炎・雷・氷の6案を改善した記録です。途中の2候補を実画面で棄却し、火球の輪郭・尾・3Dでの方向、連番の炎の上下・UV・透明境界、雷の主幹と枝、氷の面と成長を修正しました。
+
+火球は固定した交差面と小さいメッシュ核、地面の炎は大小3面の連番、雷はtube、氷は陰影のある多面体です。自然現象を物理的にシミュレーションしてはいません。煙の厚み、側面での交差面感、氷破砕の予備動作には追加改善が必要です。全16案の再現性・資源復元と、未変更10案の40枚の画像一致を記録しています。

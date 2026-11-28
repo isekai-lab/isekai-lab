@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "round": "round-002",
+  "summary": "8系統16案を2回制作し、各版の48枚の時刻別画像と16枚の側面画像を保存しました。第2版は16件すべてで再シーク・再構築の画像が一致し、1→8→16→1個と魔法切り替え後の資源数も復元しました。技術基盤として継続し、美術面では盾・斬撃などを優先候補、白飛びする魔法陣・炎・門を追加改善の対象とします。継続候補は利用者による採用決定ではありません。",
+  "findings": [
+    {
+      "id": "sigil-vector",
+      "status": "継続候補",
+      "observation": "床面の円・星線・方位の印が分離して見え、詠唱位置が読める。第1版の腰付近への浮きは修正できた。",
+      "next": "線幅を距離で保ち、出現順序と層ごとの回転を強める。"
+    },
+    {
+      "id": "sigil-ink",
+      "status": "要改善",
+      "observation": "生成した細密な絵が床に表示された。ただし中心が白飛びし、筆致と線の階層が失われる。",
+      "next": "発光とアルファを分離し、画像の輝度マスク・にじみ・縮小時の線密度を比較する。"
+    },
+    {
+      "id": "fire-orb",
+      "status": "要改善",
+      "observation": "球の列だけの第1版から、飛翔する核・火の粉・着弾の輪へ分離した。炎の輪郭と厚みはまだ弱い。",
+      "next": "球の重なりを抑え、流れる舌状の輪郭と着弾時の面積変化を作る。"
+    },
+    {
+      "id": "fire-flipbook",
+      "status": "要改善",
+      "observation": "CC0の連番が3D空間の面として再生できた。四角い切れ目や低解像度の拡大が目立つ。",
+      "next": "シートのUV・余白・アルファと上下方向を見直し、小粒子での利用も比較する。"
+    },
+    {
+      "id": "lightning-branch",
+      "status": "継続候補",
+      "observation": "主幹と枝が広がり、平面的な小さな線の塊だった第1版より方向が読みやすい。",
+      "next": "主幹を太くし、枝の遅れ・接地点・短い閃光を組み合わせる。"
+    },
+    {
+      "id": "lightning-cage",
+      "status": "継続候補",
+      "observation": "縦の稲妻と横の輪で対象を囲む空間構造ができ、分岐版との差が出た。",
+      "next": "線の強弱と発光量を調整し、背景が明るい場合の視認性を検証する。"
+    },
+    {
+      "id": "ice-burst",
+      "status": "継続候補",
+      "observation": "画面をはみ出す白い面は解消し、地面から放射状に伸びる尖った形が読める。面の陰影は弱い。",
+      "next": "結晶の面ごとの色と成長の時間差を加え、硬さと冷たさを出す。"
+    },
+    {
+      "id": "ice-shatter",
+      "status": "要改善",
+      "observation": "成長版とは異なる飛散の構成になったが、着弾付近の破片が重なって塊に見えやすい。",
+      "next": "破片の大小・離れる方向・明暗を整理し、飛散後の余韻を確認する。"
+    },
+    {
+      "id": "heal-helix",
+      "status": "継続候補",
+      "observation": "白い塊への集中が解消し、緑の光が対象の周囲へ分散して上昇する。",
+      "next": "大きな螺旋の流れと小さな光を分け、回復の収束点を明確にする。"
+    },
+    {
+      "id": "heal-petals",
+      "status": "継続候補",
+      "observation": "角のある花弁状の面と床の輪が見え、螺旋の点群とは違う形になった。",
+      "next": "花弁の曲がり・裏面・開閉と大小のリズムを改善する。"
+    },
+    {
+      "id": "portal-vortex",
+      "status": "要改善",
+      "observation": "水平の同心円から縦の奥行き層へ変わった。重なる楕円が中心を横切り、開口の読みやすさが弱い。",
+      "next": "入口の輪と奥へ続く層を整理し、中心の抜けと吸引の方向を作る。"
+    },
+    {
+      "id": "portal-runes",
+      "status": "要改善",
+      "observation": "縦の門と周回位置の骨格ができた。現状の記号は短冊状で、完成したルーン模様ではない。",
+      "next": "図像・紋章の部品を組み込み、周回する記号と門の出現順序を比較する。"
+    },
+    {
+      "id": "shield-fresnel",
+      "status": "継続候補",
+      "observation": "対象を囲む球面の縁が読みやすく、透過して人形が見える。第1版より防壁の形が明確。",
+      "next": "明背景・斜め視点・複数被弾でも縁と対象を読めるか確認する。"
+    },
+    {
+      "id": "shield-impact",
+      "status": "継続候補",
+      "observation": "局所の命中点から輪が広がり、常時の球面シールドと違う反応が見える。",
+      "next": "波を球面へ沿わせる方法と、複数の連続命中への対応を試す。"
+    },
+    {
+      "id": "slash-ribbon",
+      "status": "継続候補",
+      "observation": "直線の筋から先細りする曲線の帯へ変わり、斬撃の面積と方向が読める。",
+      "next": "武器先端の軌跡へ接続し、横から見た厚みと速度感を検査する。"
+    },
+    {
+      "id": "slash-ink",
+      "status": "継続候補",
+      "observation": "生成した筆の三日月が固有の強いシルエットを作る。幾何の帯とは輪郭の表情が異なる。",
+      "next": "板としての側面の弱さと、明るい背景での筆先の見え方を比較する。"
+    }
+  ],
+  "checks": {
+    "nativeBrowser": "Brave (Chromium/WebGL2), offline file://",
+    "experiments": 16,
+    "capturePhases": [
+      0.65,
+      1.25,
+      2.25
+    ],
+    "phaseImages": 48,
+    "sideImages": 16,
+    "seekAndRebuildMatched": "16/16",
+    "resourceCyclesRestored": "16/16",
+    "captureErrors": 0,
+    "build": "passed",
+    "typecheck": "passed",
+    "timingTests": "4/4 passed",
+    "standalonePackage": "passed",
+    "physicalPhone": "not tested",
+    "productionThroughput": "not measured",
+    "engineComparisons": "Effekseer / Blender / Niagara not installed or tested this round"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "build": "1148c4d5bc7b",
+  "stage": "first-playable-preflight",
+  "decision": "revise-before-catalog-capture",
+  "evidence": "Native Chrome UI observations at 1.25 seconds, sigil-vector then sigil-ink, with original standalone HTML archived alongside this record.",
+  "confirmedInteractions": ["file:// load", "pause", "paired method switch retains displayed time"],
+  "observedVisualIssues": [
+    {"issue": "Single effect is offset from mannequin and center", "action": "Center count=1 and frame the effect intentionally"},
+    {"issue": "Neutral mannequin and columns glow more strongly than desired", "action": "Use matte non-emissive fixture materials"},
+    {"issue": "Painted sigil is upright while analytic rings are horizontal", "action": "Align the two sigil methods to the same plane and position"},
+    {"issue": "Analytic sigil describes star construction but currently displays only three circles", "action": "Implement actual geometric star and radial marks or correct the claim"}
+  ],
+  "sourceReviewIssues": [
+    {"issue": "Ice rotation accumulates from previous samples", "action": "Use absolute analytic rotation per time"},
+    {"issue": "mesh.uniqueId influences randomness across rebuilds", "action": "Use stable local element indices"},
+    {"issue": "Effect mesh disposal does not explicitly release unique materials and textures", "action": "Dispose effect-owned resources and verify repeated switching"},
+    {"issue": "Fresnel approximation is tied to world normal Z rather than view direction", "action": "Use world-normal dot camera-to-surface direction"},
+    {"issue": "Procedural fire alpha depends on world-space distance", "action": "Use local coordinates so replicated effects remain visible"},
+    {"issue": "Several family pairs share essentially the same construction", "action": "Implement actual cage, elongated crystals, petals, portal depth and curved slash strip"}
+  ],
+  "artDecision": "not-approved"
+}

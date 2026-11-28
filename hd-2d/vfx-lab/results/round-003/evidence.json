@@ -1,0 +1,1434 @@
+{
+  "schema": "vfx-lab-evidence/v1",
+  "source": "vfx-lab/index.html",
+  "build": "fb8c9d863748",
+  "renderSourceHash": "629e59dc59b4abd14650ef043e694918bef4e01c0a9291abe663fd33e32982f9",
+  "renderSourceVersion": "vfx-lab-r3",
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "renderer": "WebGL2",
+    "innerWidth": 1145,
+    "innerHeight": 441,
+    "devicePixelRatio": 2
+  },
+  "canvas": {
+    "width": 1182,
+    "height": 738,
+    "clientWidth": 591,
+    "clientHeight": 369
+  },
+  "entries": [
+    {
+      "id": "sigil-vector",
+      "title": "ベクター刻印",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "sigil-vector-phase-0.png",
+          "sha256": "a1fde3d2b9e9fd6cdebb7f90262e39c09bd3851b9c4c67e934c1853c4b9c866d",
+          "bytes": 42253
+        },
+        {
+          "time": 1.25,
+          "file": "sigil-vector-phase-1.png",
+          "sha256": "bbe09072e3e2b735a11b631092eae1bca832cd22a32aa792fb48e7934bfc1008",
+          "bytes": 45455
+        },
+        {
+          "time": 2.25,
+          "file": "sigil-vector-phase-2.png",
+          "sha256": "0ecc7ee16d1b7bdbd436da5767c6f58ede4d2f0e1492bac3edc0f81f62cf4ad5",
+          "bytes": 45277
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 3,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 69,
+          "materials": 69,
+          "textures": 3,
+          "activeMeshes": 61,
+          "effectParts": 64,
+          "effectMaterials": 56,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 133,
+          "materials": 133,
+          "textures": 3,
+          "activeMeshes": 107,
+          "effectParts": 128,
+          "effectMaterials": 112,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 3,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 3,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "sigil-vector-side.png",
+        "sha256": "2bcd49187aa552d45fd96a022e5ff2c15c102b81664923990514ae610819c984",
+        "bytes": 42684
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/sigil-vector.png",
+        "sha256": "bbe09072e3e2b735a11b631092eae1bca832cd22a32aa792fb48e7934bfc1008",
+        "bytes": 45455,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "sigil-ink",
+      "title": "墨のルーン",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "sigil-ink-phase-0.png",
+          "sha256": "7b79bd27952a9281cbefbd2e7dc50823c60122ed82f01d6fe99ab53bb68293a6",
+          "bytes": 36776
+        },
+        {
+          "time": 1.25,
+          "file": "sigil-ink-phase-1.png",
+          "sha256": "786fead6738d566bf03beafe8953b214ba8fefa01403108aab7fc1d242a8f7c3",
+          "bytes": 48470
+        },
+        {
+          "time": 2.25,
+          "file": "sigil-ink-phase-2.png",
+          "sha256": "121993a887c51d2e3349f8e477b08461af08af93030457846caa5d75547517b8",
+          "bytes": 50232
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 4,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 61,
+          "materials": 61,
+          "textures": 11,
+          "activeMeshes": 54,
+          "effectParts": 56,
+          "effectMaterials": 56,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 117,
+          "materials": 117,
+          "textures": 19,
+          "activeMeshes": 86,
+          "effectParts": 112,
+          "effectMaterials": 112,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 4,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 4,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "sigil-ink-side.png",
+        "sha256": "3a02cbebc4516cde15a881c7bb6bf84b28f0e71d3829a81e8faeedc41eb8cd11",
+        "bytes": 44669
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/sigil-ink.png",
+        "sha256": "786fead6738d566bf03beafe8953b214ba8fefa01403108aab7fc1d242a8f7c3",
+        "bytes": 48470,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "fire-orb",
+      "title": "火球コア",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "fire-orb-phase-0.png",
+          "sha256": "d3a0ef183b455fb10e721ddb29351e516ed7eee5a49bb1b6ee944869f315358f",
+          "bytes": 28062
+        },
+        {
+          "time": 1.25,
+          "file": "fire-orb-phase-1.png",
+          "sha256": "4ad29a602cab73fa675eb8051db77870bdc488f138990f45b805ffbe0b409e2f",
+          "bytes": 30849
+        },
+        {
+          "time": 2.25,
+          "file": "fire-orb-phase-2.png",
+          "sha256": "42f53e1255ed9ef24483b793ac7bb485c8e5526ea14e481f639042c4ada9b0bd",
+          "bytes": 19289
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 31,
+          "materials": 25,
+          "textures": 3,
+          "activeMeshes": 23,
+          "effectParts": 26,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 213,
+          "materials": 165,
+          "textures": 3,
+          "activeMeshes": 128,
+          "effectParts": 208,
+          "effectMaterials": 160,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 421,
+          "materials": 325,
+          "textures": 3,
+          "activeMeshes": 223,
+          "effectParts": 416,
+          "effectMaterials": 320,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 31,
+          "materials": 25,
+          "textures": 3,
+          "activeMeshes": 23,
+          "effectParts": 26,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 31,
+          "materials": 25,
+          "textures": 3,
+          "activeMeshes": 23,
+          "effectParts": 26,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "fire-orb-side.png",
+        "sha256": "38a6756585bcc8c1a779cf34065f0a48c76b0f44cb8fe2479f599737819f1265",
+        "bytes": 25193
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/fire-orb.png",
+        "sha256": "4ad29a602cab73fa675eb8051db77870bdc488f138990f45b805ffbe0b409e2f",
+        "bytes": 30849,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "fire-flipbook",
+      "title": "火炎フリップブック",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "fire-flipbook-phase-0.png",
+          "sha256": "5db634b12ced08597b17ec24b1d6d3cd0a42a8875d90774745fa59c8409f3ba5",
+          "bytes": 24314
+        },
+        {
+          "time": 1.25,
+          "file": "fire-flipbook-phase-1.png",
+          "sha256": "874214a3714644ed3a21942b7fddd25516ceca6b02557044e9ed14dd92c29f43",
+          "bytes": 24944
+        },
+        {
+          "time": 2.25,
+          "file": "fire-flipbook-phase-2.png",
+          "sha256": "f9b3a76dc8ba57214e168e76d92e9dce40b2923b711be9d57eb9becc51686930",
+          "bytes": 23708
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 24,
+          "materials": 19,
+          "textures": 4,
+          "activeMeshes": 23,
+          "effectParts": 19,
+          "effectMaterials": 14,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 157,
+          "materials": 117,
+          "textures": 11,
+          "activeMeshes": 120,
+          "effectParts": 152,
+          "effectMaterials": 112,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 309,
+          "materials": 229,
+          "textures": 19,
+          "activeMeshes": 211,
+          "effectParts": 304,
+          "effectMaterials": 224,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 24,
+          "materials": 19,
+          "textures": 4,
+          "activeMeshes": 23,
+          "effectParts": 19,
+          "effectMaterials": 14,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 24,
+          "materials": 19,
+          "textures": 4,
+          "activeMeshes": 23,
+          "effectParts": 19,
+          "effectMaterials": 14,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "fire-flipbook-side.png",
+        "sha256": "91bdb42691821337b4fe586a0869a69fe15a2d9e7ed7bba509a1229f4e5b3a91",
+        "bytes": 21846
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/fire-flipbook.png",
+        "sha256": "874214a3714644ed3a21942b7fddd25516ceca6b02557044e9ed14dd92c29f43",
+        "bytes": 24944,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "lightning-branch",
+      "title": "分岐稲妻",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "lightning-branch-phase-0.png",
+          "sha256": "b7e7dea31466a644185c3c16bc1abc2835b33a772c92ad48d97b152009015ba9",
+          "bytes": 40054
+        },
+        {
+          "time": 1.25,
+          "file": "lightning-branch-phase-1.png",
+          "sha256": "4432cb7a960e9b19e45a3d48ab393172b03a1f6d6c242ca0caa46d064ef86d1d",
+          "bytes": 39838
+        },
+        {
+          "time": 2.25,
+          "file": "lightning-branch-phase-2.png",
+          "sha256": "1ddeb2412a6ba0eea0f171e10ac335d776d1ca8061f082d3aa5ee79519f2072d",
+          "bytes": 40149
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 22,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 21,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 141,
+          "materials": 29,
+          "textures": 3,
+          "activeMeshes": 121,
+          "effectParts": 136,
+          "effectMaterials": 24,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 277,
+          "materials": 53,
+          "textures": 3,
+          "activeMeshes": 211,
+          "effectParts": 272,
+          "effectMaterials": 48,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 22,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 21,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 22,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 21,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "lightning-branch-side.png",
+        "sha256": "89aadfba69e3b367d60fc1c3686d3c07e275fd9e622457385b854884f2840907",
+        "bytes": 19791
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/lightning-branch.png",
+        "sha256": "4432cb7a960e9b19e45a3d48ab393172b03a1f6d6c242ca0caa46d064ef86d1d",
+        "bytes": 39838,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "lightning-cage",
+      "title": "雷檻",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "lightning-cage-phase-0.png",
+          "sha256": "7bc29c75fa14bfbdbf6c7eab63a3f387329edbe895990ba577488d6d7fa67d40",
+          "bytes": 62989
+        },
+        {
+          "time": 1.25,
+          "file": "lightning-cage-phase-1.png",
+          "sha256": "22a2d3bef0f515ebd465fae5c83400f3f0730e6e5561c1c8287f72de5e714538",
+          "bytes": 63718
+        },
+        {
+          "time": 2.25,
+          "file": "lightning-cage-phase-2.png",
+          "sha256": "d519ef9f20d2b42e956a59a64a6bf1f0f9307cb292382dceab89f41e3c0d481b",
+          "bytes": 64082
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 29,
+          "materials": 7,
+          "textures": 3,
+          "activeMeshes": 28,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 197,
+          "materials": 21,
+          "textures": 3,
+          "activeMeshes": 174,
+          "effectParts": 192,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 389,
+          "materials": 37,
+          "textures": 3,
+          "activeMeshes": 313,
+          "effectParts": 384,
+          "effectMaterials": 32,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 29,
+          "materials": 7,
+          "textures": 3,
+          "activeMeshes": 28,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 29,
+          "materials": 7,
+          "textures": 3,
+          "activeMeshes": 28,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "lightning-cage-side.png",
+        "sha256": "6f21b5e1549f865eb756b86f5f077068df69a69a77fbfade5cc293322a6ef2f9",
+        "bytes": 66664
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/lightning-cage.png",
+        "sha256": "22a2d3bef0f515ebd465fae5c83400f3f0730e6e5561c1c8287f72de5e714538",
+        "bytes": 63718,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "ice-burst",
+      "title": "氷晶バースト",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "ice-burst-phase-0.png",
+          "sha256": "db297dd47a9d6cf5bd6335e0632d29c033ead8f69cca7beac203fa8a64da50d9",
+          "bytes": 28136
+        },
+        {
+          "time": 1.25,
+          "file": "ice-burst-phase-1.png",
+          "sha256": "e87928843bfcc92e4b2339721d291d39ce233c7b7ba40840f5b3159c7694b66b",
+          "bytes": 36681
+        },
+        {
+          "time": 2.25,
+          "file": "ice-burst-phase-2.png",
+          "sha256": "df6d11468222d0b4625946822244e21a710add4a523937d78f404113b10ece4f",
+          "bytes": 39629
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 32,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 31,
+          "effectParts": 27,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 221,
+          "materials": 29,
+          "textures": 3,
+          "activeMeshes": 191,
+          "effectParts": 216,
+          "effectMaterials": 24,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 437,
+          "materials": 53,
+          "textures": 3,
+          "activeMeshes": 330,
+          "effectParts": 432,
+          "effectMaterials": 48,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 32,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 31,
+          "effectParts": 27,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 32,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 31,
+          "effectParts": 27,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "ice-burst-side.png",
+        "sha256": "4922a6ae611aa4220b93e585d1074ced56b8939f51e4da6ebb4cd0302d3bc7c6",
+        "bytes": 30040
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/ice-burst.png",
+        "sha256": "e87928843bfcc92e4b2339721d291d39ce233c7b7ba40840f5b3159c7694b66b",
+        "bytes": 36681,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "ice-shatter",
+      "title": "砕氷の尾",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "ice-shatter-phase-0.png",
+          "sha256": "6d4c620c19249b3f6c15321589c99b113f089e77b06b5c3bdc2acccdee873b5b",
+          "bytes": 15945
+        },
+        {
+          "time": 1.25,
+          "file": "ice-shatter-phase-1.png",
+          "sha256": "9b6c57a4d32769d52e8eefec8f85ca3d76aed65886e0f8e153c498e5162ad263",
+          "bytes": 22945
+        },
+        {
+          "time": 2.25,
+          "file": "ice-shatter-phase-2.png",
+          "sha256": "f0127a9aba9b2d26baaf90ea7aafe8790d53a329a256c59beac2c103627585b8",
+          "bytes": 46425
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 39,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 38,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 277,
+          "materials": 29,
+          "textures": 3,
+          "activeMeshes": 227,
+          "effectParts": 272,
+          "effectMaterials": 24,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 549,
+          "materials": 53,
+          "textures": 3,
+          "activeMeshes": 418,
+          "effectParts": 544,
+          "effectMaterials": 48,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 39,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 38,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 39,
+          "materials": 8,
+          "textures": 3,
+          "activeMeshes": 38,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "ice-shatter-side.png",
+        "sha256": "734669bfcf1f6c30e8e54febbd3339b853388fe8415e9c5ff53822e63e05beae",
+        "bytes": 21013
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/ice-shatter.png",
+        "sha256": "9b6c57a4d32769d52e8eefec8f85ca3d76aed65886e0f8e153c498e5162ad263",
+        "bytes": 22945,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "heal-helix",
+      "title": "回復螺旋",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "heal-helix-phase-0.png",
+          "sha256": "cd150e6feabe06fae9e250fbbfa34af414889f2970a6e22be0c86e1623e213d5",
+          "bytes": 30619
+        },
+        {
+          "time": 1.25,
+          "file": "heal-helix-phase-1.png",
+          "sha256": "52934a08c7ef4aa4d05b8e1f69391abc32b9a8c4cbe5a3f5357e27e93a632278",
+          "bytes": 32012
+        },
+        {
+          "time": 2.25,
+          "file": "heal-helix-phase-2.png",
+          "sha256": "bbdeb372f1b0d3767474f5883ed2141edab9b06a7aeaf46a5b2de7cf42db705f",
+          "bytes": 31299
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 27,
+          "materials": 27,
+          "textures": 3,
+          "activeMeshes": 26,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 181,
+          "materials": 181,
+          "textures": 3,
+          "activeMeshes": 140,
+          "effectParts": 176,
+          "effectMaterials": 176,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 357,
+          "materials": 357,
+          "textures": 3,
+          "activeMeshes": 248,
+          "effectParts": 352,
+          "effectMaterials": 352,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 27,
+          "materials": 27,
+          "textures": 3,
+          "activeMeshes": 26,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 27,
+          "materials": 27,
+          "textures": 3,
+          "activeMeshes": 26,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "heal-helix-side.png",
+        "sha256": "f65d5fbed4aeebfaf0fb74122a89d4b99233abdbae9ac06f5837b1a3a9a6a5c8",
+        "bytes": 30561
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/heal-helix.png",
+        "sha256": "52934a08c7ef4aa4d05b8e1f69391abc32b9a8c4cbe5a3f5357e27e93a632278",
+        "bytes": 32012,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "heal-petals",
+      "title": "花弁の祈り",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "heal-petals-phase-0.png",
+          "sha256": "c52184cfc8d5c7cecc8d83cbdd589ad87e06bd5ece167232727e17f44227a574",
+          "bytes": 31890
+        },
+        {
+          "time": 1.25,
+          "file": "heal-petals-phase-1.png",
+          "sha256": "5a72974ce0a41625a3f748839da97986d1aa3e408d9e76273dcebfeddd6ab204",
+          "bytes": 35511
+        },
+        {
+          "time": 2.25,
+          "file": "heal-petals-phase-2.png",
+          "sha256": "6a815a8457a50188aa0040885dc434aba79b5b2b6960a97d6cd776a938c5ecb5",
+          "bytes": 36102
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 21,
+          "materials": 21,
+          "textures": 3,
+          "activeMeshes": 20,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 133,
+          "materials": 133,
+          "textures": 3,
+          "activeMeshes": 112,
+          "effectParts": 128,
+          "effectMaterials": 128,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 261,
+          "materials": 261,
+          "textures": 3,
+          "activeMeshes": 196,
+          "effectParts": 256,
+          "effectMaterials": 256,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 21,
+          "materials": 21,
+          "textures": 3,
+          "activeMeshes": 20,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 21,
+          "materials": 21,
+          "textures": 3,
+          "activeMeshes": 20,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "heal-petals-side.png",
+        "sha256": "7894b73458af865a1f59075ba861f265a494319c0dca1a8a146c5f146488f1f8",
+        "bytes": 32840
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/heal-petals.png",
+        "sha256": "5a72974ce0a41625a3f748839da97986d1aa3e408d9e76273dcebfeddd6ab204",
+        "bytes": 35511,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "portal-vortex",
+      "title": "深度渦",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "portal-vortex-phase-0.png",
+          "sha256": "78a0eb807090cd7ccc8607ff7b944632902a72a39ff5a56e68457df24d65d642",
+          "bytes": 28145
+        },
+        {
+          "time": 1.25,
+          "file": "portal-vortex-phase-1.png",
+          "sha256": "1fc8b8414fb9127f12e23a5954e61317f192ab361b0ac7e505549fd53bff2dc3",
+          "bytes": 40173
+        },
+        {
+          "time": 2.25,
+          "file": "portal-vortex-phase-2.png",
+          "sha256": "b8e8487dbd46b397e9e86ca2a0bc5c66f1841d42e7fd80ad62f1791285029b0b",
+          "bytes": 36964
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 14,
+          "materials": 14,
+          "textures": 3,
+          "activeMeshes": 13,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 77,
+          "materials": 77,
+          "textures": 3,
+          "activeMeshes": 76,
+          "effectParts": 72,
+          "effectMaterials": 72,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 149,
+          "materials": 149,
+          "textures": 3,
+          "activeMeshes": 127,
+          "effectParts": 144,
+          "effectMaterials": 144,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 14,
+          "materials": 14,
+          "textures": 3,
+          "activeMeshes": 13,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 14,
+          "materials": 14,
+          "textures": 3,
+          "activeMeshes": 13,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "portal-vortex-side.png",
+        "sha256": "174a1c0a83a802be18ffcce6a0685d39fc610b4ecef5a3d2dceffc9398e54dab",
+        "bytes": 38388
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/portal-vortex.png",
+        "sha256": "1fc8b8414fb9127f12e23a5954e61317f192ab361b0ac7e505549fd53bff2dc3",
+        "bytes": 40173,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "portal-runes",
+      "title": "軌道ルーン",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "portal-runes-phase-0.png",
+          "sha256": "0ecee111df43c2a4069e92deb0401b365748d0783c3ade650a9f23f67e24e622",
+          "bytes": 47285
+        },
+        {
+          "time": 1.25,
+          "file": "portal-runes-phase-1.png",
+          "sha256": "98415a694a185ee712f76b058c3e36b6f152e3a7a801872cb9afb0910b52047f",
+          "bytes": 54977
+        },
+        {
+          "time": 2.25,
+          "file": "portal-runes-phase-2.png",
+          "sha256": "387916be235099f739bf1f3f7cf7bc59ea128223dc6c53a338d0ac1c9cb628ee",
+          "bytes": 55026
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 18,
+          "materials": 18,
+          "textures": 3,
+          "activeMeshes": 17,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 109,
+          "materials": 109,
+          "textures": 3,
+          "activeMeshes": 91,
+          "effectParts": 104,
+          "effectMaterials": 104,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 213,
+          "materials": 213,
+          "textures": 3,
+          "activeMeshes": 157,
+          "effectParts": 208,
+          "effectMaterials": 208,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 18,
+          "materials": 18,
+          "textures": 3,
+          "activeMeshes": 17,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 18,
+          "materials": 18,
+          "textures": 3,
+          "activeMeshes": 17,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "portal-runes-side.png",
+        "sha256": "cff84b0e7eb324442b624a631b6aac7a8c6694491ed0ed346286fa37c5ac2077",
+        "bytes": 15073
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/portal-runes.png",
+        "sha256": "98415a694a185ee712f76b058c3e36b6f152e3a7a801872cb9afb0910b52047f",
+        "bytes": 54977,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "shield-fresnel",
+      "title": "フレネル盾",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "shield-fresnel-phase-0.png",
+          "sha256": "d5a53de8ec980d508daba03b919afd6a87b071fbfb4456da21d2448d052fe25a",
+          "bytes": 30857
+        },
+        {
+          "time": 1.25,
+          "file": "shield-fresnel-phase-1.png",
+          "sha256": "daa350ad04ffca37e11e6c7f12089d04f47c4938f517510ff92b81d416c280f8",
+          "bytes": 45687
+        },
+        {
+          "time": 2.25,
+          "file": "shield-fresnel-phase-2.png",
+          "sha256": "8535356f377b9c29b8689ceae16995e290bcbfff5e4a3747014f868ae3b5b64c",
+          "bytes": 45715
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 9,
+          "materials": 9,
+          "textures": 3,
+          "activeMeshes": 8,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 37,
+          "materials": 37,
+          "textures": 3,
+          "activeMeshes": 35,
+          "effectParts": 32,
+          "effectMaterials": 32,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 69,
+          "materials": 69,
+          "textures": 3,
+          "activeMeshes": 58,
+          "effectParts": 64,
+          "effectMaterials": 64,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 9,
+          "materials": 9,
+          "textures": 3,
+          "activeMeshes": 8,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 9,
+          "materials": 9,
+          "textures": 3,
+          "activeMeshes": 8,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "shield-fresnel-side.png",
+        "sha256": "cd7b4e80dce40e3d384b77aea9995f90288786e4d2cb6e0423ae8f35757bb1de",
+        "bytes": 43448
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/shield-fresnel.png",
+        "sha256": "daa350ad04ffca37e11e6c7f12089d04f47c4938f517510ff92b81d416c280f8",
+        "bytes": 45687,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "shield-impact",
+      "title": "衝撃波シールド",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "shield-impact-phase-0.png",
+          "sha256": "005f4dabc984aa309dd2d59851d5cae67f9b5955e93064abc790663165944514",
+          "bytes": 12401
+        },
+        {
+          "time": 1.25,
+          "file": "shield-impact-phase-1.png",
+          "sha256": "d61e42982cb98b4a2666186f6a8b69eab2746f279638f1bde626acf0f60e39f2",
+          "bytes": 38169
+        },
+        {
+          "time": 2.25,
+          "file": "shield-impact-phase-2.png",
+          "sha256": "005f4dabc984aa309dd2d59851d5cae67f9b5955e93064abc790663165944514",
+          "bytes": 12401
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 16,
+          "materials": 16,
+          "textures": 3,
+          "activeMeshes": 15,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 93,
+          "materials": 93,
+          "textures": 3,
+          "activeMeshes": 87,
+          "effectParts": 88,
+          "effectMaterials": 88,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 181,
+          "materials": 181,
+          "textures": 3,
+          "activeMeshes": 154,
+          "effectParts": 176,
+          "effectMaterials": 176,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 16,
+          "materials": 16,
+          "textures": 3,
+          "activeMeshes": 15,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 16,
+          "materials": 16,
+          "textures": 3,
+          "activeMeshes": 15,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "shield-impact-side.png",
+        "sha256": "5ee45718357910095a9f20e4370a810a8048a076a7f18793337e9809d0a13561",
+        "bytes": 61629
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/shield-impact.png",
+        "sha256": "d61e42982cb98b4a2666186f6a8b69eab2746f279638f1bde626acf0f60e39f2",
+        "bytes": 38169,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "slash-ribbon",
+      "title": "軌跡リボン",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "slash-ribbon-phase-0.png",
+          "sha256": "a74d145b22b19a377cdfb9b8ca067f803d419b311d39ec4063ddbf1c8ae18256",
+          "bytes": 22217
+        },
+        {
+          "time": 1.25,
+          "file": "slash-ribbon-phase-1.png",
+          "sha256": "9d72627dba65c20787988d9147e588eb6e63431580ad32670e17cc6f46710536",
+          "bytes": 41184
+        },
+        {
+          "time": 2.25,
+          "file": "slash-ribbon-phase-2.png",
+          "sha256": "7f28fc567b91bc9ea1695b94303504123062520b17a798b54983bf25f2bd53d4",
+          "bytes": 43622
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 3,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 61,
+          "materials": 61,
+          "textures": 3,
+          "activeMeshes": 49,
+          "effectParts": 56,
+          "effectMaterials": 56,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 117,
+          "materials": 117,
+          "textures": 3,
+          "activeMeshes": 87,
+          "effectParts": 112,
+          "effectMaterials": 112,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 3,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 12,
+          "materials": 12,
+          "textures": 3,
+          "activeMeshes": 11,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "slash-ribbon-side.png",
+        "sha256": "97990c47dfd48828bab1dcc289fabb3f6e12d68e8e59342bdad0f500b940a795",
+        "bytes": 20277
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/slash-ribbon.png",
+        "sha256": "9d72627dba65c20787988d9147e588eb6e63431580ad32670e17cc6f46710536",
+        "bytes": 41184,
+        "phase": 1.25
+      }
+    },
+    {
+      "id": "slash-ink",
+      "title": "墨裂き",
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "slash-ink-phase-0.png",
+          "sha256": "e61f75d6456fd0675462114ab641ca4a793d9bcbfb64363707a4d187986e6f5d",
+          "bytes": 26134
+        },
+        {
+          "time": 1.25,
+          "file": "slash-ink-phase-1.png",
+          "sha256": "34003becc92ff2bb71c89f2eb7bcc62bbf0e76f4ee8bbb7692d0b6ad5e7680d2",
+          "bytes": 40909
+        },
+        {
+          "time": 2.25,
+          "file": "slash-ink-phase-2.png",
+          "sha256": "d0d18072c2601124c3fa632daf66813a639db03752c7d9cf91c0bbc2ba6f355e",
+          "bytes": 41539
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 4,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 69,
+          "materials": 69,
+          "textures": 11,
+          "activeMeshes": 54,
+          "effectParts": 64,
+          "effectMaterials": 64,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 133,
+          "materials": 133,
+          "textures": 19,
+          "activeMeshes": 93,
+          "effectParts": 128,
+          "effectMaterials": 128,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 4,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 13,
+          "materials": 13,
+          "textures": 4,
+          "activeMeshes": 12,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "slash-ink-side.png",
+        "sha256": "e9c74d65cb22a4b5b0f47eeeae92f84be2241cb4a1eea158587f58409741a53d",
+        "bytes": 14870
+      },
+      "thumbnailCapture": {
+        "file": "../thumbnails/slash-ink.png",
+        "sha256": "34003becc92ff2bb71c89f2eb7bcc62bbf0e76f4ee8bbb7692d0b6ad5e7680d2",
+        "bytes": 40909,
+        "phase": 1.25
+      }
+    }
+  ],
+  "errors": [],
+  "importedAt": "2026-11-28T09:22:32.851Z",
+  "round": "round-003",
+  "exportSha256": "78bf50998af68920af7b0777d842d9314f73b41195945c4a9fed674c968e5777"
+}

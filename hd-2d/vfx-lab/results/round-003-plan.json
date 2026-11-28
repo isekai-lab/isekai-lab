@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "round": "round-003",
+  "focus": "natural-effects",
+  "userFeedback": "魔法陣は好評。添付された炎は矩形の縁と上下方向の問題があり、火球など自然系を改善する。",
+  "preserve": ["sigil-vector", "sigil-ink", "heal-helix", "heal-petals", "portal-vortex", "portal-runes", "shield-fresnel", "shield-impact", "slash-ribbon", "slash-ink"],
+  "targets": ["fire-orb", "fire-flipbook", "lightning-branch", "lightning-cage", "ice-burst", "ice-shatter"],
+  "baseline": "round-002/viewer.html",
+  "criteria": [
+    "炎の連番は正立し、隣コマの漏れや明るい矩形の切れ目を出さない",
+    "火球は核・流れる舌状の炎・尾・火の粉・発光しない煙を分け、飛翔方向を読める",
+    "着弾の面積変化と、煙が上昇して消える余韻を固定時刻で読める",
+    "稲妻は太い主幹と細い枝、氷は明暗のある面と大小の破片を区別する",
+    "全16案で再シーク・再構築の画像一致と、表示数変更後の資源数復元を保つ"
+  ],
+  "capture": {"seed": 31415, "phases": [0.65, 1.25, 2.25], "view": "game", "background": "dark", "bloom": true, "side": true},
+  "judgment": "技術チェックと美術判断を分ける。未撮影の候補を改善済みと判定しない。量産性能や実ゲーム組み込みはこの試作の合格条件に含めない。"
+}

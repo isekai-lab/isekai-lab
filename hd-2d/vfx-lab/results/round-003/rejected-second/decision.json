@@ -1,0 +1,17 @@
+{
+  "build": "191757396d5c",
+  "renderSourceHash": "1e713721942fd97e70380ff6a6dc96edc469b4f82852134e5ffa8a943a8a1fa6",
+  "artDecision": "revise-fireball-only",
+  "observations": [
+    "Upright layered flame no longer reveals straight rectangular bottom",
+    "Ice crystals have readable size and shading",
+    "Fireball head and tail are clipped at the plane right edge; head is stretched by plane aspect ratio; dummy occludes its centre"
+  ],
+  "technical": {
+    "entries": 16,
+    "deterministic": 16,
+    "resources": 16,
+    "errors": []
+  },
+  "viewerArchive": "viewer.html"
+}

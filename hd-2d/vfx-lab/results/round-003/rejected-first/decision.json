@@ -1,0 +1,19 @@
+{
+  "round": "round-003-first",
+  "build": "90a6b6f95fa6",
+  "renderSourceHash": "9dfddc1d8ec7657923a35ba5a66a165a15b2fa569d17fc1be32ef55f3ca2d53a",
+  "technical": {
+    "determinism": true,
+    "resources": true,
+    "errors": []
+  },
+  "artDecision": "revise-fire-and-ice",
+  "observations": [
+    "Fire sheet is upright, but straight red bottom edge and flat triangle remain",
+    "Fireball still reads as smooth yellow oval with brown sphere lobes and thin tail",
+    "Lightning has stronger core/branch hierarchy",
+    "Ice has shaded facets but needs stronger highlight and larger main crystals"
+  ],
+  "viewerArchive": "not preserved: overwritten by metadata-only version bump before capture completed",
+  "next": "Dedicated lateral flame shader and tapered tail; softer multi-layer sheet silhouette; clearer ice highlight"
+}

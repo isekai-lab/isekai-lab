@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "round": "round-003",
+  "executionStatus": "rendered-and-reviewed",
+  "artDecision": "adopt-as-current-research-prototype-not-production-approved",
+  "focus": [
+    "fire-orb",
+    "fire-flipbook",
+    "lightning-branch",
+    "lightning-cage",
+    "ice-burst",
+    "ice-shatter"
+  ],
+  "capturedBuild": "fb8c9d863748",
+  "capturedRenderSourceHash": "629e59dc59b4abd14650ef043e694918bef4e01c0a9291abe663fd33e32982f9",
+  "recordedViewer": "viewer.html",
+  "packagedCatalogBuild": "ca99e5c9b5df",
+  "afterCaptureChanges": [
+    "Embedded current thumbnails, review and round-003 link; rendering source unchanged"
+  ],
+  "technicalChecks": {
+    "entries": 16,
+    "phaseImages": 48,
+    "sideImages": 16,
+    "seekAndRebuildMatched": 16,
+    "resourceCyclesRestored": 16,
+    "exportErrors": 0,
+    "unchangedPhaseMatches": 30,
+    "unchangedSideMatches": 10,
+    "sourceHashMatchesCapturedViewer": true,
+    "rootBuild": "passed",
+    "rootTypecheck": "passed",
+    "rootTests": "42/42 passed",
+    "vfxTypecheck": "passed",
+    "timingAndUvTests": "6/6 passed",
+    "finalStandalonePackage": "passed",
+    "archive": {
+      "relativeLinks": 171,
+      "sourceHash": "629e59dc59b4abd14650ef043e694918bef4e01c0a9291abe663fd33e32982f9",
+      "images": 64,
+      "verified": true
+    }
+  },
+  "observedArtGains": [
+    "No inverted or rectangular flame sheet in the recorded phases and side view",
+    "Fireball has a readable head and continuous flowing tail, no plane-edge clipping",
+    "Lightning main core and branches are distinct; cage encloses the dummy",
+    "Ice has larger shaded crystals and dispersed fragments"
+  ],
+  "remainingIssues": [
+    "Smoke is barely visible at 2.25 seconds; insufficient volume and billowing",
+    "Fireball side view reveals the cross-plane approximation",
+    "Ice shatter anticipation is hidden by the dummy and early fragments remain clustered",
+    "Lightning stays on for a long time; stronger strike/dark-gap rhythm needed"
+  ],
+  "verificationLimits": [
+    "No physical-phone or narrow viewport QA this round",
+    "No light-background browser capture this round",
+    "No GPU-time or production-throughput measurement",
+    "No physical fluid simulation, heat refraction or shard collision",
+    "No character GS/NN integration or Effekseer/Blender/Niagara implementation comparison"
+  ],
+  "rejectedCandidates": [
+    {
+      "build": "90a6b6f95fa6",
+      "reason": "Smooth oval fireball and straight flame base",
+      "record": "rejected-first/decision.json"
+    },
+    {
+      "build": "191757396d5c",
+      "reason": "Fireball clipped by plane bounds; inconsistent head aspect and direction at side view",
+      "record": "rejected-second/decision.json"
+    }
+  ],
+  "backup": {
+    "command": "npm run backup:experiments -- enqueue hd-2d/vfx-lab/results/round-003",
+    "statusRecord": "local experiment backup queue",
+    "externalCopy": "not claimed"
+  },
+  "finalBrowserReview": {
+    "interactiveCatalog": "loaded and round-003 link/review confirmed",
+    "comparisonPage": "loaded; before/after flame panels confirmed",
+    "method": "Native Brave CUA",
+    "packagedBuild": "ca99e5c9b5df"
+  }
+}
