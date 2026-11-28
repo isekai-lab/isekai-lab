@@ -1,3 +1,5 @@
+import { FIRE_ORB_EVIDENCE_SAMPLES } from './math.ts';
+
 export type Timing={peakTime:number; samples:{time:number;label:string}[]};
 export type Entry = { id:string; family:string; title:string; method:string; hypothesis:string; limits:string; hue:string; timing:Timing };
 export const entries: Entry[] = [
@@ -23,7 +25,7 @@ export const entries: Entry[] = [
 // should be judged at its strike, while sustained spells get room to breathe.
 function timingFor(id:string):Timing {
   const peakTime=({
-    'fire-orb':.96,'fire-flipbook':1.05,'lightning-branch':.92,'lightning-cage':1.08,
+    'fire-orb':.49,'fire-flipbook':1.05,'lightning-branch':.92,'lightning-cage':1.08,
     'ice-burst':1.18,'ice-shatter':1.12,'heal-helix':1.62,'heal-petals':1.48,
     'portal-vortex':1.5,'portal-runes':1.42,'shield-fresnel':1.1,'shield-impact':1.0,
     'slash-ribbon':.96,'slash-ink':1.02,'sigil-vector':1.2,'sigil-ink':1.28,
@@ -37,13 +39,13 @@ function timingFor(id:string):Timing {
   const family=id.startsWith('fire')?'fire':id.startsWith('ice')?'ice':(id.startsWith('lightning')||id.startsWith('slash')||id==='shield-impact')?'strike':'ritual';
   const labels=['anticipation','gather','commit','release','peak','falloff','afterglow','clear'];
   const custom=({
-    'fire-orb':[0,.18,.5,.76,.86,.92,.96,.98,1.35,1.8,2.2,3],
+    'fire-orb':FIRE_ORB_EVIDENCE_SAMPLES.map(([time])=>time),
     'fire-flipbook':[0,.2,.43,.6,1.05,1.65,2.35,3],
     'ice-burst':[0,.2,.48,.58,1.18,1.6,2.1,3],
     'ice-shatter':[0,.3,.8,1.0,1.08,1.5,2.1,3],
   } as Record<string,number[]>)[id];
   const customLabels=({
-    'fire-orb':['clear','compression','launch','accelerating flight','late flight','collision','impact peak','torn burst','body spread','sustained burn','billowing smoke','clear'],
+    'fire-orb':FIRE_ORB_EVIDENCE_SAMPLES.map(([,label])=>label),
     'fire-flipbook':['clear','fissure','heat gathers','columns rise','engulf','sustained wall','smoke mass','clear'],
     'ice-burst':['clear','foot restraint','lances prime','lances strike','hold','cold weight','ground mist','clear'],
     'ice-shatter':['clear','compression','fracture warning','burst','shard launch','ballistic fall','frost tail','clear'],

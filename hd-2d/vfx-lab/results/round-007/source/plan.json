@@ -1,0 +1,21 @@
+{
+  "round": "round-007",
+  "baseline": "round-006",
+  "baselineBuild": "6d44ea458a9e",
+  "baselineRenderSourceHash": "246d277e58b8c26074336e55706b041bf6f3614c7a65d6f1bac60501ab7d7aad",
+  "scope": "Fireball ignition only. Preserve launch, contact burst, smoke and all other fifteen recipes.",
+  "userProposal": "Wrap the burning enemy in animated spherical surfaces. Two nested surfaces may create more depth than one billboard.",
+  "experiment": "Compare the previous billboard, one animated ellipsoidal shell, and two nested shells. Use distinct scales, density, flow speeds and phases for inner and outer fire.",
+  "acceptance": [
+    "Two actual spherical surface meshes, with no camera-facing billboard transform",
+    "Visible inner/outer separation at Game, Front and Side views",
+    "Broken flowing flame silhouettes and gaps rather than a smooth shield bubble",
+    "Hotter dense inner fire and thinner larger outer fire, without uniform white wash",
+    "Burning surfaces follow recoil and sag around the enemy",
+    "Absolute-time seek/rebuild and bounded resource lifecycle",
+    "Launch and contact frames through .49s match the previous build",
+    "Other fifteen recipes match 221 previous images"
+  ],
+  "evidence": "18 controlled captures: layers 1/2 x views Game/Front/Side x .58/.90/1.15 seconds. Full sixteen-recipe export for reproducibility, restoration and unchanged images.",
+  "qualityDecision": "Native browser appearance is reviewed separately from mechanical checks. Do not infer professional quality from mesh count or passing tests."
+}

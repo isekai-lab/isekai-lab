@@ -1,0 +1,18 @@
+{
+  "browser": "Native Brave",
+  "viewerBuild": "6d44ea458a9e",
+  "desktop": [
+    "live 1x playback",
+    "absolute seeks .34/.47/.49/.90",
+    "export full16 errors0",
+    "export final blend study16"
+  ],
+  "report": [
+    "four hero images visible",
+    "recorded still sequence play and stop work",
+    "400x558 wrapping and controls visible",
+    "desktop and device emulation restored"
+  ],
+  "catalogResponsive": "400x558 layout; no physical phone tested",
+  "scope": "Manual visual observation; no GPU benchmark or frame-accurate video analysis."
+}

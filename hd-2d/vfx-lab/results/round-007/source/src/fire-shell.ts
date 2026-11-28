@@ -1,0 +1,28 @@
+import { Scene } from '@babylonjs/core/scene.js';
+import { ShaderMaterial } from '@babylonjs/core/Materials/shaderMaterial.js';
+import { Effect } from '@babylonjs/core/Materials/effect.js';
+import { Material } from '@babylonjs/core/Materials/material.js';
+import { Vector3 } from '@babylonjs/core/Maths/math.vector.js';
+
+export type FireShellLayer=1|2;
+export type FireShellSpec={role:'orb-fire-shell-inner'|'orb-fire-shell-outer';diameters:[number,number,number];variation:number;flow:number};
+
+/** The two shells deliberately leave enough space for the target to read through holes. */
+export function fireShellLayout(layers:FireShellLayer):FireShellSpec[]{
+ const inner:FireShellSpec={role:'orb-fire-shell-inner',diameters:[1.5,2.25,1.05],variation:.19,flow:1};
+ const outer:FireShellSpec={role:'orb-fire-shell-outer',diameters:[1.8,2.63,1.27],variation:.67,flow:-.72};
+ return layers===1?[inner]:[inner,outer];
+}
+
+/** Matches main.ts' analytic recoil/sag displacement of the unanchored torso. */
+export function fireShellFollowOffset(recoil:number,sag:number){return new Vector3(recoil*.48+sag*.1,-recoil*.13-sag*.18,0);}
+
+export function fireShellMaterial(scene:Scene,name:string,variation:number,flow:number,track:(m:Material)=>void){
+ const key='vfxFireOrbObjectShell';
+ if(!Effect.ShadersStore[`${key}VertexShader`]){
+  Effect.ShadersStore[`${key}VertexShader`]=`precision highp float;attribute vec3 position;attribute vec3 normal;uniform mat4 world;uniform mat4 worldViewProjection;uniform float time;uniform float variation;uniform float flow;varying vec3 vObject;varying vec3 vWorld;float h(vec3 p){p=fract(p*.1031);p+=dot(p,p.yzx+31.32);return fract((p.x+p.y)*p.z);}float n(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}void main(){vec3 p=position;float rise=time*abs(flow)*1.35;float a=n(p*4.2+vec3(variation*9.,-rise,rise*.31));float b=n(p*8.7+vec3(rise*1.45,variation*17.,-rise*.43));float d=(a-.5)*.075+(b-.5)*.034;vec3 q=p+normalize(p)*d;vObject=q;vWorld=(world*vec4(q,1.)).xyz;gl_Position=worldViewProjection*vec4(q,1.);}`;
+  Effect.ShadersStore[`${key}FragmentShader`]=`precision highp float;varying vec3 vObject;varying vec3 vWorld;uniform float time;uniform float opacity;uniform float variation;uniform float flow;float h(vec3 p){p=fract(p*.1031);p+=dot(p,p.yzx+31.32);return fract((p.x+p.y)*p.z);}float n(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}void main(){vec3 p=normalize(vObject);float rise=time*abs(flow)*1.52;vec3 q=p*vec3(3.3,2.25,3.3)+vec3(variation*13.,-rise,rise*.28);float large=n(q),fine=n(q*2.37+vec3(rise*1.4,variation*19.,-rise*.51)),curl=n(q.yzx*1.71+vec3(-rise*.45,rise,variation*7.));float upward=smoothstep(-.86,.83,p.y),outer=step(.5,variation),tongues=.5+.5*sin(atan(p.z,p.x)*7.+p.y*8.+large*5.+time*flow*3.);float density=large*.62+fine*.25+curl*.13+upward*.08;float body=smoothstep(mix(.42,.48,outer),mix(.62,.61,outer),density);float holes=1.-smoothstep(.69,.88,fine*.64+curl*.42);float crown=smoothstep(-.94,-.58,p.y)*(1.-smoothstep(.82,1.02,p.y));float tongueMask=mix(.84, smoothstep(.34,.71,tongues)*.72+.22,outer);float coverage=body*holes*crown*tongueMask;float heat=clamp(.28+upward*.42+large*.28+fine*.18,0.,1.);vec3 red=vec3(.48,.012,.001),orange=vec3(1.,.12,.006),gold=vec3(1.,.48,.035),hot=vec3(1.,.88,.32);vec3 color=mix(red,orange,smoothstep(.16,.44,heat));color=mix(color,gold,smoothstep(.43,.72,heat));color=mix(color,hot,smoothstep(.73,.98,heat));float alpha=coverage*opacity;if(coverage<.025||alpha<.002)discard;gl_FragColor=vec4(color*(.5+.5*coverage),alpha);}`;
+ }
+ const material=new ShaderMaterial(name,scene,{vertex:key,fragment:key},{attributes:['position','normal'],uniforms:['worldViewProjection','world','time','opacity','variation','flow'],needAlphaBlending:true});
+ material.backFaceCulling=true;material.setFloat('variation',variation);material.setFloat('flow',flow);material.setFloat('opacity',0);track(material);return material;
+}

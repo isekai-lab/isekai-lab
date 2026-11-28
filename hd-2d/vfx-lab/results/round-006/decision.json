@@ -1,0 +1,53 @@
+{
+  "round": "round-006",
+  "baselineCommit": "224aaeb",
+  "capturedBuild": "6d44ea458a9e",
+  "renderSourceHash": "246d277e58b8c26074336e55706b041bf6f3614c7a65d6f1bac60501ab7d7aad",
+  "decision": "adopt as the next research prototype; professional quality not certified",
+  "scope": "fire-orb only; other15 recipes exactly matched at 221 images",
+  "revisions": [
+    {
+      "candidate": 1,
+      "decision": "reject: narrow blades replace flame mass"
+    },
+    {
+      "candidate": 2,
+      "decision": "reject: rectangular luminous card visible even with Bloom off"
+    },
+    {
+      "candidate": 3,
+      "decision": "revise: boundaries fixed but contact rise too dim/slow"
+    },
+    {
+      "candidate": 4,
+      "decision": "adopt: immediate attack impulse and irregular covered flame"
+    }
+  ],
+  "evidence": "evidence.json",
+  "blendStudyBefore": "blend-only/study.json",
+  "blendStudyAfter": "blend-final/study.json",
+  "observation": "Game視点で0.34秒の先端と尾、0.49秒の胸幅の主撃、0.90秒の不均等な延焼、1.55秒のまとまった煙を確認しました。主撃は0.46秒の接触直後に立ち上がり、短く強い光から弱まる燃焼へ渡ります。煙は規則的な16個の並びから3つの非同形の密度場へ変更しました。",
+  "limits": "まだ商用作品の完成品質に到達したとは判定していません。延焼と煙は主にカメラへ向く密度面で、体の裏へ巻き込む炎や流体同士の相互作用はありません。衝突の細いリボンには刃のような形が残り、煙の巻き返しと薄い周辺流も改善余地があります。音・熱歪み・ゲーム本体との合成・実機GPU性能は未検証です。",
+  "checks": {
+    "capturedBuild": "6d44ea458a9e",
+    "renderSourceHash": "246d277e58b8c26074336e55706b041bf6f3614c7a65d6f1bac60501ab7d7aad",
+    "experiments": 16,
+    "images": 243,
+    "motionImages": 147,
+    "exportErrors": 0,
+    "peakDeterminism": 16,
+    "resourcesRestored": 16,
+    "other15ImagesExactlyMatched": 221,
+    "fireBlend": "5 luminous role families ALPHA_ADD; smoke ALPHA_COMBINE",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "vfxTypecheck": "passed",
+    "vfxTests": "12/12",
+    "vfxCheck": "passed",
+    "browser": "Native Brave; actual standalone file; Game and Side; live 1x and absolute seek",
+    "responsive": "400x558 catalog layout checked; desktop restored. Not a physical phone GPU benchmark.",
+    "gpuPerformance": "not measured",
+    "reportBrowser": "Desktop + 400x558 report layout; recorded sequence play/stop; desktop restored"
+  }
+}

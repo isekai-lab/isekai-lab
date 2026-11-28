@@ -1,0 +1,698 @@
+{
+  "schema": "vfx-lab-fire-shell-study/v1",
+  "source": "vfx-lab/index.html",
+  "build": "e09f88612d4d",
+  "renderSourceHash": "91f12d612083426ba05624da8f863ac8103710e788de94bc54f6292acfa041dc",
+  "renderSourceVersion": "vfx-lab-r7-fire-shell",
+  "conditions": {
+    "id": "fire-orb",
+    "seed": 31415,
+    "count": 1,
+    "background": "dark",
+    "bloom": true,
+    "fireBlend": "additive",
+    "times": [
+      0.58,
+      0.9,
+      1.15
+    ],
+    "views": [
+      "game",
+      "front",
+      "side"
+    ],
+    "layers": [
+      1,
+      2
+    ]
+  },
+  "captures": [
+    {
+      "layers": 1,
+      "view": "game",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        }
+      ],
+      "file": "capture-00.png",
+      "sha256": "756d380e6ee58bfb3f059a73f74d74d95c164c915205fa567f48b113afd2cd3e",
+      "bytes": 33478
+    },
+    {
+      "layers": 1,
+      "view": "game",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-01.png",
+      "sha256": "66c2ea5b29e433cb01556b1ab3366ebcba3afc7fc3bd1083be59b86b94f70c7d",
+      "bytes": 41486
+    },
+    {
+      "layers": 1,
+      "view": "game",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-02.png",
+      "sha256": "4690839b4aac630cf7fcb3aad3d73074b1948770adcfd333f9b03cc6e9a2b647",
+      "bytes": 44665
+    },
+    {
+      "layers": 1,
+      "view": "front",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        }
+      ],
+      "file": "capture-03.png",
+      "sha256": "5a3b5e5bad770f7db087d61eec46bd9a3fbbc5643cd37d6ece43d311163f1757",
+      "bytes": 31154
+    },
+    {
+      "layers": 1,
+      "view": "front",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-04.png",
+      "sha256": "acf54ce8be3b913599911b429ac3259bcdb104c15c6166370dc061793a42b4ee",
+      "bytes": 38745
+    },
+    {
+      "layers": 1,
+      "view": "front",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-05.png",
+      "sha256": "2c096492b9d5b7234c84cd344e5150b77b9ff3c02345c3fac8577ae5e4bb5499",
+      "bytes": 42547
+    },
+    {
+      "layers": 1,
+      "view": "side",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        }
+      ],
+      "file": "capture-06.png",
+      "sha256": "4782a1158c994d72099f56a18a202d22af517974a25a707103bd559154ddf0c6",
+      "bytes": 27579
+    },
+    {
+      "layers": 1,
+      "view": "side",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-07.png",
+      "sha256": "64072335aa7f35f399ef9254c33e07ffb7a974defdfbd6efa285b3568bf24dd8",
+      "bytes": 35096
+    },
+    {
+      "layers": 1,
+      "view": "side",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        }
+      ],
+      "file": "capture-08.png",
+      "sha256": "4f02ec4d6ab39f76e9ed65c53aad369371c78771c9e430decb2904012d3e9012",
+      "bytes": 38260
+    },
+    {
+      "layers": 2,
+      "view": "game",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6042508309541695,
+            0.8828776030052587,
+            0.42633253072877514
+          ]
+        }
+      ],
+      "file": "capture-09.png",
+      "sha256": "a4534ebc0974afc674fad0fbf8a88813cb0591c3ec9ff5e8f3f1d2e09db9a784",
+      "bytes": 33511
+    },
+    {
+      "layers": 2,
+      "view": "game",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-10.png",
+      "sha256": "1ce25b41b3c605d63ad62d8f8f5abff1b30cf8ad882e1fafea1393782cee61c2",
+      "bytes": 46745
+    },
+    {
+      "layers": 2,
+      "view": "game",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-11.png",
+      "sha256": "af10c7d055e3f82c22ac36b3904b19881c81756470be87a19d5313cdfd47f7e2",
+      "bytes": 48828
+    },
+    {
+      "layers": 2,
+      "view": "front",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6042508309541695,
+            0.8828776030052587,
+            0.42633253072877514
+          ]
+        }
+      ],
+      "file": "capture-12.png",
+      "sha256": "48d7b0e3a3119c8f6ce885db06cb18a699829dd75b78bc2504a0a960d4f25d7a",
+      "bytes": 31145
+    },
+    {
+      "layers": 2,
+      "view": "front",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-13.png",
+      "sha256": "8a3575f026486113ff89600c136114c1f2b19c67f59c0c927a3f3f561507883f",
+      "bytes": 44776
+    },
+    {
+      "layers": 2,
+      "view": "front",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-14.png",
+      "sha256": "45d5fd0e0edfe88de4d33ab942e386ea8c5a617bd9576365fd833fb938a844e8",
+      "bytes": 46403
+    },
+    {
+      "layers": 2,
+      "view": "side",
+      "time": 0.58,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6554570037858299,
+            0.983185505678745,
+            0.458819902650081
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            0.08031468861454066,
+            0.11680255912208501,
+            0
+          ],
+          "scaling": [
+            0.6042508309541695,
+            0.8828776030052587,
+            0.42633253072877514
+          ]
+        }
+      ],
+      "file": "capture-15.png",
+      "sha256": "52e80126a5bc6740d3063f9d4aa218c7289225ccf26896fac18d806179639c67",
+      "bytes": 27663
+    },
+    {
+      "layers": 2,
+      "view": "side",
+      "time": 0.9,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-16.png",
+      "sha256": "f4d86330c632f7f52e0acf58b3462d83470d26641c22db477d4e61bfad3c18e1",
+      "bytes": 40089
+    },
+    {
+      "layers": 2,
+      "view": "side",
+      "time": 1.15,
+      "shells": [
+        {
+          "role": "orb-fire-shell-inner",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ]
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "vertices": 5151,
+          "indices": 30000,
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ]
+        }
+      ],
+      "file": "capture-17.png",
+      "sha256": "3807262370913f434b81b9658c4a9b78db8ea5685b0d1d0d8edc267d44ce7b6e",
+      "bytes": 41695
+    }
+  ],
+  "rawSha256": "a0c59dd28af2a2147fa668cce92315229c47a7cbcad6dbc2018b83a8d699a8ed"
+}

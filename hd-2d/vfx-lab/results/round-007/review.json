@@ -1,0 +1,47 @@
+{
+  "summary": "引火を、敵を包む二重の球面へ変更しました。体に近い炎と、一回り外側を流れる炎の速さ・密度・位相を分け、側面からも厚みが見える形を試しています。",
+  "inner": "胸の接触点から広がり、体に近い楕円球面に沿って上向きに流れます。炎をつなぐ密度を持たせ、敵の姿が読める抜けも残しました。",
+  "outer": "少し遅れて育ち、燃焼の見せ場では内側より約17〜21%大きい球面になります。異なる速さと位相の薄い炎が、内側の前を通り過ぎます。",
+  "observation": "GameだけでなくFront・Sideでも、炎が胸と頭の周囲へ回り込みます。二重では一重より外側に流れが増え、内側の模様がその隙間から見えます。被弾の反りと沈み込みにも追従します。Bloomを切っても球面上の炎を確認しました。",
+  "validation": "発射から命中までの9時刻と、他15種の221画像は第6版と完全一致。全16種で任意シーク・再構築・表示数1→8→16→1の資源復元を確認しました。単体HTMLで再生でき、400px幅でも一重／二重を切り替えられます。",
+  "limits": "球面由来の丸い外形はまだ読み取れます。内外二枚の表面で厚みを作る方式なので、近距離での密度や、体の凹凸へ張り付く燃焼、輪郭から離れて伸びる炎の舌は引き続き改善余地があります。実機スマートフォンのGPU性能は未測定です。",
+  "checks": {
+    "capturedBuild": "e09f88612d4d",
+    "renderSourceHash": "91f12d612083426ba05624da8f863ac8103710e788de94bc54f6292acfa041dc",
+    "experiments": 16,
+    "recordedImages": 243,
+    "shellStudyImages": 18,
+    "exportErrors": 0,
+    "deterministicRecipes": 16,
+    "resourcesRestored": 16,
+    "other15ExactlyMatched": 221,
+    "launchAndContactExactlyMatched": 9,
+    "vfxTypecheck": "passed",
+    "vfxTests": "14/14",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "captureConditions": "Native Brave; Desktop emulation; 1262x645 CSS; DPR2; actual canvas1416x884",
+    "mobileLayout": "400x800 layer selector changed actual mesh count33/34; Desktop restored",
+    "gpuPerformance": "not measured",
+    "reportBrowser": "Game/Side and .58/.90 image switching verified; 400x800 layout checked; DevTools settings restored"
+  },
+  "rejected": [
+    {
+      "title": "初回候補：穴を開けすぎて、弱い点の集まりになった",
+      "reason": "二重の球面はできても、密度に高い閾値を重ねると炎が途切れ、敵を包む量感が失われた。内側にはつながる密度を戻し、外側で薄い流れと抜けを作るよう調整した。",
+      "images": [
+        {
+          "file": "rejected-01/game-burn.png",
+          "label": "初回 / Game / 0.90秒"
+        },
+        {
+          "file": "rejected-01/side-burn.png",
+          "label": "初回 / Side / 0.90秒"
+        }
+      ]
+    }
+  ]
+}

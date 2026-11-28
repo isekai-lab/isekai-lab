@@ -1,0 +1,28 @@
+{
+  "build": "53bb11052c59",
+  "renderSourceHash": "b37aba5cc7aa48806e4d21fdba3e018daeed537ad85703028e3d8729eba12fe4",
+  "status": "rejected",
+  "reason": "直撃の面積は戻ったが、延焼で矩形の発光境界が見えた。alphaだけの輪郭処理とGlowLayerへのRGB出力の違いを確認して次候補へ。",
+  "captures": [
+    {
+      "time": 0.34,
+      "file": "time-0.34.png",
+      "sha256": "f952ace5a7cfb91b9129cefe4313a3e9fbf16b668e457542368254071472d001"
+    },
+    {
+      "time": 0.5,
+      "file": "time-0.5.png",
+      "sha256": "1889d0796300678a83cd56d461aeee5271fee4e448112964ccdfca0424c7dae5"
+    },
+    {
+      "time": 0.9,
+      "file": "time-0.9.png",
+      "sha256": "1b043470e56897f744d6f6290b9354b637a3956f68b7b33dabadf3a486c04db8"
+    },
+    {
+      "time": 1.55,
+      "file": "time-1.55.png",
+      "sha256": "fe3560e3836986684e969994ea88ec199c1687914cfded25cc3a19024ef2fc0e"
+    }
+  ]
+}

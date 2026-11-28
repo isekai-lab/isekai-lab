@@ -1,0 +1,854 @@
+{
+  "schema": "vfx-lab-fire-blend-study/v1",
+  "source": "vfx-lab/index.html",
+  "build": "eda100e0166e",
+  "renderSourceHash": "fe7042ef4f149b217ff4bd7b05566aee84859f43f3a0a27c91f465925553241d",
+  "renderSourceVersion": "vfx-lab-r5",
+  "conditions": {
+    "id": "fire-orb",
+    "seed": 31415,
+    "count": 1,
+    "view": "game",
+    "background": "dark",
+    "times": [
+      0.86,
+      0.96,
+      1.35,
+      2.2
+    ],
+    "blends": [
+      {
+        "value": "normal",
+        "label": "通常アルファ",
+        "alphaMode": 2
+      },
+      {
+        "value": "additive",
+        "label": "加算アルファ",
+        "alphaMode": 1
+      }
+    ],
+    "bloom": [
+      false,
+      true
+    ]
+  },
+  "captures": [
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": false,
+      "time": 0.86,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-00.png",
+      "sha256": "8a1da019b369af0a3141141de66cffa17aed58f292f43c74add72206bb709625",
+      "bytes": 51340
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": false,
+      "time": 0.96,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-01.png",
+      "sha256": "e6eef6b2270cbe03b3e9712c006850701ab0a04875aa6fe9ea3028282ad58a1d",
+      "bytes": 69701
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": false,
+      "time": 1.35,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-02.png",
+      "sha256": "b059279348bb7b2cc2f0ec59d06d585ca8407e4c31beb89f4c4e11a601da65e9",
+      "bytes": 70605
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": false,
+      "time": 2.2,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-03.png",
+      "sha256": "198ad21ad87ac1d645b4c5a565aef62590c900b35e2faa8577264e2f114e346e",
+      "bytes": 46292
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": true,
+      "time": 0.86,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-04.png",
+      "sha256": "dcb8e86b026877dbd88db6fc61f8cb76f26c9aef759959e257aa0f03562f03c2",
+      "bytes": 53567
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": true,
+      "time": 0.96,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-05.png",
+      "sha256": "2f5cb998a671eba13500e50b2e6efa76f3589a6092fb4607d272d02ab43e8260",
+      "bytes": 70440
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": true,
+      "time": 1.35,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-06.png",
+      "sha256": "a3ac3752046085a22fd2681684ce73cdf64de0ccf35bc1b1c1583b0c671fca09",
+      "bytes": 74476
+    },
+    {
+      "blend": "normal",
+      "blendLabel": "通常アルファ",
+      "bloom": true,
+      "time": 2.2,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 2,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-07.png",
+      "sha256": "c9c7cee7464a3f46bfc0c68bf301f445547d27875f48843947549791441f0606",
+      "bytes": 49064
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": false,
+      "time": 0.86,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-08.png",
+      "sha256": "944d075ac3d492c5bee58473dc6e097c8c1b82ea8c60cf20409b8832bbf310da",
+      "bytes": 50633
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": false,
+      "time": 0.96,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-09.png",
+      "sha256": "ab806227de7d5a0beb91efb2594e446fa0dbcfbc37ab78f189350f58672c5ba6",
+      "bytes": 66527
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": false,
+      "time": 1.35,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-10.png",
+      "sha256": "8f3103cdb53e68313d029fd8f196b9589c35869a9bb89be2b9065bf51827c67c",
+      "bytes": 68177
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": false,
+      "time": 2.2,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-11.png",
+      "sha256": "0094817eb365d62b91dc09b99936186b9d57ddbc2e5d8fc40133b1fe871284d8",
+      "bytes": 47333
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": true,
+      "time": 0.86,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-12.png",
+      "sha256": "9b22ec2f862654f48b39bfaa7a0965616d64255ea6751e9df3bed39b67750d4a",
+      "bytes": 52906
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": true,
+      "time": 0.96,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-13.png",
+      "sha256": "8975807848353a11216983195d9f787fa5e6b5b3111618d1f83a9c7ac6c0dbf7",
+      "bytes": 67777
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": true,
+      "time": 1.35,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-14.png",
+      "sha256": "fc47d7911afcb3c689371a0851faff92536499feff1774a0a24d8f11fe18c269",
+      "bytes": 72306
+    },
+    {
+      "blend": "additive",
+      "blendLabel": "加算アルファ",
+      "bloom": true,
+      "time": 2.2,
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-head": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-sheet-tail": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-core": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-floor-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        }
+      },
+      "file": "condition-15.png",
+      "sha256": "d6737db9d6d8ac7c41cb6a4b5058cd74a6b7bf05ac92896dba195f3558158823",
+      "bytes": 49203
+    }
+  ]
+}

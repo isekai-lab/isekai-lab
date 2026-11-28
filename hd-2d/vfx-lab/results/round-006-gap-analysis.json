@@ -1,0 +1,43 @@
+{
+  "baselineCommit": "224aaeb",
+  "baselineRound": "round-005",
+  "assessment": "The current fireball communicates fire, but its composition exposes repeated components and its phases do not have enough contrast. This is a working diagnosis, not a claim that a particular renderer guarantees professional quality.",
+  "gaps": [
+    {
+      "topic": "軌道",
+      "current": "上下の補間にsin項を足しており、魔力で撃つ弾が重力で投げた弾に見える。尾も速度の向きではなく固定X方向。",
+      "referencePrinciple": "主役の進行方向と、その後ろへ残る流れを一致させ、攻撃の意図を一目で読ませる。",
+      "change": "まず水平な直線へ限定し、発射後の短い時間で接触させる。追尾は別の意図が必要な派生として残す。",
+      "evidence": "src/math.ts fireOrbTrajectory; src/natural.ts orb-flow fixed offset"
+    },
+    {
+      "topic": "形の反復",
+      "current": "体の炎11面と着弾9面が一枚の連番と共通マスクを使い、煙16面も同じ放射状の濃度形を使う。",
+      "referencePrinciple": "大きな主流、従う中形、細部を役割と密度で分ける。反復する部品が全体の輪郭として見えないようにする。",
+      "change": "飛翔、衝突、付着する燃焼、巻き上がる煙へ異なる形の生成方法を割り当て、隙間と繋がりを設計する。",
+      "evidence": "src/natural.ts buildNatural fire-orb; round-005/fire-orb-motion-8.png and motion-10.png"
+    },
+    {
+      "topic": "緩急",
+      "current": "発射0.50秒、命中0.92秒、体の火は1.9秒以降まで均等に残りやすい。各部品の柔らかい立ち上がりが重なる。",
+      "referencePrinciple": "溜め・鋭い主撃・行き過ぎ・収束に速度差がある。短い主撃に長い余波を従わせる。",
+      "change": "一つの出来事表から飛翔、閃光、反動、噴出、延焼、煙の開始を駆動し、主撃を短く明確にする。",
+      "evidence": "src/math.ts timing constants; src/natural.ts target-flame windows; creator interview"
+    },
+    {
+      "topic": "合成",
+      "current": "発光する火のmaterialは通常アルファ合成。Bloom側で光を足しても、炎の面同士は加算になっていない。",
+      "referencePrinciple": "光を加える合成と、煙などが背景を隠す透過合成を役割で扱う。",
+      "change": "同じ形・時刻で通常と加算を比較し、発光部の実際のalphaModeを記録する。加算の積み上がりに合わせて役割別の出力を調整する。",
+      "evidence": "Babylon9.37.2 material default ALPHA_COMBINE; Constants.ALPHA_ADD documentation; user feedback"
+    },
+    {
+      "topic": "明度の主従",
+      "current": "複数の火の中心が同時に明るく、体全体が似た明度で覆われる。",
+      "referencePrinciple": "最も強い光の位置を絞り、暗い抜けや中間の色で主役を引き立てる。",
+      "change": "接触点を最も強くし、広がる火・後方の尾・煙へ明度を下げる。細かいノイズを一様に増やさない。",
+      "evidence": "round-005 fire captures; Riot hue/value/shape/timing criteria"
+    }
+  ],
+  "separationOfEvidence": "自作の診断はソースと記録した描画に、制作上の原則は制作者の説明と公式映像の限定的な観察に基づく。今回の実装は独自の試作であり、参考ゲームの内部合成設定やエフェクト構成が公開されたという意味ではない。"
+}

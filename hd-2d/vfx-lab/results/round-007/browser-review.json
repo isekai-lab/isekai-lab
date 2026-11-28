@@ -1,0 +1,23 @@
+{
+  "build": "e09f88612d4d",
+  "nativeBrowser": "Brave",
+  "viewer": [
+    "Game/Side .90 burn",
+    "Bloom off/on",
+    "1x replay starts/stops",
+    "400x800 layers1/2 actual mesh count33/34"
+  ],
+  "capture": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "renderer": "WebGL2",
+    "innerWidth": 1262,
+    "innerHeight": 645,
+    "devicePixelRatio": 2
+  },
+  "limits": "Desktop emulation and mobile layout are browser checks, not a physical phone or GPU benchmark.",
+  "report": [
+    "Game to Side and .90 to .58 updates both images and captions",
+    "400x800 heading and images visible",
+    "original device-type control visibility and Mobile preference restored; device preview off; DevTools closed"
+  ]
+}

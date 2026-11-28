@@ -1,0 +1,21 @@
+{
+  "round": "round-006",
+  "baselineCommit": "224aaeb",
+  "scope": "Fireball only. Preserve the other fifteen rendered recipes.",
+  "question": "What separates a convincing professional fire attack from a repeated collection of soft sprites?",
+  "userFeedback": ["Use a straight projectile instead of a gravity-like arc", "Repeated flame and smoke shapes are obvious", "Motion is generally too slow with weak contrast", "Check additive alpha compositing"],
+  "diagnosis": [
+    "An explicit sine term creates the unwanted trajectory hump.",
+    "Eleven body/floor flames and nine impact flames use one sixty-four-frame sheet and a common symmetric silhouette mask.",
+    "Sixteen smoke lobes use the same radial morphology on a modulo placement pattern.",
+    "Many elements ease in and linger together; a short attack impulse is diluted by a long uniform burn.",
+    "Luminous fire materials default to ALPHA_COMBINE; GlowLayer adds a halo afterwards but does not make the material itself additive."
+  ],
+  "experiments": [
+    {"id":"blend-only","change":"Only luminous fireball materials switch between SRC_ALPHA,ONE and normal alpha. Keep smoke normal. Capture both with Bloom disabled and enabled, holding geometry/time/seed/camera fixed.","purpose":"Separate the blend omission from the shape and timing problems."},
+    {"id":"coherent-flow","change":"Replace repeated upright flame stamps with connected directional flow, a unique brief contact burst, and a rising burning plume. Separate large/medium/fine structures and negative spaces.","purpose":"Give each stage a different job and silhouette instead of randomizing copies."},
+    {"id":"beat-contrast","change":"Use a straight fast approach, a short impact impulse, a decisive spreading phase and slower smoke handoff, all driven by one absolute-time beat sheet.","purpose":"Make the change in energy legible at gameplay scale."}
+  ],
+  "acceptance": ["Collinear flight and exact target contact", "No pre-contact deceleration", "Recorded material blend modes, smoke kept normal", "A single connected main flow with distinct secondary shapes", "No obvious repeated upright flame icon or evenly spaced smoke beads", "A short impulse that contrasts with the aftermath", "Seek/rebuild/resource restoration and zero/three-second endpoints remain reproducible", "The other fifteen recipes match their previous capture at the same times and views"],
+  "artReview": "Use actual continuous playback as well as selected frames. Do not certify professional quality from technical checks or particle counts. Record failed candidates and the remaining visual gap."
+}

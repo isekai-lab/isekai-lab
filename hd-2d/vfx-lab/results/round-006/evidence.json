@@ -1,0 +1,3382 @@
+{
+  "schema": "vfx-lab-evidence/v1",
+  "source": "vfx-lab/index.html",
+  "build": "6d44ea458a9e",
+  "renderSourceHash": "246d277e58b8c26074336e55706b041bf6f3614c7a65d6f1bac60501ab7d7aad",
+  "renderSourceVersion": "vfx-lab-r6-fireball",
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "renderer": "WebGL2",
+    "innerWidth": 1262,
+    "innerHeight": 645,
+    "devicePixelRatio": 2
+  },
+  "canvas": {
+    "width": 1416,
+    "height": 884,
+    "clientWidth": 708,
+    "clientHeight": 442
+  },
+  "entries": [
+    {
+      "id": "sigil-vector",
+      "title": "ベクター刻印",
+      "timingProfile": {
+        "peakTime": 1.2,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.2,
+            "label": "peak"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "sigil-vector-phase-0.png",
+          "sha256": "ed1cd46fc72c90dbeac5d3c5d8a852ceddee440bf109a257bc540f7ef34d7417",
+          "bytes": 43323
+        },
+        {
+          "time": 1.25,
+          "file": "sigil-vector-phase-1.png",
+          "sha256": "e2ec194d7a227d57880558e230a6a331a65af1e078c57c4743a451e7185e4e55",
+          "bytes": 45142
+        },
+        {
+          "time": 2.25,
+          "file": "sigil-vector-phase-2.png",
+          "sha256": "e5f03c3f34e63d3d62283d6ab2ff6906771a38145c71e84718866c14d8fa9fc4",
+          "bytes": 40431
+        }
+      ],
+      "peakTime": 1.2,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "sigil-vector-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "sigil-vector-motion-1.png",
+          "sha256": "39a29e83311f2de0a0bc50e58e34af10c2bc8ad04a467439b837e63e79d7208d",
+          "bytes": 40145
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "sigil-vector-motion-2.png",
+          "sha256": "0d86008d2b40988335a7d0465502d8fd792bf658a9077fabe9111723fee9dba2",
+          "bytes": 43700
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "sigil-vector-motion-3.png",
+          "sha256": "d565458de90ab4649cd958c2302a9ee0732fddf65544c1241f89f2b950aa32a5",
+          "bytes": 44961
+        },
+        {
+          "time": 1.2,
+          "label": "peak",
+          "file": "sigil-vector-motion-4.png",
+          "sha256": "e2ec194d7a227d57880558e230a6a331a65af1e078c57c4743a451e7185e4e55",
+          "bytes": 45142
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "sigil-vector-motion-5.png",
+          "sha256": "16e2b09eaf26b8afe7f2ca492f36f8415b37d6df8b95f852d363dc933ae26603",
+          "bytes": 42923
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "sigil-vector-motion-6.png",
+          "sha256": "e5f03c3f34e63d3d62283d6ab2ff6906771a38145c71e84718866c14d8fa9fc4",
+          "bytes": 40431
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "sigil-vector-motion-7.png",
+          "sha256": "e5f03c3f34e63d3d62283d6ab2ff6906771a38145c71e84718866c14d8fa9fc4",
+          "bytes": 40431
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "sigil-vector-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.2,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 23,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 80,
+          "materials": 70,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 72,
+          "effectParts": 64,
+          "effectMaterials": 56,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 144,
+          "materials": 134,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 116,
+          "effectParts": 128,
+          "effectMaterials": 112,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 23,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 23,
+          "effectParts": 8,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "sigil-vector-side.png",
+        "sha256": "9977e8b5e4770975811ba10c04156184ac360189ca78c64fbbc95375e0a1908b",
+        "bytes": 40693
+      },
+      "peakSideCapture": {
+        "file": "sigil-vector-peak-side.png",
+        "sha256": "9977e8b5e4770975811ba10c04156184ac360189ca78c64fbbc95375e0a1908b",
+        "bytes": 40693
+      },
+      "thumbnailCapture": {
+        "file": "sigil-vector.png",
+        "sha256": "e2ec194d7a227d57880558e230a6a331a65af1e078c57c4743a451e7185e4e55",
+        "bytes": 45142,
+        "phase": 1.2
+      }
+    },
+    {
+      "id": "sigil-ink",
+      "title": "墨のルーン",
+      "timingProfile": {
+        "peakTime": 1.28,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.28,
+            "label": "peak"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "sigil-ink-phase-0.png",
+          "sha256": "3acded7f29f0353154cb138414c1845df1fa6460103277c7270bbfec4636b655",
+          "bytes": 33152
+        },
+        {
+          "time": 1.25,
+          "file": "sigil-ink-phase-1.png",
+          "sha256": "0cacc8d3de67910144f122d8b210be5ef7069a77ec145faea36bc2a694addf59",
+          "bytes": 47294
+        },
+        {
+          "time": 2.25,
+          "file": "sigil-ink-phase-2.png",
+          "sha256": "99f3090ccf373a5c6862b7468574a8f0ee6613ac1a5e6f6463a0f9edcabe3d1e",
+          "bytes": 49050
+        }
+      ],
+      "peakTime": 1.28,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "sigil-ink-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "sigil-ink-motion-1.png",
+          "sha256": "0b9c25b9a38be7cb835851bd14200de3ba494ecf7be62d7b55bfdff51e57cc49",
+          "bytes": 18692
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "sigil-ink-motion-2.png",
+          "sha256": "07d347d960f7a0355cea6bc42c11bc7fc69ed7b8aeeb452545cb4f533738e6fb",
+          "bytes": 39614
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "sigil-ink-motion-3.png",
+          "sha256": "8c47967a7b532a611e7f3c5b75780398e1b77292c77ff4319780fa5758998330",
+          "bytes": 46358
+        },
+        {
+          "time": 1.28,
+          "label": "peak",
+          "file": "sigil-ink-motion-4.png",
+          "sha256": "4035bfb6279a0a85eb29328a5e88b13f81e5cf73c000ac5a98aa61a6f6d52e58",
+          "bytes": 47684
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "sigil-ink-motion-5.png",
+          "sha256": "99f3090ccf373a5c6862b7468574a8f0ee6613ac1a5e6f6463a0f9edcabe3d1e",
+          "bytes": 49050
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "sigil-ink-motion-6.png",
+          "sha256": "99f3090ccf373a5c6862b7468574a8f0ee6613ac1a5e6f6463a0f9edcabe3d1e",
+          "bytes": 49050
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "sigil-ink-motion-7.png",
+          "sha256": "99f3090ccf373a5c6862b7468574a8f0ee6613ac1a5e6f6463a0f9edcabe3d1e",
+          "bytes": 49050
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "sigil-ink-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.28,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 22,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 72,
+          "materials": 62,
+          "textures": 11,
+          "lights": 3,
+          "activeMeshes": 64,
+          "effectParts": 56,
+          "effectMaterials": 56,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 128,
+          "materials": 118,
+          "textures": 19,
+          "lights": 3,
+          "activeMeshes": 98,
+          "effectParts": 112,
+          "effectMaterials": 112,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 22,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 22,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "sigil-ink-side.png",
+        "sha256": "e857e651c21270b320cbb12c5b970fc9e81f9139ad3723a0f9128b9ecd8dd881",
+        "bytes": 41950
+      },
+      "peakSideCapture": {
+        "file": "sigil-ink-peak-side.png",
+        "sha256": "9b931da7b91d0a229aad1bccad183e140422983bddeb9233292b70b04a84b841",
+        "bytes": 42772
+      },
+      "thumbnailCapture": {
+        "file": "sigil-ink.png",
+        "sha256": "4035bfb6279a0a85eb29328a5e88b13f81e5cf73c000ac5a98aa61a6f6d52e58",
+        "bytes": 47684,
+        "phase": 1.28
+      }
+    },
+    {
+      "id": "fire-orb",
+      "title": "火球コア",
+      "timingProfile": {
+        "peakTime": 0.49,
+        "samples": [
+          {
+            "time": 0,
+            "label": "clear"
+          },
+          {
+            "time": 0.1,
+            "label": "compression"
+          },
+          {
+            "time": 0.18,
+            "label": "release ready"
+          },
+          {
+            "time": 0.22,
+            "label": "launch"
+          },
+          {
+            "time": 0.34,
+            "label": "fast flight"
+          },
+          {
+            "time": 0.45,
+            "label": "last flight"
+          },
+          {
+            "time": 0.46,
+            "label": "contact"
+          },
+          {
+            "time": 0.475,
+            "label": "full flash"
+          },
+          {
+            "time": 0.49,
+            "label": "sharp impulse"
+          },
+          {
+            "time": 0.58,
+            "label": "directional eruption"
+          },
+          {
+            "time": 0.72,
+            "label": "body spread"
+          },
+          {
+            "time": 0.9,
+            "label": "burn peak"
+          },
+          {
+            "time": 1.15,
+            "label": "smoke handoff"
+          },
+          {
+            "time": 1.55,
+            "label": "smoke mass"
+          },
+          {
+            "time": 2.25,
+            "label": "smoke dispersal"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "fire-orb-phase-0.png",
+          "sha256": "58aed0f1374385d3985298926c2c1c404b47371082388e37d42d2b5582e3f941",
+          "bytes": 33955
+        },
+        {
+          "time": 1.25,
+          "file": "fire-orb-phase-1.png",
+          "sha256": "06f40ce63bba343720f6d87ba036ed34209c94614fa20fa908061e3fee90245b",
+          "bytes": 44666
+        },
+        {
+          "time": 2.25,
+          "file": "fire-orb-phase-2.png",
+          "sha256": "6e38fa6b7713a74bb7bed0eeb338230c6ae29ba571b72dd86883e035a8e8ae98",
+          "bytes": 40257
+        }
+      ],
+      "peakTime": 0.49,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "clear",
+          "file": "fire-orb-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.1,
+          "label": "compression",
+          "file": "fire-orb-motion-1.png",
+          "sha256": "57b50db90081487e3d6c20d43fc9e83e66c120b60830d3b097b4e64696811610",
+          "bytes": 23886
+        },
+        {
+          "time": 0.18,
+          "label": "release ready",
+          "file": "fire-orb-motion-2.png",
+          "sha256": "22522831f3f38b7e811ece76dbd93bda786008eade44afc19a11c8a776de3c49",
+          "bytes": 23897
+        },
+        {
+          "time": 0.22,
+          "label": "launch",
+          "file": "fire-orb-motion-3.png",
+          "sha256": "53695718ebf3fe0608132b3ffb09225e39087900dcb84640e2963ca050b11727",
+          "bytes": 40924
+        },
+        {
+          "time": 0.34,
+          "label": "fast flight",
+          "file": "fire-orb-motion-4.png",
+          "sha256": "8f229c386d44de306c07f8e0ad58e65638545c0de6d7ef6ea8a951a72acd0076",
+          "bytes": 41901
+        },
+        {
+          "time": 0.45,
+          "label": "last flight",
+          "file": "fire-orb-motion-5.png",
+          "sha256": "5c79254fce41487fe9f0313090de4a2ba3cffe925ba0009d79001b32e377ffac",
+          "bytes": 39832
+        },
+        {
+          "time": 0.46,
+          "label": "contact",
+          "file": "fire-orb-motion-6.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.475,
+          "label": "full flash",
+          "file": "fire-orb-motion-7.png",
+          "sha256": "5c932059646f9312229b4723e7ab2ad69657133c5ecda3eaffd2e56ca1313d35",
+          "bytes": 52978
+        },
+        {
+          "time": 0.49,
+          "label": "sharp impulse",
+          "file": "fire-orb-motion-8.png",
+          "sha256": "31ffe54e4ca3ec2f310952ac007b8c52e06df2c3e27c0ed690be4d2dbfce2b66",
+          "bytes": 53703
+        },
+        {
+          "time": 0.58,
+          "label": "directional eruption",
+          "file": "fire-orb-motion-9.png",
+          "sha256": "84563c5e7bbfc0d8ff0cb190c27d55d8412971472135efa71e79b4c34758055d",
+          "bytes": 33813
+        },
+        {
+          "time": 0.72,
+          "label": "body spread",
+          "file": "fire-orb-motion-10.png",
+          "sha256": "c0ea6ea87976396b44fce25a05ea30d72804941e0b498c64fc7313db937c09e6",
+          "bytes": 40710
+        },
+        {
+          "time": 0.9,
+          "label": "burn peak",
+          "file": "fire-orb-motion-11.png",
+          "sha256": "6ac6700f942ce71d707e16a546e94378dbbafd68ca8ffc697fac35a99ecb91a2",
+          "bytes": 40962
+        },
+        {
+          "time": 1.15,
+          "label": "smoke handoff",
+          "file": "fire-orb-motion-12.png",
+          "sha256": "164d9a95997aa43f6b2c53029f2411b41db01e7fb9b8af2da0a4cf8d8fe7cc23",
+          "bytes": 44836
+        },
+        {
+          "time": 1.55,
+          "label": "smoke mass",
+          "file": "fire-orb-motion-13.png",
+          "sha256": "47aac0a3a85b20d09034cc48064cee1e32f78d89d121f9c1b6eefa88ed63c93b",
+          "bytes": 32546
+        },
+        {
+          "time": 2.25,
+          "label": "smoke dispersal",
+          "file": "fire-orb-motion-14.png",
+          "sha256": "6e38fa6b7713a74bb7bed0eeb338230c6ae29ba571b72dd86883e035a8e8ae98",
+          "bytes": 40257
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "fire-orb-motion-15.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "fireBlend": "additive",
+      "fireBlendRoles": {
+        "orb-flow": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-flow-cross": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-ember": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-impact-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-target-flame": {
+          "alphaMode": 1,
+          "disableDepthWrite": true
+        },
+        "orb-smoke": {
+          "alphaMode": 2,
+          "disableDepthWrite": false
+        }
+      },
+      "deterministic": true,
+      "determinism": {
+        "time": 0.49,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 36,
+          "materials": 26,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 20,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 176,
+          "materials": 166,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 85,
+          "effectParts": 160,
+          "effectMaterials": 160,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 336,
+          "materials": 326,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 142,
+          "effectParts": 320,
+          "effectMaterials": 320,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 36,
+          "materials": 26,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 20,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 36,
+          "materials": 26,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 20,
+          "effectMaterials": 20,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "fire-orb-side.png",
+        "sha256": "339c095c9d9b7497c189ccbd85d30e8b8db83d2c02ed8ab82915b8eab778c013",
+        "bytes": 35531
+      },
+      "peakSideCapture": {
+        "file": "fire-orb-peak-side.png",
+        "sha256": "d9a1d2e01443ccaf7abc42feacc751cd9cc3223c74af2452af07ec185014438e",
+        "bytes": 46957
+      },
+      "thumbnailCapture": {
+        "file": "fire-orb.png",
+        "sha256": "31ffe54e4ca3ec2f310952ac007b8c52e06df2c3e27c0ed690be4d2dbfce2b66",
+        "bytes": 53703,
+        "phase": 0.49
+      }
+    },
+    {
+      "id": "fire-flipbook",
+      "title": "炎の壁",
+      "timingProfile": {
+        "peakTime": 1.05,
+        "samples": [
+          {
+            "time": 0,
+            "label": "clear"
+          },
+          {
+            "time": 0.2,
+            "label": "fissure"
+          },
+          {
+            "time": 0.43,
+            "label": "heat gathers"
+          },
+          {
+            "time": 0.6,
+            "label": "columns rise"
+          },
+          {
+            "time": 1.05,
+            "label": "engulf"
+          },
+          {
+            "time": 1.65,
+            "label": "sustained wall"
+          },
+          {
+            "time": 2.35,
+            "label": "smoke mass"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "fire-flipbook-phase-0.png",
+          "sha256": "9a0ec35f50e9e8c6735f160ab0f81ae57ad21eaa21dc41b726b143f553f54deb",
+          "bytes": 101073
+        },
+        {
+          "time": 1.25,
+          "file": "fire-flipbook-phase-1.png",
+          "sha256": "6ba4500cccb8bbdd172f41fa89f9a0b2e235791f27c16e70f2006db5cb0f319f",
+          "bytes": 109798
+        },
+        {
+          "time": 2.25,
+          "file": "fire-flipbook-phase-2.png",
+          "sha256": "b50f6a20d534509bf0b7bfc574b4c273b6a73f91aaa8dbafcb2a40f72d421f15",
+          "bytes": 140122
+        }
+      ],
+      "peakTime": 1.05,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "clear",
+          "file": "fire-flipbook-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.2,
+          "label": "fissure",
+          "file": "fire-flipbook-motion-1.png",
+          "sha256": "61af6fe0fec22daddefe51100a44c480d6ce7ce16de7993a9cdbb16e4fc54d2b",
+          "bytes": 22060
+        },
+        {
+          "time": 0.43,
+          "label": "heat gathers",
+          "file": "fire-flipbook-motion-2.png",
+          "sha256": "125f0045df3e7334e5b1ee199b5a5f592200f110334084c175e4542277d52de9",
+          "bytes": 38861
+        },
+        {
+          "time": 0.6,
+          "label": "columns rise",
+          "file": "fire-flipbook-motion-3.png",
+          "sha256": "25c7886f88a86e5b4cd8ca58531b6a86cc97d707d4efbed4351ab67a264f7494",
+          "bytes": 89525
+        },
+        {
+          "time": 1.05,
+          "label": "engulf",
+          "file": "fire-flipbook-motion-4.png",
+          "sha256": "b2dc7ed4fe0934e4cb6ab0a89c4fa497b86f8d9a58e9c124d5d2993b4b37d191",
+          "bytes": 105943
+        },
+        {
+          "time": 1.65,
+          "label": "sustained wall",
+          "file": "fire-flipbook-motion-5.png",
+          "sha256": "70732a1494c8ab7b1bac5e9a65139cdc359508377ef8379fa558e2ef9951302b",
+          "bytes": 117396
+        },
+        {
+          "time": 2.35,
+          "label": "smoke mass",
+          "file": "fire-flipbook-motion-6.png",
+          "sha256": "42570d91eaf148b6d030aad037c52f567ef1ac7e04a06a3cebfe2ad0f4b7c2ab",
+          "bytes": 141904
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "fire-flipbook-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.05,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 64,
+          "materials": 54,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 51,
+          "effectParts": 48,
+          "effectMaterials": 48,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 400,
+          "materials": 390,
+          "textures": 11,
+          "lights": 3,
+          "activeMeshes": 264,
+          "effectParts": 384,
+          "effectMaterials": 384,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 784,
+          "materials": 774,
+          "textures": 19,
+          "lights": 3,
+          "activeMeshes": 447,
+          "effectParts": 768,
+          "effectMaterials": 768,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 64,
+          "materials": 54,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 51,
+          "effectParts": 48,
+          "effectMaterials": 48,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 64,
+          "materials": 54,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 51,
+          "effectParts": 48,
+          "effectMaterials": 48,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "fire-flipbook-side.png",
+        "sha256": "aafeaf99c7c9ed7195f214aa90a83e8b24d53204fa70bd12ad8a11be8029ed9d",
+        "bytes": 69743
+      },
+      "peakSideCapture": {
+        "file": "fire-flipbook-peak-side.png",
+        "sha256": "efe9dea8cfb6826b70082e60c54600af5c2bac78578754bef104d442b887fd63",
+        "bytes": 67878
+      },
+      "thumbnailCapture": {
+        "file": "fire-flipbook.png",
+        "sha256": "b2dc7ed4fe0934e4cb6ab0a89c4fa497b86f8d9a58e9c124d5d2993b4b37d191",
+        "bytes": 105943,
+        "phase": 1.05
+      }
+    },
+    {
+      "id": "lightning-branch",
+      "title": "分岐稲妻",
+      "timingProfile": {
+        "peakTime": 0.92,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.42,
+            "label": "gather"
+          },
+          {
+            "time": 0.76,
+            "label": "commit"
+          },
+          {
+            "time": 0.92,
+            "label": "peak"
+          },
+          {
+            "time": 0.94,
+            "label": "release"
+          },
+          {
+            "time": 1.08,
+            "label": "peak"
+          },
+          {
+            "time": 1.34,
+            "label": "falloff"
+          },
+          {
+            "time": 1.82,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "lightning-branch-phase-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 1.25,
+          "file": "lightning-branch-phase-1.png",
+          "sha256": "5c4e27892a97fe06edeb13bd7f64e591a8cb268a8ad7ec8570c62c7e812cb525",
+          "bytes": 38529
+        },
+        {
+          "time": 2.25,
+          "file": "lightning-branch-phase-2.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "peakTime": 0.92,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "lightning-branch-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.42,
+          "label": "gather",
+          "file": "lightning-branch-motion-1.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.76,
+          "label": "commit",
+          "file": "lightning-branch-motion-2.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.92,
+          "label": "peak",
+          "file": "lightning-branch-motion-3.png",
+          "sha256": "a8ef616edc609b143de84952d112487dc011e1d6e8dcd879a77df66745c344bc",
+          "bytes": 42817
+        },
+        {
+          "time": 0.94,
+          "label": "release",
+          "file": "lightning-branch-motion-4.png",
+          "sha256": "cd5b8f7ddfd7a33aed1a9d62b529c42c2c6ff5526a5c7ce8b8a8b2467ed25464",
+          "bytes": 41881
+        },
+        {
+          "time": 1.08,
+          "label": "peak",
+          "file": "lightning-branch-motion-5.png",
+          "sha256": "682b9f02c9504b9e7a1355834007458f0630bb9ac3ff3e0f7247e6fc62eab2a3",
+          "bytes": 39552
+        },
+        {
+          "time": 1.34,
+          "label": "falloff",
+          "file": "lightning-branch-motion-6.png",
+          "sha256": "10815eaa6b7a107ba5e41689615b256fd21889f2ebeaac23074a83ce86517794",
+          "bytes": 38583
+        },
+        {
+          "time": 1.82,
+          "label": "afterglow",
+          "file": "lightning-branch-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "lightning-branch-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 0.92,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 33,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 32,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 152,
+          "materials": 30,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 132,
+          "effectParts": 136,
+          "effectMaterials": 24,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 288,
+          "materials": 54,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 223,
+          "effectParts": 272,
+          "effectMaterials": 48,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 33,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 32,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 33,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 32,
+          "effectParts": 17,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "lightning-branch-side.png",
+        "sha256": "0887bb8ce5043e0f40fda955b1400bc96d3afb072e7a158b97be07b9bdfa38d7",
+        "bytes": 18484
+      },
+      "peakSideCapture": {
+        "file": "lightning-branch-peak-side.png",
+        "sha256": "988c9b74faecf0f9b72b4c227335722115bc97be4f85054df87d66c63e6d1595",
+        "bytes": 19386
+      },
+      "thumbnailCapture": {
+        "file": "lightning-branch.png",
+        "sha256": "a8ef616edc609b143de84952d112487dc011e1d6e8dcd879a77df66745c344bc",
+        "bytes": 42817,
+        "phase": 0.92
+      }
+    },
+    {
+      "id": "lightning-cage",
+      "title": "雷檻",
+      "timingProfile": {
+        "peakTime": 1.08,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.42,
+            "label": "gather"
+          },
+          {
+            "time": 0.76,
+            "label": "commit"
+          },
+          {
+            "time": 0.94,
+            "label": "release"
+          },
+          {
+            "time": 1.08,
+            "label": "peak"
+          },
+          {
+            "time": 1.34,
+            "label": "falloff"
+          },
+          {
+            "time": 1.82,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "lightning-cage-phase-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 1.25,
+          "file": "lightning-cage-phase-1.png",
+          "sha256": "0882adadcbcdeaa93da5fb5ee2f31e6af89e2193f1f3a58454e0985371d9df17",
+          "bytes": 57656
+        },
+        {
+          "time": 2.25,
+          "file": "lightning-cage-phase-2.png",
+          "sha256": "8caae206a2ea4268532d16e09cd0330d04978a6cf39d02b56968b60b8f038092",
+          "bytes": 58825
+        }
+      ],
+      "peakTime": 1.08,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "lightning-cage-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.42,
+          "label": "gather",
+          "file": "lightning-cage-motion-1.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.76,
+          "label": "commit",
+          "file": "lightning-cage-motion-2.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.94,
+          "label": "release",
+          "file": "lightning-cage-motion-3.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 1.08,
+          "label": "peak",
+          "file": "lightning-cage-motion-4.png",
+          "sha256": "fa9fbf78f33e8f826af477f04aab8b81a568d38888de9f3a85889e3c245fa284",
+          "bytes": 64041
+        },
+        {
+          "time": 1.34,
+          "label": "falloff",
+          "file": "lightning-cage-motion-5.png",
+          "sha256": "0d1e916bc43459834550c6d82b62691428b2164e61659d0c344e2a9217c2a9fb",
+          "bytes": 62044
+        },
+        {
+          "time": 1.82,
+          "label": "afterglow",
+          "file": "lightning-cage-motion-6.png",
+          "sha256": "f74b579784c1498c1b0984e9723a17488fec35e0474b629aefb6f2a3f5ba658f",
+          "bytes": 61340
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "lightning-cage-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.08,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 40,
+          "materials": 8,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 39,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 208,
+          "materials": 22,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 185,
+          "effectParts": 192,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 400,
+          "materials": 38,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 322,
+          "effectParts": 384,
+          "effectMaterials": 32,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 40,
+          "materials": 8,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 39,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 40,
+          "materials": 8,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 39,
+          "effectParts": 24,
+          "effectMaterials": 2,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "lightning-cage-side.png",
+        "sha256": "409e3ae23a7ed9d46de086a7aa958514d75e35fb6294407e1fff94d41e6a7f0e",
+        "bytes": 56424
+      },
+      "peakSideCapture": {
+        "file": "lightning-cage-peak-side.png",
+        "sha256": "f8668a8c86a2a0f938ac2a2ebecd7e85bd08a664ed269045cee885c6d72d9c4d",
+        "bytes": 66274
+      },
+      "thumbnailCapture": {
+        "file": "lightning-cage.png",
+        "sha256": "fa9fbf78f33e8f826af477f04aab8b81a568d38888de9f3a85889e3c245fa284",
+        "bytes": 64041,
+        "phase": 1.08
+      }
+    },
+    {
+      "id": "ice-burst",
+      "title": "氷晶バースト",
+      "timingProfile": {
+        "peakTime": 1.18,
+        "samples": [
+          {
+            "time": 0,
+            "label": "clear"
+          },
+          {
+            "time": 0.2,
+            "label": "foot restraint"
+          },
+          {
+            "time": 0.48,
+            "label": "lances prime"
+          },
+          {
+            "time": 0.58,
+            "label": "lances strike"
+          },
+          {
+            "time": 1.18,
+            "label": "hold"
+          },
+          {
+            "time": 1.6,
+            "label": "cold weight"
+          },
+          {
+            "time": 2.1,
+            "label": "ground mist"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "ice-burst-phase-0.png",
+          "sha256": "76f4e734c6dea180d062844c2c478101c960f5de50bd4ccff01bde8a5d43d455",
+          "bytes": 42543
+        },
+        {
+          "time": 1.25,
+          "file": "ice-burst-phase-1.png",
+          "sha256": "7c997c637944069d48f8197fffb24a77d22cf87be96df13b5fdc4abfca7498dd",
+          "bytes": 71556
+        },
+        {
+          "time": 2.25,
+          "file": "ice-burst-phase-2.png",
+          "sha256": "57c93bfeab9393e4e31dcb939c645748543fd7c17fb1aaba37b90876587813cd",
+          "bytes": 74506
+        }
+      ],
+      "peakTime": 1.18,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "clear",
+          "file": "ice-burst-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.2,
+          "label": "foot restraint",
+          "file": "ice-burst-motion-1.png",
+          "sha256": "f6bb6bb7f6a0339269849f906161271411803fb289023e9845a3ee05663a0dbd",
+          "bytes": 13881
+        },
+        {
+          "time": 0.48,
+          "label": "lances prime",
+          "file": "ice-burst-motion-2.png",
+          "sha256": "eedca7b9ada6b958a22443b2a05c3bbffd8af7914a090b821f41f9c30e71ddd3",
+          "bytes": 28196
+        },
+        {
+          "time": 0.58,
+          "label": "lances strike",
+          "file": "ice-burst-motion-3.png",
+          "sha256": "840acfadd56c29f2ea9307a0e1dcf1a6f4e104fa10b17eb059c7364c103a7b10",
+          "bytes": 36965
+        },
+        {
+          "time": 1.18,
+          "label": "hold",
+          "file": "ice-burst-motion-4.png",
+          "sha256": "7f68f76726d5e969f697c3d9afda73f1a9536efbbdefdead9d92c49179cf2c60",
+          "bytes": 69658
+        },
+        {
+          "time": 1.6,
+          "label": "cold weight",
+          "file": "ice-burst-motion-5.png",
+          "sha256": "c010d03882d57552b3715108f153d9f3f5de8fb5c0c79c346ea5e19c31ae14aa",
+          "bytes": 74293
+        },
+        {
+          "time": 2.1,
+          "label": "ground mist",
+          "file": "ice-burst-motion-6.png",
+          "sha256": "65f1f77e445d3e50747798ea23626029edb688636aa4729ee2d783644f240daa",
+          "bytes": 74565
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "ice-burst-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.18,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 48,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 47,
+          "effectParts": 32,
+          "effectMaterials": 8,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 272,
+          "materials": 70,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 228,
+          "effectParts": 256,
+          "effectMaterials": 64,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 528,
+          "materials": 134,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 378,
+          "effectParts": 512,
+          "effectMaterials": 128,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 48,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 47,
+          "effectParts": 32,
+          "effectMaterials": 8,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 48,
+          "materials": 14,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 47,
+          "effectParts": 32,
+          "effectMaterials": 8,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "ice-burst-side.png",
+        "sha256": "d8d5460dde51f5bc1e7742875a00f01465c494b13131a746883128188ca850cc",
+        "bytes": 61465
+      },
+      "peakSideCapture": {
+        "file": "ice-burst-peak-side.png",
+        "sha256": "efc40140a14e049095f17442aeecb8f81c743abd72e879420bac67e8eda292d0",
+        "bytes": 58336
+      },
+      "thumbnailCapture": {
+        "file": "ice-burst.png",
+        "sha256": "7f68f76726d5e969f697c3d9afda73f1a9536efbbdefdead9d92c49179cf2c60",
+        "bytes": 69658,
+        "phase": 1.18
+      }
+    },
+    {
+      "id": "ice-shatter",
+      "title": "砕氷の尾",
+      "timingProfile": {
+        "peakTime": 1.12,
+        "samples": [
+          {
+            "time": 0,
+            "label": "clear"
+          },
+          {
+            "time": 0.3,
+            "label": "compression"
+          },
+          {
+            "time": 0.8,
+            "label": "fracture warning"
+          },
+          {
+            "time": 1,
+            "label": "burst"
+          },
+          {
+            "time": 1.08,
+            "label": "shard launch"
+          },
+          {
+            "time": 1.12,
+            "label": "peak"
+          },
+          {
+            "time": 1.5,
+            "label": "ballistic fall"
+          },
+          {
+            "time": 2.1,
+            "label": "frost tail"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "ice-shatter-phase-0.png",
+          "sha256": "442e00496c60ae8dfc897af63c71944a8d1677ecce38e0318b29c2cb5856797b",
+          "bytes": 35682
+        },
+        {
+          "time": 1.25,
+          "file": "ice-shatter-phase-1.png",
+          "sha256": "6b9020b0180812ee62e1fd8f9724935b6d5db70870a071d65d253d9ae7256c43",
+          "bytes": 53129
+        },
+        {
+          "time": 2.25,
+          "file": "ice-shatter-phase-2.png",
+          "sha256": "33d6b80b92da1aa58327102c672ec663c6f05e5d9b4265dd4faa2be558a9d762",
+          "bytes": 46595
+        }
+      ],
+      "peakTime": 1.12,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "clear",
+          "file": "ice-shatter-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.3,
+          "label": "compression",
+          "file": "ice-shatter-motion-1.png",
+          "sha256": "00aa610c30c6b96044ec187ab44049d77baf92155f241e5f398fdf00b478337a",
+          "bytes": 17654
+        },
+        {
+          "time": 0.8,
+          "label": "fracture warning",
+          "file": "ice-shatter-motion-2.png",
+          "sha256": "e72d783d66fd193987698201ad25092a805206929741b1a7de15d52aaad6689d",
+          "bytes": 36204
+        },
+        {
+          "time": 1,
+          "label": "burst",
+          "file": "ice-shatter-motion-3.png",
+          "sha256": "e015f063b58fa6840b4c1f414d387f3d760f71cf7bd1374566473f506d306b85",
+          "bytes": 52752
+        },
+        {
+          "time": 1.08,
+          "label": "shard launch",
+          "file": "ice-shatter-motion-4.png",
+          "sha256": "b73f7ff1758093a3a2939ae31b3c43f63fa68698014e1f5e88f7a4d0b3027e36",
+          "bytes": 55154
+        },
+        {
+          "time": 1.12,
+          "label": "peak",
+          "file": "ice-shatter-motion-5.png",
+          "sha256": "8f3b01c5b2b7daa96cb20a068f33b5119770321fe10a994d367ff4d307b08817",
+          "bytes": 54653
+        },
+        {
+          "time": 1.5,
+          "label": "ballistic fall",
+          "file": "ice-shatter-motion-6.png",
+          "sha256": "3f56ccfe1c599d5fd0fb6a7364caeb730e4bba427cd56df6b4bf59de5e2835f8",
+          "bytes": 53757
+        },
+        {
+          "time": 2.1,
+          "label": "frost tail",
+          "file": "ice-shatter-motion-7.png",
+          "sha256": "2673bf2116059ab8c0ce7f283025d8f45858fdffed9515e0f99d01b583faf5d3",
+          "bytes": 53428
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "ice-shatter-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.12,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 50,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 49,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 288,
+          "materials": 30,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 224,
+          "effectParts": 272,
+          "effectMaterials": 24,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 560,
+          "materials": 54,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 387,
+          "effectParts": 544,
+          "effectMaterials": 48,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 50,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 49,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 50,
+          "materials": 9,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 49,
+          "effectParts": 34,
+          "effectMaterials": 3,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "ice-shatter-side.png",
+        "sha256": "2773d01b4e5ec0f9d59bfd1f1551cbed0c344a06f11fd3b28e170aea8bff6587",
+        "bytes": 44475
+      },
+      "peakSideCapture": {
+        "file": "ice-shatter-peak-side.png",
+        "sha256": "7389915bd5864c37f95f8c26a7c4848f0ce517b503f829ff34c5841f19c60c50",
+        "bytes": 44406
+      },
+      "thumbnailCapture": {
+        "file": "ice-shatter.png",
+        "sha256": "8f3b01c5b2b7daa96cb20a068f33b5119770321fe10a994d367ff4d307b08817",
+        "bytes": 54653,
+        "phase": 1.12
+      }
+    },
+    {
+      "id": "heal-helix",
+      "title": "回復螺旋",
+      "timingProfile": {
+        "peakTime": 1.62,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.62,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "heal-helix-phase-0.png",
+          "sha256": "0002cf436b028f4bd77ee8a162bd15d22e11ffbdce4b63f84b64f700ef12f1f8",
+          "bytes": 25871
+        },
+        {
+          "time": 1.25,
+          "file": "heal-helix-phase-1.png",
+          "sha256": "e7a4b6ed22994ddb2420e6c515a626a94d000844c205d4564e9a2fb6d1defbe1",
+          "bytes": 25822
+        },
+        {
+          "time": 2.25,
+          "file": "heal-helix-phase-2.png",
+          "sha256": "60ac408e95660933b39b7c282afdba97a72fb06c59d4280b643c1114e9774cd8",
+          "bytes": 26311
+        }
+      ],
+      "peakTime": 1.62,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "heal-helix-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "heal-helix-motion-1.png",
+          "sha256": "5abd7acfe7441784663e37ceb15f08c058d592657a563b4f14c8ab8d1125bdb4",
+          "bytes": 24122
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "heal-helix-motion-2.png",
+          "sha256": "9bd4fdffd532c3a100df4d74905c6424c42d4e658427526efb7376ffaec4e6cb",
+          "bytes": 25623
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "heal-helix-motion-3.png",
+          "sha256": "56b759a7955c33220b1b969773bec2f58426501c7e2301586416df847a0c5108",
+          "bytes": 25753
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "heal-helix-motion-4.png",
+          "sha256": "4989adf0e5eb660dd661e5c68240f2a1aedc311bd1a395b533484e517a03197f",
+          "bytes": 26040
+        },
+        {
+          "time": 1.62,
+          "label": "peak",
+          "file": "heal-helix-motion-5.png",
+          "sha256": "bb63baa4f8409a887c88f41821221b4a2cb2141cb37b419ed769feaaa241b445",
+          "bytes": 26612
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "heal-helix-motion-6.png",
+          "sha256": "055ae1b1c91164a8c0a01e180e25498e3f67305feaa9b7e1f1b80c9acda21e32",
+          "bytes": 26216
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "heal-helix-motion-7.png",
+          "sha256": "b82b645564185d4e804bb89f7dc1061357fa65b29dd81e2b7b0c84bc6a7245cb",
+          "bytes": 25425
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "heal-helix-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.62,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 38,
+          "materials": 28,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 37,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 192,
+          "materials": 182,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 146,
+          "effectParts": 176,
+          "effectMaterials": 176,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 368,
+          "materials": 358,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 264,
+          "effectParts": 352,
+          "effectMaterials": 352,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 38,
+          "materials": 28,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 37,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 38,
+          "materials": 28,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 37,
+          "effectParts": 22,
+          "effectMaterials": 22,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "heal-helix-side.png",
+        "sha256": "17b8e4098a00f6c818974111649f131e7166d923c000aced714ae2fc6e5849eb",
+        "bytes": 23316
+      },
+      "peakSideCapture": {
+        "file": "heal-helix-peak-side.png",
+        "sha256": "3b0ded33c7f44cf8856d61d95b75232b9700b8a3ada723342b48bd87f01da6ed",
+        "bytes": 22774
+      },
+      "thumbnailCapture": {
+        "file": "heal-helix.png",
+        "sha256": "bb63baa4f8409a887c88f41821221b4a2cb2141cb37b419ed769feaaa241b445",
+        "bytes": 26612,
+        "phase": 1.62
+      }
+    },
+    {
+      "id": "heal-petals",
+      "title": "花弁の祈り",
+      "timingProfile": {
+        "peakTime": 1.48,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.48,
+            "label": "peak"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "heal-petals-phase-0.png",
+          "sha256": "6ecf6a471ad7fcf4e43b3b2475067eb30004c170d5e368a31edbade7684ec1b2",
+          "bytes": 29069
+        },
+        {
+          "time": 1.25,
+          "file": "heal-petals-phase-1.png",
+          "sha256": "880bad461cac885343794fa8c14e9ca895e677601a24c5c22338dfe01c8dc567",
+          "bytes": 34637
+        },
+        {
+          "time": 2.25,
+          "file": "heal-petals-phase-2.png",
+          "sha256": "2731dcb79308792b0262879a38d3067a351d6ddc2dcea304ddf02de29125bb59",
+          "bytes": 30106
+        }
+      ],
+      "peakTime": 1.48,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "heal-petals-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "heal-petals-motion-1.png",
+          "sha256": "dd2e056f33183ff1a11441c750404a352cdfc259263a7143b06428ee0feb3293",
+          "bytes": 28382
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "heal-petals-motion-2.png",
+          "sha256": "9c2b0a2ecb90796ee8fa54bbe51432b7324d7d780d8ea73bdf461bb5c2a5758f",
+          "bytes": 30062
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "heal-petals-motion-3.png",
+          "sha256": "cd3d106192a0201504050b8b995d3e65711609e1bea2805511d109520620e05c",
+          "bytes": 33796
+        },
+        {
+          "time": 1.48,
+          "label": "peak",
+          "file": "heal-petals-motion-4.png",
+          "sha256": "7cfbdc800ec39269ad7e7c16a72ee675ede40d49e36d38277028eb35d55af35e",
+          "bytes": 36554
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "heal-petals-motion-5.png",
+          "sha256": "642c1f749eae3a0653ef962e755dcd35ecb143ebe81be1bd26b957d7babd2f89",
+          "bytes": 36565
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "heal-petals-motion-6.png",
+          "sha256": "31d13065ceccc4ee840b835cc774331f03c3f9c7d6ec2b50ef65a9e7185e7f28",
+          "bytes": 33356
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "heal-petals-motion-7.png",
+          "sha256": "9799ddc10d2f1abbee1e53ec15f9f8a3db6a44e00d6afeda1726aa405f27ea6e",
+          "bytes": 29616
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "heal-petals-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.48,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 32,
+          "materials": 22,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 31,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 144,
+          "materials": 134,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 117,
+          "effectParts": 128,
+          "effectMaterials": 128,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 272,
+          "materials": 262,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 209,
+          "effectParts": 256,
+          "effectMaterials": 256,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 32,
+          "materials": 22,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 31,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 32,
+          "materials": 22,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 31,
+          "effectParts": 16,
+          "effectMaterials": 16,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "heal-petals-side.png",
+        "sha256": "ca378bbcc9cc7d49c435aab4a4293bca8ae2b12d4fd44e71d529330bebb5cc1e",
+        "bytes": 30453
+      },
+      "peakSideCapture": {
+        "file": "heal-petals-peak-side.png",
+        "sha256": "b11688b5e54ff015d97c4f5dcb34fced9a16aceeead9cac0f1e96b883de53d59",
+        "bytes": 30915
+      },
+      "thumbnailCapture": {
+        "file": "heal-petals.png",
+        "sha256": "7cfbdc800ec39269ad7e7c16a72ee675ede40d49e36d38277028eb35d55af35e",
+        "bytes": 36554,
+        "phase": 1.48
+      }
+    },
+    {
+      "id": "portal-vortex",
+      "title": "深度渦",
+      "timingProfile": {
+        "peakTime": 1.5,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "portal-vortex-phase-0.png",
+          "sha256": "1e547abb1bb5eb60d64966c4b60938b74ac8051da5e83e95fb4728b152d108c2",
+          "bytes": 15704
+        },
+        {
+          "time": 1.25,
+          "file": "portal-vortex-phase-1.png",
+          "sha256": "b9416aa6d964cef59c0226b37f6cfdc6ffadc2a482637ea48f7b5b53c17e681b",
+          "bytes": 32464
+        },
+        {
+          "time": 2.25,
+          "file": "portal-vortex-phase-2.png",
+          "sha256": "ccec41d266ae8c5726980e97ffe77d01f32c51960e141f01ca328882a50f32eb",
+          "bytes": 36892
+        }
+      ],
+      "peakTime": 1.5,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "portal-vortex-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "portal-vortex-motion-1.png",
+          "sha256": "c4628320bca2c97c17069b06ccc3967abbce913a3c04af9560e0b2d75390a10f",
+          "bytes": 15351
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "portal-vortex-motion-2.png",
+          "sha256": "30b3cb6ac5099731443c053a3b9bb74a0ba2b9b502cc468bdbaa4a5c6cfc80b3",
+          "bytes": 16007
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "portal-vortex-motion-3.png",
+          "sha256": "d2923d335f97124c9b52b1af81d9e5ea3ebe8440e120fa02d0aa9f03d6615502",
+          "bytes": 28180
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "portal-vortex-motion-4.png",
+          "sha256": "ccec41d266ae8c5726980e97ffe77d01f32c51960e141f01ca328882a50f32eb",
+          "bytes": 36892
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "portal-vortex-motion-5.png",
+          "sha256": "ccec41d266ae8c5726980e97ffe77d01f32c51960e141f01ca328882a50f32eb",
+          "bytes": 36892
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "portal-vortex-motion-6.png",
+          "sha256": "c8129093ca1ab4a29aa674d8a10f0af1dd37cbe96e714f764ca8d016ce9914e6",
+          "bytes": 36808
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "portal-vortex-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.5,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 25,
+          "materials": 15,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 24,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 88,
+          "materials": 78,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 87,
+          "effectParts": 72,
+          "effectMaterials": 72,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 160,
+          "materials": 150,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 137,
+          "effectParts": 144,
+          "effectMaterials": 144,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 25,
+          "materials": 15,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 24,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 25,
+          "materials": 15,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 24,
+          "effectParts": 9,
+          "effectMaterials": 9,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "portal-vortex-side.png",
+        "sha256": "d605d3d72e5f287429583c6877a6079e43c1bf6bf7e972a71ba010086d9b5962",
+        "bytes": 32575
+      },
+      "peakSideCapture": {
+        "file": "portal-vortex-peak-side.png",
+        "sha256": "b7f0a863b472e3622d29bd47812a95709670062a9461f877fdfe8299cd1626ed",
+        "bytes": 38096
+      },
+      "thumbnailCapture": {
+        "file": "portal-vortex.png",
+        "sha256": "ccec41d266ae8c5726980e97ffe77d01f32c51960e141f01ca328882a50f32eb",
+        "bytes": 36892,
+        "phase": 1.5
+      }
+    },
+    {
+      "id": "portal-runes",
+      "title": "軌道ルーン",
+      "timingProfile": {
+        "peakTime": 1.42,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.42,
+            "label": "peak"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "portal-runes-phase-0.png",
+          "sha256": "a5bc5b58a64e51490e5cebf979cb1db950cf3f22952e153399752b5e2c12e715",
+          "bytes": 40191
+        },
+        {
+          "time": 1.25,
+          "file": "portal-runes-phase-1.png",
+          "sha256": "7e753a41a24a194d7e814dec0a666a5fd8accca91611950c9551d6e8711021f8",
+          "bytes": 55571
+        },
+        {
+          "time": 2.25,
+          "file": "portal-runes-phase-2.png",
+          "sha256": "2ed3f31361adcf67b66578da31bf5a10c35479df2d46ab86c45c8b318cb39031",
+          "bytes": 55519
+        }
+      ],
+      "peakTime": 1.42,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "portal-runes-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "portal-runes-motion-1.png",
+          "sha256": "6caf24e7ccc976e1c1d9884ba0f3eb5c6f889fc029e272e6e7f6a3c448b67188",
+          "bytes": 24333
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "portal-runes-motion-2.png",
+          "sha256": "e2f31efc0756c91c1d0f8d4ce43ff87015efd3a9024f6a370819a677953ab8fc",
+          "bytes": 50247
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "portal-runes-motion-3.png",
+          "sha256": "fc69094699787a78ccbfaf07960f031186410a653bf2647d9bc6b0f3d164fcb2",
+          "bytes": 55510
+        },
+        {
+          "time": 1.42,
+          "label": "peak",
+          "file": "portal-runes-motion-4.png",
+          "sha256": "7e753a41a24a194d7e814dec0a666a5fd8accca91611950c9551d6e8711021f8",
+          "bytes": 55571
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "portal-runes-motion-5.png",
+          "sha256": "7e753a41a24a194d7e814dec0a666a5fd8accca91611950c9551d6e8711021f8",
+          "bytes": 55571
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "portal-runes-motion-6.png",
+          "sha256": "7e753a41a24a194d7e814dec0a666a5fd8accca91611950c9551d6e8711021f8",
+          "bytes": 55571
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "portal-runes-motion-7.png",
+          "sha256": "0adebc8573373db36deaef2a7efd9334c45fa0bf1d696b3528a323c52b5b9d7f",
+          "bytes": 55349
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "portal-runes-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.42,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 29,
+          "materials": 19,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 28,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 120,
+          "materials": 110,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 99,
+          "effectParts": 104,
+          "effectMaterials": 104,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 224,
+          "materials": 214,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 168,
+          "effectParts": 208,
+          "effectMaterials": 208,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 29,
+          "materials": 19,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 28,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 29,
+          "materials": 19,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 28,
+          "effectParts": 13,
+          "effectMaterials": 13,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "portal-runes-side.png",
+        "sha256": "7fa09fd75329d349afdc8d591475289632af74777d5e0d05a1efb2c3bb4ec83b",
+        "bytes": 12615
+      },
+      "peakSideCapture": {
+        "file": "portal-runes-peak-side.png",
+        "sha256": "7fa09fd75329d349afdc8d591475289632af74777d5e0d05a1efb2c3bb4ec83b",
+        "bytes": 12615
+      },
+      "thumbnailCapture": {
+        "file": "portal-runes.png",
+        "sha256": "7e753a41a24a194d7e814dec0a666a5fd8accca91611950c9551d6e8711021f8",
+        "bytes": 55571,
+        "phase": 1.42
+      }
+    },
+    {
+      "id": "shield-fresnel",
+      "title": "フレネル盾",
+      "timingProfile": {
+        "peakTime": 1.1,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.38,
+            "label": "gather"
+          },
+          {
+            "time": 0.78,
+            "label": "commit"
+          },
+          {
+            "time": 1.1,
+            "label": "peak"
+          },
+          {
+            "time": 1.16,
+            "label": "release"
+          },
+          {
+            "time": 1.5,
+            "label": "peak"
+          },
+          {
+            "time": 1.92,
+            "label": "falloff"
+          },
+          {
+            "time": 2.36,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "shield-fresnel-phase-0.png",
+          "sha256": "7e25d2d18ca1e55ecfec554f6354d201d6171645fde774358520bfbe3bc8558a",
+          "bytes": 47195
+        },
+        {
+          "time": 1.25,
+          "file": "shield-fresnel-phase-1.png",
+          "sha256": "f97132a564ebc7899b8a3ee5dab1d4f51d6ec598d18158a655bcc3c2747c26cc",
+          "bytes": 48333
+        },
+        {
+          "time": 2.25,
+          "file": "shield-fresnel-phase-2.png",
+          "sha256": "b46764e56277206645492381a6fb8f639d9ad231e4968739cf584ad69faeb6ab",
+          "bytes": 47070
+        }
+      ],
+      "peakTime": 1.1,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "shield-fresnel-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.38,
+          "label": "gather",
+          "file": "shield-fresnel-motion-1.png",
+          "sha256": "33676ae6f6aab6e8ac24d892e6b658de380001f567e46ff38c295e9cbb4a553e",
+          "bytes": 28049
+        },
+        {
+          "time": 0.78,
+          "label": "commit",
+          "file": "shield-fresnel-motion-2.png",
+          "sha256": "7f3b939121aff92dd2c015e6f2253c2bc83bf8a3d1d3cdfb968864e3bdf882ad",
+          "bytes": 47231
+        },
+        {
+          "time": 1.1,
+          "label": "peak",
+          "file": "shield-fresnel-motion-3.png",
+          "sha256": "4b034022674ef47c0bd83187ab7efb4aeed7f828c80a350bcc0f5e754e7b2fe0",
+          "bytes": 53458
+        },
+        {
+          "time": 1.16,
+          "label": "release",
+          "file": "shield-fresnel-motion-4.png",
+          "sha256": "531667dbb0a2880a47288bf738fb9b06a08695ae3657c58d938b2facab4c0805",
+          "bytes": 51622
+        },
+        {
+          "time": 1.5,
+          "label": "peak",
+          "file": "shield-fresnel-motion-5.png",
+          "sha256": "a46061ad930d898b6ca7b65b4147c0d71e6f2291ab413a698efc637b283177fe",
+          "bytes": 47072
+        },
+        {
+          "time": 1.92,
+          "label": "falloff",
+          "file": "shield-fresnel-motion-6.png",
+          "sha256": "4b9660276a434918a695869d7073785b6020d1c3a7513ba67f882321569f9831",
+          "bytes": 47174
+        },
+        {
+          "time": 2.36,
+          "label": "afterglow",
+          "file": "shield-fresnel-motion-7.png",
+          "sha256": "24208d4655cb511947003530aabdd4f6ae1d3b20bac9310b6b5049e1996f3853",
+          "bytes": 47073
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "shield-fresnel-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.1,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 20,
+          "materials": 10,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 19,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 48,
+          "materials": 38,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 46,
+          "effectParts": 32,
+          "effectMaterials": 32,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 80,
+          "materials": 70,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 70,
+          "effectParts": 64,
+          "effectMaterials": 64,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 20,
+          "materials": 10,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 19,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 20,
+          "materials": 10,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 19,
+          "effectParts": 4,
+          "effectMaterials": 4,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "shield-fresnel-side.png",
+        "sha256": "ac3f0665e4a126881e0778453743da5a7f82dad32478402cf9c402a5ea53dbb3",
+        "bytes": 44767
+      },
+      "peakSideCapture": {
+        "file": "shield-fresnel-peak-side.png",
+        "sha256": "91397c3fe3df4ce96a5fee635ccd967e350bc45a6159bf7caeada60b861bc0d9",
+        "bytes": 49939
+      },
+      "thumbnailCapture": {
+        "file": "shield-fresnel.png",
+        "sha256": "4b034022674ef47c0bd83187ab7efb4aeed7f828c80a350bcc0f5e754e7b2fe0",
+        "bytes": 53458,
+        "phase": 1.1
+      }
+    },
+    {
+      "id": "shield-impact",
+      "title": "衝撃波シールド",
+      "timingProfile": {
+        "peakTime": 1,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.42,
+            "label": "gather"
+          },
+          {
+            "time": 0.76,
+            "label": "commit"
+          },
+          {
+            "time": 0.94,
+            "label": "release"
+          },
+          {
+            "time": 1,
+            "label": "peak"
+          },
+          {
+            "time": 1.08,
+            "label": "peak"
+          },
+          {
+            "time": 1.34,
+            "label": "falloff"
+          },
+          {
+            "time": 1.82,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "shield-impact-phase-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 1.25,
+          "file": "shield-impact-phase-1.png",
+          "sha256": "41a4958d88409d168e7e38c638e3e1597d34a538663acc92488909278e1f04f6",
+          "bytes": 40082
+        },
+        {
+          "time": 2.25,
+          "file": "shield-impact-phase-2.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "peakTime": 1,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "shield-impact-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.42,
+          "label": "gather",
+          "file": "shield-impact-motion-1.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.76,
+          "label": "commit",
+          "file": "shield-impact-motion-2.png",
+          "sha256": "45a462825f3bff535e25ebd773e165911ae9214e5ee0d18e51c63d30044af187",
+          "bytes": 15799
+        },
+        {
+          "time": 0.94,
+          "label": "release",
+          "file": "shield-impact-motion-3.png",
+          "sha256": "41a4958d88409d168e7e38c638e3e1597d34a538663acc92488909278e1f04f6",
+          "bytes": 40082
+        },
+        {
+          "time": 1,
+          "label": "peak",
+          "file": "shield-impact-motion-4.png",
+          "sha256": "41a4958d88409d168e7e38c638e3e1597d34a538663acc92488909278e1f04f6",
+          "bytes": 40082
+        },
+        {
+          "time": 1.08,
+          "label": "peak",
+          "file": "shield-impact-motion-5.png",
+          "sha256": "41a4958d88409d168e7e38c638e3e1597d34a538663acc92488909278e1f04f6",
+          "bytes": 40082
+        },
+        {
+          "time": 1.34,
+          "label": "falloff",
+          "file": "shield-impact-motion-6.png",
+          "sha256": "fc26d571ba5ff184516eea04106b50199c5833447131171acdbf3351bdcfef4b",
+          "bytes": 38834
+        },
+        {
+          "time": 1.82,
+          "label": "afterglow",
+          "file": "shield-impact-motion-7.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "shield-impact-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 27,
+          "materials": 17,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 104,
+          "materials": 94,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 98,
+          "effectParts": 88,
+          "effectMaterials": 88,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 192,
+          "materials": 182,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 165,
+          "effectParts": 176,
+          "effectMaterials": 176,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 27,
+          "materials": 17,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 27,
+          "materials": 17,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 26,
+          "effectParts": 11,
+          "effectMaterials": 11,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "shield-impact-side.png",
+        "sha256": "2e6085dcd409cc26a8a4faa572c839aae143087f6ab85b09ac2ecee5bd3c0b39",
+        "bytes": 60081
+      },
+      "peakSideCapture": {
+        "file": "shield-impact-peak-side.png",
+        "sha256": "2e6085dcd409cc26a8a4faa572c839aae143087f6ab85b09ac2ecee5bd3c0b39",
+        "bytes": 60081
+      },
+      "thumbnailCapture": {
+        "file": "shield-impact.png",
+        "sha256": "41a4958d88409d168e7e38c638e3e1597d34a538663acc92488909278e1f04f6",
+        "bytes": 40082,
+        "phase": 1
+      }
+    },
+    {
+      "id": "slash-ribbon",
+      "title": "軌跡リボン",
+      "timingProfile": {
+        "peakTime": 0.96,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.42,
+            "label": "gather"
+          },
+          {
+            "time": 0.76,
+            "label": "commit"
+          },
+          {
+            "time": 0.94,
+            "label": "release"
+          },
+          {
+            "time": 0.96,
+            "label": "peak"
+          },
+          {
+            "time": 1.08,
+            "label": "peak"
+          },
+          {
+            "time": 1.34,
+            "label": "falloff"
+          },
+          {
+            "time": 1.82,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "slash-ribbon-phase-0.png",
+          "sha256": "8307f3250b6243fae6a696a1e4acc09960461b30c3ee0cf572ed11a071ca2807",
+          "bytes": 17826
+        },
+        {
+          "time": 1.25,
+          "file": "slash-ribbon-phase-1.png",
+          "sha256": "bc646a279b68caa5a5d9d54dcfcd6359a81bfb8440802d863ca130eae076726d",
+          "bytes": 32382
+        },
+        {
+          "time": 2.25,
+          "file": "slash-ribbon-phase-2.png",
+          "sha256": "9d862e11c297701c56b1b72285c6e77792fd8465bfef2611a074a28edc9af3fd",
+          "bytes": 25475
+        }
+      ],
+      "peakTime": 0.96,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "slash-ribbon-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.42,
+          "label": "gather",
+          "file": "slash-ribbon-motion-1.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.76,
+          "label": "commit",
+          "file": "slash-ribbon-motion-2.png",
+          "sha256": "2b48458971e6197528e99220d91d9bef56cabee19c57bba5a947bf5e8e0830d4",
+          "bytes": 28571
+        },
+        {
+          "time": 0.94,
+          "label": "release",
+          "file": "slash-ribbon-motion-3.png",
+          "sha256": "f03184fe7252b9febba3e0f150b69e7090d5c542965a57f1d21bee2d5c6888e7",
+          "bytes": 43630
+        },
+        {
+          "time": 0.96,
+          "label": "peak",
+          "file": "slash-ribbon-motion-4.png",
+          "sha256": "f03184fe7252b9febba3e0f150b69e7090d5c542965a57f1d21bee2d5c6888e7",
+          "bytes": 43630
+        },
+        {
+          "time": 1.08,
+          "label": "peak",
+          "file": "slash-ribbon-motion-5.png",
+          "sha256": "0eeb41dc9890fdf973193800cccd85450ae433c9e6b8496018526a15cab4a345",
+          "bytes": 42578
+        },
+        {
+          "time": 1.34,
+          "label": "falloff",
+          "file": "slash-ribbon-motion-6.png",
+          "sha256": "91895d0574d655e8fc5fdd24d5b8d02d8610c3fba927d65e4a4c0e069273ebb3",
+          "bytes": 27178
+        },
+        {
+          "time": 1.82,
+          "label": "afterglow",
+          "file": "slash-ribbon-motion-7.png",
+          "sha256": "9d862e11c297701c56b1b72285c6e77792fd8465bfef2611a074a28edc9af3fd",
+          "bytes": 25475
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "slash-ribbon-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 0.96,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "eight": {
+          "meshes": 72,
+          "materials": 62,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 23,
+          "effectParts": 56,
+          "effectMaterials": 56,
+          "effectTextures": 0
+        },
+        "sixteen": {
+          "meshes": 128,
+          "materials": 118,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 30,
+          "effectParts": 112,
+          "effectMaterials": 112,
+          "effectTextures": 0
+        },
+        "backToOne": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "repeated": {
+          "meshes": 23,
+          "materials": 13,
+          "textures": 3,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 7,
+          "effectMaterials": 7,
+          "effectTextures": 0
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "slash-ribbon-side.png",
+        "sha256": "19764161e00fc8aa9cfcda3ffa87e725d61b70bce6a06fe84e7a87f7e367ccd9",
+        "bytes": 14030
+      },
+      "peakSideCapture": {
+        "file": "slash-ribbon-peak-side.png",
+        "sha256": "6ba97a48a5d5266199404a9eb47ed6b277535906429cd410d6895f063de1b69c",
+        "bytes": 20483
+      },
+      "thumbnailCapture": {
+        "file": "slash-ribbon.png",
+        "sha256": "f03184fe7252b9febba3e0f150b69e7090d5c542965a57f1d21bee2d5c6888e7",
+        "bytes": 43630,
+        "phase": 0.96
+      }
+    },
+    {
+      "id": "slash-ink",
+      "title": "墨裂き",
+      "timingProfile": {
+        "peakTime": 1.02,
+        "samples": [
+          {
+            "time": 0,
+            "label": "anticipation"
+          },
+          {
+            "time": 0.42,
+            "label": "gather"
+          },
+          {
+            "time": 0.76,
+            "label": "commit"
+          },
+          {
+            "time": 0.94,
+            "label": "release"
+          },
+          {
+            "time": 1.02,
+            "label": "peak"
+          },
+          {
+            "time": 1.08,
+            "label": "peak"
+          },
+          {
+            "time": 1.34,
+            "label": "falloff"
+          },
+          {
+            "time": 1.82,
+            "label": "afterglow"
+          },
+          {
+            "time": 3,
+            "label": "clear"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "time": 0.65,
+          "file": "slash-ink-phase-0.png",
+          "sha256": "62b99e27981186c398782edc7515156b2ee2a50ca2ce2aaed1625a0ef24e33e2",
+          "bytes": 16379
+        },
+        {
+          "time": 1.25,
+          "file": "slash-ink-phase-1.png",
+          "sha256": "9755c40f068393eb9617cf9681ad113b80074f28e8166b0faf745669160d0b6a",
+          "bytes": 38522
+        },
+        {
+          "time": 2.25,
+          "file": "slash-ink-phase-2.png",
+          "sha256": "619a1b6765ab16e1ec1c843c04c051ca41eb4822fd2e2ad2848437ce75346a0f",
+          "bytes": 21108
+        }
+      ],
+      "peakTime": 1.02,
+      "motionSamples": [
+        {
+          "time": 0,
+          "label": "anticipation",
+          "file": "slash-ink-motion-0.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.42,
+          "label": "gather",
+          "file": "slash-ink-motion-1.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        },
+        {
+          "time": 0.76,
+          "label": "commit",
+          "file": "slash-ink-motion-2.png",
+          "sha256": "b722ff844f64f3c0c1baaa4fe0b528d7c4beb6d15eb2d687beb5f2ad5fdce6a1",
+          "bytes": 24856
+        },
+        {
+          "time": 0.94,
+          "label": "release",
+          "file": "slash-ink-motion-3.png",
+          "sha256": "5b3221742a07e358ce6c237a564a6108347dbff7345f078c2a346dd753cafee1",
+          "bytes": 40153
+        },
+        {
+          "time": 1.02,
+          "label": "peak",
+          "file": "slash-ink-motion-4.png",
+          "sha256": "731c0ba096bf7c5779ab55c50b8f9b214fa496d6108342abce9fe096790f2caf",
+          "bytes": 40574
+        },
+        {
+          "time": 1.08,
+          "label": "peak",
+          "file": "slash-ink-motion-5.png",
+          "sha256": "b63f8a83ee240a912931b76d330b91ca874ed504f992edb244f284341a19a49a",
+          "bytes": 41896
+        },
+        {
+          "time": 1.34,
+          "label": "falloff",
+          "file": "slash-ink-motion-6.png",
+          "sha256": "a1e525d13ae6418a402e6897b80515158fd6697575c26e16b46f646f18398412",
+          "bytes": 33363
+        },
+        {
+          "time": 1.82,
+          "label": "afterglow",
+          "file": "slash-ink-motion-7.png",
+          "sha256": "619a1b6765ab16e1ec1c843c04c051ca41eb4822fd2e2ad2848437ce75346a0f",
+          "bytes": 21108
+        },
+        {
+          "time": 3,
+          "label": "clear",
+          "file": "slash-ink-motion-8.png",
+          "sha256": "d3ec8223fc2abfd25735e08556d895a6528e009a57c6db0b39a28b8971486935",
+          "bytes": 13795
+        }
+      ],
+      "deterministic": true,
+      "determinism": {
+        "time": 1.02,
+        "afterArbitrarySeek": true,
+        "afterRebuild": true
+      },
+      "resources": {
+        "one": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "eight": {
+          "meshes": 80,
+          "materials": 70,
+          "textures": 11,
+          "lights": 3,
+          "activeMeshes": 23,
+          "effectParts": 64,
+          "effectMaterials": 64,
+          "effectTextures": 8
+        },
+        "sixteen": {
+          "meshes": 144,
+          "materials": 134,
+          "textures": 19,
+          "lights": 3,
+          "activeMeshes": 29,
+          "effectParts": 128,
+          "effectMaterials": 128,
+          "effectTextures": 16
+        },
+        "backToOne": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "repeated": {
+          "meshes": 24,
+          "materials": 14,
+          "textures": 4,
+          "lights": 3,
+          "activeMeshes": 16,
+          "effectParts": 8,
+          "effectMaterials": 8,
+          "effectTextures": 1
+        },
+        "restoredExactly": true
+      },
+      "sideCapture": {
+        "file": "slash-ink-side.png",
+        "sha256": "e79b5c64ed1cb2f0dc6517e7c9e773a3cc11caf59367834a7f7dbd39841f0f00",
+        "bytes": 12975
+      },
+      "peakSideCapture": {
+        "file": "slash-ink-peak-side.png",
+        "sha256": "20a6be376a336611a0b2e683dca65bd6206eb9f74cb8da14e735792ad1fb9d0f",
+        "bytes": 8929
+      },
+      "thumbnailCapture": {
+        "file": "slash-ink.png",
+        "sha256": "731c0ba096bf7c5779ab55c50b8f9b214fa496d6108342abce9fe096790f2caf",
+        "bytes": 40574,
+        "phase": 1.02
+      }
+    }
+  ],
+  "errors": [],
+  "importedAt": "2026-11-28T13:34:57.208Z",
+  "round": "round-006",
+  "exportSha256": "3f0ec336c2e74e740e19276f07f9e5e4652720f545f06b7024d9c9e0fc9419b1"
+}

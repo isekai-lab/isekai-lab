@@ -1,0 +1,19 @@
+{
+  "round": "round-007",
+  "sources": [
+    {
+      "kind": "user-direction",
+      "title": "球面へ貼り付け、球面を二重にする提案",
+      "adopt": "引火を平面から球面へ移し、内外の距離と流れの差を実画面で比較する。"
+    },
+    {
+      "kind": "own-render-and-source",
+      "title": "第6版の描画と保存ソース",
+      "path": "round-006/index.html",
+      "checked": "引火は一枚のカメラ向き密度面と細い補助リボン。側面にも同じ面を向けるため、体の裏へ回る表現ではなかった。",
+      "adopt": "発射と加算の改善を基準に保ち、引火の空間表現だけを変える。"
+    }
+  ],
+  "assetPolicy": "No new external image assets. Procedural surface density is original code. Existing licensed catalog assets are unchanged.",
+  "limit": "This experiment does not measure physical combustion or claim a commercial game's internal implementation."
+}

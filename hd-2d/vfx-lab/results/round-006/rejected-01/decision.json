@@ -1,0 +1,28 @@
+{
+  "build": "39adca0f8f0a",
+  "status": "rejected",
+  "reason": "飛翔の先端が硬い楕円と白い円盤、直撃・延焼は3本の細い刃に見え、炎の量感を失った。煙のまとまりは改善したため次候補へ継ぐ。",
+  "captures": [
+    {
+      "time": 0.34,
+      "file": "time-0.34.png",
+      "sha256": "9b40ff2c99352800664d9abbc3b772a474d27825fb4ad6df8fcc67b0bf89d7c8"
+    },
+    {
+      "time": 0.5,
+      "file": "time-0.5.png",
+      "sha256": "46c90e3c39ceabf21cd628f2f9da7ebc04e8067d8352ddb0281e9733fdec1564"
+    },
+    {
+      "time": 0.9,
+      "file": "time-0.9.png",
+      "sha256": "b2f8611a9f411191433bbafd42794773fd47a90176f735544223f6fc8e9d7f04"
+    },
+    {
+      "time": 1.55,
+      "file": "time-1.55.png",
+      "sha256": "5e98c74d8621875995760f164af21df36ca844b7cb1e91c275a79b6a1cf4d381"
+    }
+  ],
+  "sourceSnapshot": "ignored raw experiment: vfx-fireball-r6-candidate-01"
+}

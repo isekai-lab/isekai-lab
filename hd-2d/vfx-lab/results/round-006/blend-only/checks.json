@@ -1,0 +1,8 @@
+{
+  "build": "eda100e0166e",
+  "images": 16,
+  "uniqueConditions": 16,
+  "imageHashes": "passed",
+  "actualBlendModes": "passed; smoke normal in all conditions",
+  "passed": true
+}

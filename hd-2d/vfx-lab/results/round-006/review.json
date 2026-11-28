@@ -1,0 +1,77 @@
+{
+  "summary": "火球を、短い直線の飛翔、瞬間的な直撃、肩・頭への燃焼、広がる煙へ組み直しました。発光部の加算を明示し、同じ炎の連番を並べる形から、つながる流れと密度の変化へ切り替えています。",
+  "heroTimes": [
+    {
+      "time": 0.34,
+      "label": "直線の飛翔"
+    },
+    {
+      "time": 0.49,
+      "label": "短く強い直撃"
+    },
+    {
+      "time": 0.9,
+      "label": "肩・頭への延焼"
+    },
+    {
+      "time": 1.55,
+      "label": "煙への受け渡し"
+    }
+  ],
+  "observation": "Game視点で0.34秒の先端と尾、0.49秒の胸幅の主撃、0.90秒の不均等な延焼、1.55秒のまとまった煙を確認しました。主撃は0.46秒の接触直後に立ち上がり、短く強い光から弱まる燃焼へ渡ります。煙は規則的な16個の並びから3つの非同形の密度場へ変更しました。",
+  "limits": "まだ商用作品の完成品質に到達したとは判定していません。延焼と煙は主にカメラへ向く密度面で、体の裏へ巻き込む炎や流体同士の相互作用はありません。衝突の細いリボンには刃のような形が残り、煙の巻き返しと薄い周辺流も改善余地があります。音・熱歪み・ゲーム本体との合成・実機GPU性能は未検証です。",
+  "checks": {
+    "capturedBuild": "6d44ea458a9e",
+    "renderSourceHash": "246d277e58b8c26074336e55706b041bf6f3614c7a65d6f1bac60501ab7d7aad",
+    "experiments": 16,
+    "images": 243,
+    "motionImages": 147,
+    "exportErrors": 0,
+    "peakDeterminism": 16,
+    "resourcesRestored": 16,
+    "other15ImagesExactlyMatched": 221,
+    "fireBlend": "5 luminous role families ALPHA_ADD; smoke ALPHA_COMBINE",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "vfxTypecheck": "passed",
+    "vfxTests": "12/12",
+    "vfxCheck": "passed",
+    "browser": "Native Brave; actual standalone file; Game and Side; live 1x and absolute seek",
+    "responsive": "400x558 catalog layout checked; desktop restored. Not a physical phone GPU benchmark.",
+    "gpuPerformance": "not measured",
+    "reportBrowser": "Desktop + 400x558 report layout; recorded sequence play/stop; desktop restored"
+  },
+  "rejected": [
+    {
+      "title": "候補01：細い刃へ偏り、炎の量感を失った",
+      "reason": "反復する連番を消しても、3本の細い曲線だけでは燃える量感を表せなかった。煙のまとまりは次へ継ぎ、接触と燃焼の大きな密度場を追加した。",
+      "images": [
+        {
+          "file": "rejected-01/time-0.5.png",
+          "label": "候補01 / 接触 0.50秒"
+        },
+        {
+          "file": "rejected-01/time-0.9.png",
+          "label": "候補01 / 燃焼 0.90秒"
+        }
+      ],
+      "record": "rejected-01/decision.json"
+    },
+    {
+      "title": "候補02：面の四角い輪郭が見えた",
+      "reason": "炎の面積を戻すと矩形の端が見えた。Bloomなしでも再現したため、Glowだけの問題とは断定せず、形の範囲・広い境界減衰・RGBの密度マスクを修正した。その後の候補03で暗すぎる立ち上がりも確認し、最終版では空間の濃度と時間の強度を分けて修正した。",
+      "images": [
+        {
+          "file": "rejected-02/burn-bloom-off.png",
+          "label": "候補02 / 加算・Bloomなし 0.90秒"
+        },
+        {
+          "file": "rejected-02/time-0.9.png",
+          "label": "候補02 / 加算・Bloomあり 0.90秒"
+        }
+      ],
+      "record": "rejected-02/decision.json"
+    }
+  ]
+}

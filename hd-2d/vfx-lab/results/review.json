@@ -1,121 +1,124 @@
 {
-  "summary": "全16種に「誰へ、何を起こす魔法か」を設定し、まず攻撃の結果が見える形へ組み直しました。火球は加速して胸へ直撃し、姿勢を崩した体に炎が広がり、遅れて煙が膨らみます。炎の壁は背丈を越える火柱へ変更。途中の2候補を実画面から修正し、全16種の再現性と終了後の復元も確認しました。",
+  "summary": "引火を、敵を包む二重の球面へ変更しました。体に近い炎と、一回り外側を流れる炎の速さ・密度・位相を分け、側面からも厚みが見える形を試しています。",
   "findings": [
     {
       "id": "sigil-vector",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "sigil-ink",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "fire-orb",
-      "status": "直撃・延焼・煙を改修",
-      "observation": "0.86秒で胸へ向かう尾を持つ火球、0.96秒で大きな衝突と上体の反り、1.35秒で頭から足元までの炎、2.2秒で膨らんだ煙を確認した。炎の中心に赤い抜けと細い高温部を戻した。",
-      "next": "煙はカメラ向きの密度面で、流体の巻き返しや炎との相互作用はない。着弾の曲面感と近距離の素材解像度をさらに磨く。"
+      "status": "引火を二重球面へ変更",
+      "observation": "GameだけでなくFront・Sideでも、炎が胸と頭の周囲へ回り込みます。二重では一重より外側に流れが増え、内側の模様がその隙間から見えます。被弾の反りと沈み込みにも追従します。Bloomを切っても球面上の炎を確認しました。",
+      "next": "球面由来の丸い外形はまだ読み取れます。内外二枚の表面で厚みを作る方式なので、近距離での密度や、体の凹凸へ張り付く燃焼、輪郭から離れて伸びる炎の舌は引き続き改善余地があります。実機スマートフォンのGPU性能は未測定です。"
     },
     {
       "id": "fire-flipbook",
-      "status": "炎の壁へ再構成",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "腰までの小さな火から、背丈を越える不均等な火柱と明るい基部へ変更した。側面でも炎が見え、煙と火の粉を伴う。",
       "next": "輪郭には既存64pxセル連番の尖った反復感が残る。より複雑な流れを持つ素材、風向き、奥行きの密度を検討する。"
     },
     {
       "id": "lightning-branch",
-      "status": "被弾の反応を接続",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "短い主幹が対象を横断する時刻に上体と頭の反応が出る。直後の残光と主撃に差がある。",
       "next": "枝の形は固定。接点の焼け、再放電の位置と音を含む演出は今後の検討。"
     },
     {
       "id": "lightning-cage",
-      "status": "拘束と被弾の反応を接続",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "檻の放電時刻に対象が反応する。時間差はあるが、柱と拘束輪の幾何性は残る。",
       "next": "シナリオにある逃走を阻む接点、経路が途切れて繋がる不規則さを造形へ落とし込む。"
     },
     {
       "id": "ice-burst",
-      "status": "攻撃の時間を改修",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "足元の予兆から短い刺突へ変わり、斜めの槍と冷気が残る。質感は第4版を継承した。",
       "next": "槍と被弾の接続、根元の凍結が進む変化、地表の破砕を追加検討する。"
     },
     {
       "id": "ice-shatter",
-      "status": "破裂と落下を改修",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "胸の高さに密集した破片が鋭く飛び、被弾側の姿勢も崩れる。飛散は経過時間と重力で計算する。",
       "next": "実際の氷の包囲と亀裂から分裂する繋がり、破片の二次衝突は未実装。"
     },
     {
       "id": "heal-helix",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "heal-petals",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "portal-vortex",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "portal-runes",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "shield-fresnel",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "shield-impact",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "slash-ribbon",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "slash-ink",
-      "status": "シナリオを追加・形と動きは第4版を継承",
+      "status": "第6版を継承・描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     }
   ],
   "checks": {
-    "capturedBuild": "8521dfe50c9d",
-    "renderSourceHash": "b2ce320974c3140172038a97bcc64d89c5fe39e85020bc7de1833ef008488b41",
+    "capturedBuild": "e09f88612d4d",
+    "renderSourceHash": "91f12d612083426ba05624da8f863ac8103710e788de94bc54f6292acfa041dc",
     "experiments": 16,
-    "motionImages": 143,
+    "recordedImages": 243,
+    "shellStudyImages": 18,
     "exportErrors": 0,
-    "peakDeterminism": "16/16",
-    "resourcesRestored": "16/16",
-    "emptyStageEndpoints": "16/16",
+    "deterministicRecipes": 16,
+    "resourcesRestored": 16,
+    "other15ExactlyMatched": 221,
+    "launchAndContactExactlyMatched": 9,
+    "vfxTypecheck": "passed",
+    "vfxTests": "14/14",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
     "rootBuild": "passed",
     "rootTests": "42/42",
     "rootTypecheck": "passed",
-    "vfxTypecheck": "passed",
-    "vfxTests": "9/9",
-    "browser": "Native Brave; actual file URL; Game and Side captures",
+    "captureConditions": "Native Brave; Desktop emulation; 1262x645 CSS; DPR2; actual canvas1416x884",
+    "mobileLayout": "400x800 layer selector changed actual mesh count33/34; Desktop restored",
     "gpuPerformance": "not measured",
-    "scenarioCoverage": "16/16 unique settings",
-    "metadataOnlyRecapture": "239 images unchanged",
-    "responsive": "400x800 report layout; 400x558 catalog layout and numeric seek; desktop restored"
+    "reportBrowser": "Game/Side and .58/.90 image switching verified; 400x800 layout checked; DevTools settings restored"
   }
 }

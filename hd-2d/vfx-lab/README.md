@@ -15,6 +15,8 @@ npm run vfx:check
 
 `vfx:check` は単体HTMLの構文、16標本、素材の出自と埋め込み、個人端末の絶対パスが混入していないことを検査します。描画の見た目やGPU性能はブラウザで別途確認します。
 
+研究ページの表示に使う画像と過去版ビューアはページと一緒に管理します。全撮影フレームを使う検査を別の作業コピーで行う場合は、`hd-2d/vfx-lab/results/<round>` のアーカイブを復元してください。[バックアップと復元](../../docs/experiment-backups.md)
+
 ## ブラウザでの研究手順
 
 1. `hd-2d/vfx-lab/index.html` をChromeまたはBraveで開きます。
@@ -87,3 +89,34 @@ npm run vfx:check
 ```
 
 火球と照明は同じ軌道関数を使います。命中直前の減速を防ぐ検査と、実際の時刻別画像による観察を併用します。物理的な流体や可燃物をシミュレーションしたものではありません。
+
+## 火球の合成と流れの比較（第6版）
+
+第5版を `224aaeb` に保存し、火球へ絞って軌道・反復・緩急を調べています。[通常／加算 × Bloomの16条件](results/round-006/blend-only/index.html)は、形・時刻・Seedを固定した比較です。発光部は `ALPHA_ADD`、煙は `ALPHA_COMBINE` を使い、実際のmaterial設定も保存します。Bloomの光と炎同士の加算は別の処理です。
+
+最終候補の記録は次の手順で作ります。撮影前にそのビルドを `results/round-006/viewer.html` へ保存し、描画ソースを固定します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-006
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs
+node hd-2d/vfx-lab/scripts/build-fireball-research.mjs
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-006
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-006
+```
+
+他15件の同じ時刻・視点の画像一致と、火球の実際の合成設定を専用スクリプトで照合します。元の画像付きJSONは `.local/artifacts/` に保存し、公開する証拠は個別PNGと整理したJSONにします。
+
+## 球面で包む引火の比較（第7版）
+
+第7版では、引火の一枚の面を球面へ置き換え、一重／二重の違いを比較します。火球の「炎の層」で切り替え、「引火の立体比較を書き出す」から同じSeed・時刻・視点の18画像を保存できます。Game／Front／Side、0.58／0.90／1.15秒を比べます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-007
+node hd-2d/vfx-lab/scripts/import-shell-study.mjs <shell-study.json> round-007
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-007 round-006
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-007
+node hd-2d/vfx-lab/scripts/build-shell-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-007
+```
+
+撮影したビルドを `results/round-007/viewer.html` へ保存し、ソースを固定してから実行します。比較ページの生成には、実画面で判定した `review.json` と `decision.json` も必要です。発射・直撃の9時刻と他15種の221画像を前回と照合し、二重化が単なる明度増加や滑らかな球の輪郭に見えないかは実画面で判断します。

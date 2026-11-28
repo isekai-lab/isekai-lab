@@ -1,0 +1,64 @@
+{
+  "round": "round-006",
+  "queries": [
+    "fireball impact breakdown timing",
+    "Annie official abilities",
+    "Diablo II Resurrected Sorceress official class trailer",
+    "Babylon ALPHA_ADD blend modes"
+  ],
+  "sources": [
+    {
+      "title": "利用者の加算アルファの指摘",
+      "kind": "user-guidance",
+      "checked": "実装を照合し、炎のalphaMode未指定とSDK既定値ALPHA_COMBINEを確認。",
+      "adopt": "Bloomとは別に、発光部のSRC_ALPHA,ONE加算を比較する。煙は光源と役割が異なるため通常の透過合成を保つ。"
+    },
+    {
+      "title": "Babylon.js公式：Blend Modes",
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/blendModes/",
+      "kind": "official-documentation",
+      "checked": "公式文書と導入済み9.37.2のEngines/constants.js・Materials/material.pure.jsを照合。",
+      "adopt": "ALPHA_ADDはsource alphaで重み付けして背景へ加算。ALPHA_COMBINEは背景をsource alphaに応じて減衰。実際のmaterial設定を記録する。"
+    },
+    {
+      "title": "VFX Apprentice：Riot Head of Creative本人へのインタビュー",
+      "url": "https://www.vfxapprentice.com/blog/riot-games-head-creative-vfx-artist-needs",
+      "kind": "first-person-interview",
+      "checked": "本文の時間設計、形のバランス、作品数より品質を重視する説明。",
+      "adopt": "溜め、主撃、行き過ぎ、収束の対比を作る。全要素を滑らかに動かす設計から、瞬間的な変化と余韻を分ける設計へ。"
+    },
+    {
+      "title": "Diablo公式：Diablo II Resurrected Sorceress Class Trailer",
+      "url": "https://www.youtube.com/watch?v=PjWeokcJyYY",
+      "kind": "official-video",
+      "checked": "ネイティブブラウザで部分再生と0:03、0:07、0:27付近の静止画を観察。火の壁と群れへの爆発の形を確認したが、個別の火球の厳密な速度やフレーム数は測定していない。",
+      "adopt": "一本の大きな流れに大小の炎が従い、対象の周囲に不均一な空隙がある。素材の複製を隠す密度と役割の差を参考にする。"
+    },
+    {
+      "title": "Riot公式：Creative VFX Contest 2023",
+      "url": "https://www.riotgames.com/en/news/vfx-contest-league-valorant-2023",
+      "kind": "official-art-brief",
+      "checked": "詠唱、投射、爆発、終息を一つの体験にする課題と、色域・明度・時間・形の審査項目。",
+      "adopt": "各段階の形を別々に作るだけでなく、攻撃の流れとして繋げて評価する。"
+    },
+    {
+      "title": "League of Legends公式：Annie / Disintegrate（Q）",
+      "url": "https://www.leagueoflegends.com/en-us/champions/annie/",
+      "kind": "official-ability-video",
+      "checked": "公式ページでQを選び、ネイティブブラウザのループ映像を観察。小さな先端と尾、接触時の短い発光、素早く空く画面を確認。フレーム数・速度・内部合成方式は測定していない。",
+      "adopt": "飛翔の密な先端と細い尾、接触の短い強さ、その後の減衰を分ける。全段階で同じ面積と明るさを保たない。"
+    }
+  ],
+  "notReliedOn": [
+    {
+      "title": "GDC Artistic Principles for VFX PDF",
+      "url": "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf",
+      "reason": "検索結果には出たが、本文取得はサイズ上限で失敗。この資料を読んだとは扱わない。"
+    },
+    {
+      "title": "ArtStationのプロセス記事",
+      "reason": "本文がサインイン画面に置き換わり、詳細は確認できなかった。"
+    }
+  ],
+  "inference": "加算不足、同じ形の反復、弱い時間差が今回の主因という判断は、自作ソースと描画の照合に基づく研究上の診断。参考ゲームの内部実装を推測して断定したものではない。"
+}
