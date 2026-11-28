@@ -4,6 +4,8 @@
 
 The user reviewed cave-aged-wood-01 and confirmed improvement, then requested a commit, progress report and handoff for the terrain team. Preserve the muted aged bridge wood, praised rear masonry, accepted floor and rock palettes. Next task is integration preparation, not another art iteration. The terrain geometry/layout and this material/parts branch have not yet been integrated. Automatic runner remains stopped and study modes remain opt-in. Exact feedback: `results/2026-11-29/cave-aged-wood-01/user-feedback-2026-11-29.json`.
 
+Material/parts checkpoint: `ad5c5de` (earlier floor checkpoint: `a00d490`). Read the [Japanese progress report](../../docs/hd2d-material-report-2026-11-29.md) and [terrain-team handoff](../../docs/hd2d-material-terrain-handoff-2026-11-29.md). The handoff specifies the first integration slice, UV density, authored-rock atlas restrictions, source-derived supports and resource lifecycle; terrain code has not been merged.
+
 ## Latest aged wood result — cave-aged-wood-01
 
 Adopt the local muted gray-brown bridge wood direction from the native landscape comparison. Broad planes and straight worked members remain; small rounded corner profiles supplement the color change. Existing tiny warp is not increased. User-approved rear masonry, stair/floor/rock/light/camera/layout stay fixed. The material remains opt-in through woodStudy=aged nested under the existing craft mode. No ordinary/default or automatic-runner promotion. Native portrait covers only part of the bridge.
