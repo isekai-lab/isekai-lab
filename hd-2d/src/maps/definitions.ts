@@ -124,17 +124,24 @@ export const maps: Record<MapDefinition["id"], MapDefinition> = {
     id: "cave", name: "灯火の晶洞", seed: 3901, size: 14,
     waterway: { axis: "x", center: -3.4, width: 2.5, length: 28 },
     levels: [{ x: 4.5, z: 4.8, width: 6, depth: 5.5, height: 1, material: "stone" }],
-    paths: [{ points: [{ x: -11, z: -6.5 }, { x: -6, z: -4.3 }, { x: -3.4, z: -3.4 }, { x: 0, z: -.6 }, { x: 3.4, z: 2.5 }, { x: 7, z: 5.4 }], width: 1.65, material: "dirt" }],
+    paths: [{ points: [
+      { x: -11, z: -6.5 }, { x: -7.1, z: -5.45 }, { x: -4.2, z: -5.2 },
+      { x: -3.4, z: -5.15 }, { x: -3.4, z: -1.65 }, { x: -.7, z: -.8 },
+      { x: .72, z: .02 }, { x: 2.78, z: 2.1 }, { x: 4.75, z: 4.0 }, { x: 7, z: 5.4 },
+    ], width: 1.65, material: "dirt" }],
     stairs: [{ x: 1.8, z: 1.1, rotation: .78, width: 1.5, run: 2.8, rise: 1, steps: 5 }],
     bridges: [{ x: -3.4, z: -3.4, rotation: Math.PI / 2, length: 3.6, width: 1.45, deckHeight: .38, style: "wood" }],
     placements: [
-      place("caveWall", -10, 7.2, 0, 1.35, .05), place("caveWall", -6.2, 8, 0, 1.25, -.05), place("caveWall", -2.2, 8.4, 0, 1.3), place("caveWall", 2, 8.2, 0, 1.3), place("caveWall", 6.2, 7.7, 0, 1.3, .05), place("caveWall", 10, 6.5, 0, 1.4, -.1),
-      place("caveWall", -11.2, 2.8, 0, 1.2, Math.PI / 2), place("caveWall", 11, 1.8, 0, 1.25, Math.PI / 2),
-      place("caveArch", -8.4, 5.8, 0, .72, .28), place("stalagmite", -6.2, 1.6, 0, 1.15), place("stalagmite", 5.5, -2.8, 0, 1.1),
-      place("crystal", -1.2, -4.6, 0, 1.15), place("crystal", 5.8, 3.6, 1, .95), place("lantern", .2, -.4), place("lantern", 4.8, 4.5, 1), place("ruin", 6.7, 5.2, 1, .9), place("rock", -8, 3.5, 0, 1.2),
+      // The renderer replaces this legacy marker with the authored geology;
+      // one far marker retains the generic cave structure contract.
+      place("caveWall", -13.1, 10.8, 0, 1),
+      place("crystal", -5.15, -5.65, 0, .72),
+      place("crystal", 5.8, 3.6, 1, .78),
+      place("lantern", .2, -.4), place("lantern", 4.8, 4.5, 1),
+      place("ruin", 6.7, 5.2, 1, .9),
     ],
     spawnHint: { x: -.7, z: -.8 },
-    cameraTarget: { x: -.4, y: 1.1, z: .1 }, environment: { palette: "cave", fogDensity: .014, cameraBeta: 1.1, cameraYaw: -1.18, orthoHalfHeight: 8.5, portraitHalfWidth: 7.2, sunColor: "#b28b79", sunIntensity: .64, skyColor: "#61758e", skyIntensity: .42, groundColor: "#30394a", ambientColor: "#4b566a", fogColor: "#374257" },
+    cameraTarget: { x: -.2, y: 1.15, z: .35 }, environment: { palette: "cave", fogDensity: .008, cameraBeta: 1.08, cameraYaw: -1.1, orthoHalfHeight: 6.6, portraitHalfWidth: 4.8, sunColor: "#edcda0", sunIntensity: 1.12, skyColor: "#b9aa96", skyIntensity: .48, groundColor: "#3b342f", ambientColor: "#655d54", fogColor: "#3a3430" },
   },
 };
 

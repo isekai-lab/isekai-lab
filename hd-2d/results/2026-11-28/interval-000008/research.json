@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-11-28T05:22:15.528312+00:00",
+  "queries": [
+    "岩 モデリング 面 構成 大中小 背景 制作 メイキング CGWORLD 岩肌",
+    "背景 岩 描き方 立体 箱 面 出雲寺ぜんすけ"
+  ],
+  "sources": [
+    {
+      "url": "https://www.art-school.co.jp/blog/manga/5556/",
+      "owner": "アートスクール大阪・講師 長野",
+      "type": "Japanese instructor original written demonstration",
+      "opened": true,
+      "technique": "Start from a box at chosen position/size, remove large upper corners first and then smaller cuts; unequal large and small faces preserve natural hardness.",
+      "adaptation": "Author ONE bounded chipped solid corner behind raised landing: broad base, unequal side faces, short connected ceiling shoulder and narrow supported ledge. This is our 3D adaptation; no global shell loft or repeated terrace bands.",
+      "selected": true
+    },
+    {
+      "url": "https://cgworld.jp/regular/hlk03.html",
+      "owner": "MARZA早川一繁・制作チーム interview in CGWORLD",
+      "type": "Japanese studio first-person production account",
+      "opened": true,
+      "technique": "Model distinctive shapes individually; inspect all views; instances follow an existing cliff base with scale-aware manual placement.",
+      "adaptation": "Distinctive corner is bespoke solid; no new scan scattering before visible two-camera form gate.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "owner": "MUGENUP / いちあっぷ",
+      "type": "Original illustration demonstration",
+      "opened": true,
+      "technique": "Big-to-small form; detail density varies.",
+      "selected": false,
+      "reason": "Useful reminder but shading/noise steps excluded from raw stage; insufficiently different alone."
+    }
+  ],
+  "materialDifference": "Replace global section-loft enclosure and equal strata with local subtractive block construction and unequal authored facets. Establish contact/scale on one corner before extending any enclosing surface.",
+  "negativeFindings": [
+    "Paid CGWORLD academy description is not watched method evidence.",
+    "Existing reflection/highlight tutorials do not authorize runtime shading.",
+    "No source images or proprietary models copied."
+  ],
+  "observedDefect": "Initial large black upper gap; previous shell repair obscures all portrait route.",
+  "characterTransfer": "Weight-bearing structure before selective detail, read-only loop04 deferred evidence; no claim character route proves procedural renderer."
+}

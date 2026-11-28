@@ -1,0 +1,16 @@
+{
+  "decision": "geometry repair and material finish required before selection",
+  "visibleProgress": [
+    "Route and complete crystal are contained in portrait",
+    "Bridge has individual planks and coherent rails; water is recessed between banks",
+    "Large rock families leave the route corridor more readable than precheck01"
+  ],
+  "remainingDefects": [
+    "Upper stair risers extend above their treads and obscure the ascent",
+    "Buttress footprints intrude near the route",
+    "Landscape exposes floor perimeter/black void",
+    "Rock, ground and wood remain broad untextured surfaces with weak localized light"
+  ],
+  "next": "Finite riser/corridor correction, verify rock normals, quiet authored stone/wood materials and form-revealing local lighting. No extra props.",
+  "formalArtScores": null
+}

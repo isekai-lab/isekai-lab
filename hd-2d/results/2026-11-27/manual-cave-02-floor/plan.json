@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "manual-cave-02-floor",
+  "owner": "manual-art-parent",
+  "startedAt": "2026-11-27T05:14:43.515875+00:00",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-27/manual-cave-02-floor/index.html",
+  "mode": "User-authorized staged manual improvement; automatic runner stays stopped",
+  "question": "With liked rock, geometry, camera, lights and all non-floor materials fixed, can a quiet original floor albedo improve the sense of cave ground without competing with the bridge/stair/crystal route?",
+  "baselineContentId": "78a22acb8bc9308c",
+  "evaluationBasis": "manual-cave-study-v1-same-geometry-camera-light-floor-material-only",
+  "allowedFiles": [
+    "hd-2d/src/cave-study/index.ts floor top material assignment and floor-only world-distance UVs",
+    "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+    "hd-2d/results/2026-11-27/manual-cave-02-floor/*",
+    "hd-2d/LICENSES.md additive provenance",
+    "hd-2d/README.md additive latest-study link"
+  ],
+  "frozen": [
+    "slate-albedo-v1.png",
+    "all scene geometry, positions, dimensions, indices and normals",
+    "camera, orthographic bounds, lighting, fog, exposure",
+    "bridge, stair, crystal, traveler, water and banks",
+    "manual-cave-01 artifacts",
+    "all old maps/common/contracts and old pending evaluation"
+  ],
+  "decisionRule": "Parent compares same-camera landscape and portrait pixels. Keep only if floor reads as quiet rock/silt with purposeful compatible detail, main route remains dominant, no giant slabs/grid/noisy repetition or stretched detail, exact geometry/light/camera and all protected-source hashes preserved, technical/offline checks pass. Preserve rejected evidence and finite mapping/tint repair. No independent score or old-series adoption claim.",
+  "expectedEvidence": [
+    "original generated floor asset and prompt/provenance",
+    "same-basis baseline/candidate screenshots",
+    "source diff and protected invariants",
+    "parent qualitative comparison and user feedback",
+    "offline review/scene, validation and handoff"
+  ],
+  "nextAction": "Preserved selected floor stage; next stage manual-cave-03-stairs"
+}

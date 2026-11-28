@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-11-28T04:17:57.879878+00:00",
+  "sources": [
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "fe88f6d26c301712faeb4b3478bf9ae289fe1c3a9ce86760ebcb0a765c74c87d"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "3ce8b44d46b23594823eb661d6e6a242bf957b238e3a913a6c68c95ee3c59c2a"
+    }
+  ]
+}

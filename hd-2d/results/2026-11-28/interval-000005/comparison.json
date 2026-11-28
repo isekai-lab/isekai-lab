@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000005",
+  "policyId": "cave-target-2026-11-28",
+  "recordedAt": "2026-11-28T04:21:21.236529+00:00",
+  "verdict": "reject",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "b275ca361b860fc2",
+  "baselineContentId": "1510c7404088c3fc",
+  "candidateContentId": "b275ca361b860fc2",
+  "selectedContentId": "1510c7404088c3fc",
+  "basis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "baselineReuse": true,
+  "candidateFreshCaptures": 6,
+  "matchingConditions": "6/6",
+  "noncaveControls": "4/4 PNG bytes identical",
+  "scores": null,
+  "candidateArtifact": "maps.html (rejected candidate, not selected runtime)",
+  "candidateFullValidation": "Not warranted after failed art gate. Maps build/typecheck/topology passed; required repository checks on restored source.",
+  "cases": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "aa5b04c05fc6e913ab31094e6c717301d8af82dca8f06f2e6b4f13c2d7664643",
+      "afterPngSha256": "4e787b853d3cd7dca6a2e3f00d9983f0e630eee591a0d24e92cb759285adfe2f",
+      "imageBytesIdentical": false,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "18cb18eff17677a7bd28b53d28e19d749982461ee2d0e0ce84d91569118618ac",
+      "afterPngSha256": "aa93876712d68429699237c59538a24811e1371b6058abee52980a06e8d981b6",
+      "imageBytesIdentical": false,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "afterPngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "imageBytesIdentical": true,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "afterPngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "imageBytesIdentical": true,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "afterPngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "imageBytesIdentical": true,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "beforeContentId": "1510c7404088c3fc",
+      "afterContentId": "b275ca361b860fc2",
+      "sameConditions": {
+        "viewport": true,
+        "settings": true,
+        "rendering": true,
+        "camera": true,
+        "time": true
+      },
+      "beforePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "afterPngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "imageBytesIdentical": true,
+      "before": null,
+      "after": null,
+      "delta": null,
+      "scoreNote": "No scores; parent actual-image qualitative review only."
+    }
+  ]
+}

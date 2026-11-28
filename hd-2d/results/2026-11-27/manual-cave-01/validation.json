@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "npm run build": {
+      "exitCode": 0
+    },
+    "npm run typecheck": {
+      "exitCode": 0
+    },
+    "npm test initial sandbox": {
+      "exitCode": 1,
+      "passed": 41,
+      "total": 42,
+      "failure": "127.0.0.1 bind EPERM; environment restriction, narrow rerun pending"
+    },
+    "npm test narrow approved rerun": {
+      "exitCode": 0,
+      "passed": 42,
+      "total": 42
+    },
+    "npm run hd2d:build": {
+      "exitCode": 0
+    },
+    "npm run hd2d:test": {
+      "exitCode": 0,
+      "passed": 47,
+      "total": 47
+    },
+    "npm run hd2d:typecheck final": {
+      "exitCode": 0,
+      "owner": "Sol implementation; parent browser verification follows"
+    },
+    "git diff --check": {
+      "exitCode": 0
+    },
+    "offline browser QA": {
+      "exitCode": 0,
+      "checksPassed": 8,
+      "details": "browser-qa.json",
+      "focusOutlineDiagnosis": "browser-reset-diagnosis.json"
+    },
+    "protected existing sources": {
+      "unchanged": true,
+      "details": "protected-source-verification.json"
+    },
+    "offline review local links": {
+      "passed": true,
+      "checked": 21
+    },
+    "standalone private absolute path check": {
+      "passed": true
+    }
+  },
+  "visualQA": "Selected manual prototype; actual landscape/portrait and offline review page inspected; user preference and formal old-basis art scores unmeasured.",
+  "runner": {
+    "status": "stopped",
+    "owner": null,
+    "resumed": false,
+    "previewServer": "Started for capture by this session, then terminated after offline validation"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T03:51:27.214783+00:00",
+  "reviewer": "interval parent actual PNG qualitative observations only",
+  "decision": "reject",
+  "outcomeJapanese": "第1案と修正案を棄却。候補の画像・ソース・単体HTMLを保存し、今回変更した洞窟ソースだけを開始点1510c7404088c3fcへ復元した。必須チェックは復元後のソースですべて成功。",
+  "observationsJapanese": [
+    "囲い：第1案は空白を埋めたが大きな段々の壁となった。修正案では中央上部の空白が再び残り、連続した洞窟を作れていない。",
+    "自然な輪郭：既存の岩肌自体には凹凸があるが、修正案の上部は宙に伸びる帯状の面に見える。横・縦とも自然な一続きの天井には見えない。",
+    "岩棚・石の接触：新しい上部の面の端が露出し、岩盤としての支えが読めない。既存の階段・橋の支えは今回改善していない。",
+    "奥行き：第1案の奥壁は近すぎて奥の層を圧縮した。修正案は奥へ戻したが、壁と棚の連続した前後関係を構築できなかった。",
+    "人物・素材スケール：人物、階段、橋は両方向で見えるまま。第1案の巨大な反復壁面と既存の岩肌の不一致は棄却理由。",
+    "全体の統一：初期と比べた見える採用可能な進歩はない。修正案も開いた面の端が支配的なため、作業用チェックポイントとしても残さない。",
+    "固定ターゲットの小さな輪郭、支えられた細い岩棚、石造物、層状の空間には依然大きな隔たりがある。未照明条件なので発光・陰影の不足は今回の採否理由にしない。",
+    "今回が方針第1回。初期＝直前1510c7404088c3fcで、採用する現在ソースも復元後は同じ。累積した美術改善はない。独立審査や点数は付けていない。",
+    "街・森は4/4画像がPNGのバイト列まで同一。6/6比較のカメラ・設定・時刻条件が一致。必須検証は復元後の選定ソースで42件＋55件のテストを含め成功した。"
+  ],
+  "nextActionJapanese": "次の1回では、天井・奥壁・岩棚が閉じた形状として接続する岩盤を低詳細のブロックアウトで作り、同じカメラの2画像で端と接地を確認してから岩肌を加える。",
+  "nextAction": "Start one same-camera raw blockout interval that builds a closed irregular rear rock shell with connected ceiling, wall and ledge topology; inspect2 cave PNGs for open edges/contact before adding scan relief.",
+  "scores": null,
+  "repairsUsed": 1,
+  "admissibleVisibleGain": false,
+  "restoreStatus": "verified-identical initial source and HTML"
+}

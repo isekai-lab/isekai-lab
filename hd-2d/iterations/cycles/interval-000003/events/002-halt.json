@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "type": "halted",
+  "at": "2026-11-27T01:56:21.809Z",
+  "state": "waiting",
+  "reason": "Automatic approval explicitly denied independent Codex image review: non-public baseline images/rubric may be transmitted externally without explicit payload authorization. No reviewer was launched by the denied escalation; no retry or workaround.",
+  "nextAction": "Obtain explicit approval to send the saved baseline/candidate PNGs, three retained reference anchors and frozen rubric to independent Codex review. Follow interval-000003/handoff.json to reconcile this paused cycle and register a new interval; reuse captures after hash verification, without claiming them fresh."
+}

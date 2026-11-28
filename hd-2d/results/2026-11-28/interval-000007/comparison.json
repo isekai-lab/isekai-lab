@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:16:54.806051+00:00",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "d11db3228fe8e63a",
+  "basis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "baselineReused": true,
+  "views": [
+    {
+      "stem": "cave-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true,
+        "rendering": true
+      },
+      "pngIdentical": false,
+      "baselinePngSha256": "aa5b04c05fc6e913ab31094e6c717301d8af82dca8f06f2e6b4f13c2d7664643",
+      "candidatePngSha256": "6aeaf660fb7194ac0983204fae2a0aa980050044dbe5eda96138d9f362f36a55"
+    },
+    {
+      "stem": "cave-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true,
+        "rendering": true
+      },
+      "pngIdentical": false,
+      "baselinePngSha256": "18cb18eff17677a7bd28b53d28e19d749982461ee2d0e0ce84d91569118618ac",
+      "candidatePngSha256": "09c78ccbdb1d6cede37719a295c550b14f651601c40d1c041e473f4ffbead2d5"
+    },
+    {
+      "stem": "town-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "candidatePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    },
+    {
+      "stem": "town-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "candidatePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa"
+    },
+    {
+      "stem": "forest-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "candidatePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    {
+      "stem": "forest-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "candidatePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8"
+    }
+  ],
+  "sameConditions": 6,
+  "unchangedNoncavePngCount": 4,
+  "candidateHtmlSha256": "afb974282282bb536c8c9b346e945511a6c5b09f2cf8404cb40659905dd187c9",
+  "judgment": "reject",
+  "reason": "Repair hides actor/stair/bridge in portrait and upper landing in landscape; no admissible natural cavern depth gain.",
+  "repairsUsed": 1,
+  "firstPassSourceCorrespondence": "mismatch explicitly labeled; final repair exact identity verified"
+}

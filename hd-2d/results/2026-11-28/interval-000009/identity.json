@@ -1,0 +1,15 @@
+{
+  "frozenAt": "2026-11-28T07:14:41.884204+00:00",
+  "variant": "repair1",
+  "contentId": "616d8003873f7cd9",
+  "htmlSha256": "c71827c4e403985dfec46e358bb5a442b0c3db3ddafcf48afc65be11e3e9a44c",
+  "source": {
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-surface/paving-v1.png": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7",
+    "hd-2d/src/maps/assets/cave-surface/wood-v2.png": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00",
+    "hd-2d/src/maps/assets/cave-surface/masonry-v1.png": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2",
+    "hd-2d/src/maps/assets/cave-surface/rock-face-facets-v2.png": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf",
+    "hd-2d/src/maps/assets/cave-surface/boulder-facets-v2.png": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e"
+  },
+  "acceptedDistSha256AfterBuild": "ee0c0735e7b7ef78023801e457cdfe2645cbc8dae4a44fa65f710efc8d28de0d"
+}

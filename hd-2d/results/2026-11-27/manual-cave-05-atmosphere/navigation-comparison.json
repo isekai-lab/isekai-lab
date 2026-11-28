@@ -1,0 +1,9 @@
+{
+  "allGameplayAndWalkingContractsUnchanged": true,
+  "maps": {
+    "town": true,
+    "forest": true,
+    "cave": true
+  },
+  "cameraExcludedIntentionally": true
+}

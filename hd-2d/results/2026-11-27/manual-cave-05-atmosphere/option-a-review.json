@@ -1,0 +1,18 @@
+{
+  "decision": "not selected yet; need compare B/C",
+  "imagesInspected": [
+    "options/a/capture/cave-standard-landscape.png",
+    "options/a/capture/cave-light-portrait.png"
+  ],
+  "observedGains": [
+    "River less uniformly neon",
+    "Route/player/bridge/stairs readable in landscape"
+  ],
+  "observedDeficits": [
+    "Ground slab perimeter remains fully apparent",
+    "Near masses not substantially cropped into frame",
+    "Large broad quiet floor still reads like an isolated stage",
+    "Portrait target platform cut off left; no broad foreground framing"
+  ],
+  "nextAction": "Inspect B/C, then select a structural base and finite framing/light repair before optical effects."
+}

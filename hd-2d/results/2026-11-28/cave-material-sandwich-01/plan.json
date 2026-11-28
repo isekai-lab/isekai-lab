@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-material-sandwich-01",
+  "owner": "material-study-parent; sole terra material implementation",
+  "question": "With scene geometry, object placements and camera frozen, do material feature scale and intrinsic color explain part of the gap to an inferred neutral version of the fixed target?",
+  "baseline": "Working source1510c7404088c3fc and initial nativeMetal protocol3 raw captures. Target neutralization is approximate reference only.",
+  "evaluationBasis": "fixed-layout-material-v1/protocol3/nativeMetal/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "Two material-only diagnostic variants; no geometry/object/camera/light/post modifications. Parent actual image review; unchanged geometry hashes and four noncave controls. Do not automatically adopt; keep defaultsource1510 after preserving variants. Generated target never counts as runtime improvement.",
+  "nextAction": "Density-only probe then same density plus palette probe, frozen snapshots and serialized parent captures.",
+  "startedAt": "2026-11-28T05:36:46.575342+00:00",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-28/cave-material-sandwich-01/index.html",
+  "allowedFiles": [
+    "hd-2d/src/maps/materials.ts"
+  ],
+  "geometryFrozen": true,
+  "targetNeutral": "target-neutral-estimate-v1.png",
+  "notInScope": [
+    "new objects or geometry",
+    "lighting/fog/DoF/NN",
+    "new editor implementation",
+    "automatic runner restart"
+  ],
+  "diagnosticExtension": "Third source-only ground texture probe added after density+palette, keeping those values; separate stage isolates texture content. No extra geometry/light/editor work.",
+  "generatedReferences": [
+    "target-neutral-estimate-v1.png",
+    "current-material-paintover-v1.png"
+  ],
+  "imagePromptSet": "image-prompts.json",
+  "finiteCalibration": "One additional floor-scale calibration0.5->1.25 after source-onlyD visibly produced oversizedstoneclusters. Image/palette/geometry/camera unchanged; no further repairs planned.",
+  "status": "complete",
+  "completedAt": "2026-11-28T05:59:21.974043+00:00",
+  "artDecision": "defer; no materialsource adoption",
+  "defaultSource": "1510c7404088c3fc",
+  "finalDiagnosticCandidate": "3779bbab3ea0c571",
+  "runner": "stopped; not restarted"
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000007",
+  "owner": "cave-policy-parent",
+  "question": "Can a thick shell lofted through three unequal cavern cross-sections produce a continuous ceiling/wall and bounded recessed cleft without a terrace facade in both frozen raw views?",
+  "baseline": "Verified1510c7404088c3fc;14 source hashes and current maps.html match; six baseline views explicitly reused.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent opens actual landscape and portrait PNGs. Reject open panels, floating geometry, equal repeated terraces, unsupported ceiling/ledge joins, dominant texture repetition or unreadable actor/stair/bridge route. Adopt only visible enclosure/form/depth gain plus six final views, unchanged4 controls and all required checks. No scores or independent review.",
+  "nextAction": "Loft a thick watertight shell through3 authored unequal wall/ceiling sections around a bounded recessed cleft; build and capture cave2 before detail."
+}

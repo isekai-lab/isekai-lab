@@ -1,0 +1,38 @@
+{
+  "requiredChecks": {
+    "rootBuild": "PASS",
+    "rootTypecheck": "PASS",
+    "rootTests": "42/42 PASS",
+    "hdBuild": "index/maps/characters PASS",
+    "hdTypecheck": "PASS",
+    "hdTests": "65/65 PASS"
+  },
+  "captures": {
+    "protocol": 3,
+    "finalNativeViews": 6,
+    "totalNativeViewsThisStudy": 10,
+    "caveIdenticalToV2": 2,
+    "noncaveIdenticalToBaseline": 4,
+    "sameCameraSettingsViewport": true,
+    "geometryBindingProofPassed": true,
+    "fixedSourceHashesPassed": true
+  },
+  "browserQA": {
+    "runtimePassed": true,
+    "runtimeChecks": 14,
+    "report": "7/7 PASS",
+    "allPassed": true,
+    "details": "browser-qa.json",
+    "fixtureCorrection": "QA JSON lacked required lightweight boolean; corrected fixture only; reused valid geometry report, no extra benchmark",
+    "reportDetails": "report-qa.json"
+  },
+  "realPhone": "not tested",
+  "independentArtReview": "not performed; prior automatic-review denial respected",
+  "provider": "pinned HEAD unchanged; preexisting dirty private note not relied on",
+  "targetParity": false,
+  "cleanup": {
+    "ownPreview4318": "stopped verifiedPID80063",
+    "ownTemporaryDistProbes": "removed",
+    "otherSessionProcesses": "untouched"
+  }
+}

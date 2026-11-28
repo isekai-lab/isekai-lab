@@ -1,0 +1,26 @@
+{
+  "selectedContentId": "974ba74f8e1dd6de",
+  "method": "Verified exact candidate hashes and unchanged protected sources, preserved candidate-source/candidate.patch/PNGs, then copied only three allowed sources from original frozen accepted files. No repository-wide reset/restore/clean.",
+  "restoredSources": [
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    }
+  ],
+  "protectedSourcesUnchanged": true,
+  "htmlVerification": {
+    "contentId": "974ba74f8e1dd6de",
+    "sha256": "d8f5156f4409e8f51fb4b7f8fe48cb7f0966b240b7048535a9e197e09ab1f9b8",
+    "bytes": 7536659,
+    "fullBuildExitCode": 0,
+    "matchesAcceptedHtml": true
+  }
+}

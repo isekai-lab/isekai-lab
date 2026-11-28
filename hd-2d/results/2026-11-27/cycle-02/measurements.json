@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "basisChecks": {
+    "captureProtocolsEqual": true,
+    "imageProtocolsEqual": true,
+    "browserVersionsEqual": true,
+    "renderersEqual": true,
+    "bothSixSuccessful": true,
+    "conditionHashesEqual": true
+  },
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "limits": "Development views; Chrome SwiftShader timings are CPU/software context only, not device/GPU/real-phone acceptance. OS load and concurrent build/test activity were not controlled. No performance-improvement inference is admissible.",
+  "htmlBytes": {
+    "baseline": 7536561,
+    "candidate": 7536659,
+    "delta": 98
+  },
+  "cases": [
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "baseline": {
+        "sampleCount": 36,
+        "frameIntervalMs": {
+          "p50": 207.19999999552965,
+          "p95": 660.2000000029802
+        },
+        "cpuSceneRenderMs": {
+          "p50": 2.2000000029802322,
+          "p95": 2.600000001490116
+        },
+        "drawCalls": 59,
+        "activeMeshes": 399,
+        "triangles": 28420
+      },
+      "candidate": {
+        "sampleCount": 21,
+        "frameIntervalMs": {
+          "p50": 392.5,
+          "p95": 755.5999999940395
+        },
+        "cpuSceneRenderMs": {
+          "p50": 4.100000001490116,
+          "p95": 4.699999995529652
+        },
+        "drawCalls": 59,
+        "activeMeshes": 399,
+        "triangles": 28420
+      },
+      "geometryAndDrawsUnchanged": true
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "baseline": {
+        "sampleCount": 256,
+        "frameIntervalMs": {
+          "p50": 34.600000001490116,
+          "p95": 58.5
+        },
+        "cpuSceneRenderMs": {
+          "p50": 1.7999999970197678,
+          "p95": 2.399999998509884
+        },
+        "drawCalls": 55,
+        "activeMeshes": 292,
+        "triangles": 18448
+      },
+      "candidate": {
+        "sampleCount": 100,
+        "frameIntervalMs": {
+          "p50": 69.30000000447035,
+          "p95": 237.89999999850988
+        },
+        "cpuSceneRenderMs": {
+          "p50": 2.8000000044703484,
+          "p95": 3.8000000044703484
+        },
+        "drawCalls": 55,
+        "activeMeshes": 292,
+        "triangles": 18448
+      },
+      "geometryAndDrawsUnchanged": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "baseline": {
+        "sampleCount": 44,
+        "frameIntervalMs": {
+          "p50": 201.90000000596046,
+          "p95": 342.8999999985099
+        },
+        "cpuSceneRenderMs": {
+          "p50": 1.8999999985098839,
+          "p95": 2.2000000029802322
+        },
+        "drawCalls": 36,
+        "activeMeshes": 343,
+        "triangles": 64872
+      },
+      "candidate": {
+        "sampleCount": 22,
+        "frameIntervalMs": {
+          "p50": 381.1000000014901,
+          "p95": 584.7000000029802
+        },
+        "cpuSceneRenderMs": {
+          "p50": 3,
+          "p95": 4.399999998509884
+        },
+        "drawCalls": 36,
+        "activeMeshes": 343,
+        "triangles": 64872
+      },
+      "geometryAndDrawsUnchanged": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "baseline": {
+        "sampleCount": 187,
+        "frameIntervalMs": {
+          "p50": 47,
+          "p95": 83.70000000298023
+        },
+        "cpuSceneRenderMs": {
+          "p50": 1.5999999940395355,
+          "p95": 2.399999998509884
+        },
+        "drawCalls": 34,
+        "activeMeshes": 227,
+        "triangles": 52600
+      },
+      "candidate": {
+        "sampleCount": 10,
+        "frameIntervalMs": {
+          "p50": 612.5,
+          "p95": 1401.8000000044703
+        },
+        "cpuSceneRenderMs": {
+          "p50": 5.899999998509884,
+          "p95": 7.399999998509884
+        },
+        "drawCalls": 34,
+        "activeMeshes": 227,
+        "triangles": 52600
+      },
+      "geometryAndDrawsUnchanged": true
+    },
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "baseline": {
+        "sampleCount": 31,
+        "frameIntervalMs": {
+          "p50": 286.3999999985099,
+          "p95": 461.30000000447035
+        },
+        "cpuSceneRenderMs": {
+          "p50": 1.5,
+          "p95": 2.8000000044703484
+        },
+        "drawCalls": 48,
+        "activeMeshes": 117,
+        "triangles": 4840
+      },
+      "candidate": {
+        "sampleCount": 12,
+        "frameIntervalMs": {
+          "p50": 605.6000000014901,
+          "p95": 994.8999999985099
+        },
+        "cpuSceneRenderMs": {
+          "p50": 2.899999998509884,
+          "p95": 3.7000000029802322
+        },
+        "drawCalls": 48,
+        "activeMeshes": 117,
+        "triangles": 4840
+      },
+      "geometryAndDrawsUnchanged": true
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "baseline": {
+        "sampleCount": 191,
+        "frameIntervalMs": {
+          "p50": 38.899999998509884,
+          "p95": 147.29999999701977
+        },
+        "cpuSceneRenderMs": {
+          "p50": 1.2000000029802322,
+          "p95": 2
+        },
+        "drawCalls": 44,
+        "activeMeshes": 94,
+        "triangles": 4448
+      },
+      "candidate": {
+        "sampleCount": 31,
+        "frameIntervalMs": {
+          "p50": 257.5,
+          "p95": 551.5
+        },
+        "cpuSceneRenderMs": {
+          "p50": 2.4000000059604645,
+          "p95": 3.399999998509884
+        },
+        "drawCalls": 44,
+        "activeMeshes": 94,
+        "triangles": 4448
+      },
+      "geometryAndDrawsUnchanged": true
+    }
+  ]
+}

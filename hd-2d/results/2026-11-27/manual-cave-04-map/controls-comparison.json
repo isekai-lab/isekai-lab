@@ -1,0 +1,29 @@
+{
+  "allFourNonCaveViewsPixelIdentical": true,
+  "views": [
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "pixelIdentical": true,
+      "pngByteIdentical": true
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "pixelIdentical": true,
+      "pngByteIdentical": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "pixelIdentical": true,
+      "pngByteIdentical": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "pixelIdentical": true,
+      "pngByteIdentical": true
+    }
+  ]
+}

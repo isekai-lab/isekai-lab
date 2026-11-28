@@ -1,0 +1,13 @@
+{
+  "method": "Central finite differences over decoded 1024x1024 displacement red bytes, excluding one-pixel borders; Pearson correlation against decoded normal RGB signed about 127.5.",
+  "samples": 1044484,
+  "correlations": {
+    "normalR_vs_minus_displacement_dColumn": 0.7112147193138901,
+    "normalR_vs_plus_displacement_dColumn": -0.7112147193138901,
+    "normalG_vs_minus_displacement_dRow": -0.7435045034346454,
+    "normalG_vs_plus_displacement_dRow": 0.7435045034346454
+  },
+  "sceneBasis": "Selected tops use U=+X and V=+Z after retained source transforms with N=+Y; RawTexture invertY=false maps +V to decoded +row. Babylon cotangent basis with unmirrored StandardMaterial flags false yields (+1,+1).",
+  "selectedFlags": { "invertNormalMapX": false, "invertNormalMapY": true },
+  "conclusion": "Keep GL X; flip Y to align positive scene V with the supplied height-gradient convention."
+}

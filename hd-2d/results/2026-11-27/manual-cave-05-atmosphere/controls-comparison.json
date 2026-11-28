@@ -1,0 +1,22 @@
+[
+  {
+    "view": "town-standard-landscape",
+    "pngByteIdentical": true,
+    "cameraIdentical": true
+  },
+  {
+    "view": "town-light-portrait",
+    "pngByteIdentical": true,
+    "cameraIdentical": true
+  },
+  {
+    "view": "forest-standard-landscape",
+    "pngByteIdentical": true,
+    "cameraIdentical": true
+  },
+  {
+    "view": "forest-light-portrait",
+    "pngByteIdentical": true,
+    "cameraIdentical": true
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "imagesInspected": [
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-standard-landscape.png",
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-light-portrait.png",
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885"
+    }
+  ],
+  "referenceAnchors": "All three retained anchors inspected; criticism only.",
+  "observations": {
+    "town": "Coherent architecture and route, but uniformly repetitive floor dominates; portrait has large empty margins.",
+    "forest": "Sparse ball-like crowns and isolated trunks, weak enclosed canopy; route remains readable.",
+    "cave": "Largest gap: rectangular noisy stage, planar sawtooth perimeter, isolated cones; portrait crops destination and wastes upper/lower space. Reference has connected layered rock and selective light."
+  },
+  "chosen": "Cave framing + one fixed-camera geological volume hypothesis; new basis prevents mixing prior score series.",
+  "historicalEvidence": true
+}

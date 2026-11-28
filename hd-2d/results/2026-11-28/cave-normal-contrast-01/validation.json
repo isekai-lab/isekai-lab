@@ -1,0 +1,53 @@
+{
+  "allPassed": true,
+  "checks": {
+    "rootBuild": "PASS",
+    "rootTypecheck": "PASS",
+    "rootTests": "42/42 PASS",
+    "hdBuild": "index/maps/characters PASS",
+    "hdTypecheck": "PASS",
+    "hdTests": "65/65 PASS"
+  },
+  "hdTestsPassed": 65,
+  "nativeFinalViews": 12,
+  "browserQA": {
+    "runtimePassed": true,
+    "runtimeChecks": 42,
+    "reportPassed": true,
+    "reportChecks": 8
+  },
+  "realPhone": "not tested",
+  "technicalFix": {
+    "cause": "DynamicTexture blocking clone wrappers plus instance material proxy clone chains",
+    "fix": "Snapshot original bindings; clone each unique material once; share original texture refs and immediately dispose cloned wrappers",
+    "evidence": [
+      "diagnosis-before-lit.json",
+      "diagnosis-after-lit.json",
+      "diagnosis-after-normal.json"
+    ],
+    "after": "sceneReady true, no unready meshes, waiting0, source normal GL flags and14 mesh bindings retained",
+    "texturesBeforeAfter": "66 ->43, material64 ->56;43 textures stable across rebuild"
+  },
+  "sourceScope": "Only authorized viewer diagnostic integration and new material-study helper; no geometry/camera/walk/textures/editor/NN changes",
+  "artCalibration": "One clay-only gray calibration; key/fill and textured images unchanged",
+  "autoRunner": "stopped; current diagnostic uses new basis, old material-only frozen contract not silently relaxed",
+  "independentArtReview": "not performed; prior rejected external review not retried",
+  "provider": "pinnedHEAD unchanged; preexisting dirty private note not relied upon",
+  "captureComparisonPassed": true,
+  "reviewedTexturedPixelsPreserved": [
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/lit/cave-standard-landscape.png",
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/lit/cave-light-portrait.png",
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/normal/cave-standard-landscape.png",
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/normal/cave-light-portrait.png"
+  ],
+  "hdFinalControlValidation": "Final clay-only ambient correction: typecheck/all3build +12native captures; broad65tests passed before that one-line control neutralization.",
+  "defaultBundle": "diagnostic code exposed in dist; native raw2/noncave4 appearance unchanged",
+  "launchNote": "Sandbox Chrome abort before page creation; same native launch ran successfully via narrow approval, no bypass or failed app evidence",
+  "cleanup": {
+    "ownHTTP4326": "stopped verifiedPID41457",
+    "ownedChrome": "closed after captures and QA",
+    "otherSessions": "untouched"
+  },
+  "diffCheck": "Scoped changes PASS. Repository-wide check encountered unrelated generated hd-2d/vfx-lab/index.html trailing whitespace; left untouched.",
+  "baselineVerification": "raw2/noncave4 byte identity, selected lit/normal4 byte identity to reviewed preflight-v2; all12finalsame09abdd55b3d55eca"
+}

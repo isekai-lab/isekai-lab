@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-28 JST",
+  "status": "withdrawn / superseded by latest user steering",
+  "trigger": {
+    "userFeedback": "何が違うのこれ、、、？ 根本的に改善策を立て直して。人間には暗くなった以上のことはわからなかった。",
+    "previousCheckpoint": "59e4cd6962e4c9d5",
+    "artVerdict": "User did not perceive meaningful artistic gain; prior parent artistic adoption is superseded. Technical checks remain historically valid.",
+    "sourceDisposition": "Preserve current source and historical evidence; no automatic rollback or loop restart."
+  },
+  "diagnosis": [
+    "A/B/C preserved the same rectangular base, straight waterway, bridge/stair/raised-level route; alternatives switched sets of six ring masses and two lights rather than testing distinct scene topologies.",
+    "Elliptical ring-stack rocks and planar rectangular terrain limit the available authored cliff/ledge silhouette. This is a representation/art-asset bottleneck, not proof that Babylon cannot render better art.",
+    "Existing route/support/asset preservation was self-imposed too broadly for an art redesign; it prevented replacing the flat-stage composition.",
+    "The parent selected the best of weak options and reported camera/lighting correctness, unchanged controls and test completion as if these established visible artistic success. They do not.",
+    "Lighting/fog/DoF instructions were implemented without an approved finished visual target or a proven high-quality runtime art module."
+  ],
+  "newHypothesis": {
+    "direction": "Art-led fixed-camera 2.5D room: original authored raster layers for silhouette/detail plus bespoke 3D walkable ledges/stairs and explicit occlusion/depth.",
+    "confidence": "Untested production hypothesis; a beautiful generated concept alone does not prove runtime quality.",
+    "tradeoffs": [
+      "Fixed presentation camera initially; arbitrary yaw/zoom are not acceptance requirements for the separate prototype.",
+      "Artwork must align with actual walk surfaces and occlusion; baked lighting can conflict with runtime lights and must be tested.",
+      "Original concept/asset generation is allowed as art input; do not paste a single finished image behind a floating player and call that a successful map."
+    ],
+    "fallback": "If layered assets fail contact, depth or relighting in the small slice, test a dedicated irregular cliff/ledge mesh for that slice; do not hide failure with more fog or start a full-map rewrite."
+  },
+  "firstScene": {
+    "brief": "A narrow worn rock shelf skirts a deep cleft in a damp abandoned cave. A stair cut into the rock turns toward a partly hidden old opening. One warm lamp lights the bend; a faint anomalous light is beyond it. Continuous cliffs support the shelf.",
+    "structuralChanges": [
+      "Replace the large flat floor with a narrow supported shelf and vertical drop",
+      "Replace rounded perimeter boulders with a continuous fractured cliff silhouette",
+      "Replace the central bright river strip with a recessed water hint in the cleft",
+      "Route, stairs and landmark placement may be redesigned in the isolated prototype"
+    ],
+    "invariants": [
+      "Original assets/layout only; Octopath image is appreciation reference, not copied pixels/layout",
+      "Readable actor scale, supported traversal, meaningful near/middle/far occlusion",
+      "Existing normal maps and unrelated character work remain intact during proof"
+    ],
+    "styleConstraints": [
+      "Original HD-2D-inspired clustered pixel forms and selective detail at intended game-camera scale; no copying franchise assets or layout",
+      "Resolve common contour, shadow/highlight palette and texture cluster scale in the finished target; a generic attractive painting or uniform photo noise is not sufficient",
+      "Keep actor scale as a visual anchor; character art success is not evidence that background runtime assets already meet quality"
+    ]
+  },
+  "milestones": [
+    {
+      "id": "target",
+      "deliverable": "One original finished-target image at the intended game camera, with a separate walk-band/height/occlusion overlay. Use image generation or authored painting to establish silhouette, value masses, material density and focal story before code.",
+      "gate": "Without reading an explanation, reduced view shows shelf, deep cleft and partly hidden destination; topology is unmistakably different from current flat stage even without extra darkness. No forced choice among weak candidates."
+    },
+    {
+      "id": "runtime-slice",
+      "deliverable": "Separate actual Babylon HTML with one cliff/shelf/stair section built from original layered art and 3D support. Show a scale actor walking, stepping up and passing behind foreground rock; retain actual runtime screenshot/video alongside target.",
+      "gate": "Art survives in engine at native game scale; feet contact visible surfaces, occlusion and scale work, no card seams/halos/double lighting. Still image quality alone is insufficient. Do not expand while this fails."
+    },
+    {
+      "id": "one-room",
+      "deliverable": "Expand the proven slice into one coherent room, author new prototype walk/collision data to match visible terrain, then apply restrained lighting/atmosphere and perform normal technical/regression checks.",
+      "gate": "Visibly closer to the fixed reference qualities in structure/material/readability, beyond a global brightness change. Keep failed iterations. Integrate into normal viewer only after actual runtime art proof."
+    }
+  ],
+  "evaluationChange": {
+    "absoluteGate": "Judge against the finished target and fixed reference qualities, not merely whether B is marginally better than A. All candidates may fail.",
+    "visualChecks": [
+      "At small size, continuous landform, depth drop and destination are readable",
+      "At comparable brightness, change in silhouette/terrain/material richness remains obvious",
+      "Actual moving actor contacts surfaces and is occluded correctly",
+      "Final runtime image demonstrates the target, rather than only concept art or shader settings"
+    ],
+    "technicalChecks": "Build/typecheck/tests and unchanged unrelated maps validate implementation, never establish art success. Delay costly six-view evaluation until a cheap actual runtime art slice passes.",
+    "humanFeedback": "User feedback supersedes parent artistic self-selection; present concrete image/runtime evidence and do not label a weak version improved on technical grounds.",
+    "oldScores": "Do not alter frozen anchors, rubric, old raw judgments or independent-review denial. New prototype uses a new comparison basis; no cross-series scores."
+  },
+  "stopConditions": [
+    "No auto runner restart",
+    "No further fog/texture/lighting-only loop on current59e4 source as the main improvement strategy",
+    "No full-map production before finished target and runtime slice demonstrate the new representation",
+    "No engine migration or asset purchases required by this plan"
+  ],
+  "nextAction": "Produce the one original finished target and its walk/height overlay for the new cleft-shelf scene; this task delivers the replanning, not a claim that new art already exists.",
+  "evidence": {
+    "sourceAudit": [
+      "src/maps/definitions.ts:123",
+      "src/maps/world.ts:231",
+      "src/maps/world.ts:596",
+      "src/maps/cave-atmosphere.ts:42",
+      "results/2026-11-27/manual-cave-05-atmosphere/options/*/brief.json"
+    ],
+    "research": "Japanese-centered primary-source receipt in .local/repos/docs/cave-replan-2026-11-28-research.json"
+  },
+  "supersedingDirection": "Use actual Octopath leadartist2018 production slides and art; retain current3D approach, use screenshotpaintover + standardwalkterrain/modularasset/material reconstruction. See results/2026-11-28/cave-octopath-study/plan.json."
+}

@@ -1,0 +1,13 @@
+{
+  "frozenAt": "2026-11-28T09:42:58.388586+00:00",
+  "contentId": "09abdd55b3d55eca",
+  "probe": ".local/artifacts/cave-normal-contrast-01/maps.html",
+  "htmlSha256": "98cb89575d2f5dd1d4efb4420498c8b1bed2887d1bb2518bab33a717966af62d",
+  "source": {
+    "hd-2d/src/common/viewer.ts": "9ded50b64c5324226f536ba5521d5b91c9776e047bf5c88e37d2ffc47812baa4",
+    "hd-2d/src/maps/cave-normal-study.ts": "2cda146b94b5d1474e79ae835c7ce73d7390e2cf15d233973ca837a7dc7a0753"
+  },
+  "defaultRawRestored": true,
+  "calibration": "Clay control diffuse #777777 with ambientColor black; source-specific ambient removed for uniform gray. Lighting1.65/.18, raw/lit/normal unchanged.",
+  "hook": false
+}

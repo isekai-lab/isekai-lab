@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-normal-contrast-01",
+  "owner": "parent-art-review; sole terra implementation",
+  "question": "Can ordinary fixed directional lighting with existing geometry normals recover convincing broad plane contrast and appeal on the unchanged cave, and what additional effect does the existing normal map provide?",
+  "baseline": "adopted616d8003873f7cd9 raw; interval9 actual6 reused, source+HTML frozen",
+  "evaluationBasis": "cave-normal-contrast-v1/nativeMetal/protocol3/static0/DPR1/fixedGeometryCamera/noFogShadowPost",
+  "decisionRule": "Raw default must remain pixel-identical; geometry/object/camera/walk frozen. Compare clay, textured lit, textured normal under SAME fixed lights. Judge plane readability and appeal toward fixed reference at normal and small sizes, not simple darkening/contrast histogram. At most one evidence-directed light/binding repair after actual images. No new texture editing, NN or custom shaders. Do not enable parallax without a suitable height map or proof it addresses remaining deficit. Select a study result honestly; no automatic loop restart or main default lighting adoption in this diagnostic.",
+  "nextAction": "Implement opt-in standard clay/lit/normal diagnostic modes, freeze standalone candidate, capture same cave landscape+portrait; parent actual-image review and report extend existing iterations index.",
+  "reviewPage": "hd-2d/results/2026-11-28/cave-normal-contrast-01/index.html",
+  "target": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+  "allowedRuntimeFiles": [
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/src/maps/cave-normal-study.ts"
+  ],
+  "authorization": "Latest user explicitly approves proposed normal/standard-light comparison and considering bump/parallax; contrast and appeal are primary. Old raw mode retained."
+}

@@ -1,0 +1,243 @@
+{
+  "recordedAt": "2026-11-28T11:52:03.863235+00:00",
+  "allPassed": true,
+  "baselineId": "d81b1030ed5b5f2b",
+  "candidateId": "5c68eb70e1e91d1f",
+  "actualPaletteViews": [
+    {
+      "orientation": "landscape",
+      "geometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      },
+      "sameCameraUVLightSettingsTime": true,
+      "normalAndParallaxOff": true,
+      "floorRelief": {
+        "source": "Poly Haven cobblestone_floor_001 (Rob Tuytel, CC0, 2.4 m)",
+        "sourceHashes": {
+          "diffuseSha256": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c",
+          "normalSha256": "f5c92ea5f9d09c35fee6f75884f4496a61a08ac0a1fe427d5a1ae7d1e15c4280",
+          "displacementSha256": "e0343391a1e427142c8ead671625fe8bdb1843c60360cb9562a9f65bebfb3a1b",
+          "packedRgba8Sha256": "f03d0a1567f83837ca46b01db3ec4826afb66441105d906ef53eab4f472397e1"
+        },
+        "outputAlbedo": {
+          "kind": "imagegen-derivative",
+          "name": "floor-stone-colors-v1.png",
+          "sha256": "752fc913446b23ef936c649d0efe1ab1b64f0899d35964e1b72ec94013a49a61"
+        },
+        "variant": "palette",
+        "normalMap": false,
+        "heightInNormalAlpha": false,
+        "normalStrength": 0,
+        "parallaxScaleBias": null,
+        "materialCount": 3,
+        "meshCount": 4,
+        "meshes": [
+          "south-approach-shelf-top",
+          "middle-route-shelf-top",
+          "raised-destination-shelf-top",
+          "dirt-joined-path"
+        ],
+        "uvTransforms": [
+          {
+            "mesh": "south-approach-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "middle-route-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "raised-destination-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "dirt-joined-path",
+            "uScale": 2.6953125,
+            "vScale": 2.6953125,
+            "uOffset": 0,
+            "vOffset": 0
+          }
+        ]
+      }
+    },
+    {
+      "orientation": "portrait",
+      "geometryProof": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      },
+      "sameCameraUVLightSettingsTime": true,
+      "normalAndParallaxOff": true,
+      "floorRelief": {
+        "source": "Poly Haven cobblestone_floor_001 (Rob Tuytel, CC0, 2.4 m)",
+        "sourceHashes": {
+          "diffuseSha256": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c",
+          "normalSha256": "f5c92ea5f9d09c35fee6f75884f4496a61a08ac0a1fe427d5a1ae7d1e15c4280",
+          "displacementSha256": "e0343391a1e427142c8ead671625fe8bdb1843c60360cb9562a9f65bebfb3a1b",
+          "packedRgba8Sha256": "f03d0a1567f83837ca46b01db3ec4826afb66441105d906ef53eab4f472397e1"
+        },
+        "outputAlbedo": {
+          "kind": "imagegen-derivative",
+          "name": "floor-stone-colors-v1.png",
+          "sha256": "752fc913446b23ef936c649d0efe1ab1b64f0899d35964e1b72ec94013a49a61"
+        },
+        "variant": "palette",
+        "normalMap": false,
+        "heightInNormalAlpha": false,
+        "normalStrength": 0,
+        "parallaxScaleBias": null,
+        "materialCount": 3,
+        "meshCount": 4,
+        "meshes": [
+          "south-approach-shelf-top",
+          "middle-route-shelf-top",
+          "raised-destination-shelf-top",
+          "dirt-joined-path"
+        ],
+        "uvTransforms": [
+          {
+            "mesh": "south-approach-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "middle-route-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "raised-destination-shelf-top",
+            "uScale": 1.15,
+            "vScale": 1.15,
+            "uOffset": 0,
+            "vOffset": 0
+          },
+          {
+            "mesh": "dirt-joined-path",
+            "uScale": 2.6953125,
+            "vScale": 2.6953125,
+            "uOffset": 0,
+            "vOffset": 0
+          }
+        ]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "directory": "color-control",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "color-control",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "town-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "controls",
+      "image": "forest-light-portrait.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-standard-landscape.png",
+      "pngByteIdentical": true
+    },
+    {
+      "directory": "legacy",
+      "image": "cave-light-portrait.png",
+      "pngByteIdentical": true
+    }
+  ],
+  "unchangedSources": [
+    {
+      "path": "hd-2d/src/maps/cave-normal-study.ts",
+      "sha256": "ef868a19fbc15506cf2e569260628e373d29a2f647de66e638fd9f9e5cea5577"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "23d540a69f32be2124413018f1a0edbf863b5da8edc4091c15a0058d39cf5189"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/common/settings.ts",
+      "sha256": "269313774cf28c1682d1773206b8986917574f7b406158c0fb959bb0543383d6"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "5fd035fe17aa668d0f3096c0d1ea8a98646fe9d21377a64b689650edd3363c23"
+    }
+  ],
+  "immutableMirrorVerified": true,
+  "mirrorNote": "Actual captures use the immutable preflight3 HTML files. Every page is byte-identical to final build after foundation tests; no recapture or metadata rewriting needed.",
+  "artScore": "not measured"
+}

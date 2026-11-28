@@ -1,0 +1,18 @@
+{
+  "mode": "existing-map material refinement",
+  "keywords": [
+    "街",
+    "森",
+    "洞窟",
+    "道の材質縮尺"
+  ],
+  "skillVersion": "0.1",
+  "places": {
+    "town": "Waterfront street and raised market homes; bridge approaches and stair thresholds remain visible.",
+    "forest": "Woodland trail and raised ruin; retain the fork, stream bridge and stair landing.",
+    "cave": "Enclosing mineral cave with a stream and lit raised ledge; retain readable crossings."
+  },
+  "fixedComposition": true,
+  "intervention": "Map path textures by world X/Z at 1.25 world units/tile, compensating existing texture transforms; geometry and all evaluation settings unchanged.",
+  "limits": "No new keyword generation or composition alternatives are tested by this local repair."
+}

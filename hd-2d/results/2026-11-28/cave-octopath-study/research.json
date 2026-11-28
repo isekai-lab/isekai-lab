@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-28 JST",
+  "queries": [
+    "オクトパストラベラー Unreal Fest 2018 HD-2D 背景 テクスチャ ライティング 開発 講演 アクワイア",
+    "site.unrealengine.com octopath traveler hd-2d acquire lighting materials",
+    "オクトパストラベラー HD-2D アーティスト 背景 制作 手順 モデリング"
+  ],
+  "primarySources": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER",
+      "author": "ACQUIRE lead artist Mika Iizuka, UNREAL FEST EAST2018; slides hosted by official EpicGamesJapan",
+      "inspected": "Art-slide text plus actual slide58 grey/retouch/product comparison and slide52 basecolor/light/post comparison. Linked video not watched.",
+      "findings": [
+        {
+          "pages": [
+            15,
+            16,
+            24
+          ],
+          "technique": "They adjusted wide framing, actor-relative scale, elevation and screen density.",
+          "adaptation": "Judge actor/cliff/ledge scale in full game camera; replace broad flat empty stage."
+        },
+        {
+          "pages": [
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "technique": "Some important maps used retouched grey3D screenshots as construction targets.",
+          "adaptation": "Paint over our actual render, keep result as art-direction input, then reconstruct real geometry; never call the paintover a runtime result."
+        },
+        {
+          "pages": [
+            59,
+            60,
+            61
+          ],
+          "technique": "Walk terrain was built with editor blocks and dressed with modular assets.",
+          "adaptation": "Use supported authored ledges with a small cliff module family; irregular connected silhouette rather than ring boulders around a plane."
+        },
+        {
+          "pages": [
+            31,
+            32,
+            38
+          ],
+          "technique": "Shared materials, world-oriented UVs and orientation-sensitive top surfaces.",
+          "adaptation": "Original cliff/floor albedos with physical side/top mapping; keep existing Node/browser asset boundary."
+        },
+        {
+          "pages": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "technique": "Built-in postprocessing contributes strongly to the final image.",
+          "adaptation": "Keep standard bloom/DoF/grade, tune per cave after solid material/landform, avoid a uniform dark filter."
+        }
+      ],
+      "privateVisualNotes": {
+        "slide58": "Downloaded reference for localvisualcriticism: .local/repos/docs/octopath-slide-58.jpg",
+        "slide52": "Downloaded reference for localvisualcriticism: .local/repos/docs/octopath-slide-52.jpg",
+        "policy": "Do not embed copyrighted slide bitmaps in game or results page. Link originallecture."
+      }
+    },
+    {
+      "url": "https://www.unrealengine.com/spotlights/octopath-traveler-s-hd-2d-art-style-and-story-make-for-a-jrpg-dream-come-true?lang=ja",
+      "author": "Epic developer interview with ACQUIRE/SquareEnix",
+      "finding": "Original mixes2D characters,3D environments and light/shadow; engine tools aid a small team.",
+      "adaptation": "Retain current3D engine and implement known techniques; no custom2.5D renderer rewrite."
+    }
+  ],
+  "novelFinding": "The actual ACQUIRE art-process slides give concrete terrain/material/retouch steps that prior general art advice did not inspect.",
+  "rejected": [
+    "Invent independent fixed-camera-card method as main route",
+    "Treat generating a pretty picture as runtime completion",
+    "Repeat light/darkness variants on unchanged rectangular terrain",
+    "Copy proprietary reference pixels/layout into runtime assets"
+  ],
+  "referenceInputs": "Only our actual map screenshot and our generated paintover were imagegen inputs. Original-game screenshots remain appreciation references, not texture sources.",
+  "runtimeFinding": "First custom polygon-cliff pass rendered as dark plain blocks/floating platforms; rejected rather than called improvement. Selected CC0rock module to supply actual authored sculptural surface and normal detail using standardassetdressing method.",
+  "assetSources": [
+    {
+      "url": "https://polyhaven.com/a/rock_face_01",
+      "finding": "Official rock-face asset, DarioBarresi,20ktriangles, glTF+matched1k maps",
+      "use": "Model geometry/UV/material assets, not a newrenderingmethod"
+    },
+    {
+      "url": "https://polyhaven.com/license",
+      "finding": "Assets labeled CC0; commercial modification/redistribution supported",
+      "use": "Provenance and sourcefiles retained; no proprietary gameassets used"
+    }
+  ]
+}

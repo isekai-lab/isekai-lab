@@ -1,0 +1,6 @@
+{
+  "cameraReset": "correct",
+  "diagnosis": "Exact screenshot hashes differed only in the browser canvas focus outline acquired after mouse drag; every interior pixel matches after reset.",
+  "proof": "Pillow ImageChops difference bounding box is null after trimming 2px focus border; camera basis and orthographic ranges identical.",
+  "testRepair": "Suppress only focus outline in QA capture style; preserve product keyboard/mouse focus feedback. No scene source or candidate changed."
+}

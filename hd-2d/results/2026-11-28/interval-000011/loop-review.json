@@ -1,0 +1,20 @@
+{
+  "policyId": "cave-surface-2026-11-28",
+  "artIntervalNumber": 2,
+  "reviewDue": false,
+  "researchRequired": false,
+  "extraCumulativeReview": true,
+  "reviewedAt": "2026-11-28T08:47:34.960785+00:00",
+  "stagnation": "stagnant",
+  "visualUnimprovedStreak": 2,
+  "observations": [
+    "第9区間では、初期版7772の横・縦で目立った壁の青緑の帯と転石の赤い粒を抑え、層と割れを残した。中規模の角張った岩面は固定参考画より少ない。",
+    "第10区間は縦の蹴上げに丸い斑点が反復し、両画角の縮小で段の構造が弱くなって棄却した。初期版・固定参考画に対する第9区間以降の採用差は生じなかった。",
+    "第11区間は横・縦で足場側面の縦筋を減らしたが、周辺と粒度の異なる平らな多角形を導入したため棄却した。初期版からの累積改善は第9区間の壁・転石に留まり、参考画の密度の違う岩面と欠けは残課題。"
+  ],
+  "nextHypothesis": "採用版616d8003873f7cd9を基準に、壊れた石壁の既存UVに合わせ、石の中心面と細い目地を個別に描いた切石材を1案作る。横の原寸・縮小で石畳との読み分けを確認し、縦は経路の対照にする。実画像で判定済みの連続未改善は2件。",
+  "research": {
+    "path": "hd-2d/results/2026-11-28/interval-000011/research-next.json"
+  },
+  "currentExperimentResearch": "hd-2d/results/2026-11-28/interval-000011/research.json"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-11-28T04:36:11.317625+00:00",
+  "queries": [
+    "背景 岩 描き方 大きな形 シルエット 奥行き 出雲寺ぜんすけ",
+    "site.tips.clip-studio.com/ja-jp 洞窟 背景 岩 遠近 メイキング"
+  ],
+  "sources": [
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "owner": "出雲寺ぜんすけ",
+      "type": "Japanese background artist own written demonstration",
+      "opened": true,
+      "extractedTechnique": "Design rock volume and major planes before surface dents. Curving cross-contours convey volume; uniformly straight marks flatten it.",
+      "adaptation": "Closed wall/ceiling cross-sections and supported buttress first; no extra scan relief before two-view gate."
+    },
+    {
+      "url": "https://blankcoin.com/?p=2581",
+      "owner": "出雲寺ぜんすけ",
+      "type": "Japanese background artist own written demonstration",
+      "opened": true,
+      "extractedTechnique": "Group silhouette height variation rather than equal-height repetition; separate overlapping depth groups.",
+      "adaptation": "Unequal wall/roof profile and a central supported mass interrupt the broad sheet; side returns selected by actual frozen-camera projection."
+    },
+    {
+      "url": "https://blankcoin.com/?p=536",
+      "owner": "出雲寺ぜんすけ",
+      "type": "Japanese background artist own written demonstration",
+      "opened": true,
+      "extractedTechnique": "A single even wave remains regular; add subordinate variation around a larger directional contour.",
+      "adaptation": "Use hierarchical authored contour variation instead of equally spaced repeated ledges or uniform noise. This is a geometric adaptation, not a proven result."
+    }
+  ],
+  "selectedHypothesis": "Compute frozen orthographic projections before choosing a continuous U footprint. Join irregular cross-sections into a capped rock volume, with unequal relief masses rooted to the rear wall and central buttress. Validate macro contour without scan overlays.",
+  "rejectedFindings": [
+    "Localized community CLIP tutorials do not establish Japanese creator provenance; not selected.",
+    "Silhouette tutorial light-overlay step excluded by immutable raw-stage basis.",
+    "No blur, fog, lighting, camera change or repeated identical rock scatter."
+  ],
+  "novelty": "Projection-based U footprint and central support replace last interval lateral extrusion. Method is our 3D adaptation, not a quoted source prescription.",
+  "defectEvidence": [
+    "../interval-000004/candidate/cave-standard-landscape.png",
+    "../interval-000005/candidate/cave-light-portrait.png"
+  ],
+  "characterTransfer": "Read-only structure and weight-bearing silhouette before selective detail; no character files changed.",
+  "characterEvidenceReadOnly": [
+    "hd-2d/art-rsi/skills/character-art/SKILL.md",
+    "hd-2d/art-rsi/runs/loop-04/parent-review.json"
+  ]
+}

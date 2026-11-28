@@ -6,13 +6,17 @@ import {
   PointLight,
   TransformNode,
   Vector3,
+  VertexBuffer,
   VertexData,
 } from "@babylonjs/core";
 import type { Material, Node, Scene, StandardMaterial } from "@babylonjs/core";
 import type { AbstractMesh } from "@babylonjs/core";
 import type { BridgeSpec, MapDefinition, Placement, StairSpec, WalkSurface } from "../contracts/index.ts";
+import { caveBoulderModulePlacements, caveGeologyLights, caveRockModulePlacements, caveStreamSurface, caveTerrainPrisms, type CavePoint, type CavePrism } from "./cave-geology.ts";
 import { seeded, solidTerrainHeightAt } from "./definitions.ts";
-import { createWorldMaterials, type WorldMaterials } from "./materials.ts";
+import { boulder01Indices, boulder01Normals, boulder01Positions, boulder01Uvs } from "./generated/boulder-01-data.ts";
+import { rockFace01Indices, rockFace01Normals, rockFace01Positions, rockFace01Uvs } from "./generated/rock-face-01-data.ts";
+import { createWorldMaterials, type CaveImageAssets, type WorldMaterials } from "./materials.ts";
 import { bridgeHeightAt, createMapWalkSurface, stairHeightAt } from "./walk.ts";
 
 export type WorldHandle = {
@@ -110,6 +114,7 @@ function addGround(
   z: number,
   material: Material,
   rotation = 0,
+  uvTileSize?: number,
 ): Mesh {
   const ground = MeshBuilder.CreateGround(name, { width, height: depth }, scene);
   ground.parent = root;
@@ -118,7 +123,249 @@ function addGround(
   ground.material = material;
   ground.receiveShadows = true;
   ground.isPickable = false;
+  if (uvTileSize) {
+    const uvs = ground.getVerticesData(VertexBuffer.UVKind);
+    if (uvs) {
+      for (let index = 0; index < uvs.length; index += 2) {
+        uvs[index] *= width / uvTileSize;
+        uvs[index + 1] *= depth / uvTileSize;
+      }
+      ground.setVerticesData(VertexBuffer.UVKind, uvs);
+    }
+  }
   return ground;
+}
+
+function clockwise(outline: readonly CavePoint[]): CavePoint[] {
+  const area = outline.reduce((sum, [x, z], index) => {
+    const [nextX, nextZ] = outline[(index + 1) % outline.length];
+    return sum + x * nextZ - nextX * z;
+  }, 0);
+  return area > 0 ? [...outline].reverse() : [...outline];
+}
+
+export function caveTopFanIndices(pointCount: number): number[] {
+  const indices: number[] = [];
+  for (let index = 0; index < pointCount; index += 1) {
+    indices.push(0, (index + 1) % pointCount + 1, index + 1);
+  }
+  return indices;
+}
+
+export function caveSideQuadIndices(start: number): number[] {
+  return [start, start + 2, start + 1, start, start + 3, start + 2];
+}
+
+function triangleContainsPoint(
+  point: CavePoint,
+  a: CavePoint,
+  b: CavePoint,
+  c: CavePoint,
+): boolean {
+  const cross = (first: CavePoint, second: CavePoint, third: CavePoint) =>
+    (second[0] - first[0]) * (third[1] - first[1]) - (second[1] - first[1]) * (third[0] - first[0]);
+  const ab = cross(a, b, point);
+  const bc = cross(b, c, point);
+  const ca = cross(c, a, point);
+  return (ab >= 0 && bc >= 0 && ca >= 0) || (ab <= 0 && bc <= 0 && ca <= 0);
+}
+
+function triangulateCaveOutline(points: readonly CavePoint[]): number[] {
+  const signedArea = points.reduce((sum, [x, z], index) => {
+    const [nextX, nextZ] = points[(index + 1) % points.length];
+    return sum + x * nextZ - nextX * z;
+  }, 0);
+  const clockwiseOutline = signedArea < 0;
+  const remaining = points.map((_, index) => index);
+  const indices: number[] = [];
+  while (remaining.length > 3) {
+    let clipped = false;
+    for (let cursor = 0; cursor < remaining.length; cursor += 1) {
+      const a = remaining[(cursor - 1 + remaining.length) % remaining.length];
+      const b = remaining[cursor];
+      const c = remaining[(cursor + 1) % remaining.length];
+      const turn = (points[b][0] - points[a][0]) * (points[c][1] - points[b][1]) - (points[b][1] - points[a][1]) * (points[c][0] - points[b][0]);
+      if (clockwiseOutline ? turn >= 0 : turn <= 0)
+        continue;
+      if (remaining.some((candidate) => candidate !== a && candidate !== b && candidate !== c && triangleContainsPoint(points[candidate], points[a], points[b], points[c])))
+        continue;
+      // Match the left-handed top-face winding used by caveTopFanIndices.
+      indices.push(a + 1, c + 1, b + 1);
+      remaining.splice(cursor, 1);
+      clipped = true;
+      break;
+    }
+    if (!clipped)
+      throw new Error("Cave shelf outline is not a simple polygon");
+  }
+  indices.push(remaining[0] + 1, remaining[2] + 1, remaining[1] + 1);
+  return indices;
+}
+
+function addCaveSurface(
+  scene: Scene,
+  root: TransformNode,
+  pool: PrimitivePool,
+  name: string,
+  outline: readonly CavePoint[],
+  height: number,
+  material: StandardMaterial,
+  castsShadow: boolean,
+): Mesh {
+  const points = clockwise(outline);
+  const centerX = points.reduce((sum, [x]) => sum + x, 0) / points.length;
+  const centerZ = points.reduce((sum, [, z]) => sum + z, 0) / points.length;
+  const positions = [centerX, height, centerZ, ...points.flatMap(([x, z]) => [x, height, z])];
+  // Babylon's default left-handed scene uses the opposite front winding to a
+  // right-handed cross-product. Match MeshBuilder.CreateGround: geometric
+  // cross -Y, explicit shading normal +Y.
+  const indices = triangulateCaveOutline(points);
+  const data = new VertexData();
+  data.positions = positions;
+  data.indices = indices;
+  data.normals = positions.flatMap((_, index) => index % 3 === 1 ? [1] : [0]);
+  data.uvs = [centerX / 3.2, centerZ / 3.2, ...points.flatMap(([x, z]) => [x / 3.2, z / 3.2])];
+  const mesh = new Mesh(name, scene);
+  data.applyToMesh(mesh);
+  mesh.parent = root;
+  mesh.material = material;
+  mesh.receiveShadows = true;
+  mesh.isPickable = false;
+  if (castsShadow) pool.casters.push(mesh);
+  return mesh;
+}
+
+function addCavePrism(
+  scene: Scene,
+  root: TransformNode,
+  pool: PrimitivePool,
+  materials: WorldMaterials,
+  prism: CavePrism,
+): void {
+  const originalArea = prism.outline.reduce((sum, [x, z], index) => {
+    const [nextX, nextZ] = prism.outline[(index + 1) % prism.outline.length];
+    return sum + x * nextZ - nextX * z;
+  }, 0);
+  const reversed = originalArea > 0;
+  const points = clockwise(prism.outline);
+  const sideBottoms = prism.sideBottoms
+    ? (reversed ? [...prism.sideBottoms].reverse() : prism.sideBottoms)
+    : points.map(() => prism.bottom);
+  const topMaterial = prism.surface === "floor" ? materials.caveSoil : materials.caveRock;
+  if (prism.surface !== "floor" && !prism.visual) return;
+  addCaveSurface(scene, root, pool, `${prism.name}-top`, points, prism.top, topMaterial, true);
+
+  const positions: number[] = [];
+  const indices: number[] = [];
+  const normals: number[] = [];
+  const uvs: number[] = [];
+  let distance = 0;
+  for (let index = 0; index < points.length; index += 1) {
+    const [ax, az] = points[index];
+    const [bx, bz] = points[(index + 1) % points.length];
+    const length = Math.hypot(bx - ax, bz - az);
+    const nx = -(bz - az) / length;
+    const nz = (bx - ax) / length;
+    const start = positions.length / 3;
+    const bottomA = sideBottoms[index];
+    const bottomB = sideBottoms[(index + 1) % points.length];
+    positions.push(
+      ax, bottomA, az,
+      bx, bottomB, bz,
+      bx, prism.top, bz,
+      ax, prism.top, az,
+    );
+    indices.push(...caveSideQuadIndices(start));
+    for (let vertex = 0; vertex < 4; vertex += 1) normals.push(nx, 0, nz);
+    uvs.push(
+      distance / 3.2, bottomA / 3.2,
+      (distance + length) / 3.2, bottomB / 3.2,
+      (distance + length) / 3.2, prism.top / 3.2,
+      distance / 3.2, prism.top / 3.2,
+    );
+    distance += length;
+  }
+  const data = new VertexData();
+  data.positions = positions;
+  data.indices = indices;
+  data.normals = normals;
+  data.uvs = uvs;
+  const sides = new Mesh(`${prism.name}-sides`, scene);
+  data.applyToMesh(sides);
+  sides.parent = root;
+  sides.material = materials.caveWall;
+  sides.receiveShadows = true;
+  sides.isPickable = false;
+  pool.casters.push(sides);
+}
+
+function addCaveGeology(
+  scene: Scene,
+  root: TransformNode,
+  pool: PrimitivePool,
+  materials: WorldMaterials,
+): void {
+  const geology = new TransformNode("authored-cave-geology", scene);
+  geology.parent = root;
+  for (const prism of caveTerrainPrisms) addCavePrism(scene, geology, pool, materials, prism);
+  const rockData = new VertexData();
+  rockData.positions = rockFace01Positions;
+  rockData.normals = rockFace01Normals;
+  rockData.uvs = rockFace01Uvs;
+  rockData.indices = rockFace01Indices;
+  const rockSource = new Mesh("polyhaven-rock-face-01-source", scene);
+  rockData.applyToMesh(rockSource);
+  rockSource.parent = geology;
+  rockSource.position.y = -1000;
+  rockSource.material = materials.caveModuleRock;
+  rockSource.receiveShadows = true;
+  rockSource.isPickable = false;
+  for (const placement of caveRockModulePlacements) {
+    const instance = rockSource.createInstance(`polyhaven-rock-face-01-${placement.name}`);
+    instance.parent = geology;
+    instance.position.set(...placement.position);
+    instance.scaling.set(...placement.scale);
+    instance.rotation.y = placement.yaw;
+    instance.isPickable = false;
+    instance.receiveShadows = true;
+    pool.casters.push(instance);
+  }
+  const boulderData = new VertexData();
+  boulderData.positions = boulder01Positions;
+  boulderData.normals = boulder01Normals;
+  boulderData.uvs = boulder01Uvs;
+  boulderData.indices = boulder01Indices;
+  const boulderSource = new Mesh("polyhaven-boulder-01-source", scene);
+  boulderData.applyToMesh(boulderSource);
+  boulderSource.parent = geology;
+  boulderSource.position.y = -1000;
+  boulderSource.material = materials.caveBoulderRock;
+  boulderSource.receiveShadows = true;
+  boulderSource.isPickable = false;
+  for (const placement of caveBoulderModulePlacements) {
+    const instance = boulderSource.createInstance(`polyhaven-boulder-01-${placement.name}`);
+    instance.parent = geology;
+    instance.position.set(...placement.position);
+    instance.scaling.set(...placement.scale);
+    instance.rotation.y = placement.yaw;
+    instance.isPickable = false;
+    instance.receiveShadows = true;
+    pool.casters.push(instance);
+  }
+  // Use Babylon's known-good ground winding for the broad water catchment.
+  // The playable shelves sit above it; this plane only guarantees that camera
+  // rays through the cleft see shallow dark water instead of clearColor.
+  // Water occupies the foreground cleft only. Beyond z=0, camera rays reach
+  // the recessed rear bedrock instead of turning the whole cavern into a lake.
+  const basin = addGround(scene, geology, caveStreamSurface.name, 100, 20, 0, caveStreamSurface.height, -10, materials.caveWater, 0, 3.2);
+  basin.receiveShadows = false;
+  for (const lightSpec of caveGeologyLights) {
+    const light = new PointLight(lightSpec.name, new Vector3(...lightSpec.position), scene);
+    light.parent = geology;
+    light.diffuse = Color3.FromHexString(lightSpec.color);
+    light.intensity = lightSpec.intensity;
+    light.range = lightSpec.range;
+  }
 }
 
 export function joinedPathIndices(pointCount: number): number[] {
@@ -158,6 +405,11 @@ function densePath(points: MapDefinition["paths"][number]["points"]): { x: numbe
   return result;
 }
 
+// Compensate the selected material transform: one effective repeat is 1.25 world units.
+export function pathUvFromWorldPosition(x: number, z: number, uScale: number, vScale: number, tileSize = 1.25): [number, number] {
+  return [x / (tileSize * uScale), z / (tileSize * vScale)];
+}
+
 function addPath(
   scene: Scene,
   root: TransformNode,
@@ -188,11 +440,16 @@ function addPath(
     data.positions = positions;
     data.indices = indices;
     data.normals = Array.from({ length: positions.length }, (_, index) => index % 3 === 1 ? 1 : 0);
-    data.uvs = Array.from({ length: points.length }, (_, index) => [0, index * .18, 1, index * .18]).flat();
+    const material = definition.id === "cave" ? materials.caveSoil : materials[path.material];
+    const texture = material.diffuseTexture as { uScale?: number; vScale?: number } | null;
+    const uScale = texture?.uScale ?? 1;
+    const vScale = texture?.vScale ?? 1;
+    const tileSize = definition.id === "cave" ? 7.5 : 1.25;
+    data.uvs = positions.flatMap((_, index) => index % 3 === 0 ? pathUvFromWorldPosition(positions[index], positions[index + 2], uScale, vScale, tileSize) : []);
     const mesh = new Mesh(`${path.material}-joined-path`, scene);
     data.applyToMesh(mesh);
     mesh.parent = root;
-    mesh.material = definition.id === "cave" ? materials.caveSoil : materials[path.material];
+    mesh.material = material;
     mesh.receiveShadows = true;
     mesh.isPickable = false;
   }
@@ -205,7 +462,12 @@ function addTerrain(
   definition: MapDefinition,
   materials: WorldMaterials,
 ): StandardMaterial {
-  const baseMaterial = definition.id === "town" ? materials.groundCobble : definition.id === "cave" ? materials.caveRock : materials.grass;
+  if (definition.id === "cave") {
+    addCaveGeology(scene, root, pool, materials);
+    addPath(scene, root, definition, materials);
+    return materials.caveWater;
+  }
+  const baseMaterial = definition.id === "town" ? materials.groundCobble : materials.grass;
   addGround(scene, root, "ground", definition.size * 2, definition.size * 2, 0, 0, 0, baseMaterial);
   for (const level of definition.levels) {
     pool.box(
@@ -213,7 +475,7 @@ function addTerrain(
       root,
       new Vector3(level.x, level.height / 2, level.z),
       new Vector3(level.width, level.height, level.depth),
-      definition.id === "cave" ? materials.caveRock : level.material === "stone" ? materials.masonry : materials.grass,
+      level.material === "stone" ? materials.masonry : materials.grass,
       Vector3.Zero(),
       false,
     );
@@ -223,19 +485,20 @@ function addTerrain(
   const depth = water.axis === "z" ? water.length : water.width;
   const x = water.axis === "z" ? water.center : 0;
   const z = water.axis === "x" ? water.center : 0;
-  addGround(scene, root, "waterway", width, depth, x, 0.065, z, materials.water);
+  const waterMaterial = materials.water;
+  addGround(scene, root, "waterway", width, depth, x, 0.065, z, waterMaterial);
   if (definition.id !== "town") {
     const bankLength = water.axis === "z" ? water.length : water.width;
     const bankWidth = .38;
     for (const side of [-1, 1]) {
       const bx = water.axis === "z" ? water.center + side * (water.width / 2 + bankWidth / 2) : 0;
       const bz = water.axis === "x" ? water.center + side * (water.width / 2 + bankWidth / 2) : 0;
-      addGround(scene, root, "water-bank", water.axis === "z" ? bankWidth : bankLength, water.axis === "z" ? bankLength : bankWidth, bx, .075, bz, definition.id === "cave" ? materials.caveSoil : materials.moss);
+      addGround(scene, root, "water-bank", water.axis === "z" ? bankWidth : bankLength, water.axis === "z" ? bankLength : bankWidth, bx, .075, bz, materials.moss);
       for (let along = -water.length / 2 + 1.2; along < water.length / 2; along += 3.2) {
         const jitter = Math.sin(along * 2.3 + side) * .22;
         const px = water.axis === "z" ? bx + side * .18 : along + jitter;
         const pz = water.axis === "z" ? along + jitter : bz + side * .18;
-        pool.add("rock", "shore-stone", root, new Vector3(px, .12, pz), new Vector3(.52, .25, .4), definition.id === "cave" ? materials.caveRock : materials.moss, new Vector3(0, along, 0), false);
+        pool.add("rock", "shore-stone", root, new Vector3(px, .12, pz), new Vector3(.52, .25, .4), materials.moss, new Vector3(0, along, 0), false);
       }
     }
   } else {
@@ -249,7 +512,7 @@ function addTerrain(
     }
   }
   addPath(scene, root, definition, materials);
-  return materials.water;
+  return waterMaterial;
 }
 
 function addStairs(
@@ -282,6 +545,7 @@ function addBridge(
   pool: PrimitivePool,
   bridge: BridgeSpec,
   materials: WorldMaterials,
+  supportDepth = 0,
 ): void {
   const group = new TransformNode(`${bridge.style}-bridge`, scene);
   group.parent = root;
@@ -315,8 +579,8 @@ function addBridge(
     pool.box(
       "bridge-pier",
       group,
-      new Vector3(side * bridge.length * 0.33, -bridge.deckHeight / 2, 0),
-      new Vector3(0.48, bridge.deckHeight + 0.36, bridge.width * 0.8),
+      new Vector3(side * bridge.length * 0.33, -(bridge.deckHeight + supportDepth) / 2, 0),
+      new Vector3(0.48, bridge.deckHeight + 0.36 + supportDepth, bridge.width * 0.8),
       bridge.style === "stone" ? materials.masonry : materials.wood,
     );
   }
@@ -569,7 +833,9 @@ function addCaveWallMesh(scene: Scene, group: TransformNode, pool: PrimitivePool
   }
 }
 
-function addCaveForm(scene: Scene, root: TransformNode, pool: PrimitivePool, item: Placement, materials: WorldMaterials, withLight: boolean): void {
+type CrystalLightRole = "focal" | "secondary" | false;
+
+function addCaveForm(scene: Scene, root: TransformNode, pool: PrimitivePool, item: Placement, materials: WorldMaterials, lightRole: CrystalLightRole): void {
   const scale = item.scale ?? 1;
   const y = item.height ?? 0;
   if (item.kind === "caveWall") {
@@ -594,13 +860,15 @@ function addCaveForm(scene: Scene, root: TransformNode, pool: PrimitivePool, ite
       pool.add("cone", "grounded-stalagmite", root, new Vector3(item.x + x * scale, y + height * scale / 2, item.z + z * scale), new Vector3(.8 * scale, height * scale, .8 * scale), materials.caveRock);
     }
   } else if (item.kind === "crystal") {
-    for (const [x, height, z] of [[0, 1.7, 0], [.42, 1.15, .12], [-.38, .9, .22]] as const) pool.add("cone", "crystal-cluster", root, new Vector3(item.x + x * scale, y + height * scale / 2, item.z + z * scale), new Vector3(.58 * scale, height * scale, .58 * scale), materials.crystal, new Vector3(0, item.rotation ?? 0, 0));
-    if (withLight) {
-      const light = new PointLight("crystal-light", new Vector3(item.x, y + 1.15 * scale, item.z), scene);
+    const crystalMaterial = lightRole === "focal" ? materials.crystalFocal : materials.crystalCave;
+    for (const [x, height, z] of [[0, 1.7, 0], [.42, 1.15, .12], [-.38, .9, .22]] as const) pool.add("cone", "crystal-cluster", root, new Vector3(item.x + x * scale, y + height * scale / 2, item.z + z * scale), new Vector3(.58 * scale, height * scale, .58 * scale), crystalMaterial, new Vector3(0, item.rotation ?? 0, 0));
+    if (lightRole) {
+      const focal = lightRole === "focal";
+      const light = new PointLight(focal ? "destination-crystal-light" : "secondary-crystal-light", new Vector3(item.x, y + (focal ? 1.45 : 1.05) * scale, item.z), scene);
       light.parent = root;
-      light.diffuse = Color3.FromHexString("#79bde1");
-      light.intensity = .48;
-      light.range = 4.5;
+      light.diffuse = Color3.FromHexString(focal ? "#68d5df" : "#678ca8");
+      light.intensity = focal ? .46 : .1;
+      light.range = focal ? 3.4 : 2.1;
     }
   } else if (item.kind === "log") {
     pool.add("cylinder", "fallen-log", root, new Vector3(item.x, y + .28 * scale, item.z), new Vector3(.48 * scale, 2.1 * scale, .48 * scale), materials.wood, new Vector3(0, 0, Math.PI / 2));
@@ -623,9 +891,9 @@ function addLantern(
   if (withLight) {
     const light = new PointLight("lantern-light", new Vector3(item.x + 0.42, y + 1.85, item.z), scene);
     light.parent = root;
-    light.diffuse = Color3.FromHexString("#ffbd73");
-    light.intensity = caveLight ? 1.15 : 0.4;
-    light.range = caveLight ? 6.2 : 4.5;
+    light.diffuse = Color3.FromHexString(caveLight ? "#f0a55a" : "#ffbd73");
+    light.intensity = caveLight ? 1.55 : 0.4;
+    light.range = caveLight ? 4.35 : 4.5;
   }
 }
 
@@ -693,30 +961,61 @@ function addSmallProp(
   }
 }
 
-export function createWorld(scene: Scene, definition: MapDefinition, lightweight: boolean): WorldHandle {
+function addCaveUseTrace(root: TransformNode, pool: PrimitivePool, materials: WorldMaterials): void {
+  // One abandoned guide plank at the stair foot ties the warm route to prior use;
+  // it is a grounded trace, not a scatter of extra props.
+  pool.box("worn-guide-plank", root, new Vector3(.62, .09, -.08), new Vector3(1.55, .13, .28), materials.wood, new Vector3(0, .78, .025), false);
+}
+
+function addCaveWetRockFinish(root: TransformNode, pool: PrimitivePool, materials: WorldMaterials, stair: StairSpec): void {
+  const toWorld = (localX: number, localZ: number, surfaceY: number): Vector3 => new Vector3(
+    stair.x + localX * Math.cos(stair.rotation) + localZ * Math.sin(stair.rotation),
+    surfaceY + .035,
+    stair.z - localX * Math.sin(stair.rotation) + localZ * Math.cos(stair.rotation),
+  );
+  // One low patch catches the stair-foot light without coating the whole route.
+  // The polyhedron has actual thickness and sits on the verified base surface.
+  const patches = [
+    [-.55, -stair.run / 2 - .2, 0, .62, .08, .42, -.18],
+  ] as const;
+  for (const [x, z, y, width, height, depth, yaw] of patches) {
+    pool.add("rock", "lit-wet-rock-patch", root, toWorld(x, z, y), new Vector3(width, height, depth), materials.caveWetRock, new Vector3(0, stair.rotation + yaw, 0), false);
+  }
+}
+
+export function createWorld(scene: Scene, definition: MapDefinition, lightweight: boolean, caveImages?: CaveImageAssets): WorldHandle {
   const root = new TransformNode(`world-${definition.id}`, scene);
-  const materials = createWorldMaterials(scene);
+  const materials = createWorldMaterials(scene, definition.id === "cave" ? caveImages : undefined);
+  // HDR is intentionally limited to the cave lantern core; bloom turns this
+  // into a readable warm cue without lifting every cave material.
+  if (definition.id === "cave") materials.glow.emissiveColor = new Color3(1.8, .92, .32);
   const pool = new PrimitivePool(scene, root);
   const animated: InstancedMesh[] = [];
   const waterMaterial = addTerrain(scene, root, pool, definition, materials);
 
-  for (const stair of definition.stairs) addStairs(scene, root, pool, stair, materials.masonry);
-  for (const bridge of definition.bridges) addBridge(scene, root, pool, bridge, materials);
+  for (const stair of definition.stairs) addStairs(scene, root, pool, stair, definition.id === "cave" ? materials.caveStep : materials.masonry);
+  for (const bridge of definition.bridges) addBridge(scene, root, pool, bridge, materials, definition.id === "cave" ? 1.3 : 0);
+  if (definition.id === "cave") {
+    addCaveUseTrace(root, pool, materials);
+    for (const stair of definition.stairs) addCaveWetRockFinish(root, pool, materials, stair);
+  }
 
   let lanternLights = 0;
-  let crystalLights = 0;
   for (const item of definition.placements) {
+    if (definition.id === "cave" && item.kind === "caveWall") continue;
     if (item.kind === "house") addHouse(scene, root, pool, item, materials);
     else if (item.kind === "tree") addTree(scene, root, pool, item, materials);
     else if (item.kind === "lantern") {
-      const useLight = definition.id === "cave" ? lanternLights++ < 2 : lanternLights++ < 2 && !lightweight;
+      const useLight = definition.id === "cave" ? lanternLights++ < 1 : lanternLights++ < 2 && !lightweight;
       addLantern(scene, root, pool, item, materials, useLight, definition.id === "cave");
     }
     else if (item.kind === "market") addMarket(scene, root, pool, item, materials);
     else if (item.kind === "ruin") addRuin(scene, root, pool, item, materials);
     else if (["caveWall", "caveArch", "stalagmite", "crystal"].includes(item.kind)) {
-      const useLight = item.kind === "crystal" && crystalLights++ < 1;
-      addCaveForm(scene, root, pool, item, materials, useLight);
+      const lightRole: CrystalLightRole = item.kind === "crystal"
+        ? (item.height ?? 0) >= .75 ? "focal" : "secondary"
+        : false;
+      addCaveForm(scene, root, pool, item, materials, lightRole);
     }
     else if (item.kind === "flowers") {
       const count = lightweight ? 3 : 7;

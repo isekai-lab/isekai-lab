@@ -1,0 +1,18 @@
+{
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "normalChannels": 3,
+  "displacementChannels": 3,
+  "packedChannels": {
+    "red": "normal.red unchanged",
+    "green": "normal.green unchanged",
+    "blue": "normal.blue unchanged",
+    "alpha": "displacement.red normalized scalar re-quantized to the identical byte"
+  },
+  "normalSha256": "ca7532881a4c23fbcb7a0f07ecbb5876d1a3b219d280d35afbe8cb22d8fb12f8",
+  "displacementSha256": "9cadbf7d255019fde9b3686729815af353964abae242118531da7cc7845787f2",
+  "packedSha256": "f03d0a1567f83837ca46b01db3ec4826afb66441105d906ef53eab4f472397e1",
+  "displacementUnequalRgbPixels": 0
+}

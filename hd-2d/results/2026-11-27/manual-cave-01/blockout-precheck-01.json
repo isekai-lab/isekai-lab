@@ -1,0 +1,22 @@
+{
+  "decision": "reject framing; do not select or polish",
+  "inspected": [
+    "blockouts/alcove/alcove-blockout-landscape.png",
+    "blockouts/alcove/alcove-blockout-portrait.png"
+  ],
+  "visibleDefects": [
+    "Foreground slabs occlude almost all bridge, actor and destination in landscape and portrait",
+    "No continuous supporting ground; visible disconnected stairs",
+    "Rear enclosure presents a narrow vertical edge rather than broad overlapping rock planes",
+    "Reset-view overlay included in canvas screenshot"
+  ],
+  "sourceDiagnoses": [
+    "Near XY extruded polygons lie across the camera-to-route corridor",
+    "Rear width was rotated into z, so it appears edge-on",
+    "Ground and raised landing not yet modeled",
+    "Canvas locator screenshot includes overlapping sibling button"
+  ],
+  "requiredRepair": "Reposition low foreground corners; broad rear enclosure; continuous floor and raised landing; cross stream perpendicularly with grounded bridge; fit camera to route in both orientations; hide controls during capture.",
+  "boundedOutcome": "One finite blockout repair before any detail work; preserve failed images.",
+  "formalArtScores": null
+}

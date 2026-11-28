@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-normal-contrast-01",
+  "completedAt": "2026-11-28T09:57:03.383Z",
+  "operation": {
+    "status": "completed",
+    "summary": "形状法線と標準光で、階段の段差、橋の面の向き、岩の面と割れ目に明暗差が出ました。追加の法線マップによる差は全景では小さく、まず標準光の比較を次の制作基準に選びました。"
+  },
+  "nextAction": "今回のライト・地形・配置・カメラを固定し、床の石材1種類で、中規模の面・割れ目をベースカラーと対応する法線／高さの組として改善する。素材作成時にも形状情報を使い、色だけをなじませた案を改善と数えない。",
+  "owner": "normal-contrast-parent",
+  "uncertainty": "Qualitative actual-image parent review, no independent art score or target parity. Diagnostic lighting is not finished cavern lighting. Normal map covers RockFace only. Original texture baked marks remain. Real phone not tested. Ordinary raw appearance preserved; automatic runner stopped.",
+  "baselineId": "616d8003873f7cd9",
+  "candidateId": "09abdd55b3d55eca",
+  "measurement": {
+    "metrics": {
+      "diagnosticFinalViews": 6,
+      "rawAndNoncaveControls": 6,
+      "geometryFixed": true,
+      "rawPngByteIdentical": 2,
+      "noncavePngByteIdentical": 4,
+      "rootTestsPassed": 42,
+      "hdTestsPassed": 65,
+      "selectedStudyMode": "lit",
+      "defaultLightingChanged": false,
+      "targetParity": false,
+      "parallaxAdded": false
+    },
+    "judgment": "adopt",
+    "rationale": "Both actual orientations show clearer shape-consistent contrast in stairs/bridge/rocks; raw2 and noncave4 unchanged, fixed-source/runtime invariants and browser controls/offline regressions pass."
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/index.html",
+      "sha256": "0efa6c2734edfffa3d801aab979b37079f420c7002e06f511b527db8015acdd9",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/report.md",
+      "sha256": "84bcfaf59b760963702258840a39e247ee1da467f753594c26f4d8b7a2fff212",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/plan.json",
+      "sha256": "45911b3c0f457dde076b5230f49bc3dcfe64e43d4ac5ba3dd260aca15928c928",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/research.json",
+      "sha256": "2b446105ca393c0745bd9de36f941670442befc1c2d976e570e9fe19180140a9",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/art-review.json",
+      "sha256": "fe01e8d13be919dcbcbf2b3684d2f35e63bc8a863991e0ad1a2b4c07febcdc45",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/comparison.json",
+      "sha256": "aadb7b6b5c55d107811b39a90b8952fe0d7d28c224e9c122c1a86ff503557b76",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/validation.json",
+      "sha256": "24540da4a2bd05f52db3abd6ac8a5f4f0c40290ed420ecc45f4cbc5d22050fb5",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/identity.json",
+      "sha256": "95a03ce116fcf966fb1c0f0cf3cc28e5eb6671a95804f0b8d8dec771933cc27e",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/frozen-inputs.json",
+      "sha256": "644d5921cbe3be592b2a68475d647ce088ecc48b378a3060548f63a0a0c0ab81",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/browser-qa.json",
+      "sha256": "5d7296b912864af67da6bbc857acefba33cfb292ffc5edd3de1dbf3bb670e39c",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/browser-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/report-qa.json",
+      "sha256": "cfbdea2433ede3e0d784587698d8339f952631d15e59b2ccc357341491638ee6",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/report-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/candidate/manifest.json",
+      "sha256": "194b89ef887e73cb566ee32a51ad64eb86d95b986d94d1ac261bdc955b3f7409",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/clay/manifest.json",
+      "sha256": "fd58f3a8e90a4a915c65ac117a8fabc5011bf824cf639ce17589be7b4c6699e3",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/variants/clay/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/lit/manifest.json",
+      "sha256": "875005970b330d4d668f5530eba9ab7d3ddb3267d2c61aaa2fce0835c1514861",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/variants/lit/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/normal/manifest.json",
+      "sha256": "de9622559e98c4852b0e46ccdf79d22ece802660ba0627df39690df91c9f92b5",
+      "scorecardPath": "../results/2026-11-28/cave-normal-contrast-01/variants/normal/manifest.json"
+    }
+  ]
+}

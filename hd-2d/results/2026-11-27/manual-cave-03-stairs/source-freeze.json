@@ -1,0 +1,33 @@
+{
+  "contentId": "f7f9bf7f21ca0a70",
+  "htmlSha256": "c76a94f0a250ca53098f6828664bdd3eb356af359f1313ad8d9409dc4ab537f5",
+  "htmlBytes": 11339925,
+  "sourceSha256": "13d756404d52b83da853a6ab409600e5d887715f9696a2618418323eb81c03f2",
+  "assetSha256": "08d8771b1463d11afb8d7a7d4c836c6f0186215802adad4bd39c80f3a7d6d956",
+  "protectedFiles": [
+    {
+      "path": "hd-2d/src/cave-study/entry.ts",
+      "sha256": "358b62f46d96546960fd6016609d29740750fa7c73a46716cb67424318d5f926"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets.d.ts",
+      "sha256": "1445c907863d00c7d8db69a4e7576355dd973dece109baf8953479153718feae"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "sha256": "b0811c07e3d3a8d8872530dc11d5193f1e6b9c37cd679ab5d964de0cec93cab7"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+      "sha256": "08d8771b1463d11afb8d7a7d4c836c6f0186215802adad4bd39c80f3a7d6d956"
+    },
+    {
+      "path": "hd-2d/scripts/build-cave-study.mjs",
+      "sha256": "72d55be4d6db70ee1f2b98216e3c45a2d1861428df56c1104d00b44bb5f56e1f"
+    },
+    {
+      "path": "hd-2d/scripts/capture-cave-study.mjs",
+      "sha256": "89d655698f7a4b2f82487739326c2d90ecb54a3c4e089e46f4b5e6b7006f614d"
+    }
+  ]
+}

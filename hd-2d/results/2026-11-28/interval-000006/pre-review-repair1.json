@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-11-28T04:50:28.856844+00:00",
+  "verdict": "reject",
+  "parentOpenedActualPngs": 2,
+  "observations": [
+    "Black upper void is removed in both orientations, but by a large terraced facade that replaces spatial depth with broad nearly flat repeated wall sheets.",
+    "Several long horizontal bands and same-scale stone repetition dominate the landscape and portrait; target small irregular contours/quiet deep recesses remain absent.",
+    "Source review found cap UV regression: existing horizontal top mapping changed z to y, visibly stretching floor/upper bands; this is an additional blocker.",
+    "Actor/stair/bridge route remains legible, but wall/ceiling natural contour and integrated support fail. No scan relief was added."
+  ],
+  "repairsUsed": 1,
+  "stopReason": "UV-only repair would not address blocking repeated macro facade. Do not use the second optional repair for polishing a failed structure.",
+  "nextHypothesis": "Replace height-stacked footprint prisms with a single carved/swept cavern body whose unequal cross-sections include wall-to-ceiling contact and a bounded receding cleft; judge silhouette before any material detail."
+}

@@ -1,0 +1,40 @@
+{
+  "researchedAt": "2026-11-28T03:38:41.243402+00:00",
+  "dateJST": "2026-11-28",
+  "queries": [
+    "背景 岩 洞窟 描き方 大きな形 重なり 出雲寺ぜんすけ",
+    "背景イラスト 岩 描き方 シルエット 奥行き メイキング"
+  ],
+  "pages": [
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "owner": "出雲寺ぜんすけ / BLANK COIN",
+      "type": "Japanese background illustrator own demonstration, written page opened",
+      "technique": "Establish a volumetric contour and broad shape before small relief. A contour curving toward the viewer communicates volume better than a straight line.",
+      "adaptation": "Compose one curved enclosing rear mass with attached shelf lips before local scan detail. This geometry translation is our hypothesis.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2017/009",
+      "owner": "有馬憲吾 / いちあっぷ original lesson",
+      "type": "Japanese illustrator attributed primary demonstration, written page opened",
+      "technique": "Decide the rock shape first; introduce texture and cracks after the larger form.",
+      "adaptation": "Freeze envelope and route; retain material marks rather than adding detail everywhere.",
+      "selected": true
+    }
+  ],
+  "rejectedFindings": [
+    {
+      "finding": "Lighting, reflected highlights and cast shadows in both lessons",
+      "reason": "Later lighting stage only; current raw form/material basis immutable."
+    },
+    {
+      "finding": "Search returned secondary lesson summaries, publisher listings and video links",
+      "reason": "No inference from unwatched video, book contents or secondary summaries."
+    }
+  ],
+  "newFinding": "Fresh reading confirms form-first sequence; no claim of a newly discovered engine technique. Current application tests a connected concave envelope rather than more isolated boulder scatter.",
+  "sourceArtworkReuse": "none",
+  "observedDefect": "Actual landscape and portrait show upper black void between disconnected rock framing. Target is a continuous cavern with supported receding ledges.",
+  "characterTransfer": "Broad connected weight-bearing silhouettes and quiet hierarchy before detail; pixel character method does not validate background rendering."
+}

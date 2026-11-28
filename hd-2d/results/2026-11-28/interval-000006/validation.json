@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "recordedAt": "2026-11-28T04:57:57.481665+00:00",
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-build.log",
+      "status": "passed"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "classification": "worker sandbox run: EPERM while binding 127.0.0.1 in 3min-rpg/tests/serve.test.ts; 41/42 passed; no worker retry",
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/npm-test-approved.log",
+      "parentEscalatedRerun": {
+        "exitCode": 0,
+        "summary": "42/42 passed",
+        "log": "hd-2d/results/2026-11-28/interval-000006/worker/npm-test-approved.log"
+      },
+      "sandboxAttempt": {
+        "exitCode": 1,
+        "reason": "worker sandbox run: EPERM while binding 127.0.0.1 in 3min-rpg/tests/serve.test.ts; 41/42 passed; no worker retry",
+        "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-npm-test.log"
+      },
+      "summary": "42/42 passed",
+      "status": "passed"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-typecheck.log",
+      "status": "passed"
+    },
+    {
+      "command": "npm run hd2d:build",
+      "exitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-hd2d-build.log",
+      "status": "passed"
+    },
+    {
+      "command": "npm run hd2d:typecheck",
+      "exitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-hd2d-typecheck.log",
+      "status": "passed"
+    },
+    {
+      "command": "npm run hd2d:test",
+      "exitCode": 0,
+      "terminalSession": 91848,
+      "terminalPolled": true,
+      "summary": "55/55 passed",
+      "log": "hd-2d/results/2026-11-28/interval-000006/worker/final-hd2d-test.log",
+      "status": "passed"
+    }
+  ],
+  "requiredChecksPassed": 6,
+  "repositoryTestsPassed": 42,
+  "hd2dTestsPassed": 55,
+  "sourceIdentity": "final-identity.json",
+  "sourceStage": "restored selected initial checkpoint1510c7404088c3fc; rejected candidate not adopted",
+  "failedCandidateChecks": [
+    {
+      "command": "npm run hd2d:typecheck",
+      "reason": "Intermediate TS6133 unused cap variable, corrected in repair1",
+      "evidence": "worker/repair1-receipt.json"
+    }
+  ]
+}

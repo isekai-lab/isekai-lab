@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-11-28T08:47:34.960785+00:00",
+  "judgment": "reject",
+  "selectedContentId": "616d8003873f7cd9",
+  "candidateContentId": "b7b6d04f15794298",
+  "candidateHtmlSha256": "25204387e65cb9f3ac2ce57a0973ee1b0d18446c4fb18be087c16bcfa3e20bb0",
+  "priorAdoptedRuntimeSourceRestored": true,
+  "runtimeSource": {
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-surface/paving-v1.png": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7",
+    "hd-2d/src/maps/assets/cave-surface/wood-v2.png": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00",
+    "hd-2d/src/maps/assets/cave-surface/masonry-v1.png": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2",
+    "hd-2d/src/maps/assets/cave-surface/rock-face-facets-v2.png": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf",
+    "hd-2d/src/maps/assets/cave-surface/boulder-facets-v2.png": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e"
+  },
+  "ordinaryDistPreserved": true,
+  "ordinaryDistBuildId": "616d8003873f7cd9",
+  "ordinaryDistSha256": "c71827c4e403985dfec46e358bb5a442b0c3db3ddafcf48afc65be11e3e9a44c",
+  "ordinaryDistMatchesSelected": true,
+  "ownedNewTexturePreservedAt": "hd-2d/results/2026-11-28/interval-000011/variants/repair1/source/hd-2d/src/maps/assets/cave-surface/ledge-side-facets-v1.png",
+  "configuredCandidate": {
+    "contentId": "b7b6d04f15794298",
+    "sha256": "25204387e65cb9f3ac2ce57a0973ee1b0d18446c4fb18be087c16bcfa3e20bb0",
+    "standaloneHtml": "hd-2d/results/2026-11-28/interval-000011/maps.html"
+  },
+  "historicalOrdinaryDistBuildId": "41b3223aeb21441e",
+  "historicalOrdinaryDistSha256": "5fd90858e6b9f76a180a1a089800e32677aac7a34bd31d49d7cfc6b868daf79f",
+  "ordinaryDistWrittenByInterval": false
+}

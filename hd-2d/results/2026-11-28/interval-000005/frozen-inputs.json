@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T03:58:39.811223+00:00",
+  "contentId": "1510c7404088c3fc",
+  "sources": [
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "56ec2614d1024cefccf8f7302913c9349487b8b35009b8a3f0f30deea3a6446e"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "5fd035fe17aa668d0f3096c0d1ea8a98646fe9d21377a64b689650edd3363c23"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "23d540a69f32be2124413018f1a0edbf863b5da8edc4091c15a0058d39cf5189"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/generated/rock-face-01-data.ts",
+      "sha256": "d1d7b81274bc66d2983859daefe88bc28ed17260feb57e901cf9a26def013f31"
+    },
+    {
+      "path": "hd-2d/src/maps/generated/boulder-01-data.ts",
+      "sha256": "142940c80795cd46e574620b284215210ed007ddb91256cb69144c4860d0eae1"
+    },
+    {
+      "path": "hd-2d/scripts/import-cave-rock.mjs",
+      "sha256": "4c210462db1579a0514a9d51db6a311fccfb9df810f4eacc3d858be00410a9b0"
+    },
+    {
+      "path": "hd-2d/tests/cave-winding.test.ts",
+      "sha256": "edc758b9cf1a7bb4035e1ebffec221266e29eb287a1bd906b3a206db4a01d5ca"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01_1k.gltf",
+      "sha256": "51487934db898b4c24072780a451e34eca5c02e3ada24a62bbc600bbc4019e92"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01.bin",
+      "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/textures/boulder_01_diff_1k.jpg",
+      "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8"
+    }
+  ],
+  "target": {
+    "path": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "sha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720"
+  },
+  "htmlSha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+  "baselineReused": true,
+  "baselineReason": "All source and standalone HTML hashes match selected initial checkpoint. Protocol3/native ANGLE Metal, fixed cameras, raw stage, static0, DPR1 unchanged.",
+  "gitStatus": "Many pre-existing dirty/untracked files; preserve all. Only two allowed cave sources may be changed."
+}

@@ -27,6 +27,7 @@ try {
       platform: "browser",
       target: "es2022",
       minify: true,
+      loader: { ".png": "dataurl", ".jpg": "dataurl" },
       write: false,
       legalComments: "inline",
     });

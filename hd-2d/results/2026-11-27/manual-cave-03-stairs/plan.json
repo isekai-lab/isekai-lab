@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "manual-cave-03-stairs",
+  "owner": "manual-art-parent",
+  "startedAt": "2026-11-27T05:21:57.781891+00:00",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-27/manual-cave-03-stairs/index.html",
+  "question": "With the selected floor and liked rock frozen, can worked-stone texture on stair treads, risers and landing remove their flat block appearance while retaining strong step readability?",
+  "evaluationBasis": "manual-cave-study-v1-same-geometry-camera-light-stair-material-only",
+  "baselineContentId": "f7f9bf7f21ca0a70",
+  "allowedFiles": [
+    "hd-2d/src/cave-study/index.ts stair material and stair-box UVs only",
+    "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+    "hd-2d/results/2026-11-27/manual-cave-03-stairs/*",
+    "hd-2d/LICENSES.md additive asset provenance",
+    "hd-2d/README.md latest study link"
+  ],
+  "frozen": [
+    "liked slate rock",
+    "selected floor material and floor UVs",
+    "all mesh positions, dimensions, indices/normals",
+    "camera/light/fog/exposure",
+    "bridge/water/banks/crystal/traveler",
+    "manual-cave-01 and02 artifacts and old loop records"
+  ],
+  "decisionRule": "Parent inspects fixed-camera horizontal/portrait. Keep only if treads/risers remain distinct and grounded, texture size matches actor/wall/floor, no masonry grid/giant cracks or repeated emblem, no clipping or loss of route hierarchy; all protected inputs and required technical checks hold. No score-seeking reruns.",
+  "nextAction": "Material milestone complete; next isolate rock-group silhouette or focal lighting, preserving liked rock texture and floor/stair material. Keep automatic runner stopped."
+}

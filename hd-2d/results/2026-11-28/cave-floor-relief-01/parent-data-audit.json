@@ -1,0 +1,7 @@
+{
+  "method": "Decode unchanged JPEG originals with Pillow, decode TypeScript base64 payload, compare numerical channels without image editing.",
+  "decodedNormalRGBExact": true,
+  "decodedDisplacementAlphaExact": true,
+  "packedSha256": "f03d0a1567f83837ca46b01db3ec4826afb66441105d906ef53eab4f472397e1",
+  "normalRgbSha256": "ca7532881a4c23fbcb7a0f07ecbb5876d1a3b219d280d35afbe8cb22d8fb12f8"
+}

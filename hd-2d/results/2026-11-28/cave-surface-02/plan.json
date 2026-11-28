@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-surface-02",
+  "owner": "parent-art-review; sole terra runtime implementation",
+  "question": "Can coherent material roles, paving/earth/wood/masonry textures and actor-relative feature scale move actual fixed-layout cave appearance toward user-approved material paintover?",
+  "baseline": "1510c7404088c3fc; exact frozen source+HTML, same native raw capture basis",
+  "evaluationBasis": "fixed-layout-material-v2/nativeMetal/protocol3/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "One coherent material pass plus at most one bounded repair after actual two-view inspection. Preserve all geometry, counts/transforms/camera/walk data. Adopt only if surfaces become visibly more coherent/legible toward reference in both raw views, no new artifacts and noncave regressions/checks pass. Only after an adopted visible gain configure/restart unlimited MATERIAL-ONLY loop. Otherwise stop and report finite result; no automatic continuation based on technicaltests.",
+  "nextAction": "Generate coherent original3surface textures and apply material-only recipe to existing cave meshes, freeze candidate then parent captures2 raw cave views.",
+  "startedAt": "2026-11-28T06:19:05.407449+00:00",
+  "reviewPage": "hd-2d/results/2026-11-28/cave-surface-02/index.html",
+  "mapIds": [
+    "cave"
+  ],
+  "scope": [
+    "cave surface materials only",
+    "raw rendering unchanged",
+    "editor and character/NN untouched"
+  ],
+  "allowedRuntimeFiles": [
+    "hd-2d/src/maps/cave-surface-materials.ts",
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/src/maps/assets/cave-surface/*"
+  ],
+  "target": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png"
+}

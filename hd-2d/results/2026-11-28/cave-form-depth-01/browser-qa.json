@@ -1,0 +1,86 @@
+{
+  "checks": [
+    {
+      "name": "cave is explicitly labeled material/form only",
+      "passed": true
+    },
+    {
+      "name": "frozen viewer matches actual captured build",
+      "passed": true
+    },
+    {
+      "name": "cave lighting/shadow/post controls are off and disabled",
+      "passed": true
+    },
+    {
+      "name": "export describes actual unlit stage",
+      "passed": true
+    },
+    {
+      "name": "settings export retains cave/camera",
+      "passed": true
+    },
+    {
+      "name": "camera controls work",
+      "passed": true
+    },
+    {
+      "name": "reset retains raw cave",
+      "passed": true
+    },
+    {
+      "name": "restoring lit preferences cannot add cave shading",
+      "passed": true
+    },
+    {
+      "name": "forest lighting controls are restored",
+      "passed": true
+    },
+    {
+      "name": "maps switch without page errors",
+      "passed": true
+    },
+    {
+      "name": "character fixture keeps its lighting controls even with cave preferences",
+      "passed": true
+    },
+    {
+      "name": "character fixture benchmark remains intentionally excluded",
+      "passed": true
+    },
+    {
+      "name": "portrait fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile controls collapse",
+      "passed": true
+    },
+    {
+      "name": "mobile controls expand",
+      "passed": true
+    },
+    {
+      "name": "portrait remains unlit",
+      "passed": true
+    },
+    {
+      "name": "comparison images embedded and load",
+      "passed": true
+    },
+    {
+      "name": "comparison fits mobile",
+      "passed": true
+    },
+    {
+      "name": "no external or local subresources needed",
+      "passed": true
+    },
+    {
+      "name": "no browser page errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}

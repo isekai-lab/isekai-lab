@@ -1,0 +1,12 @@
+{
+  "pass": "repair1",
+  "decision": "reject; stop further source changes, restore initial current source",
+  "observations": [
+    "Procedural terraced facades removed, but central void persists.",
+    "New scan patches hang as open-ended upper strips, with no convincing body/contact joining them to enclosing rear wall.",
+    "Landscape still has a major black gap beneath the new ceiling pieces. Portrait exposes a dangling panel edge; route remains readable but connected receding strata are not established.",
+    "This is not an admissible improvement over initial. Connected natural enclosure requires a different geometric construction, not further placements."
+  ],
+  "repairBudgetUsed": 1,
+  "reasonNotUseRepair2": "The remaining fault is fundamental topology/support, not a small placement fix; terminate this bounded hypothesis rather than add repeated cards."
+}

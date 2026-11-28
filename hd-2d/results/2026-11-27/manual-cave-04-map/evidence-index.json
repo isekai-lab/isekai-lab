@@ -1,0 +1,424 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1695,
+      "sha256": "3eebfdf2de05dc66408092e37c40f8d0d413ca331f8f4f656a00befed061ad23"
+    },
+    {
+      "path": "baseline/cave-light-portrait.json",
+      "bytes": 1182,
+      "sha256": "a7f82bc8f78e0da317df57168062d8480bb7de2b54f760f6665431b69b16fe18"
+    },
+    {
+      "path": "baseline/cave-light-portrait.png",
+      "bytes": 116487,
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.json",
+      "bytes": 1176,
+      "sha256": "c7523f678a618593396540fa9f64bf2a2e6963b041e8efaee45d0e93c8e1965b"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.png",
+      "bytes": 320542,
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235"
+    },
+    {
+      "path": "baseline/forest-light-portrait.json",
+      "bytes": 1156,
+      "sha256": "4ae26e61ff9c40628fd0ee00ff553818e56e0511d98e62be0c2f9e0c6c25dce0"
+    },
+    {
+      "path": "baseline/forest-light-portrait.png",
+      "bytes": 135906,
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.json",
+      "bytes": 1163,
+      "sha256": "21e822187ac8e313d226ee0d632832dd1f9d8c822b52a93af3b3f66f919cfdd9"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.png",
+      "bytes": 446120,
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "baseline/manifest.json",
+      "bytes": 2997,
+      "sha256": "e4d7260b7156fcbec3862649f1dc80b1eb4851cdf584c445c4aba9c3cc9733cb"
+    },
+    {
+      "path": "baseline/town-light-portrait.json",
+      "bytes": 1183,
+      "sha256": "866615e940c846edb42e4325e3ad91654c72e110021ea119d68168fb1ced7fc6"
+    },
+    {
+      "path": "baseline/town-light-portrait.png",
+      "bytes": 132183,
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "baseline/town-standard-landscape.json",
+      "bytes": 1194,
+      "sha256": "199c34d60e6f523ded4ad99cc58f980c49c17ed412dc94bc3af64aef7c62ccd2"
+    },
+    {
+      "path": "baseline/town-standard-landscape.png",
+      "bytes": 775788,
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "baseline-maps.html",
+      "bytes": 7536659,
+      "sha256": "d8f5156f4409e8f51fb4b7f8fe48cb7f0966b240b7048535a9e197e09ab1f9b8"
+    },
+    {
+      "path": "baseline-source/hd-2d__scripts__build.mjs",
+      "bytes": 2388,
+      "sha256": "59b73ae894bcb54e6c24d343ce55d4c027cde069651e336399a013f56ae3e284"
+    },
+    {
+      "path": "baseline-source/hd-2d__src__common__viewer.ts",
+      "bytes": 20604,
+      "sha256": "ce5d146b9392fadf5e82e3db09d6d7bf699df69f441bfeb124db33ded93e9595"
+    },
+    {
+      "path": "baseline-source/hd-2d__src__maps__definitions.ts",
+      "bytes": 10282,
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "baseline-source/hd-2d__src__maps__materials.ts",
+      "bytes": 11881,
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "baseline-source/hd-2d__src__maps__world.ts",
+      "bytes": 35390,
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "browser-qa.json",
+      "bytes": 1456,
+      "sha256": "d5c73ee9ff2bdfc5167eeb99b33f7306666d5386f5cf7d05b5488ebe3ad16762"
+    },
+    {
+      "path": "build-review.mjs",
+      "bytes": 7434,
+      "sha256": "35a1fec07ce6b8c25985be42192740cc88e1a12cc826b93963187af93403ee6e"
+    },
+    {
+      "path": "candidate/cave-light-portrait.json",
+      "bytes": 1167,
+      "sha256": "aa7c55d6f59f7f818e807bcc85d5a6fc08584e6930b481ec68afe44ed920ae87"
+    },
+    {
+      "path": "candidate/cave-light-portrait.png",
+      "bytes": 232331,
+      "sha256": "ec09f190a98a9b1e8c6d9b615c8ec4481a67250247fcceb68b024488535d7054"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.json",
+      "bytes": 1158,
+      "sha256": "c7716409325cd0855c53d638dbfa5fd75b5f6c08beb4148fd3c157c2219192cb"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.png",
+      "bytes": 732586,
+      "sha256": "3d473a0d69df9b0821a914199983bc912bf68209d031de95d78643ef619ad1d1"
+    },
+    {
+      "path": "candidate/forest-light-portrait.json",
+      "bytes": 1188,
+      "sha256": "d9f1beaba8464302946eb8d5eca23ad19a8c77844847d5d094b30f9d5758a44f"
+    },
+    {
+      "path": "candidate/forest-light-portrait.png",
+      "bytes": 135906,
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.json",
+      "bytes": 1150,
+      "sha256": "e0024990e95d8e4c5831ab03cbe1ce60a57960f96b78d28f8d7df6b1d8576605"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.png",
+      "bytes": 446120,
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "candidate/manifest.json",
+      "bytes": 2997,
+      "sha256": "72f169a99c1592cde1dabd561e2d06a4a74a1d52cf444aa2561615eb4756973d"
+    },
+    {
+      "path": "candidate/town-light-portrait.json",
+      "bytes": 1171,
+      "sha256": "41d19fe8df3d802e4fcdc943e0f853c7af4573b9bc4307f736bf5a8852363510"
+    },
+    {
+      "path": "candidate/town-light-portrait.png",
+      "bytes": 132183,
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "candidate/town-standard-landscape.json",
+      "bytes": 1194,
+      "sha256": "aa8af342a0ff86d5ce49b24af2b09f7af079ed304b15038c6fdab2b2284faa07"
+    },
+    {
+      "path": "candidate/town-standard-landscape.png",
+      "bytes": 775788,
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "candidate-source/hd-2d__scripts__build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "candidate-source/hd-2d__src__common__viewer.ts",
+      "bytes": 21401,
+      "sha256": "6ded21c7777e561f69a9a0b19deb291d056ec8040e28531e2a36d5cc28ce9870"
+    },
+    {
+      "path": "candidate-source/hd-2d__src__maps__definitions.ts",
+      "bytes": 10282,
+      "sha256": "f1a443a9769723060a0522fec204e12da8defec42fb4cb790f9d600054a655dd"
+    },
+    {
+      "path": "candidate-source/hd-2d__src__maps__materials.ts",
+      "bytes": 13418,
+      "sha256": "fd89da04df40d91d737ed76bba7fc595301840c25768c6eb960d8a59a52873f8"
+    },
+    {
+      "path": "candidate-source/hd-2d__src__maps__world.ts",
+      "bytes": 41356,
+      "sha256": "be40e3081da0d034c664638338ad1095ff747c640cbfa1661c1403a4118a8a9f"
+    },
+    {
+      "path": "candidate-source-hashes.json",
+      "bytes": 864,
+      "sha256": "dd6335bc3fca6d1e57c9fa45a8bacfbf676eb23717624fc8e89b5e9f5cb05288"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 23534,
+      "sha256": "28883d0468ae4cd60fd12ca1cdaf0f50a8e256b384f81bc5d9882d287f80320e"
+    },
+    {
+      "path": "capture-conditions.json",
+      "bytes": 760,
+      "sha256": "7ee899cd938c2d41bf424bb03373603dc89fcbd8c4df9d5abfacbae1aa9a3485"
+    },
+    {
+      "path": "controls-comparison.json",
+      "bytes": 591,
+      "sha256": "94beb37ba1150ec873790b7efa65380ca36de515ec4df5a23c199324f1699e1d"
+    },
+    {
+      "path": "final-consistency.json",
+      "bytes": 741,
+      "sha256": "90aed06c530eb2685c29df297eb9376a5617e24facb40d6c6a964e963601366e"
+    },
+    {
+      "path": "handoff.md",
+      "bytes": 2765,
+      "sha256": "7488293438cba64724306985be14fb95673cc45647b72e93bc7b1ad8db38ee12"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7549,
+      "sha256": "320c53980403c6c79412bd1ac2b4f2b87d227032cba6ef8bf95e8ad3d2736464"
+    },
+    {
+      "path": "integration-regression.json",
+      "bytes": 948,
+      "sha256": "f7d412acdc87e3e22767a9fef7f365e307fc1f9841997ab503dd884f991ab58d"
+    },
+    {
+      "path": "light-precheck-maps.html",
+      "bytes": 13482282,
+      "sha256": "e7492e3ef2ce9b4dc4ea82c2b39b46b8d4e66d3142a0df18a983853209a118b0"
+    },
+    {
+      "path": "light-precheck-source-hashes.json",
+      "bytes": 829,
+      "sha256": "1f8ac7fd516234ae2d7327fc9b2845e1d763135fdf764947fa3d071cc7e5bdb0"
+    },
+    {
+      "path": "light-source/hd-2d__scripts__build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "light-source/hd-2d__src__common__viewer.ts",
+      "bytes": 20935,
+      "sha256": "748fed5cb2751c60c779520533799e78649cc94fe4415db4ddc63af28664939e"
+    },
+    {
+      "path": "light-source/hd-2d__src__maps__definitions.ts",
+      "bytes": 10282,
+      "sha256": "f1a443a9769723060a0522fec204e12da8defec42fb4cb790f9d600054a655dd"
+    },
+    {
+      "path": "light-source/hd-2d__src__maps__materials.ts",
+      "bytes": 13574,
+      "sha256": "c48e103e8c3b1a576e1f586733c54719b11a9e50917ecbf13bc9968d3f00e953"
+    },
+    {
+      "path": "light-source/hd-2d__src__maps__world.ts",
+      "bytes": 41279,
+      "sha256": "893273c9a8a3e1459c8f47614f3395223856b441c8aebea14438b0ff73bd3204"
+    },
+    {
+      "path": "lighting-and-integration-repair.patch",
+      "bytes": 10466,
+      "sha256": "61a6add550893a48897b59f1e83d637485fab8cb648885effc720deee0e902d7"
+    },
+    {
+      "path": "live-map-screen.png",
+      "bytes": 733570,
+      "sha256": "8d81b36d663675af4e81414a3a82886499e95b340d6b6dfd6681bc1b4ac3313e"
+    },
+    {
+      "path": "maps.html",
+      "bytes": 13482346,
+      "sha256": "28a13f317f3001e9510323b42f919937cc96b90312b2079727d05af2aea2157d"
+    },
+    {
+      "path": "navigation-comparison.json",
+      "bytes": 355,
+      "sha256": "3824c08d118a374343a099e1faeb639452bdadb1debfdfb98e01c0c8973b79a1"
+    },
+    {
+      "path": "navigation-freeze.json",
+      "bytes": 34738,
+      "sha256": "e88c9f9e4ca4c6558b140244c8a9c89af4604ff42a40011367c4d946a05fdc9d"
+    },
+    {
+      "path": "parent-review.json",
+      "bytes": 2987,
+      "sha256": "19f53763769dfb8cd1cc27c75a99e0f93686bbe33323ce67d2ccba5509d1b7bb"
+    },
+    {
+      "path": "plan.json",
+      "bytes": 2108,
+      "sha256": "0d5be7f9b2e1ec371506ad2ba947b9b056fbd54cd07ae80692a314c18dec06b3"
+    },
+    {
+      "path": "protected-source-verification.json",
+      "bytes": 586,
+      "sha256": "92b30735f07ff8913f7236a35d1b6aa8b44824fc526cb4a6b190876f5642fd84"
+    },
+    {
+      "path": "qa-cave-settings.json",
+      "bytes": 143,
+      "sha256": "0c8af94a5f6701ef74c6cf49b9d370b3d66e4dca43dffd2e5647d5c5b4e66a88"
+    },
+    {
+      "path": "research.json",
+      "bytes": 2903,
+      "sha256": "e8a4cb48b59aa6a7efbf118b0e7db2376f0903e4b7dacb79a9f782b42053e115"
+    },
+    {
+      "path": "review-page.png",
+      "bytes": 681280,
+      "sha256": "9d3bf41d5e91960455f0fc5cb4fbfdd94d3d15dca9c2b11ce75c44f22982740d"
+    },
+    {
+      "path": "shape/cave-light-portrait.json",
+      "bytes": 1165,
+      "sha256": "c66f5c41facd240d05ae8b317a0a9d17f84d554c563b01b3aea64b65b324d84b"
+    },
+    {
+      "path": "shape/cave-light-portrait.png",
+      "bytes": 207329,
+      "sha256": "65ecae6fbd73fb18283a2fb280d1d5eaa8b13acd129c90c3f2119af2615694dc"
+    },
+    {
+      "path": "shape/cave-standard-landscape.json",
+      "bytes": 1191,
+      "sha256": "9ea3b2fb6c9b3212a049a2f37868906656a80777f9a085e8f7153bdc32dcff4c"
+    },
+    {
+      "path": "shape/cave-standard-landscape.png",
+      "bytes": 622362,
+      "sha256": "5773cce5c65a2241d68a301914bd80f1849c454e318e6157d87163dac8346737"
+    },
+    {
+      "path": "shape/manifest.json",
+      "bytes": 1611,
+      "sha256": "08c29eccf6a2ddefbcf1bf9f4c27d9d321e56bbe05504bbb3909e8a68ec1d7c5"
+    },
+    {
+      "path": "shape-maps.html",
+      "bytes": 13482152,
+      "sha256": "ce1964dfafc80e3c59293ad287160363e32ab9653bd189c4f20563ac54c749cc"
+    },
+    {
+      "path": "shape-review.json",
+      "bytes": 1078,
+      "sha256": "37e29a97951b7fe86b4c4f5a31f8319d0f631c495465b98f61a8f6d8b5c57d8c"
+    },
+    {
+      "path": "shape-source/hd-2d__scripts__build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "shape-source/hd-2d__src__common__viewer.ts",
+      "bytes": 20935,
+      "sha256": "748fed5cb2751c60c779520533799e78649cc94fe4415db4ddc63af28664939e"
+    },
+    {
+      "path": "shape-source/hd-2d__src__maps__definitions.ts",
+      "bytes": 10282,
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "shape-source/hd-2d__src__maps__materials.ts",
+      "bytes": 13574,
+      "sha256": "c48e103e8c3b1a576e1f586733c54719b11a9e50917ecbf13bc9968d3f00e953"
+    },
+    {
+      "path": "shape-source/hd-2d__src__maps__world.ts",
+      "bytes": 40986,
+      "sha256": "1ab5a584d8c5c72323b80ec3fd5ffb8ebecb879b6e68deb357cb3a871f48fbb4"
+    },
+    {
+      "path": "shape-source-hashes.json",
+      "bytes": 864,
+      "sha256": "d38f209a7496fbdd74b815712b598ab911df7eb42320fcb0cbd89829afae2ddc"
+    },
+    {
+      "path": "shape.patch",
+      "bytes": 17299,
+      "sha256": "8a5188292e2a038ae4e09a56a22cfed81625e9ba440f53268597e772d5473223"
+    },
+    {
+      "path": "skill-snapshot.md",
+      "bytes": 7934,
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    },
+    {
+      "path": "source-freeze.json",
+      "bytes": 2117,
+      "sha256": "5d66c8a26c7d28ce5ec2af0262209bc0c6ca6ced552159cfd5da8c8471de97ae"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1674,
+      "sha256": "44bff3db49b75426d1b89773d1deb9a31fe8974f442db0b6d1d2f122a8095ad8"
+    },
+    {
+      "path": "verify-browser.mjs",
+      "bytes": 6606,
+      "sha256": "59ad39eddca2cd4426a8ad289fbb01eee70033533d65403cb5a183bb18db953d"
+    }
+  ]
+}

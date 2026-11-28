@@ -1,0 +1,22 @@
+{
+  "status": "restored-and-validated",
+  "restored": {
+    "path": "hd-2d/src/maps/cave-geology.ts",
+    "from": "hd-2d/results/2026-11-28/interval-000004/source-freeze/hd-2d/src/maps/cave-geology.ts",
+    "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+  },
+  "preserved": {
+    "path": "hd-2d/src/maps/world.ts",
+    "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+  },
+  "restoreGuard": {
+    "requiredCandidateSha256": "bb952c58cc463e52e306cfeb8e3684f6c89ea5eda8c35eadffe6f2b568f8ca40",
+    "observedCandidateSha256": "bb952c58cc463e52e306cfeb8e3684f6c89ea5eda8c35eadffe6f2b568f8ca40",
+    "matched": true
+  },
+  "mapsHtml": {
+    "sha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+    "status": "verified-identical-to-restored-baseline"
+  },
+  "validation": "hd-2d/results/2026-11-28/interval-000004/worker/final-validation.json"
+}

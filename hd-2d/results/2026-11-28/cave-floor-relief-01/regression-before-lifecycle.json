@@ -1,0 +1,46 @@
+{
+  "contentId": "7b4f872185b19b08",
+  "samePixels": [
+    {
+      "image": "cave-standard-landscape.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "cave-light-portrait.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "town-standard-landscape.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "town-light-portrait.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "forest-standard-landscape.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "forest-light-portrait.png",
+      "control": "controls",
+      "byteIdentical": true
+    },
+    {
+      "image": "cave-standard-landscape.png",
+      "control": "legacy",
+      "byteIdentical": true
+    },
+    {
+      "image": "cave-light-portrait.png",
+      "control": "legacy",
+      "byteIdentical": true
+    }
+  ],
+  "scope": "Actual8 controls before lifecycle-only repair. Final repair must retain these pixels."
+}

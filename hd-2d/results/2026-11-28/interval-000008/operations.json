@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:23:03.330416+00:00",
+  "provider": {
+    "head": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "clean": true
+  },
+  "outerControllerTouched": false,
+  "implementationOwner": "terra_worker /root/corner",
+  "operations": [
+    {
+      "command": "npm run hd2d:preview",
+      "result": "sandbox EPERM listen127.0.0.1:4310",
+      "exit": 1
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "result": "narrow parent auto-review approved; localhost preview running",
+      "session": 56487
+    }
+  ],
+  "documentationNotes": [
+    "Optional japanese-tech-writing and yomiyasu unavailable as pinned setup records; direct Japanese report review.",
+    "i-have-adhd writing guide consulted for concise report structure.",
+    "Local Mac guide read; no Claude launch or configuration change.",
+    "Project reference names hd-2d/iterations/README.md, which is absent; used actual hd-2d/visual-loop/iteration-README.md as CLI contract."
+  ],
+  "priorReceipt": {
+    "schemaVersion": 1,
+    "controllerOutcome": "completed",
+    "artOutcome": "rejected",
+    "summary": "Completed interval-000007. Rejected the shell and one repair for scene occlusion. Preserved six final captures; four controls matched exactly. Restored initial sources, passed all required checks, and rebuilt progress.",
+    "nextAction": "Author one closed irregular wall-to-ceiling corner with an attached narrow ledge at actor scale behind the raised landing; inspect both frozen raw cave views before extending the enclosure.",
+    "freshEvidence": [
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/index.html",
+        "summary": "Japanese report with 13 actual images and the first-pass source correspondence caveat."
+      },
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/loop-review.json",
+        "summary": "Continued stagnation and changed bounded hypothesis."
+      },
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/research.json",
+        "summary": "Fresh primary-source research supporting a materially different construction method."
+      },
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/research-repair1.json",
+        "summary": "Repair-specific research and limitations."
+      },
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/comparison.json",
+        "summary": "Six matching capture conditions and four identical controls."
+      },
+      {
+        "path": "hd-2d/results/2026-11-28/interval-000007/validation.json",
+        "summary": "All required checks passed; restored source and immutable target verified."
+      }
+    ],
+    "hardBlocker": null
+  },
+  "skillDecision": "Retain v0.4; snapshot frozen. No claim this bounded attempt proves a reusable method."
+}

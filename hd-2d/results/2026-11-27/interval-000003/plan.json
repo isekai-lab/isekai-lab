@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000003",
+  "owner": "interval-000003-parent",
+  "question": "Under a newly frozen route-centered cave camera, can capped overlapping geological volumes and quiet material replace the planar perimeter and checkerboard floor while preserving actor/bridge/stairs/destination readability?",
+  "baseline": "Latest tracked selection 974ba74f8e1dd6de; original raw sources verified and frozen. Prepare reframed baseline from same accepted geometry before candidate art. Both phases captured at identical new camera; prior series retained and scores not mixed.",
+  "evaluationBasis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0-cave-routeframe1",
+  "allowedFiles": [
+    "hd-2d/src/maps/definitions.ts",
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts"
+  ],
+  "cameraPreparation": {
+    "caveTarget": {
+      "x": 1,
+      "y": 1.2,
+      "z": 0.7
+    },
+    "caveOrthoHalfHeight": 6.2,
+    "cavePortraitHalfWidth": 6.4,
+    "caveBounds": 10,
+    "cameraBeta": 1.1,
+    "cameraYaw": -1.18,
+    "unchanged": "All other maps, renderer, evaluator, light/time/preset and navigation."
+  },
+  "decisionRule": "One candidate; six baseline and six candidate captures at the same new conditions; one independent review per phase. Adopt only with visibly convincing supported rock volume/depth in both cave images, compositionDepth >= baseline in both and gain in at least one, materialPixels no regression, visible actor/bridge/stairs/destination without blocking occlusion or clipping, four non-cave PNGs identical, required build/tests/typecheck pass. If pre-review finds blocking defect, finite reject without costly evaluation. Otherwise reject if criteria unmet. Preserve candidate then restore only allowed originals after verifying no intervening edits. Camera preparation alone is not art improvement.",
+  "nextAction": "Terra prepares only declared cave camera/bounds and pauses; parent freezes/captures reframed baseline, then Terra implements one capped-volume cave art pass without changing fixed camera.",
+  "expectedEvidence": [
+    "original/reframed/candidate source copies and hashes",
+    "fresh research and gap assessment",
+    "six baseline and six candidate PNGs and raw benchmark reports",
+    "independent fixed-basis reviews or explicit pre-review rejection",
+    "validation, decision and restoration if rejected"
+  ],
+  "boundedLimits": "One implementation/candidate; no score-seeking reruns, no controller writes, character edits, commits, deployment or remote changes."
+}

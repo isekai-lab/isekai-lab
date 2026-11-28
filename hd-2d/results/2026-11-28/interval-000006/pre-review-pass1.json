@@ -1,0 +1,12 @@
+{
+  "recordedAt": "2026-11-28T04:44:35.951360+00:00",
+  "verdict": "reject",
+  "parentOpenedActualPngs": 2,
+  "bothPngsByteIdenticalToBaseline": true,
+  "observations": [
+    "No new enclosure is visible in either actual cave PNG; both are byte-identical to baseline.",
+    "Source review: new cliff prisms have visual unset and are skipped by addCavePrism. Existing prism renderer does not cap bottoms; closed ceiling claim unproven."
+  ],
+  "repairsUsed": 0,
+  "next": "One repair must enable exactly owned new geometry, construct closed supported ceiling/wall volumes, and recapture both frozen cameras before scan relief."
+}

@@ -1,0 +1,25 @@
+{
+  "decision": "solid mesh/route lighting accepted; final framing and atmospheric finish authorized",
+  "imagesInspected": [
+    "selected-structure-v2/capture/cave-standard-landscape.png",
+    "selected-structure-v2/capture/cave-light-portrait.png"
+  ],
+  "gains": [
+    "Near masses now render as solid low rock forms",
+    "Player/stair/raised landing/bridge route readable in landscape",
+    "Warm surface illumination visible around actor and bridge approach"
+  ],
+  "remainingDefects": [
+    "Landscape still too much slab/flat floor; tighten framing",
+    "Portrait bridge still clipped on right; widen and recenter before final",
+    "Foreground crystal visible emission still competes with destination"
+  ],
+  "finalInstructions": [
+    "Landscape halfheight around6.4-6.8, grounded dark foreground continuation if needed",
+    "Portrait halfwidth around8.2 and recenter target to include bridge+landing",
+    "Dim visible secondary crystal material cave-only",
+    "NativeLow depth-dependent focus around route, only standard/effects-on",
+    "Distance-local haze; selective lit wet/worn details"
+  ],
+  "basisNote": "Final cave camera will refine beyond v2. Do not label v2/final as identical camera; original3-option shared basis remains preserved."
+}

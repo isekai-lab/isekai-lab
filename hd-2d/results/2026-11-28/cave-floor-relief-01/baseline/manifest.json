@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T09:42:58.732Z",
+  "executionStatus": "success",
+  "url": "same frozen maps.html; cave query surfaceStudy=lit, other maps default",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Fixed-geometry cave raw/clay/ordinary-light/normal diagnostics; actual mode and preset are in exported rendering metadata; no shadow/fog/post. Other maps lit regression controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:45:48.056Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:46:05.688Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "rawImage": "town-standard-landscape-raw.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:43:54.649Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "rawImage": "town-light-portrait-raw.png",
+      "report": "town-light-portrait.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:44:08.978Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "rawImage": "forest-standard-landscape-raw.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:44:23.717Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "rawImage": "forest-light-portrait-raw.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "09abdd55b3d55eca",
+      "capturedAt": "2026-11-28T09:44:38.622Z"
+    }
+  ],
+  "finishedAt": "2026-11-28T09:44:38.625Z",
+  "derivedManifest": true,
+  "sourceManifests": [
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/variants/lit/manifest.json",
+    "hd-2d/results/2026-11-28/cave-normal-contrast-01/controls/manifest.json"
+  ],
+  "derivationNote": "Exact copies of actual native captures, original timestamps retained. No image editing; only selects the cave study mode for the progress thumbnail.",
+  "reuseNote": "Frozen preceding09ab actualcaptures reused, originaltimestamps retained; baseline selectedcave isfixedlit, rawcontrols separate"
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "caseId": "interval-000003-a",
+  "executionStatus": "error",
+  "attachments": [
+    {
+      "label": "reference:waterfront composition/material scale:town",
+      "kind": "reference",
+      "mapId": "town",
+      "sha256": "2ec7f773ebd9815d67a6f9514ba55359ab31a656a4e7f8c7f1d549b7695d0bb9"
+    },
+    {
+      "label": "reference:woodland composition/route hierarchy:forest",
+      "kind": "reference",
+      "mapId": "forest",
+      "sha256": "fcd909128a83fc5dfe81c0abca49fa5260750cc15bf03345ca0ae872a5b613fc"
+    },
+    {
+      "label": "reference:cave battle background rock and lighting only:cave",
+      "kind": "reference",
+      "mapId": "cave",
+      "sha256": "b02a4bf9b50c2ba6483e071f4d004a746d4fd0673a87538eae03f228c6842a0a"
+    },
+    {
+      "label": "candidate:town:landscape:c750f3c047f7cc32:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "town",
+      "orientation": "landscape",
+      "conditionId": "c750f3c047f7cc32",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "label": "candidate:town:portrait:c95e77869940cade:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "town",
+      "orientation": "portrait",
+      "conditionId": "c95e77869940cade",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "label": "candidate:cave:landscape:2e8bf1f2b423e969:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "cave",
+      "orientation": "landscape",
+      "conditionId": "2e8bf1f2b423e969",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "1f230e236fe71447aa5059e96f9c4cf927562fe2d9c50f77a8862c57af74288f"
+    },
+    {
+      "label": "candidate:cave:portrait:790deef3e969bcd7:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "cave",
+      "orientation": "portrait",
+      "conditionId": "790deef3e969bcd7",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "835b2627d4dfd257f59913dc7b3fabe1b9f1a5f82f11876a5f0d38c44487d2a9"
+    },
+    {
+      "label": "candidate:forest:landscape:d4c03a310a90a651:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "forest",
+      "orientation": "landscape",
+      "conditionId": "d4c03a310a90a651",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "label": "candidate:forest:portrait:69ed2e241259d015:e6b00534becd2f9b",
+      "kind": "candidate",
+      "mapId": "forest",
+      "orientation": "portrait",
+      "conditionId": "69ed2e241259d015",
+      "contentId": "e6b00534becd2f9b",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    }
+  ],
+  "rubricSha256": "68e5cbe8c4f038821ca370a63d6d0bc10e6c53a10070039ada16546914d04339",
+  "cli": {
+    "version": "codex-cli 0.171.0-alpha.13.2",
+    "args": [
+      "exec",
+      "--ignore-user-config",
+      "--ephemeral",
+      "--sandbox",
+      "read-only",
+      "--skip-git-repo-check",
+      "-C",
+      "<evidence-dir>",
+      "--json",
+      "--output-schema",
+      "evaluation.schema.json",
+      "--output-last-message",
+      "result.json",
+      "--image",
+      "reference:waterfront composition/material scale:town",
+      "--image",
+      "reference:woodland composition/route hierarchy:forest",
+      "--image",
+      "reference:cave battle background rock and lighting only:cave",
+      "--image",
+      "candidate:town:landscape:c750f3c047f7cc32:e6b00534becd2f9b",
+      "--image",
+      "candidate:town:portrait:c95e77869940cade:e6b00534becd2f9b",
+      "--image",
+      "candidate:cave:landscape:2e8bf1f2b423e969:e6b00534becd2f9b",
+      "--image",
+      "candidate:cave:portrait:790deef3e969bcd7:e6b00534becd2f9b",
+      "--image",
+      "candidate:forest:landscape:d4c03a310a90a651:e6b00534becd2f9b",
+      "--image",
+      "candidate:forest:portrait:69ed2e241259d015:e6b00534becd2f9b",
+      "-"
+    ]
+  },
+  "audit": {
+    "toolUseDetected": false,
+    "model": "not-reported-by-cli"
+  },
+  "error": "codex exited 1"
+}

@@ -1,0 +1,82 @@
+{
+  "protectedFiles": [
+    {
+      "path": "hd-2d/src/cave-study/entry.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets.d.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/scripts/build-cave-study.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/scripts/capture-cave-study.mjs",
+      "unchanged": true
+    }
+  ],
+  "captureConditions": [
+    {
+      "orientation": "landscape",
+      "sameCameraAndViewport": true
+    },
+    {
+      "orientation": "portrait",
+      "sameCameraAndViewport": true
+    }
+  ],
+  "nonStairPixelSamples": [
+    {
+      "name": "left rock interior",
+      "rectangle": [
+        345,
+        140,
+        430,
+        245
+      ],
+      "byteIdenticalPixels": true
+    },
+    {
+      "name": "right rock interior",
+      "rectangle": [
+        970,
+        250,
+        1030,
+        365
+      ],
+      "byteIdenticalPixels": true
+    },
+    {
+      "name": "crystal interior",
+      "rectangle": [
+        775,
+        140,
+        795,
+        215
+      ],
+      "byteIdenticalPixels": true
+    },
+    {
+      "name": "floor interior",
+      "rectangle": [
+        220,
+        630,
+        350,
+        690
+      ],
+      "byteIdenticalPixels": true
+    }
+  ],
+  "sourceDiffReview": "Only stone image import, stair-box world UV helper/calls and tread/riser texture/tint changed. All positions/dimensions/indices/normals, floor, rock, camera and lights unchanged.",
+  "stoneMapping": "World-space face projection using normals; tile1.35 world units, texture transform1; nearest mirrored. Tread#aebec1, riser#84999e."
+}

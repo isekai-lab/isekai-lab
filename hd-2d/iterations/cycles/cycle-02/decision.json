@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cycle-02",
+  "completedAt": "2026-11-26T17:52:39.028Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Completed plan, skill-v0.1 path UV implementation, six-view recapture and independent evaluation, parent adoption review, v0.2 skill revision, and queued new-map plan."
+  },
+  "nextAction": "Read hd-2d/visual-loop/plan-cycle-03.json and skill v0.2; freeze a separate village blockout basis, then delegate one gray village/ferry-landing scene. Capture two views plus the six existing regression views before adoption. Do not implement transport gameplay or deploy.",
+  "owner": "parent-codex",
+  "uncertainty": "45.00→46.67 is not established quality improvement: identical baseline images also changed by 1.67 points across reviews; CLI model identity unknown. Skill v0.2/new-map rendering and real-device performance unmeasured.",
+  "baselineId": "8d4c2320406df1a9",
+  "candidateId": "974ba74f8e1dd6de",
+  "bestComparable": "No reliable overall winner; baseline and candidate remain valid. Candidate accepted for visible local UV correction only.",
+  "measurement": {
+    "metrics": {
+      "scale": "ordinal model judgment mapped to 0–100; higher is better, no quality percentage",
+      "meanScore": {
+        "baseline": 45,
+        "candidate": 46.666666666666664,
+        "delta": 1.6666666666666667
+      },
+      "materialCriterionGain": 0,
+      "criterionRegressions": 0,
+      "blockingDefects": 0,
+      "htmlBytesDelta": 98,
+      "sceneCounts": "unchanged in all 6 cases",
+      "overallArtImprovement": "unknown",
+      "skillImprovement": "unmeasured",
+      "details": "hd-2d/results/2026-11-27/cycle-02/README.md"
+    },
+    "judgment": "adopt",
+    "rationale": "Parent reviewed all six pairs and source: path compression is reduced while routes and grounding are retained. Adopt the bounded mapping correction, not a claim of overall art/skill improvement. Preserve known defects and repeat-evaluation variation."
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/README.md",
+      "sha256": "14bc313c4df6029c4d9dcaaf6401883f68a450f06ceaa549aaab83c0f60e2740",
+      "scorecardPath": "../results/2026-11-27/cycle-02/README.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/comparison.json",
+      "sha256": "279340bf78d794f2ce09290f57fa54a02a99ac8ab437f9e575a3694f294ac4bb",
+      "scorecardPath": "../results/2026-11-27/cycle-02/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/measurements.json",
+      "sha256": "c2497faf327e3a7d35fc846e978632d9cc994c7e5a79385aa85ecf06b0991c56",
+      "scorecardPath": "../results/2026-11-27/cycle-02/measurements.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/parent-review.json",
+      "sha256": "c066f8624e6525366b1b8be766521db4bb09717e60464bd0f802c48f1393a1d7",
+      "scorecardPath": "../results/2026-11-27/cycle-02/parent-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-update.md",
+      "sha256": "966cfc584f03660533821ca4232bf50baea2f14635e6dd126ff923b45dde6ef3",
+      "scorecardPath": "../results/2026-11-27/cycle-02/skill-update.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before.hashes.json",
+      "sha256": "2c3325ed0cdec03ac6a167e6bc379ef8bd469f61136a872d7f1484743c7583f6",
+      "scorecardPath": "../results/2026-11-27/cycle-02/skill-before.hashes.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after.hashes.json",
+      "sha256": "5d003ac6d3730c87997a3513b7b224bd5b24e9ad730e087e51b7d9b82bbc32b8",
+      "scorecardPath": "../results/2026-11-27/cycle-02/skill-after.hashes.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/validation.json",
+      "sha256": "be08d2d00c9c4792734b69e02f9b93fd7fcd8ce2aeb4e4755b8a3ccc5594b0f1",
+      "scorecardPath": "../results/2026-11-27/cycle-02/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/source.json",
+      "sha256": "fac02450489f10ed2c41d3a45b9588b2f0c5e6b206fdd027777432988b27c68c",
+      "scorecardPath": "../results/2026-11-27/cycle-02/source.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/evidence-index.json",
+      "sha256": "e9a75598fd6a23ee25edbd1ae02dd8d7f199b2249cc4475eddc832fb875d54a5",
+      "scorecardPath": "../results/2026-11-27/cycle-02/evidence-index.json"
+    }
+  ]
+}

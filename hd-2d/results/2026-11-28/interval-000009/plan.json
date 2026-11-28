@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000009",
+  "owner": "parent-art-review",
+  "question": "岩壁と転石の既存割れ目を生かし、写真の粒を大小の色面に整理すると、横・縦で石畳と同じ洞窟の岩として読めるか。",
+  "baseline": "7772d41a9124fe24, cave-surface-02 の同一HTML・実撮影6条件を再利用",
+  "evaluationBasis": "fixed-layout-material-v2/nativeMetal/protocol3/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "横・縦の原寸と縮小で岩の面と割れ目が見分けられ、岩壁・転石と石畳の色域と粒の強さがなじむこと。継ぎ目・ちらつき・伸び・石積みと橋と道の視認性低下で棄却。画像で原因を絞れる修正は最大1回。採用は固定ソース、形状検査、4対照、回帰試験の完了後。未確認なら保留。",
+  "nextAction": "既存のCC0ネイティブUVアトラスから岩壁・転石の共通色域と割れ目を保つ派生材質を一案作り、凍結した候補HTMLから洞窟2画面を比較する。",
+  "bounds": {
+    "implementation": "terra_worker sole owner",
+    "acceptance": "parent actual PNG",
+    "newAssets": [
+      "rock-face-facets-v1.png",
+      "boulder-facets-v1.png"
+    ],
+    "allowedHelper": "hd-2d/src/maps/cave-surface-materials.ts",
+    "targetComparisonOnly": true,
+    "candidateStage": "raw",
+    "capture": {
+      "protocol": 3,
+      "presetVersion": 2,
+      "dpr": 1,
+      "staticSeconds": 0,
+      "landscape": [
+        1280,
+        720
+      ],
+      "portrait": [
+        393,
+        852
+      ]
+    }
+  }
+}

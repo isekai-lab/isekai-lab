@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-octopath-study",
+  "owner": "parent-art-review",
+  "status": "complete",
+  "startedAt": "2026-11-27T17:35:02.923680+00:00",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-28/cave-octopath-study/index.html",
+  "goal": "octopath travelerの公演資料や絵などをヒントに、改善して",
+  "userSteering": "Simplify; learn actual Octopath makers and bring their techniques rather than inventing a new art method.",
+  "baselineContentId": "59e4cd6962e4c9d5",
+  "question": "Does standard modular dressing using a human-authored CC0 rock-face mesh and matched maps make actual cave cliffs visibly more natural and detailed beyond brightness effects?",
+  "evaluationBasis": "Actual ordinary map; same landscape camera/static0/DPR1/nativeMetal basis before/after. Cave portrait camera intentionally tightened, no ordinal comparison. Four noncave control PNGs pixel-identical.",
+  "stages": [
+    "Read ACQUIRE art-process primary slides",
+    "Original paintover of our actual map screenshot",
+    "Original neutral cliff/floor albedo assets from our paintover",
+    "Reconstruct actual3D walk terrain and modular cliff dressing",
+    "Inspect cheap actual cave pair; finite repair if concrete defects",
+    "Full6 regressions, supported route checks, offline controls and parent art review"
+  ],
+  "decisionRule": "Actual screenshot must show continuous irregular cliffs, visible ledge thickness/elevation, supported readable bridge-stair-landing route and richer original materials at actor scale, beyond brightness effects. A painted target alone is insufficient. Preserve originalgame assets/no copying; noncave visuals unchanged. Parent art claims remain modest and user feedback overrides self-selection.",
+  "sourceOwnership": "sole sol_worker cave_octopath_implementation; parent assets/evidence/report",
+  "allowedSourceFiles": [
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts",
+    "hd-2d/src/maps/definitions.ts",
+    "hd-2d/src/maps/cave-atmosphere.ts",
+    "hd-2d/src/maps/cave-geology.ts",
+    "hd-2d/src/maps/walk.ts",
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/src/maps/assets/cave-*.png",
+    "hd-2d/src/maps/cave-rock-module-data.ts",
+    "hd-2d/scripts/import-rock-module.mjs",
+    "hd-2d/scripts/build.mjs",
+    "hd-2d/src/maps/assets/polyhaven-rock-face-01/"
+  ],
+  "runner": "Unlimited runner stopped; manual bounded reference-guided work under active goal",
+  "supersedes": "Independent fixed-camera2.5D reset plan is withdrawn per user steering; keep historical file.",
+  "reviewStatus": {
+    "candidate-v1": "rejected: plain polygon blocks/floatingvoid, not art improvement",
+    "candidate-v2": "supportfix and scale sprite only; still blockout; not accepted",
+    "candidate-v3": "rejected: source rock detail improved but black voids remained",
+    "candidate-v4": "rejected: data backing present but top faces culled; no visible void repair",
+    "candidate-v5": "rejected: LH winding fixed; surfaces appear, but coplanar flicker and rock module occlusion remain",
+    "candidate-v6": "in-progress: remove coplanar surfaces and expose authored rock dressing",
+    "candidate-v11": "parent adopted visible form/material improvement, no independent score; awaiting user judgment"
+  },
+  "finalContentId": "14655704c38a5efe",
+  "stage": "actual image reviewed; full6, browser QA, tests, source freeze complete",
+  "completedAt": "2026-11-27T18:40:21.781358+00:00"
+}

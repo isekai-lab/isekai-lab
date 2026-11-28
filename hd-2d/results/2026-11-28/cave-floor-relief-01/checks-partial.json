@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-11-28T10:32:12.575061+00:00",
+  "checks": [
+    {
+      "name": "root-build",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-build.log",
+      "sha256": "a44db75f61862e2ea24641f4ed5c212ff6893c24c394df3969900616f8160ec0"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass (standalone rerun exit0; earlier pipelined run inconclusive)",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f"
+    },
+    {
+      "name": "root-tests",
+      "status": "pass42 (sandbox bind EPERM first, identical native rerun passed)",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-tests.log",
+      "sha256": "02c068f465e4c43c5f2c814327131fc1da50dee06cf11baec3f5909ec2914060"
+    },
+    {
+      "name": "hd-tests",
+      "status": "pass65",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/hd-tests.log",
+      "sha256": "8ba9ffcd301397069f0a521582c3254272f434f30d397aa1dc72bc35fa92470c"
+    }
+  ],
+  "stillRequired": [
+    "HD build/typecheck",
+    "actual14views",
+    "browser UI/offline",
+    "report QA"
+  ],
+  "limits": [
+    "No independent art score or target parity",
+    "No real phone/GPU benchmark"
+  ],
+  "automaticRunner": "stopped"
+}

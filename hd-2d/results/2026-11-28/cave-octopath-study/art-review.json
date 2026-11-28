@@ -1,0 +1,25 @@
+{
+  "reviewer": "parent actual-image inspection; no independent art score",
+  "basis": "Frozen59e4 and candidate actual ordinarymap screenshots, nativeANGLE Metal protocol2",
+  "userAuthority": "User rejected prior darkness-only improvement; user feedback overrides parent preference",
+  "observations": {
+    "baseline": "Low-detail rounded masses and flat ground; texture and darkness did not change the geological form enough",
+    "candidate-v1-v2": "Rejected primitive polygon blocks, floatingvoid and unreadable scale marker",
+    "candidate-v3-v4": "Human-authored mesh/map supplied detail but unrendered surface holes remained",
+    "candidate-v5": "LH surface winding correction revealed terrain/water; rejected coplanar flicker, raw backingedge inportrait and support shell occluding sculptural rock",
+    "candidate-v6-v10": "Repaired LH face winding, coplanar tops and backing coverage; revealed human-authored rock faces, then extended wall modules below water and above frame. Portrait reframed separately.",
+    "candidate-v11": "Actual landscape and portrait show continuous sculptural rock, exposed ledge thickness, grounded bridge/stair route, readable scale marker and quiet water. No clearcolor holes, depth stripes, isolated rock card or shadow checker visible."
+  },
+  "technicalFinding": "Analytical RH cross-product checks were insufficient. Actual Babylon LH frontface winding had to be verified against MeshBuilder ground; four uniform RGB23,23,25 patches matched scene clearcolor, proving missing surfaces rather than darkness.",
+  "decision": "adopt as a bounded visible improvement checkpoint; not a claim of equivalent Octopath production quality or user acceptance",
+  "score": null,
+  "independentReview": "not run; previously denied external reviewer not retried",
+  "next": "Keep runner stopped; next art pass should address one reference-backed deficit after user views actual result, rather than spinning unsupervised variants.",
+  "shadowFinding": "v10 portrait shadows-OFF comparison removes checker; final cave-only bias .001/normalBias .04 removes self-shadow acne. Other maps untouched.",
+  "remainingLimits": [
+    "Repeated module seams remain visible",
+    "Route masonry/steps and lantern shapes remain simpler than reference",
+    "Lighting has less deliberate focal hierarchy than the benchmark",
+    "Real phone GPU performance not measured"
+  ]
+}

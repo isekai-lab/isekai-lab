@@ -1,0 +1,14 @@
+{
+  "asset": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+  "sha256": "b0811c07e3d3a8d8872530dc11d5193f1e6b9c37cd679ab5d964de0cec93cab7",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "generator": "Built-in image_gen; one text-only generation; no project images transmitted",
+  "purpose": "Original cave rock albedo on actual 3D geometry, not scene backdrop",
+  "provenance": "Newly generated original asset for this project. No reference pixels or external asset libraries used.",
+  "limits": "Requested seamless texture and pixel-cluster style are generation goals, not verified properties. Inspect actual rendered mapping/tiling before adoption.",
+  "promptPath": "hd-2d/results/2026-11-27/manual-cave-01/imagegen-prompt.txt",
+  "runtimeMapping": "Embedded PNG data URL; nearest-filter mirror-wrapped UVs at approximately 3.3 world units per repeat"
+}

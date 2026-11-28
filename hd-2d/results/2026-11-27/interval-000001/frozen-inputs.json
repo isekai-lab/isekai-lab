@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "controllerReadOnly": [
+    {
+      "path": ".local/hd2d-continuous/state.json",
+      "sha256": "b9f4134cd4bbc8d042564c0edb16f7af07dfe6595c96a0eecdf4932ca17a2252"
+    },
+    {
+      "path": ".local/hd2d-continuous/intervals/interval-000001/receipt.json",
+      "sha256": "d2aae4a9f9afc0da6a04f0c6856d5ae43aa61cae2030cf67053eb28715e6763e"
+    }
+  ],
+  "rubricSha256": "68e5cbe8c4f038821ca370a63d6d0bc10e6c53a10070039ada16546914d04339",
+  "referencesSha256": "46e93ec80fb3c1c7a02d961289a6c4ff9aebd95235b680a72f469efc97bcbf71",
+  "providerHead": "1f286601879b63888dac160e5a2ba732334b9c28",
+  "providerClean": true,
+  "skillSnapshot": "skill-before"
+}

@@ -1,0 +1,25 @@
+{
+  "version": "0.1",
+  "files": [
+    {
+      "path": "skill-before/SKILL.md",
+      "sha256": "1809c4ae611271ac50c44f8ab209e3d7cf3d7f1b6578e2ea65efe3a0fb46f9f9"
+    },
+    {
+      "path": "skill-before/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "skill-before/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "skill-before/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "skill-before/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "basis": "same nativeANGLE Metal protocol2; controls only, no artistic score",
+  "checks": [
+    {
+      "view": "town-standard-landscape.png",
+      "pixelIdentical": true,
+      "differentPixels": 0
+    },
+    {
+      "view": "town-light-portrait.png",
+      "pixelIdentical": true,
+      "differentPixels": 0
+    },
+    {
+      "view": "forest-standard-landscape.png",
+      "pixelIdentical": true,
+      "differentPixels": 0
+    },
+    {
+      "view": "forest-light-portrait.png",
+      "pixelIdentical": true,
+      "differentPixels": 0
+    }
+  ]
+}

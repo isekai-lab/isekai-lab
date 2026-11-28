@@ -1,0 +1,6 @@
+{
+  "baseline": "manual-cave-01 / 78a22acb8bc9308c",
+  "verbatim": "改善したねえ。岩いいねえ。このままテクスチャーだけ良くしていけばいいのかねえ？",
+  "followup": "オッケー。その調子で段階的に進めて。",
+  "interpretation": "User likes the current rock and authorizes staged continuation. Preserve it; first test floor material only. No permission to restart automatic runner or silently promote old pending evaluations."
+}

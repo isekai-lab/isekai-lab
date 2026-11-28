@@ -1,0 +1,92 @@
+{
+  "html": [
+    {
+      "path": "hd-2d/dist/maps.html",
+      "bytes": 13487136,
+      "sha256": "0a272d53ba1bf767107c20442abdc13d5130294549f2d5d857e1036ae50ca409",
+      "contentId": "59e4cd6962e4c9d5",
+      "noPrivateHomePath": true
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-05-atmosphere/maps.html",
+      "bytes": 13487136,
+      "sha256": "0a272d53ba1bf767107c20442abdc13d5130294549f2d5d857e1036ae50ca409",
+      "contentId": "59e4cd6962e4c9d5",
+      "noPrivateHomePath": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "cave-standard-landscape fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "cave-light-portrait fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "town-standard-landscape fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "town-standard-landscape unchanged pixels/camera",
+      "passed": true
+    },
+    {
+      "name": "town-light-portrait fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "town-light-portrait unchanged pixels/camera",
+      "passed": true
+    },
+    {
+      "name": "forest-standard-landscape fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "forest-standard-landscape unchanged pixels/camera",
+      "passed": true
+    },
+    {
+      "name": "forest-light-portrait fixed capture fields",
+      "passed": true
+    },
+    {
+      "name": "forest-light-portrait unchanged pixels/camera",
+      "passed": true
+    },
+    {
+      "name": "actual cave landscape projection honors halfheight6.6",
+      "passed": true
+    },
+    {
+      "name": "actual cave portrait retains full-route frame",
+      "passed": true
+    },
+    {
+      "name": "3-option shared comparison conditions: cave-standard-landscape",
+      "passed": true
+    },
+    {
+      "name": "3-option shared comparison conditions: cave-light-portrait",
+      "passed": true
+    },
+    {
+      "name": "protected source/study/texture assets unchanged",
+      "passed": true
+    },
+    {
+      "name": "gameplay/walking contracts unchanged",
+      "passed": true
+    },
+    {
+      "name": "dist/frozen viewer match captured final identity",
+      "passed": true
+    },
+    {
+      "name": "unlimited runner stays stopped",
+      "passed": true
+    }
+  ]
+}

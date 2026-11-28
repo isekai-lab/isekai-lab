@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-11-27T01:52:00.311687+00:00",
+  "operation": "independent source-blind image review",
+  "command": "node hd-2d/scripts/visual-evaluate.mjs --packet hd-2d/results/2026-11-27/interval-000003/baseline.packet.json --output hd-2d/results/2026-11-27/interval-000003/baseline.approved.review.json",
+  "sandboxedAttempt": {
+    "exitCode": 1,
+    "manifest": "baseline.review.json.manifest.json",
+    "events": "baseline.review.json.events.jsonl",
+    "structuredEvents": 0,
+    "judgmentsProduced": false,
+    "underlyingCause": "not exposed by evaluator; stderr retained only by wrapper generic error"
+  },
+  "parentNarrowEscalation": {
+    "result": "explicitly denied by automatic review before execution",
+    "exactReason": "This action was rejected due to unacceptable risk. Reason: The command invokes Codex to process and potentially transmit local, non-public baseline images and rubric data; although the review is authorized in substance, the user did not explicitly authorize exposing that payload to this external destination. Do not bypass this rejection through a workaround or indirect execution.",
+    "reviewerLaunched": false
+  },
+  "candidateEvaluation": "Will not invoke while denied; no workaround.",
+  "artOutcome": "unknown; no admissible independent measurement",
+  "nextAction": "Request explicit approval for transmitting both fixed packets (baseline and candidate PNGs, three retained reference anchors and frozen rubric) to independent Codex review. Do not retry before authorization."
+}

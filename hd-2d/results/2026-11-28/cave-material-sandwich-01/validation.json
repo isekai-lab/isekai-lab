@@ -1,0 +1,114 @@
+{
+  "recordedAt": "2026-11-28T05:57:10.902544+00:00",
+  "sourceGeometryCameraWalkUnchanged": true,
+  "restoredMasterContentId": "1510c7404088c3fc",
+  "restoredMasterHTMLSHA256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+  "capturedActualViews": 12,
+  "captureProtocol": 3,
+  "sameCamerasViewportSettings": true,
+  "sameSettingEvidence": "capture-conditions.json",
+  "fourNoncaveControls": "byte-identical in source-onlyD6; final calibration is cave2 only",
+  "allExperimentsUnadopted": true,
+  "generatedReferenceCount": 2,
+  "generatedTextureCount": 1,
+  "imageTool": "built-in image_gen; no CLI/APIfallback",
+  "editorImplementation": false,
+  "NNChanges": false,
+  "continuousRunner": "not restarted, no live owner",
+  "rootChecksReused": "Same active session root build/typecheck/tests42 passed during preceding audit; root code not changed by material study.",
+  "hd2dChecks": {
+    "build3pages": 0,
+    "typecheck": 0,
+    "tests": {
+      "passed": 56,
+      "failed": 0
+    }
+  },
+  "browserQA": {
+    "checks": [
+      {
+        "name": "generated reference and actual render separation",
+        "passed": true
+      },
+      {
+        "name": "all report images loaded",
+        "passed": true
+      },
+      {
+        "name": "variant button density",
+        "passed": true
+      },
+      {
+        "name": "variant button palette",
+        "passed": true
+      },
+      {
+        "name": "variant button source",
+        "passed": true
+      },
+      {
+        "name": "variant button calibrated",
+        "passed": true
+      },
+      {
+        "name": "mobile body fits viewport",
+        "passed": true
+      }
+    ],
+    "errors": [],
+    "url": "http://127.0.0.1:63975/results/2026-11-28/cave-material-sandwich-01/index.html"
+  },
+  "completedAt": "2026-11-28T05:59:21.972942+00:00",
+  "finalFrozenSourceChecks": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/generated/rock-face-01-data.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/generated/boulder-01-data.ts",
+      "matchesInitial": true
+    }
+  ],
+  "cleanup": {
+    "ownedPreviewPID53655": "stopped",
+    "probeFilesRemoved": [
+      "cave-material-density-probe.html",
+      "cave-material-palette-probe.html",
+      "cave-material-source-probe.html",
+      "cave-material-calibrated-probe.html"
+    ],
+    "captureProcesses": "all four serial captures exited0",
+    "staticReportQAServerBrowser": "closed"
+  },
+  "limitations": [
+    "Generated reference is inferred, not true intrinsic decomposition",
+    "Generated same-layout paintover has edge/resolution drift",
+    "Source-ground probe retains baked local shading; futurelightingfit/seams not validated",
+    "No autonomous art convergence or Octopath parity established",
+    "No actual-phone performance or external independent score"
+  ]
+}

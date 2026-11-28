@@ -1,0 +1,8 @@
+Boulder 01 — Rico Cilliers / Poly Haven
+CC0 1.0 Universal
+Source: https://polyhaven.com/a/boulder_01
+License: https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Original glTF/binary/diffuse source retained; publisher MD5 verified.
+Local topology audit: closed manifold after1e-5 position merge,0 boundary/nonmanifold edges.
+Not an Octopath game asset.

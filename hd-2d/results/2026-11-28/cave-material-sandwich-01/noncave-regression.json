@@ -1,0 +1,18 @@
+[
+  {
+    "image": "town-standard-landscape.png",
+    "byteIdentical": true
+  },
+  {
+    "image": "town-light-portrait.png",
+    "byteIdentical": true
+  },
+  {
+    "image": "forest-standard-landscape.png",
+    "byteIdentical": true
+  },
+  {
+    "image": "forest-light-portrait.png",
+    "byteIdentical": true
+  }
+]

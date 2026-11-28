@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "updatedAt": "2026-11-27T11:33:39.952425+00:00",
+  "goal": "User-approved real cave mood: fear+curiosity, finite3-option selection then haze/DOF/selective finish",
+  "completed": [
+    "Approved checkpoint77dd frozen and freshly captured6; exact prior pixel matches",
+    "Three options built/captured/verified at same camera; C selected only as base",
+    "Rejected hollow near-shell repair; v2 fixes solid volume but narrow portrait still clipped",
+    "Preintegration306a11e7707d9ece widens portrait correctly, dims secondary crystal and adds nativeLow DOF/haze/plank; actual landscape clamp bug found",
+    "Preintegration final6 completed; 4/4 town/forest PNGs byte-identical; candidate preserved as candidate-pre-integration",
+    "Final actual landscape projection6.6 verified, portrait full route verified; 4/4 controls exact; nav/protected/source identities pass"
+  ],
+  "currentOwner": "parent, final review complete",
+  "pausedOwner": "/root/cave_atmosphere (terra_worker), frozen/idle",
+  "currentAction": "Actual final pair and UI screenshots reviewed; all checks pass",
+  "parentAction": "Return actual map image and comparison link to user",
+  "captureSession": null,
+  "runner": "Unlimited runner stopped, no mutation",
+  "importantFiles": [
+    "plan.json",
+    "source-freeze.json",
+    "selection-review.json",
+    "selected-structure-review.json",
+    "selected-structure-v2-review.json",
+    "pre-integration-review.json",
+    "final-source/brief.json",
+    "final-integration/ (pending)",
+    "build-review.mjs",
+    "verify-browser.mjs",
+    "verify-evidence.py"
+  ],
+  "avoid": [
+    "Do not restore old974 source",
+    "Do not retry historical denied external independent review",
+    "Do not claim final success from config values; inspect actual camera metadata",
+    "Do not overwrite frozen source/screenshots or old scoring history"
+  ],
+  "browserQaSession": null,
+  "nextAction": "User review, no automatic continuation"
+}

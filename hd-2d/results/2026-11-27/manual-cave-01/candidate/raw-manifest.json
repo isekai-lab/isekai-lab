@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "executionStatus": "success",
+  "sourceHash": "5a5fb8eaf0c733d0efe504359308e4addc6f28f48d90648f2cd3df417766325d",
+  "htmlSha256": "5a5fb8eaf0c733d0efe504359308e4addc6f28f48d90648f2cd3df417766325d",
+  "url": "http://127.0.0.1:4310/cave-study.html?layout=alcove&detail=final&static=1",
+  "layout": "alcove",
+  "detail": "final",
+  "static": true,
+  "mapId": "cave",
+  "browser": {
+    "channel": "chrome",
+    "headless": true,
+    "renderer": "SwiftShader"
+  },
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "viewport": [
+        1280,
+        720
+      ],
+      "image": "alcove-final-landscape.png",
+      "bytes": 582658,
+      "pngSha256": "6053550b7d5717473519e466fb3b658857712b086dcc50c959bcf81a14148edd",
+      "framing": "landscape cave crossing: foreground rock layers frame a clear bridge-stair route into the asymmetric crystal alcove",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      },
+      "source": "original-procedural-meshes"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "viewport": [
+        393,
+        852
+      ],
+      "image": "alcove-final-portrait.png",
+      "bytes": 157883,
+      "pngSha256": "ca7d5f7672fd62f90231ad8295426ca4e3a86c60376b51aa83372695d9250c71",
+      "framing": "portrait route fit: traveler, full bridge, contiguous stair and complete crystal; side walls intentionally cropped",
+      "camera": {
+        "alpha": -1.49,
+        "beta": 1.045,
+        "radius": 15.4,
+        "target": [
+          0.3,
+          1.47,
+          1.55
+        ],
+        "ortho": [
+          -2.156426056338028,
+          2.156426056338028,
+          -4.675,
+          4.675
+        ]
+      },
+      "source": "original-procedural-meshes"
+    }
+  ],
+  "blockedNetworkRequests": [],
+  "errors": [],
+  "finishedAt": "2026-11-27T04:28:04.721Z"
+}

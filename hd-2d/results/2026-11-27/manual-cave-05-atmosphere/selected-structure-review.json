@@ -1,0 +1,17 @@
+{
+  "decision": "reject preFX repair as rendered; preserve snapshot",
+  "image": "selected-structure/capture/cave-standard-landscape.png",
+  "observedGains": [
+    "Warm local light now visible on route/wood/actor",
+    "Near dark material is a distinct broad value group"
+  ],
+  "blockingDefects": [
+    "Near rock appears as hollow black tent/shell with missing front faces",
+    "Near crest obscures raised destination excessively",
+    "Slab boundary remains visible",
+    "Portrait destination more visible but bridge clipped off right; half-width too narrow after target shift"
+  ],
+  "likelyCause": "New single-sided foreground material exposes ring/cap orientation previously hidden by double-sided wall material; implementation owner must diagnose rather than assume.",
+  "repair": "Fix solid mesh faces/normals/material; lower or pull near crest toward camera for cropped bottom framing without covering route; save new snapshot-v2 before optical effects.",
+  "portraitInspected": "selected-structure/capture/cave-light-portrait.png"
+}

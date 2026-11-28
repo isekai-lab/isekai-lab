@@ -1,0 +1,32 @@
+{
+  "researchedAt": "2026-11-28T04:12:24.126497+00:00",
+  "queries": [
+    "背景 岩 大きな面 段差 描き方 有馬憲吾 メイキング",
+    "岩 崖 ブロックアウト シルエット 背景 CGWORLD アーティスト"
+  ],
+  "observedDefect": "Actual pass1: broad repeating slope suppresses depth in landscape; portrait has sharp diagonal boundary plus upper black wedge.",
+  "pages": [
+    {
+      "url": "https://www.art-school.co.jp/blog/manga/5556/",
+      "owner": "アートスクール大阪 講師 長野",
+      "type": "Japanese teacher own written demonstration, opened",
+      "technique": "Begin with a cuboid, carve planes from larger to smaller; vary face sizes.",
+      "adaptation": "Use nonuniform broad ledge/wall face turns and a complete bounding volume before scan detail. Camera-ray coverage is our engineering adaptation, not a statement from the lesson.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "owner": "いちあっぷ original published demonstration; individually named creator not established on accessible page",
+      "type": "Original tutorial; supporting only, not evidence of individual creator identity",
+      "technique": "Large-to-small planes and uneven detail density.",
+      "adaptation": "Do not turn closure into one equally textured planar slope.",
+      "selected": false
+    }
+  ],
+  "rejectedFindings": [
+    "No lighting, noise, reflected light or grade changes in raw stage.",
+    "Secondary CG competition comments, book listings and unwatched videos not used as method evidence."
+  ],
+  "repairHypothesis": "Validate the fixed two projections against the enclosing volume; broaden only required bounds and carve several connected nonuniform ledge/ceiling planes in the same closed body. No independent scan panels.",
+  "sourceArtworkReuse": "none"
+}

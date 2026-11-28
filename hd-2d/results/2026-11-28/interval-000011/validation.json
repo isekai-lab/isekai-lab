@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-11-28T08:47:34.960785+00:00",
+  "artOutcome": "rejected",
+  "adoptionGateRun": false,
+  "root": {
+    "build": true,
+    "typecheck": true,
+    "testsPassed": 42,
+    "testLog": "qa/root-test-approved.log",
+    "sandboxFailure": "listen EPERM on 127.0.0.1",
+    "autoReviewedRetry": "passed"
+  },
+  "hd2d": {
+    "fullIsolatedBuild": true,
+    "typecheck": true,
+    "testsPassed": 65,
+    "testLog": "qa/hd-test-repair1.log",
+    "configuredMapsHashAfterTests": "25204387e65cb9f3ac2ce57a0973ee1b0d18446c4fb18be087c16bcfa3e20bb0",
+    "configuredMapsMatchesArchived": true,
+    "initialSinglePageBuildBytesMatch": false,
+    "buildDifferenceExplainedIn": "html-build-identity.json",
+    "nullEngineCloneFlagCheck": "passed"
+  },
+  "captures": {
+    "firstNativeAttempt": "Cave material invariant prevented capture after narrow auto-reviewed localhost retry",
+    "candidateViewsSaved": 2,
+    "correctedNativeGeometryInvariantVerified": true,
+    "baselineViewsReused": 6,
+    "newNoncaveControls": 0
+  },
+  "browser": {
+    "uiRebuildDisposalAndCharactersRegressionRun": false,
+    "realDeviceTested": false
+  },
+  "fixedSourceAndTargetVerified": true,
+  "ordinaryDistVerifiedSelected": true
+}

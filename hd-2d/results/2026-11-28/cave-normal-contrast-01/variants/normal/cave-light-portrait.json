@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "mapId": "cave",
+    "preset": "cave-light-portrait",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "09abdd55b3d55eca",
+    "buildId": "09abdd55b3d55eca",
+    "htmlBytes": 45357577
+  },
+  "viewport": {
+    "css": [
+      393,
+      852
+    ],
+    "render": [
+      393,
+      852
+    ],
+    "dpr": 1,
+    "quality": "light"
+  },
+  "settings": {
+    "mapId": "cave",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": true,
+    "shadows": false,
+    "effects": false,
+    "paused": true
+  },
+  "rendering": {
+    "stage": "surface-study-normal",
+    "mode": "normal",
+    "lighting": {
+      "direction": [
+        -0.48,
+        -1,
+        0.3
+      ],
+      "directionalIntensity": 1.65,
+      "directionalColor": "#fff0cc",
+      "hemisphericIntensity": 0.18,
+      "hemisphericColor": "#b7d0d0",
+      "hemisphericGroundColor": "#40535a"
+    },
+    "normalMapCoverage": {
+      "map": "RockFace_01_nor_gl_1k",
+      "materialCount": 1,
+      "meshCount": 14,
+      "excluded": [
+        "Boulder_01 (no supplied normal map)"
+      ]
+    },
+    "geometryInvariant": {
+      "passed": true,
+      "version": 1,
+      "beforeHash": "b95c7217916f0743",
+      "afterHash": "b95c7217916f0743",
+      "meshCount": 89,
+      "nodeCount": 94,
+      "geometryCount": 18
+    },
+    "note": "Fixed directional plus hemispheric light; local cave lights, fog, shadows, outlines, postprocessing, bloom, depth of field, and anti-aliasing effects are disabled."
+  },
+  "camera": {
+    "alpha": -0.72,
+    "beta": 1.08,
+    "target": [
+      -0.4,
+      1.2,
+      1.35
+    ],
+    "ortho": [
+      -4.8,
+      4.8,
+      10.406106870229006,
+      -10.406106870229006
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 599,
+  "frameIntervalMs": {
+    "p50": 16.69999999552965,
+    "p95": 17.5
+  },
+  "cpuSceneRenderMs": {
+    "p50": 0.7000000029802322,
+    "p95": 1
+  },
+  "drawCalls": 17,
+  "activeMeshes": 57,
+  "triangles": 817676,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

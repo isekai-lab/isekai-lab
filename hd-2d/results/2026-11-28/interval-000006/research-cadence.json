@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-11-28T04:51:16.135751+00:00",
+  "trigger": "Three completed-policy candidates show no admissible selected-source gain; current repair replaces void with a repeated terrace facade. Conservative research before any next implementation.",
+  "queries": [
+    "背景 モデリング 岩 シルエット 大中小 ブロックアウト 制作者 メイキング",
+    "背景 岩 描き方 大きな面 小さな面 長野"
+  ],
+  "sources": [
+    {
+      "url": "https://ichi-up.net/2017/009",
+      "owner": "有馬憲吾 / creator demonstration published by MUGENUP いちあっぷ",
+      "type": "Japanese background illustrator own demonstrated process, written article",
+      "opened": true,
+      "technique": "Choose outer rock shape first; build volume before touching texture.",
+      "adaptation": "Block out unequal wall-to-ceiling cross-sections before detailed material.",
+      "rejected": "Brush settings, lighting and highlights cannot repair the current repeated macro facade; video not watched."
+    },
+    {
+      "url": "https://c1upp.info/how-to-drawing-rock-2",
+      "owner": "0.1 / 0.1up project",
+      "type": "Creator own Japanese written process demonstration",
+      "opened": true,
+      "technique": "Overlap a few large silhouettes to test mass rhythm, then organize a limited number of planes before edge/detail work.",
+      "adaptation": "Three deliberately unequal cross-sections and one receding cleft replace horizontal footprint extrusions.",
+      "limits": "Creator self-published Japanese article; no national identity claim; video not watched."
+    },
+    {
+      "url": "https://www.art-school.co.jp/blog/manga/5556/",
+      "owner": "長野雄志 / アートスクール大阪",
+      "type": "Teacher own rock demonstration, opened earlier this interval",
+      "opened": true,
+      "technique": "Carve large-to-small unequal planes from a simple supported volume.",
+      "adaptation": "Author outer/inner section contours and verify load-bearing wall/ceiling connection, rather than stacking equal terrace bands."
+    }
+  ],
+  "newMethod": "Build one watertight cavern shell from three unequal wall-to-ceiling cross-sections around a bounded recessed cleft; inspect both frozen raw cave views before adding texture relief.",
+  "materialDifference": "Changes representation from vertically extruded, height-stacked U footprints to a few connected interior/outer cross-sections. Adds a bounded passage through depth and unequal planes. Neither random rock placement nor a lighting/camera change.",
+  "selectionReason": "Repeated plateau bands and broad sheets are the actual recurring defect; coverage alone has now removed the void without creating cavern depth.",
+  "rejectedFindings": [
+    "Retail assets not imported.",
+    "CGWORLD paid-course summaries not accepted as viewed methods.",
+    "Localized posts without creator identity not primary evidence."
+  ],
+  "implementationStatus": "Research only; next interval NOT started."
+}

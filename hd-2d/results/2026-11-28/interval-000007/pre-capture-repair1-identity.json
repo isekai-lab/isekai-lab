@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-11-28T05:14:30.503197+00:00",
+  "source": [
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "ecbd4bfd14186793406c683c94db34008fb531bfe0fd99e073888acaf83a9489"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "09f01fe705f628b62aa39a39346080f791ea91bcf539535d3ac404a5d0b1a743"
+    }
+  ],
+  "contentId": "d11db3228fe8e63a",
+  "htmlSha256": "afb974282282bb536c8c9b346e945511a6c5b09f2cf8404cb40659905dd187c9"
+}

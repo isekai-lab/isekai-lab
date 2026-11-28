@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/README.md",
+      "sha256": "03965e32afee489c6d11f6eae651fa9c209fc0c223e5995b91f4adf8d56d33bf"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/art-gap-assessment.json",
+      "sha256": "2bbe663320d7bcc9f2e6dcf5fcc05edc46cf63a71dce67871b31775bcfe26112"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline.bundle.json",
+      "sha256": "2810e32e2a5cf15a7c40a5ef0a8846b0fd54413122ceb48fb58d390341b7e21d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline.review.json",
+      "sha256": "82e23b5c0babd27eb0a68950599806e309da7cab2a21bc604ee5e47a22e5671a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline.review.json.manifest.json",
+      "sha256": "2bac92d03dd00596b2668c9686501fc3cc1e7310cea134efda1ea02970a82ac3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/cave-light-portrait.json",
+      "sha256": "71216772ad50a091748cebd3b15c0512ddaa41bfe6940f57376dadd93ccb3cfa"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/cave-light-portrait.png",
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/cave-standard-landscape.json",
+      "sha256": "3896c36f89b13ebda28dc33ff765f0a63d99097cd0f10fc14577217c8c906417"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/cave-standard-landscape.png",
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/forest-light-portrait.json",
+      "sha256": "254220f4e9465d95930cc5e1c490d7847b634575fa1246ea0650ece3af61204b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/forest-standard-landscape.json",
+      "sha256": "2034f4b72903de88312d3e1f35a73f2a2c78289a092569abd39f5bbd9512ee97"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/manifest.json",
+      "sha256": "4b6cb8d297c15ba3b8b4ab40c1335c0a8dc99407fddcc6ffc0ed5e473835c542"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/town-light-portrait.json",
+      "sha256": "240861a3ba53ff5a1645af67cf6d43b55ea78f6ff12a1f9c9d73b6bfd873f9c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/town-standard-landscape.json",
+      "sha256": "5c5c8d3870529bb501249ed13a7e46855adc40b4d9868aecafcf29b05b41c4c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/baseline/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate.bundle.json",
+      "sha256": "ca0ddda3280d7c46d2b8ac38b4183509a31278f0824b7f963a3de5aeb8502730"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate.patch",
+      "sha256": "c3a8b59ebc8962f9825a600be689269d259f4c61eac288d94597295964db74b0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate.review.json",
+      "sha256": "31c4400adae6f59f23caa5fd60e90465d3ddcaacd0cfa7a2d7a404bc06accda5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate.review.json.manifest.json",
+      "sha256": "3c136e2f096e387a9aae366fec5d2cf35a3ecbd179338944375d155ed9b90433"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/cave-light-portrait.json",
+      "sha256": "d343b76dacd7cc11fbb98d58716fd0177d09d691b7b1ea28e4691447ae893279"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/cave-light-portrait.png",
+      "sha256": "7220a19ed59954507d01a9b93845b9c5186fa9a4991f870f0172a25f0e030c25"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/cave-standard-landscape.json",
+      "sha256": "2e9517bc8e28b513816f37f4894e8a3638c6ff04b0649b8df49109efbae3320d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/cave-standard-landscape.png",
+      "sha256": "1a0875e3619336fba859652e1178a86496de0219a82be936c721ff905dc15c5d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/forest-light-portrait.json",
+      "sha256": "836db5ca0bfc8d91fbd740938f7948261124535498f4fd0a435d8d0bd3d50dbc"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/forest-standard-landscape.json",
+      "sha256": "e51bd848da9c3b2187b2eda201faf54e3174fce0b8cc9dfb09c6aaa5c6acc586"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/manifest.json",
+      "sha256": "ffbb6c79e7c0d9d456071ae7eec2f3a9eb500235c219fb325dfb5f3b60eb7dbe"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/town-light-portrait.json",
+      "sha256": "188a98e3b8ea7b237c7cb1f1af03b5bf08ebdfb04b0d6a637559d6e3c57f6bad"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/town-standard-landscape.json",
+      "sha256": "3a8e7d9ff442d43fb82ec00d1b555f92adc32bce53e0b171e9a60582c4e8b59e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/candidate/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/comparison.json",
+      "sha256": "4a3c2bfcf13e7ab449b5403f22418766edc33c44d7182af79ab367c634e65ae6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/measurements.json",
+      "sha256": "88ea173406ab07c936a41647f83d32e681c73d2314998c1da94bb1ae09831277"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/parent-review.json",
+      "sha256": "786aeeebeee87843bd806614922de76c4b7e2c2b6eb6e1409ce557eadf564659"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/plan.json",
+      "sha256": "02b0ec772d17dc7d0ec00d3a51baaa9d77978accff5776a6dfa57d5786965884"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/pre-review-01.json",
+      "sha256": "adef1b7f3999b15817dda12cfe063d188635a98e732062f6a7d09d0882df1678"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/pre-review-01.patch",
+      "sha256": "b8246aeab621b2ee7d381a0c23d215d851723c8915cca12d90264c5b12830cc6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/rejected-pre-review-01/cave-light-portrait.json",
+      "sha256": "56f98a870ec93d58d321d8306d54fb958eaf58366e82dda72a355fa47b586416"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/rejected-pre-review-01/cave-light-portrait.png",
+      "sha256": "6e2cc30e6625e394192f0582f1acdc70dbdcdad8ccab9529b51d1bf6e8924691"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/rejected-pre-review-01/cave-standard-landscape.json",
+      "sha256": "334e0dc56adf9229cb0407d920f2c9635b9d680348009328f7418320e970d076"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/rejected-pre-review-01/cave-standard-landscape.png",
+      "sha256": "d5756728c851e5a4c151fe0694fd81cd7ac70d694736e7d05a8018f3ecef7ef8"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/rejected-pre-review-01/manifest.json",
+      "sha256": "e9f431816cdfe1c0ef7be4cc23d1fd94664b09ffd3046a6db4ccf6a3250f3e0b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/research-repair.json",
+      "sha256": "a59f41ce6c20393a9fc2f8c0c27eee500e447b2ea97eebe6221157696c348f1b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/research.json",
+      "sha256": "283427cc9b35240e0211db775b3c1c19c337177b5825f8e4f0d70505440fea04"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/runner-live-smoke.json",
+      "sha256": "58e12161e33f663cdf99387e01fd342d08bd554492e63023ebecf4f2d7a5ded5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/SKILL.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/references/japanese-art-direction.md",
+      "sha256": "939dcd7785591fd641e8425814da0dc6d220c66fb83ae8531242275c28e95d2b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-after/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/SKILL.md",
+      "sha256": "0ead715644b8e16a6e69a906af207c5e92589c73ccb9093c6b2c8dcbe588bdb1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/references/japanese-art-direction.md",
+      "sha256": "a27df98f54b23c5b6af7bc7e22e9ca599995c8950891a85d5a15625d5a48c673"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-before/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/SKILL.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/references/japanese-art-direction.md",
+      "sha256": "a27df98f54b23c5b6af7bc7e22e9ca599995c8950891a85d5a15625d5a48c673"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/skill-repair/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/source.json",
+      "sha256": "f9fbc10e44c1052db692ec5e1f3fe87a3d60c73c204ab040b9796d20eb136b89"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/validation-cf-check.log",
+      "sha256": "85fbb757b65d7bbae4e60c33aa838266029d6198d76146e5b22ee6f9050db942"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/validation-npm-test.log",
+      "sha256": "10036c52e4edc201963cf694ca07950640d9816f4fae20452d7a618d18cd5a00"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/validation.json",
+      "sha256": "3f93a1afa7908b578432a093cee17b2c42418ad58b302a200fbfc272cccf48a9"
+    }
+  ]
+}

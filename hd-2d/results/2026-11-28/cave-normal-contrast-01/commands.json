@@ -1,0 +1,17 @@
+{
+  "workingDirectory": "repository root",
+  "requiredChecks": [
+    "npm run build",
+    "npm run typecheck",
+    "npm test",
+    "npm run hd2d:build",
+    "npm run hd2d:typecheck",
+    "npm run hd2d:test"
+  ],
+  "captureScript": ".local/repos/docs/cave-normal-contrast-01/capture-final.mjs",
+  "standaloneArtifacts": ".local/artifacts/cave-normal-contrast-01",
+  "sourceSnapshot": ".local/artifacts/cave-normal-contrast-01/final-source",
+  "rebuild": "Apply runtime-change.patch to frozen baseline source, then npm run hd2d:build. Existing source/assets and license notices remain required.",
+  "nativeConditions": "Chrome158 / ANGLE Metal M1 / protocol3 / DPR1 / static0 /1280x720 standard +393x852 light",
+  "codeBugFix": "standard material clones share original texture refs; original material bindings snapshotted before source/instances rebind"
+}

@@ -1,0 +1,243 @@
+{
+  "checks": [
+    {
+      "name": "color: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: color"
+    },
+    {
+      "name": "color: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "color: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "color: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "color: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "color: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "color: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 204,
+          "deleted": 159,
+          "live": 45
+        },
+        "after": {
+          "created": 368,
+          "deleted": 323,
+          "live": 45
+        }
+      }
+    },
+    {
+      "name": "normal: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: normal"
+    },
+    {
+      "name": "normal: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "normal: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "normal: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "normal: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "normal: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "normal: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 216,
+          "deleted": 168,
+          "live": 48
+        },
+        "after": {
+          "created": 392,
+          "deleted": 344,
+          "live": 48
+        }
+      }
+    },
+    {
+      "name": "parallax: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: parallax"
+    },
+    {
+      "name": "parallax: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "parallax: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "parallax: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "parallax: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "parallax: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "parallax: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 216,
+          "deleted": 168,
+          "live": 48
+        },
+        "after": {
+          "created": 392,
+          "deleted": 344,
+          "live": 48
+        }
+      }
+    },
+    {
+      "name": "floor query guard: raw",
+      "passed": true,
+      "detail": "準備完了 · 洞窟（素材と形のみ）"
+    },
+    {
+      "name": "floor query guard: clay",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（clay: 固定標準光）"
+    },
+    {
+      "name": "floor query guard: normal",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（normal: Rock Face 法線＋固定標準光）"
+    },
+    {
+      "name": "floor query guard: off",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: off"
+    },
+    {
+      "name": "mobile runtime fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile runtime controls collapse",
+      "passed": true
+    },
+    {
+      "name": "characters ignores cave study query",
+      "passed": true,
+      "detail": "準備完了 · 固定歩行コース"
+    },
+    {
+      "name": "characters has no cave map controls",
+      "passed": true
+    },
+    {
+      "name": "no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "no external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runtime": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html",
+  "reportUrl": "http://127.0.0.1:4327/hd-2d/results/2026-11-28/cave-floor-relief-01/index.html",
+  "expectedBuildId": "d81b1030ed5b5f2b"
+}

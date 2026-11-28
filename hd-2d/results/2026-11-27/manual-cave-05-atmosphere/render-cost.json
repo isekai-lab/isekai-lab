@@ -1,0 +1,191 @@
+{
+  "measurement": "Headless Chrome SwiftShader only; CPU wall time/frame interval are not GPU or actual-phone performance.",
+  "views": [
+    {
+      "view": "cave-standard-landscape",
+      "before": {
+        "activeMeshes": 92,
+        "triangles": 4156,
+        "drawCalls": 47,
+        "sampleCount": 44,
+        "cpuSceneRenderMs": {
+          "p50": 1.5,
+          "p95": 2
+        },
+        "frameIntervalMs": {
+          "p50": 221,
+          "p95": 283.20000000298023
+        }
+      },
+      "after": {
+        "activeMeshes": 92,
+        "triangles": 5956,
+        "drawCalls": 76,
+        "sampleCount": 15,
+        "cpuSceneRenderMs": {
+          "p50": 2.7999999970197678,
+          "p95": 3.0999999940395355
+        },
+        "frameIntervalMs": {
+          "p50": 614.5999999940395,
+          "p95": 931.5999999940395
+        }
+      }
+    },
+    {
+      "view": "cave-light-portrait",
+      "before": {
+        "activeMeshes": 82,
+        "triangles": 4000,
+        "drawCalls": 44,
+        "sampleCount": 158,
+        "cpuSceneRenderMs": {
+          "p50": 1.2999999970197678,
+          "p95": 2.2999999970197678
+        },
+        "frameIntervalMs": {
+          "p50": 49.79999999701977,
+          "p95": 128.40000000596046
+        }
+      },
+      "after": {
+        "activeMeshes": 89,
+        "triangles": 5804,
+        "drawCalls": 68,
+        "sampleCount": 158,
+        "cpuSceneRenderMs": {
+          "p50": 1.8999999910593033,
+          "p95": 2.4000000059604645
+        },
+        "frameIntervalMs": {
+          "p50": 56,
+          "p95": 83.5
+        }
+      }
+    },
+    {
+      "view": "town-standard-landscape",
+      "before": {
+        "activeMeshes": 399,
+        "triangles": 28420,
+        "drawCalls": 59,
+        "sampleCount": 34,
+        "cpuSceneRenderMs": {
+          "p50": 2.5,
+          "p95": 3.4000000059604645
+        },
+        "frameIntervalMs": {
+          "p50": 251,
+          "p95": 335.8999999910593
+        }
+      },
+      "after": {
+        "activeMeshes": 399,
+        "triangles": 28420,
+        "drawCalls": 59,
+        "sampleCount": 44,
+        "cpuSceneRenderMs": {
+          "p50": 2.8999999910593033,
+          "p95": 3.3999999910593033
+        },
+        "frameIntervalMs": {
+          "p50": 220.5,
+          "p95": 237.79999999701977
+        }
+      }
+    },
+    {
+      "view": "town-light-portrait",
+      "before": {
+        "activeMeshes": 292,
+        "triangles": 18448,
+        "drawCalls": 55,
+        "sampleCount": 116,
+        "cpuSceneRenderMs": {
+          "p50": 2.699999988079071,
+          "p95": 5
+        },
+        "frameIntervalMs": {
+          "p50": 65.59999999403954,
+          "p95": 202.29999999701977
+        }
+      },
+      "after": {
+        "activeMeshes": 292,
+        "triangles": 18448,
+        "drawCalls": 55,
+        "sampleCount": 147,
+        "cpuSceneRenderMs": {
+          "p50": 2.5999999940395355,
+          "p95": 3.1000000089406967
+        },
+        "frameIntervalMs": {
+          "p50": 60.099999994039536,
+          "p95": 113.29999999701977
+        }
+      }
+    },
+    {
+      "view": "forest-standard-landscape",
+      "before": {
+        "activeMeshes": 343,
+        "triangles": 64872,
+        "drawCalls": 36,
+        "sampleCount": 32,
+        "cpuSceneRenderMs": {
+          "p50": 2.5,
+          "p95": 4.199999988079071
+        },
+        "frameIntervalMs": {
+          "p50": 252.1000000089407,
+          "p95": 554.5
+        }
+      },
+      "after": {
+        "activeMeshes": 343,
+        "triangles": 64872,
+        "drawCalls": 36,
+        "sampleCount": 38,
+        "cpuSceneRenderMs": {
+          "p50": 2.5,
+          "p95": 3.1000000089406967
+        },
+        "frameIntervalMs": {
+          "p50": 234.40000000596046,
+          "p95": 353.70000000298023
+        }
+      }
+    },
+    {
+      "view": "forest-light-portrait",
+      "before": {
+        "activeMeshes": 227,
+        "triangles": 52600,
+        "drawCalls": 34,
+        "sampleCount": 53,
+        "cpuSceneRenderMs": {
+          "p50": 2.0999999940395355,
+          "p95": 3.5999999940395355
+        },
+        "frameIntervalMs": {
+          "p50": 103.3999999910593,
+          "p95": 606.0999999940395
+        }
+      },
+      "after": {
+        "activeMeshes": 227,
+        "triangles": 52600,
+        "drawCalls": 34,
+        "sampleCount": 163,
+        "cpuSceneRenderMs": {
+          "p50": 2.199999988079071,
+          "p95": 2.7000000029802322
+        },
+        "frameIntervalMs": {
+          "p50": 56,
+          "p95": 84.79999999701977
+        }
+      }
+    }
+  ]
+}

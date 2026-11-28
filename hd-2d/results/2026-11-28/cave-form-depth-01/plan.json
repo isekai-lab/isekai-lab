@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-form-depth-01",
+  "status": "complete",
+  "startedAt": "2026-11-28T01:34:47.735329+00:00",
+  "owner": "parent-art-direction; sole terra_worker implementation",
+  "userConstraints": [
+    "No lighting, shadows, outlines or postprocessing: material color and shape only, explicitly confirmed",
+    "Do not alter NN/character experiment or assume its unadopted S1 is ready",
+    "Reduce obvious polygon cuts; finer natural form changes; depth and spatial spread",
+    "Trace asset sources and permissions; no proprietary artwork pixels or game assets"
+  ],
+  "question": "Can irregular ledge contours and overlapping near/middle/far cavern geometry improve natural form and spatial depth in a strictly unlit material-color render?",
+  "baseline": "First freeze same-geometry ALBEDO render of previous14655704c38a5efe, then change geometry under identical raw settings/camera. Previous lit image is context, not an A/B measurement.",
+  "basis": "albedo-form-v1/nativeANGLEMetal/protocol3/static0/DPR1; no ordinal art scores mixed with lit benchmarks",
+  "scope": [
+    "Cave unlit configuration",
+    "Cave terrain outlines/side geometry and modular asset placements",
+    "Recessed far layers and path-like shelves to expose depth, visual-only beyond tested walk route",
+    "One additional source-verified closed CC0 boulder asset for solid mass; open wall scan retained only where appropriate"
+  ],
+  "notInScope": [
+    "NN training or learned shader",
+    "Lighting/outline/normal/AO polish",
+    "New engine/renderer framework",
+    "Character files",
+    "Infinite runner or external independent reviewer"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-28/cave-form-depth-01/index.html",
+  "acceptance": [
+    "No extra shading/effects in cave runtime or capture metadata",
+    "No floating or exposed straight rock panel ends dominating view",
+    "Continuous readable bridge-stair-landing support",
+    "At least near framing, walking layer and two receding geometry layers visible without fog/DoF",
+    "Photo material scale consistent with actor; avoid vertically stretched giant faces",
+    "Four noncave control views unchanged",
+    "Actual unlit before/after pair; no paintover substituted for runtime"
+  ],
+  "rawBaselineContentId": "e062fba992b687a1",
+  "rawBaselineDirectory": "baseline-raw",
+  "supersededPrototype": "05 missing old readiness text;52 uncaptured texture-double-application prototype. Onlye062 is authoritative raw baseline.",
+  "reviewStatus": {
+    "baseline": "same-geometry raw baseline complete6",
+    "candidate-v1": "rejected by parent actual-image review; huge planar far ledges/panel-like overlap",
+    "candidate-v2": "rejected: flat backing still closes view, bare box supports",
+    "candidate-v3": "rejected: exposed open scan ends and cap lids float in blank space",
+    "candidate-v4": "intermediate wall-patch continuation, not treated as closed volume or art adoption",
+    "candidate-v5": "organic closed volumes verified; coarse facades remained",
+    "candidate-v6-v7": "rejected front culling bug; ClockWise0 matched existing RH mesh default and did not fix exterior",
+    "candidate-v8": "correct exterior via CounterClockWise1, retained as unlit structure checkpoint; visual target still deferred",
+    "candidate-v9": "same art/render after character-only UI boundary fix; final51tests/full6/browser20 checks pass"
+  },
+  "assetDecision": "Closed Boulder01 selected after topology proof that original RockFace01 is an open patch; no new generated/painted texture or shader.",
+  "completedAt": "2026-11-28T02:49:12.006214+00:00",
+  "finalContentId": "1510c7404088c3fc",
+  "finalCandidate": "candidate-v9",
+  "technicalDecision": "retain unlit rendering stage, source-verified modular geometry and tested route",
+  "artDecision": "defer benchmark-level adoption; unfinished far/ceiling, masonry and wall joins remain",
+  "stage": "bounded first structure pass complete; no shader or NN integration"
+}

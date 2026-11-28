@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000002",
+  "operation": {
+    "status": "completed",
+    "summary": "Researched and froze one cave enclosure hypothesis; Terra implemented it; six fixed captures and independent review rejected the candidate; preserved evidence and restored only owned sources, with accepted HTML hash verified."
+  },
+  "baselineId": "974ba74f8e1dd6de",
+  "candidateId": "d1674f61d21bb085",
+  "owner": "next-interval-parent",
+  "nextAction": "Start a new cave-framing experiment on the restored accepted source: freeze a separate comparison basis with a tighter bridge-to-stair-to-platform camera composition in both orientations; capture baseline and candidate under that new basis before another rock-material pass. Preserve the old six-view series.",
+  "uncertainty": "One subjective judge per candidate. Historical baseline review reused with unchanged rubric, reference hashes and capture conditions; no model identity/variance estimate, user-preference, real-phone or GPU-performance claim.",
+  "bestComparable": "Keep selected accepted source 974ba74f8e1dd6de. No overall art ranking inferred.",
+  "measurement": {
+    "metrics": {
+      "scale": "ordinal model judgment mapped to 0\u2013100; not an objective measurement",
+      "meanBefore": 46.666666666666664,
+      "meanAfter": 43.333333333333336,
+      "meanDelta": -3.3333333333333335,
+      "caveScoresBefore": [
+        45,
+        40
+      ],
+      "caveScoresAfter": [
+        35,
+        30
+      ],
+      "caveCompositionBefore": [
+        2,
+        1
+      ],
+      "caveCompositionAfter": [
+        1,
+        1
+      ],
+      "caveMaterialBefore": [
+        1,
+        1
+      ],
+      "caveMaterialAfter": [
+        1,
+        1
+      ],
+      "blockingVisualDefects": [],
+      "nonCavePngsIdentical": "4/4",
+      "matchingCaptureConditions": "6/6",
+      "htmlBytesDelta": 2088,
+      "selectedContentId": "974ba74f8e1dd6de"
+    },
+    "judgment": "reject",
+    "rationale": "Actual images show broad planar wall sheets and pointed panel ends rather than convincing enclosed geology. Independent cave composition/identity regressions support rejection; required composition gain failed. Restored frozen accepted sources and identical accepted HTML."
+  },
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/README.md",
+      "sha256": "875c27476716c9910171647a8b92273361c8a5feced9829aa5f74b623b44db2f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/research.json",
+      "sha256": "e5bae7e90b47425da5eda67fa7d043922098f7f3efd589be9df4069eb3e5177f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/art-gap-assessment.json",
+      "sha256": "f4f5d52c816e76d6dd470f11af551ddbe47c9356d28a4f4cc4827da206906df1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/plan.json",
+      "sha256": "78c6e7abbe9fc5e337954817954d8be39a506e105e89d7772f0fff90f5ea885c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/frozen-inputs.json",
+      "sha256": "5b7f0248943698f43dec2280f68ec3f4aab378c0409abbfd5f0d4062d4524722"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate-source-hashes.json",
+      "sha256": "9d0bb38105782cc92d843d337c2b2e10a8312ef9b6184b33bdd74540f0cf75d1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.patch",
+      "sha256": "c207994ed50da5ad4f31310986503caec67d04ff243decf1f22841bae78f9114"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/pre-review.json",
+      "sha256": "551a4eb7e97ec86aac6b0d131bfc4114c7716e0c551f8f0b8435cdf143ac3377"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/manifest.json",
+      "sha256": "0e94fc6f0c19e6d9af479f279e291ff1a4271bf44c233628b93c241f950454f3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.approved.review.json",
+      "sha256": "1c62ce7770361ff23411696f886b16a922e37e50906e9d803a464bdb6af19b19"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.approved.review.json.manifest.json",
+      "sha256": "ffb8ce03a826e51411e657f5997c9f8009a8baf166722785290c70f7d320cb0d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.review.json.manifest.json",
+      "sha256": "fbd94d569c7e0abe9578f4af74b8907eca93c0d075ad994edcbc9b6c59b95fd0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/evaluation-operations.json",
+      "sha256": "b3548acff82f2fc5a16a607f3e316124bc22aa7281d91cd7de03250b16fb9934"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/comparison.json",
+      "sha256": "18d213806a504e896821fbdfe62e3b57eba699fab75e7042812d44e26bbfe492"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/measurements.json",
+      "sha256": "ab8ba50b277f74cba2795d0e3d3e2ba6a67f88ad5aaa658f5fddb02cb889b9bf"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/parent-review.json",
+      "sha256": "1b340bd040353ede39b72622944c0d62d60d83229d1f75257dc0cb413eccfe9b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/restoration.json",
+      "sha256": "9f97892c7e2345c94662cd1b6472d892c77c86dd44ba20d53ce03f199a7bcbed"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/validation.json",
+      "sha256": "01aac4e745356a3a4a329b657911ba45f14e3749f2b95f24c3048fbd9d24f0f3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/handoff.json",
+      "sha256": "6799b5f1ac10682b33252f5dc28ee3439b67879d686eb788234f08dd1476d2e0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/evidence-index.json",
+      "sha256": "39ebbea068d29f407cc2d40fab838d622477a3c59997a091aa995c10183f2628"
+    }
+  ]
+}

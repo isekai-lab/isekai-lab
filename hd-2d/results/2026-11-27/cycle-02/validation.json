@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-26T17:48:54.018Z",
+  "checks": [
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 42,
+      "passed": 42,
+      "note": "Run with localhost-bind permission."
+    },
+    {
+      "command": "npm run cf:check",
+      "exitCode": 0,
+      "hd2dTests": 25,
+      "infrastructureTests": 11,
+      "includes": [
+        "npm run build",
+        "npm run hd2d:build",
+        "npm run typecheck",
+        "npm run hd2d:typecheck",
+        "npm run hd2d:test",
+        "npm run cf:assets",
+        "npm run cf:worker:typecheck",
+        "distribution and authentication tests"
+      ]
+    },
+    {
+      "command": "skill-creator quick_validate.py",
+      "skillVersions": [
+        "0.1",
+        "0.2"
+      ],
+      "exitCode": 0,
+      "scope": "Packaging only; not artistic capability."
+    },
+    {
+      "command": "node --test hd-2d/tests/iteration.test.ts hd-2d/tests/path-uv.test.ts",
+      "tests": 8,
+      "passed": 8,
+      "exitCode": 0,
+      "note": "Final focused check after requiring finish-record cycleId to match the active cycle."
+    }
+  ],
+  "initialFailure": {
+    "command": "npm run cf:check",
+    "passedHd2dTests": 24,
+    "totalHd2dTests": 25,
+    "reason": "Expanded path-UV invariant used exact floating-point equality: 2.1999999999999997 versus 2.2.",
+    "repair": "Changed numerical comparison tolerance to 1e-12, retaining actual texture transforms 9, 3, and 10. Full cf:check then passed; no candidate production code changed."
+  },
+  "finalBundleMatchesFrozenCandidate": true,
+  "homeSkillDiscoveryLinkCreated": true,
+  "freshSessionDiscoveryTested": false,
+  "realDevicePerformance": "not measured",
+  "deployment": "not performed"
+}

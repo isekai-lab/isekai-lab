@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "mapId": "town",
+    "preset": "town-light-portrait",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "b275ca361b860fc2",
+    "buildId": "b275ca361b860fc2",
+    "htmlBytes": 31898511
+  },
+  "viewport": {
+    "css": [
+      393,
+      852
+    ],
+    "render": [
+      393,
+      852
+    ],
+    "dpr": 1,
+    "quality": "light"
+  },
+  "settings": {
+    "mapId": "town",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": true,
+    "shadows": true,
+    "effects": true,
+    "paused": true
+  },
+  "camera": {
+    "alpha": -1.2,
+    "beta": 1.1,
+    "target": [
+      -1.2,
+      1.25,
+      0.4
+    ],
+    "ortho": [
+      -7.7,
+      7.7,
+      16.693129770992368,
+      -16.693129770992368
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 600,
+  "frameIntervalMs": {
+    "p50": 16.69999999552965,
+    "p95": 17.299999997019768
+  },
+  "cpuSceneRenderMs": {
+    "p50": 1.8000000044703484,
+    "p95": 2.100000001490116
+  },
+  "drawCalls": 55,
+  "activeMeshes": 292,
+  "triangles": 18448,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

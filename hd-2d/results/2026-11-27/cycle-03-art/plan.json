@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cycle-03-art",
+  "owner": "parent-codex",
+  "question": "Can a composed cave chamber, connected faceted rock masses and controlled material/value hierarchy replace the current repetitive prototype appearance while keeping the route and camera fixed?",
+  "baseline": "Accepted cycle-02 content 974ba74f8e1dd6de; reuse its six original PNGs/reports and independent review (mean46.67) without relabeling them as new measurement. Cave45/40, material1/4 in both. Baseline evidence is copied into results/2026-11-27/cycle-03-art/baseline; retain original timestamps and judgment caseId.",
+  "evaluationBasis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0",
+  "decisionRule": "Parent reviews all six before/after pairs plus the independent fixed-rubric judgments. Seek a visibly composed enclosing cave with broad irregular strata, material breakup subordinate to large forms, readable light/value planes, and a clear bridge-to-stair band in landscape and portrait. A one-level rise in cave material and composition in both views is the artistic target, not automatic acceptance. Reject new route/grounding defects or an art regression; retain unknowns and all failures. Unchanged town/forest must remain visually stable. Record CPU/software timing without a device/GPU claim.",
+  "nextAction": "Apply background skill v0.3 and the Japanese-source/character-transfer research. Delegate a coherent cave-only art pass in world.ts and materials.ts: improve connected rock silhouette, authored broad/focal detail hierarchy and form-revealing palette/contact. Preserve definitions, camera, walk geometry, lights count, benchmark and characters. Capture the same six conditions once; evaluate once and decide. Then use the indefinite outer runner to select the next highest art gap."
+}

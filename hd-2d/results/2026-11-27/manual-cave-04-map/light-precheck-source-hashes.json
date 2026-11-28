@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "893273c9a8a3e1459c8f47614f3395223856b441c8aebea14438b0ff73bd3204"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "c48e103e8c3b1a576e1f586733c54719b11a9e50917ecbf13bc9968d3f00e953"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "f1a443a9769723060a0522fec204e12da8defec42fb4cb790f9d600054a655dd"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "748fed5cb2751c60c779520533799e78649cc94fe4415db4ddc63af28664939e"
+    },
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    }
+  ],
+  "htmlSha256": "e7492e3ef2ce9b4dc4ea82c2b39b46b8d4e66d3142a0df18a983853209a118b0",
+  "htmlBytes": 13482282
+}

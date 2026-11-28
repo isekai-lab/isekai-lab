@@ -1,0 +1,33 @@
+{
+  "root": {
+    "build": {
+      "exitCode": 0
+    },
+    "typecheck": {
+      "exitCode": 0
+    },
+    "test": {
+      "initial": "EPERM localhost in sandbox",
+      "narrowAutoReview": "approved",
+      "exitCode": 0,
+      "passed": 42
+    }
+  },
+  "candidateHD2D": {
+    "build": {
+      "command": "npm run hd2d:build",
+      "exitCode": 0,
+      "pages": "index,maps,characters"
+    },
+    "typecheck": {
+      "exitCode": 0
+    },
+    "test": {
+      "exitCode": 0,
+      "passed": 42,
+      "failures": 0,
+      "elapsedSeconds": 17.77
+    }
+  },
+  "limitations": "Headless portrait viewport only; not a real phone/GPU test. No remote/deploy/commit actions."
+}

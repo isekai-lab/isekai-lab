@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-27 JST",
+  "accessedAt": "2026-11-26T18:30:35.768322+00:00",
+  "queries": [
+    "\u80cc\u666f \u5ca9 \u6d1e\u7a9f \u69cb\u56f3 \u660e\u6697 \u30e1\u30a4\u30ad\u30f3\u30b0 \u30b2\u30fc\u30e0 CGWORLD",
+    "site.tips.clip-studio.com/ja-jp \u80cc\u666f \u5ca9 \u660e\u6697 \u5927\u304d\u306a \u9762",
+    "site.blankcoin.com \u5ca9 \u63cf\u304d\u65b9 \u30b7\u30eb\u30a8\u30c3\u30c8"
+  ],
+  "sources": [
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "owner": "Japanese background artist Izumoji Zensuke / BLANK COIN",
+      "type": "Artist-authored primary tutorial; live page opened and text inspected",
+      "observations": "Establish silhouette and large shadows before surface relief; curved/overlapping face edges describe volume.",
+      "adaptation": "Author broad angled enclosing rock planes and undercut shadow bands in geometry, then subordinate small material marks. Renderer formulas are our hypothesis."
+    },
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1235",
+      "owner": "CELSYS official making-of by Japanese illustrator Toichi",
+      "type": "Official primary artist making-of; live page opened and text inspected",
+      "observations": "Separate background into structural/depth groups, concentrate staircase detail and adjust distant color/contrast.",
+      "adaptation": "Keep bridge/stair travel band and crystal destination clear; overlap near framing and cool distant enclosure with controlled value separation."
+    }
+  ],
+  "negativeFindings": [
+    {
+      "url": "https://worldflipper.jp/assets/pdf/top_pdf4.pdf",
+      "result": "Search lead only; live open failed: content length too large (12910702 bytes). No claim of reading the PDF."
+    },
+    {
+      "url": "https://manga-materials.net/cave/",
+      "result": "Search lead; live opens timed out. Not relied on."
+    },
+    "CGWORLD paid lesson description does not expose its lesson; no unseen technique claimed.",
+    "Japanese localization of community tutorials does not establish Japanese authorship.",
+    "The two verified pages reinforce existing notes; no novel external technique established. The materially different hypothesis is geometry/depth grouping, not repeated texture repair."
+  ],
+  "existingNotesRead": [
+    "references/artist-methods.md",
+    "references/japanese-art-direction.md",
+    "cycle-03-art/README.md",
+    "cycle-03-art/source.json"
+  ],
+  "characterTransfer": {
+    "readOnly": [
+      "docs/character-art-rsi-2026-11.md",
+      "hd-2d/art-rsi/skills/character-art/SKILL.md",
+      "hd-2d/art-rsi/runs/loop-04/parent-review.json"
+    ],
+    "lesson": "Freeze inputs; large quiet masses before detail; retain rejected art; distinguish operational completion from preference; inspect visible differences even when noisy ordinal judgments tie. No character files changed."
+  },
+  "selectedHypothesis": "Can a continuous sloping cave enclosure with authored broad light-facing rock planes, quiet floor and asymmetric near framing replace the flat checkerboard stage while preserving the bridge-to-stair route?",
+  "rejectedAlternatives": [
+    "Repeat cycle03 texture-and-wall-foot recipe: already rejected without cave criterion gains.",
+    "Reframe camera: plausible later hypothesis, but fixed camera permits direct original six-view comparison here.",
+    "Expand village: superseded priority."
+  ]
+}

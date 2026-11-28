@@ -1,0 +1,6 @@
+{
+  "version": "0.4",
+  "decision": "retain unchanged",
+  "reason": "Actual PNG gate caught invisible geometry and unsupported art claims; implementation guard/UV failures do not establish a generalized skill improvement. Cadence changes the next geometric construction, without changing frozen evaluation or target.",
+  "transferUnmeasured": true
+}

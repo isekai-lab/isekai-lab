@@ -1,0 +1,21 @@
+
+> hd2d:continuous
+> node hd-2d/scripts/continuous-iterate.mjs status
+
+{
+  "schemaVersion": 1,
+  "state": {
+    "schemaVersion": 1,
+    "status": "stopped",
+    "intervalSequence": 11,
+    "consecutiveFailures": 0,
+    "currentIntervalId": null,
+    "lastOperation": "graceful-stop",
+    "reason": "User visual feedback: fixed target has stronger shape-consistent planes, dark cracks and highlights; current low-contrast RGB material processing does not use normals. Finish/preserve current bounded interval, pause before further trials for target/normal contrast review. Do not repeat color-noise smoothing.",
+    "nextAction": "Resume when ready; no child was interrupted.",
+    "updatedAt": "2026-11-28T08:48:46.526Z",
+    "sessionId": "a12f87ba-d42b-4a00-911b-3e6ebb49a1bb"
+  },
+  "owner": null,
+  "stopRequest": null
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:19:59.270271+00:00",
+  "cycleId": "interval-000007",
+  "selectedSource": "1510c7404088c3fc",
+  "candidateRejected": true,
+  "checks": [
+    {
+      "command": "npm run build",
+      "status": "passed",
+      "terminalExitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/final-npm-build.log"
+    },
+    {
+      "command": "npm test",
+      "status": "passed after narrow parent auto-reviewed rerun",
+      "terminalExitCode": 0,
+      "workerSandboxAttempt": "Executor reported exit_code 0 although final-npm-test.log reports 41 pass / 1 fail at serve.test.ts because listen(127.0.0.1) returned EPERM.",
+      "parentApprovedRerun": {
+        "status": "passed",
+        "terminalExitCode": 0,
+        "summary": "42 tests, 42 pass, 0 fail.",
+        "log": "hd-2d/results/2026-11-28/interval-000007/worker/npm-test-approved.log"
+      },
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/npm-test-approved.log",
+      "sandboxFailureLog": "hd-2d/results/2026-11-28/interval-000007/worker/final-npm-test.log",
+      "tests": 42,
+      "passCount": 42,
+      "failCount": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "status": "passed",
+      "terminalExitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/final-npm-typecheck.log"
+    },
+    {
+      "command": "npm run hd2d:build",
+      "status": "passed",
+      "terminalExitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/final-hd2d-build.log"
+    },
+    {
+      "command": "npm run hd2d:typecheck",
+      "status": "passed",
+      "terminalExitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/final-hd2d-typecheck.log"
+    },
+    {
+      "command": "npm run hd2d:test",
+      "status": "passed",
+      "terminalExitCode": 0,
+      "log": "hd-2d/results/2026-11-28/interval-000007/worker/final-hd2d-test.log",
+      "tests": 55,
+      "passCount": 55,
+      "failCount": 0
+    }
+  ],
+  "allRequiredPassed": true,
+  "repositoryTestsPassed": 42,
+  "hd2dTestsPassed": 55,
+  "finalIdentity": "final-identity.json",
+  "all14FrozenSourceHashesMatch": true,
+  "fixedTargetUnchanged": true,
+  "final6CaptureId": "d11db3228fe8e63a",
+  "sameConditions": 6,
+  "unchangedNoncavePngCount": 4,
+  "parentOpenedAll6FinalImages": true,
+  "limits": [
+    "Headless native Metal, no physical phone/GPU timing or independent scores.",
+    "First-pass source/HTML snapshot mismatch recorded; final repair exact6 captures/source/HTML verified."
+  ]
+}

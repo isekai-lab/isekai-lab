@@ -1,0 +1,10 @@
+{
+  "reviewer": "parent-codex",
+  "stage": "production pre-review; not independent rubric evaluation",
+  "decision": "reject-and-repair",
+  "images": ["rejected-pre-review-01/cave-standard-landscape.png", "rejected-pre-review-01/cave-light-portrait.png"],
+  "visibleDefect": "Reducing texture repeats enlarged rectangular floor motifs into giant regular slabs. Wall panels still read as regular masonry/vertical grain rather than irregular rock planes. Added supported foot masses and arch improve local shape, but do not compensate for the floor-pattern regression.",
+  "repair": "Keep supported rock/arch geometry; separate broad form hierarchy from texture enlargement. Replace paving-like rectangles with quieter irregular geological marks and map floor/vertical face UVs in appropriate physical dimensions. Restore enough plane/value legibility under fixed lights.",
+  "skillChange": "v0.3 to v0.4: distinguish macro composition from stretched repeated texture; require cross-surface world-scale and rendered pre-review.",
+  "measurement": "Two new PNGs and raw benchmark reports retained; no independent score was run for this intermediate candidate."
+}

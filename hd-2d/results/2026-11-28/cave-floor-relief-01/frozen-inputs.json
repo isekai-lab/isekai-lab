@@ -1,0 +1,52 @@
+{
+  "frozenAt": "2026-11-28T10:20:53.443547+00:00",
+  "baselineId": "09abdd55b3d55eca",
+  "target": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+  "files": [
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "9ded50b64c5324226f536ba5521d5b91c9776e047bf5c88e37d2ffc47812baa4"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-normal-study.ts",
+      "sha256": "2cda146b94b5d1474e79ae835c7ce73d7390e2cf15d233973ca837a7dc7a0753"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "23d540a69f32be2124413018f1a0edbf863b5da8edc4091c15a0058d39cf5189"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/common/settings.ts",
+      "sha256": "269313774cf28c1682d1773206b8986917574f7b406158c0fb959bb0543383d6"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "5fd035fe17aa668d0f3096c0d1ea8a98646fe9d21377a64b689650edd3363c23"
+    },
+    {
+      "path": "hd-2d/src/common/cave-geometry-invariant.ts",
+      "sha256": "99671b4e570709394d53acb21b95925536f56264f4e48942bb08850d49ecdc01"
+    }
+  ],
+  "htmlSha256": "98cb89575d2f5dd1d4efb4420498c8b1bed2887d1bb2518bab33a717966af62d"
+}

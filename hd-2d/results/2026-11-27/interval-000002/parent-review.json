@@ -1,0 +1,45 @@
+{
+  "recordedAt": "2026-11-27T01:41:39.661442+00:00",
+  "decision": "reject",
+  "baselineId": "974ba74f8e1dd6de",
+  "candidateId": "d1674f61d21bb085",
+  "imagesReviewed": "All six original baseline/candidate pairs and three fixed reference anchors; actual PNGs inspected by parent.",
+  "visibleReasons": [
+    "The candidate floor is quieter, but the full-width rear sheet and pointed side-wall ends read as a fabricated stage rather than connected geological volume.",
+    "The portrait wall becomes a speckled uninterrupted band with sparse middle space and dark structure; the intended near/middle/focal hierarchy was not achieved.",
+    "Actor, bridge, stairs and platform remain visible; no new blocking route defect. Four non-cave PNGs are byte-identical."
+  ],
+  "independent": {
+    "toolUseDetected": false,
+    "modelIdentity": "not-reported-by-cli",
+    "caveScoresBefore": [
+      45,
+      40
+    ],
+    "caveScoresAfter": [
+      35,
+      30
+    ],
+    "compositionDepthBefore": [
+      2,
+      1
+    ],
+    "compositionDepthAfter": [
+      1,
+      1
+    ],
+    "materialPixelsBefore": [
+      1,
+      1
+    ],
+    "materialPixelsAfter": [
+      1,
+      1
+    ],
+    "blockingDefects": []
+  },
+  "acceptance": "Failed: neither cave view gained the required composition level; visible enclosing rock/depth target unmet. No adoption from reduced mesh counts or successful commands.",
+  "skillDecision": "Retain canonical v0.4 unchanged. Save the observed failure: topologically connected planar mesh is not sufficient visual geological volume; tiled broad sheets and uncapped pointed ends should be tested in a cheap volume blockout before material work. No general skill-performance claim.",
+  "nextAction": "Start a new cave-framing experiment on the restored accepted source: freeze a separate comparison basis with a tighter bridge-to-stair-to-platform camera composition in both orientations; capture baseline and candidate under that new basis before another rock-material pass. Preserve the old six-view series.",
+  "uncertainty": "One subjective judge per candidate. Historical baseline review reused with unchanged rubric, reference hashes and capture conditions; no model identity/variance estimate, user-preference, real-phone or GPU-performance claim."
+}

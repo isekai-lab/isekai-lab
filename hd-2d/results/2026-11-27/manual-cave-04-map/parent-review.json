@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-11-27T07:59:16.538122+00:00",
+  "decision": "Manual user-authorized selection applied to actual standard map sources; steps2 and3 complete",
+  "runtimeTarget": "hd-2d/dist/maps.html?map=cave; ordinary map viewer, not only cave-study.html",
+  "baselineContentId": "974ba74f8e1dd6de",
+  "shapeContentId": "496cc3cf28162bf5",
+  "finalContentId": "77dd1fd53328b654",
+  "imagesInspected": [
+    "baseline/cave-standard-landscape.png",
+    "baseline/cave-light-portrait.png",
+    "shape/cave-standard-landscape.png",
+    "shape/cave-light-portrait.png",
+    "candidate/cave-standard-landscape.png",
+    "candidate/cave-light-portrait.png"
+  ],
+  "userFacingSummary": "\u7e70\u308a\u8fd4\u3057\u306e\u677f\u72b6\u306e\u58c1\u3092\u3001\u9ad8\u3055\u3084\u5f35\u308a\u51fa\u3057\u306e\u7570\u306a\u308b\u5ca9\u306e\u91cd\u306a\u308a\u3078\u5909\u3048\u307e\u3057\u305f\u3002\u9752\u3044\u5149\u306f\u968e\u6bb5\u306e\u5148\u306e\u7d50\u6676\u3068\u5468\u56f2\u306e\u5ca9\u306b\u96c6\u3081\u3001\u624b\u524d\u306e\u7d50\u6676\u306e\u5149\u3092\u6291\u3048\u3066\u3044\u307e\u3059\u3002\u6a4b\u30fb\u968e\u6bb5\u30fb\u4eba\u7269\u306e\u5c0e\u7dda\u306f\u898b\u3048\u305f\u307e\u307e\u3067\u3059\u3002",
+  "userFacingLimit": "\u7e26\u753b\u9762\u306e\u5de6\u7aef\u3067\u9ad8\u53f0\u306e\u4e00\u90e8\u304c\u5207\u308c\u308b\u65e2\u5b58\u306e\u753b\u89d2\u306f\u7dad\u6301\u3057\u3066\u3044\u307e\u3059\u3002\u5ca9\u306e\u5927\u304d\u306a\u5f62\u3068\u6c34\u9762\u306f\u5f15\u304d\u7d9a\u304d\u8a66\u4f5c\u6bb5\u968e\u3067\u3059\u3002",
+  "step2": "Seven connected unequal ledged masses replace eight repeated cave-wall strips; original approved floor/slate/worked-stone materials now used by real map",
+  "step3": "Higher-platform crystal gets main cyan light and nearby rock/landing illumination; foreground crystal light reduced; only approach/crossing lantern casts a smaller warm pool; broad cool fill reveals form",
+  "technicalEvidence": [
+    "Six baseline and six final actual-map captures, plus two midpoint views",
+    "All six original camera/settings/time/viewport fields match",
+    "All four town/forest control views pixel-identical",
+    "All map/gameplay data and walking/camera target contracts hash-identical",
+    "Prior standalone study and three source assets hash-identical"
+  ],
+  "remainingLimits": [
+    "Original portrait edge crop retained, no worse than baseline",
+    "Rock masses remain stylized/simple; no reference-level parity or new user-preference claim",
+    "Headless SwiftShader viewport checks are not real-phone or GPU performance",
+    "No independent ordinal image review invoked; prior external payload denial not retried or bypassed"
+  ],
+  "formalArtScores": null,
+  "runner": "Unlimited runner stays stopped; one bounded manual render/review cycle completed",
+  "nextAction": "Review the actual changed map images and ordinary viewer; resume from this manual source checkpoint, not by restoring obsolete historical baseline."
+}

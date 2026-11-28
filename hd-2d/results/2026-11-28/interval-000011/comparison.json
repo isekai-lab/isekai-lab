@@ -1,0 +1,269 @@
+{
+  "recordedAt": "2026-11-28T08:47:34.960785+00:00",
+  "policyId": "cave-surface-2026-11-28",
+  "initial": {
+    "path": "hd-2d/results/2026-11-28/cave-surface-02/candidate/cave-standard-landscape.png",
+    "sha256": "966d641208d062339f7a4f18dfa4218a6a29991e6633c86105947a13adf1b389"
+  },
+  "target": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+    "sha256": "aa94c0667c056f23baf18de09af1ddc2def35d71ea55ec60ad8cd3d97272099e",
+    "role": "User-approved same-layout material appearance reference; inferred, not actualrender/albedo truth"
+  },
+  "baselineContentId": "616d8003873f7cd9",
+  "baselineCapturesReused": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:15:53.328Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:16:34.010Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "rawImage": "town-standard-landscape-raw.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:18:59.825Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "rawImage": "town-light-portrait-raw.png",
+      "report": "town-light-portrait.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:19:26.920Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "rawImage": "forest-standard-landscape-raw.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:19:57.029Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "rawImage": "forest-light-portrait-raw.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "616d8003873f7cd9",
+      "capturedAt": "2026-11-28T07:20:21.394Z"
+    }
+  ],
+  "candidateContentId": "b7b6d04f15794298",
+  "candidateCaptureStatus": "success",
+  "candidateCaptures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "b7b6d04f15794298",
+      "capturedAt": "2026-11-28T08:45:23.589Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "b7b6d04f15794298",
+      "capturedAt": "2026-11-28T08:45:38.222Z"
+    }
+  ],
+  "artOutcome": "rejected",
+  "artAdoptionEligible": false,
+  "frozenSourceAndTargetMatch": true,
+  "rawComparisonConditions": {
+    "landscape": [
+      1280,
+      720,
+      "standard"
+    ],
+    "portrait": [
+      393,
+      852,
+      "light"
+    ],
+    "staticTime": 0,
+    "dpr": 1
+  },
+  "attempts": [
+    {
+      "variant": "pass1",
+      "contentId": "42228c239491ac16",
+      "status": "failed-before-capture",
+      "geometryInvariantPassed": false,
+      "beforeHash": "b95c7217916f0743",
+      "afterHash": "588d32ae1d98d50a",
+      "manifest": "hd-2d/results/2026-11-28/interval-000011/variants/pass1/capture/manifest.json"
+    },
+    {
+      "variant": "repair1",
+      "contentId": "76003e64723a6578",
+      "status": "built-and-frozen-without-capture",
+      "geometryInvariantPassed": null,
+      "identity": "hd-2d/results/2026-11-28/interval-000011/variants/repair1/identity.json",
+      "unchangedTextureSha256": "265ccb080e1b8cc00b7b0aedaac249db0a7735ec5fe46dbc10f8ed189548a511",
+      "blockedBy": "hd-2d/results/2026-11-28/interval-000011/dist-drift.json"
+    },
+    {
+      "variant": "repair1-configured",
+      "contentId": "b7b6d04f15794298",
+      "status": "captured-and-rejected",
+      "geometryInvariantPassed": true,
+      "identity": "hd-2d/results/2026-11-28/interval-000011/html-build-identity.json",
+      "manifest": "hd-2d/results/2026-11-28/interval-000011/candidate/manifest.json"
+    }
+  ],
+  "visualUnimprovedStreak": 2,
+  "configuredBuild": "hd-2d/results/2026-11-28/interval-000011/html-build-identity.json",
+  "nativeComparison": {
+    "stage": "cave",
+    "reviewedAt": "2026-11-28T08:46:00.281889+00:00",
+    "passed": true,
+    "checks": {
+      "targetMatches": true,
+      "frozenSourcesMatch": true,
+      "candidateSourcesMatch": true,
+      "adoptedRuntimeSourceMatches": true,
+      "acceptedDistMatches": true,
+      "candidateHtmlMatches": true,
+      "baselineFilesMatch": true,
+      "sameProtocol": true,
+      "sameNativeBrowser": true,
+      "captureSucceeded": true
+    },
+    "baselineContentId": "616d8003873f7cd9",
+    "candidateContentId": "b7b6d04f15794298",
+    "target": {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+      "sha256": "aa94c0667c056f23baf18de09af1ddc2def35d71ea55ec60ad8cd3d97272099e",
+      "role": "User-approved same-layout material appearance reference; inferred, not actualrender/albedo truth"
+    },
+    "initialCapture": {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/candidate/cave-standard-landscape.png",
+      "sha256": "966d641208d062339f7a4f18dfa4218a6a29991e6633c86105947a13adf1b389"
+    },
+    "baselineCaptureTimestampsReused": true,
+    "caveGeometryProofScope": "Local material binding plus frozen source checks.",
+    "cases": [
+      {
+        "mapId": "cave",
+        "orientation": "landscape",
+        "report": "cave-standard-landscape.json",
+        "beforePngSha256": "f5ee9ca600919f7a0c73d1e37cd306f450d6962c8c5489ccbd987f279bd93a4e",
+        "afterPngSha256": "bd29b3e8a54a48694d045b1f659bd7f4af358a0961538421894b683b6878c109",
+        "samePixels": null,
+        "checks": {
+          "identity": true,
+          "conditions": true,
+          "rawStage": true,
+          "geometryInvariant": true,
+          "unchangedControlPixels": true
+        },
+        "geometryInvariant": {
+          "passed": true,
+          "version": 1,
+          "beforeHash": "b95c7217916f0743",
+          "afterHash": "b95c7217916f0743",
+          "meshCount": 89,
+          "nodeCount": 94,
+          "geometryCount": 18
+        }
+      },
+      {
+        "mapId": "cave",
+        "orientation": "portrait",
+        "report": "cave-light-portrait.json",
+        "beforePngSha256": "8c9e63ed681767b5c78a612721b87f69a0327da974cd58047df1e7bb1fb655f8",
+        "afterPngSha256": "fcaf2da1968e7329aa163336333b1f6594a7b97462d9cf1170b83780f4cfe55e",
+        "samePixels": null,
+        "checks": {
+          "identity": true,
+          "conditions": true,
+          "rawStage": true,
+          "geometryInvariant": true,
+          "unchangedControlPixels": true
+        },
+        "geometryInvariant": {
+          "passed": true,
+          "version": 1,
+          "beforeHash": "b95c7217916f0743",
+          "afterHash": "b95c7217916f0743",
+          "meshCount": 89,
+          "nodeCount": 94,
+          "geometryCount": 18
+        }
+      }
+    ],
+    "note": "No ordinal scores or target pixel similarity. Same-pixel test is used only for unmodified town/forest controls and reproduction of the reviewed cave candidate."
+  },
+  "previewReconciliation": "hd-2d/results/2026-11-28/interval-000011/preview-reconciled.json"
+}

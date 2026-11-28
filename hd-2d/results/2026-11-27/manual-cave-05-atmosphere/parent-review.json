@@ -1,0 +1,79 @@
+{
+  "recordedAt": "2026-11-27T11:33:39.952425+00:00",
+  "decision": "Manual parent selection: retain bounded framing/light/atmosphere progress in actual standard map; all acceptance checks complete. Not reference-quality parity or an independent score.",
+  "selectedOption": "c",
+  "structureStage": "selected-structure-v2",
+  "baselineContentId": "77dd1fd53328b654",
+  "finalContentId": "59e4cd6962e4c9d5",
+  "runtimeTarget": "hd-2d/dist/maps.html?map=cave",
+  "userFacingSummary": "手前に暗い岩を置き、画面を橋と階段へ寄せました。水面と手前の結晶の明るさを抑え、歩く場所に暖色、奥の高台に淡い寒色を残しています。距離に応じた霞と控えめな被写界深度を加えました。",
+  "userFacingLimit": "岩の大きな形と広い床はまだ試作段階です。縦画面は橋と高台を両方見せるため、余白を残しています。",
+  "selectionReason": "C案の重なった岩を土台に選び、手前の暗い岩・灯り・画角を調整しました。橋から階段、その先の高台へと視線をたどれることを優先しています。",
+  "actualCameraVerified": {
+    "landscapeHalfHeight": 6.6,
+    "landscapeOrthoHalfWidth": 11.733333333333333,
+    "comparisonNote": "Initial3 options share a new camera basis. Selected repair and final framing are recorded as further changes; no old-series ordinal comparison.",
+    "portrait": {
+      "target": [
+        -0.4,
+        1.2,
+        1.35
+      ],
+      "yaw": -0.72,
+      "halfWidth": 8.2
+    }
+  },
+  "imagesInspected": [
+    "baseline/cave-standard-landscape.png",
+    "baseline/cave-light-portrait.png",
+    "options/a/capture/cave-standard-landscape.png",
+    "options/a/capture/cave-light-portrait.png",
+    "options/b/capture/cave-standard-landscape.png",
+    "options/b/capture/cave-light-portrait.png",
+    "options/c/capture/cave-standard-landscape.png",
+    "options/c/capture/cave-light-portrait.png",
+    "selected-structure/capture/cave-standard-landscape.png",
+    "selected-structure/capture/cave-light-portrait.png",
+    "selected-structure-v2/capture/cave-standard-landscape.png",
+    "selected-structure-v2/capture/cave-light-portrait.png",
+    "candidate-pre-integration/cave-standard-landscape.png",
+    "candidate-pre-integration/cave-light-portrait.png",
+    "candidate/cave-standard-landscape.png",
+    "candidate/cave-light-portrait.png",
+    "live-map-screen.png",
+    "effects-off-cave.png",
+    "review-page.png"
+  ],
+  "observedFinalLandscapeGains": [
+    "Actual tighter frame crops near rock and large enclosing forms",
+    "Full bridge/player/stair/threshold remain visible",
+    "Foreground crystal no longer dominates brightness",
+    "Warm walk and cool threshold hierarchy retained; rear contrast softened"
+  ],
+  "remainingLimits": [
+    "Rock masses still rounded/simple; broad flat floor and band-like river remain prototype",
+    "Portrait retains outer empty bands to show entire route",
+    "DoF deliberately restrained; no isolated blinded A/B attribution of image-quality gain",
+    "Headless SwiftShader checks do not establish actual-phone or GPU performance",
+    "Proxy actor remains unfinished; character work/assets not changed"
+  ],
+  "failedArtifactsPreserved": [
+    "selected-structure (hollow-cull failure)",
+    "selected-structure-v2 (portrait bridge clipped before final width fix)",
+    "final-source/candidate-pre-integration (declared landscape crop clamped out)",
+    "final-integration/candidate-integration-contact-failure (unsupported new wet patch; capture action timeout)"
+  ],
+  "formalArtScores": null,
+  "independentReview": "Historical external-payload approval denial not retried/bypassed; parent actual-image review only",
+  "skillDecision": "Retain canonical0.4 unchanged; skill-retention.json",
+  "runner": "Unlimited runner remains stopped; finite manual alternatives and evidence-based repairs",
+  "observedFinalPortraitGains": [
+    "Full bridge and meaningful raised landing fit together",
+    "Player/stair route readable at light quality",
+    "Solid near rock remains dark; expensive focus disabled"
+  ],
+  "evidenceChecks": "18/18 passed; 4/4 town/forest byte-identical, nav/protected sources unchanged, actual camera and source identity verified",
+  "browserQA": "18/18 passed, offline, no page errors",
+  "effectObservation": "Combined effects soften distant enclosure and lower its texture contrast while keeping actor/stairs/bridge legible. No isolated DOF-only quality gain was measured.",
+  "nextAction": "User reviews the actual changed map via index.html; future bounded cliff/ledge/bank shape task starts from59e4cd6962e4c9d5, not older source."
+}

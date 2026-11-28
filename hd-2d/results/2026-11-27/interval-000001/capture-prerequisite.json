@@ -1,0 +1,23 @@
+{
+  "intervalId": "interval-000001",
+  "checkedAt": "2026-11-26T18:31:18.394398+00:00",
+  "attempts": [
+    {
+      "command": "curl --silent --show-error --max-time 5 http://127.0.0.1:4310/maps.html -o /tmp/hd2d-interval-000001-server-check.html",
+      "exitCode": 7,
+      "result": "No pre-existing preview server reachable."
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "exitCode": 1,
+      "error": "Error: listen EPERM: operation not permitted 127.0.0.1:4310",
+      "code": "EPERM",
+      "syscall": "listen",
+      "address": "127.0.0.1",
+      "port": 4310
+    }
+  ],
+  "constraint": "Workspace-write sandbox; approval_policy never. No escalation, alternate runtime or sandbox bypass attempted.",
+  "capture": "Not launched; no candidate PNG/report or costly evaluation exists for this interval.",
+  "nextAction": "In an execution environment that permits the standard localhost preview and browser capture, verify the frozen source hashes, start npm run hd2d:preview, then resume the saved cave enclosure hypothesis as a new bounded interval."
+}

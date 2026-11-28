@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000006",
+  "owner": "cave-policy-parent",
+  "question": "Does a closed U-shaped enclosing rock with two side returns and central buttress eliminate exposed edges in both frozen projections while preserving layered depth?",
+  "baseline": "Verified1510c7404088c3fc; initial and current selected source unchanged; baseline six views reused after full source/HTML hash match.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent actual PNG qualitative review of landscape and portrait; reject floating geometry, open panels, repeated stack dominance, unsupported joins or route occlusion. Adopt only visible enclosure/form/depth gain, six final views and unchanged four town/forest controls with required checks passing. At most two evidence-directed repairs. No scores or independent review.",
+  "nextAction": "Calculate both frozen camera coverages and build one closed U-shaped rear enclosure with side returns and a central buttress; capture both cave views.",
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 3,
+  "reviewDue": true,
+  "hypothesis": "Compute frozen orthographic projections before choosing a continuous U footprint. Join irregular cross-sections into a capped rock volume, with unequal relief masses rooted to the rear wall and central buttress. Validate macro contour without scan overlays.",
+  "allowedSourceFiles": [
+    "hd-2d/src/maps/cave-geology.ts",
+    "hd-2d/src/maps/world.ts"
+  ],
+  "frozenInputs": "hd-2d/results/2026-11-28/interval-000006/frozen-inputs.json",
+  "lighting": "Off: lights, shadows, outlines, normals/AO and postprocessing; baked material marks retained. Cameras unchanged.",
+  "limits": {
+    "candidatePasses": 1,
+    "evidenceDirectedRepairs": 2
+  },
+  "sourceLicense": "Existing assets only; Poly Haven CC0 and existing procedural cave material; target never an asset.",
+  "characterTransfer": "Connected weight-bearing silhouette before detail; read-only principle from character art, no character changes."
+}

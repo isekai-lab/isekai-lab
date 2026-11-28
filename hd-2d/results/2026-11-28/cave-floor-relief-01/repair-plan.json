@@ -1,0 +1,8 @@
+{
+  "reason": "At native final scale, normal .65 only modestly separates stone planes from albedo. One art repair restores original source normal amplitude1.0 (no image edits or lighting change), not a parameter sweep. Coverage and GL orientation fixes were technical preflight corrections. Native POM shows edge mismatch and is deferred.",
+  "previousId": "837d887cbcd8be59",
+  "oldNormalStrength": 0.65,
+  "newNormalStrength": 1.0,
+  "artRepairNumber": 1,
+  "next": "Freeze and compare once, then adopt/defer explicitly. No more tuning in this cycle."
+}

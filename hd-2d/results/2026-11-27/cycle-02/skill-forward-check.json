@@ -1,0 +1,122 @@
+{
+  "request": "村、雪解け、渡し場。まずは背景マップの制作ブリーフと粗い構図案、実装に必要な変更範囲を出して。今回は実装や撮影はしない。",
+  "mode": "planning_only",
+  "scope_guard": {
+    "implemented": false,
+    "captured": false,
+    "repository_files_changed": [],
+    "evaluation_results_read": false
+  },
+  "brief": {
+    "place_and_purpose": "雪解けで川が増水した山あいの小村の、対岸の畑道・街道へ人と荷を渡す小さな渡し場。村の中心ではなく、水仕事と待ち合わせが見える共同の縁である。",
+    "time_and_mood": "早春の薄曇りの朝。冷たい青灰の雪解け水と残雪に、濡れた木材・土・屋内灯の控えめな琥珀色を対置する。",
+    "users": "渡し守、薪や根菜を積んだ村人、対岸から来る旅人。",
+    "focal_landmark": "画面中景の係留渡し舟と、その背後で川へ突き出す屋根付きの木桟橋。舟の舳先、係留杭、渡し場の小さな標識を一群として読ませる。",
+    "route": "手前左の雪解けの土道 -> 低い共同の荷ほどき場/待機帯 -> 桟橋の入口（閾） -> 係留中の渡し舟（目的地）。対岸は到達先ではなく、次の旅路を予感させる細い畑道として見せる。",
+    "actor_scale": "歩行者の幅を約0.6 world unitsとみなし、土道は1.6–1.9、桟橋は1.5、舟甲板は1.6–1.8 world units以上。待機帯から舟の乗降口まで遮らない。",
+    "material_palette": "大形: 薄汚れた残雪、雪解けの草土、青灰の速い川。中形: 濡れた褐色の丸太桟橋、暗い板壁と低い切妻屋根。小形: 苔、流木、荷籠、縄、杭、氷片。白を全面に広げず、旅行帯は泥色で静かに保つ。",
+    "environmental_story": "桟橋脇に、何度も荷を擦った黒い板と、半分だけ雪から現れた籠・薪束を置く。増水に備えて舟を二本の杭へ短く係留しているため、季節と用途が同時に分かる。"
+  },
+  "assumptions": [
+    "『雪解け』は積雪期ではなく、残雪・ぬかるみ・増水が主題の早春と解釈した。",
+    "『渡し場』は村の一画で、渡し舟は背景上の固定係留物。今回の設計には水面を横断する操作可能な移動機構を含めない。",
+    "既存の直線 waterway と正投影の斜め見下ろしカメラを前提に、村を既存の town の再命名や単なる屋根の散布にしない。",
+    "参照アートや生成画像は持ち込まず、既存の手続き的材質と新規のオリジナル形状だけを使う。"
+  ],
+  "composition_alternatives": [
+    {
+      "id": "A-arrival-bank-ferry-focus",
+      "diagram": "[foreground: mud road + cropped snowbank] -> [midground: open waiting/loading band | covered pier + moored ferry] -> [background: opposite-bank field path + 2–3 low homes]",
+      "layout": "川は画面をほぼ縦に割り、こちら岸の曲がる到着道を左下から中央へ入れる。中央右の桟橋を川へ直角に出し、舟を対岸側へ少し振って停泊させる。対岸の細道は右上へ抜ける。",
+      "strengths": "到着、待つ、乗るの順が一画面で読め、渡し舟が焦点になる。前景の残雪土手で奥行きを作りつつ、歩行帯を隠さない。横長でも縦長でも桟橋と舟を中央帯に残せる。",
+      "risks": "川の帯が強過ぎると両岸が分断した抽象図形になる。桟橋の屋根・杭・舟を同じ値にすると焦点が潰れる。"
+    },
+    {
+      "id": "B-diagonal-river-bend",
+      "diagram": "[foreground: snowy bank] / diagonal river / [far bank: ferry hut + clustered village homes]",
+      "layout": "川を左下から右上へ斜めに走らせ、遠岸の家並みの下に渡し場を置く。近岸は旅人の到着帯、舟は対角線中央で見せる。",
+      "strengths": "川の流れと増水の勢い、遠岸の村の広がりを強く出せる。",
+      "risks": "現行 Waterway は直交軸の一本帯で、斜行には契約/生成器の拡張が大きい。縦画面では家並みまたは乗船地点が切れやすく、渡し場より景観画になりやすい。"
+    },
+    {
+      "id": "C-village-green-to-landing",
+      "diagram": "[foreground: shared thawing green] -> [midground: houses around communal space] -> [background: narrow landing and ferry]",
+      "layout": "共同の井戸/薪置き場を中央に置き、家と畑の間を抜ける小道が奥の渡し場へ下る。",
+      "strengths": "村の共同性と居住のリズムを出しやすい。",
+      "risks": "渡し場が遠景の小物になり、指定語の優先順位が逆転する。既存の forest/town と構図上の差も弱い。"
+    }
+  ],
+  "selected_composition": {
+    "id": "A-arrival-bank-ferry-focus",
+    "rationale": "『渡し場』を可読な目的地にし、村は低い家・荷ほどき場・対岸の畑道で示す。既存の軸整列した水路でも成立し、地面から桟橋入口までの接続を実装・検証しやすい。Bより実装範囲を抑え、Cより焦点を守れる。",
+    "rough_blockout": {
+      "world_extent": "概ね 30×30 world units（既存 town と同程度）。水路は z 軸方向、幅 3.2–3.6。",
+      "foreground": "左下を低い残雪土手と裸木/流木で部分的に縁取り、中央へ 1.8 幅のぬかるんだ土道を導く。",
+      "middle_ground": "こちら岸中央に 4×4 程度の荷ほどき場、そこから 1.5 幅の木桟橋が水面へ伸びる。舟は桟橋先端の少し上流側に係留。家は道の背後に2–3棟、正面を共同帯へ向ける。",
+      "background": "対岸は残雪の草地を広く保ち、右上に細い畑道と一棟の遠い納屋/家。渡し舟より高コントラストにしない。",
+      "value_rule": "最も明るい残雪は画面隅と背景に分散し、最も濃い濡れ木と暖色の小灯を桟橋入口・舟周辺へ集める。旅行帯は中間値の泥色で連続させる。"
+    }
+  },
+  "concrete_integration_changes": [
+    {
+      "area": "map identity and data",
+      "files": ["hd-2d/src/contracts/index.ts", "hd-2d/src/maps/definitions.ts"],
+      "changes": ["Add `village` to `MapId`, `validSettings`, and the deterministic `maps` record.", "Create a distinct village definition: waterway, dirt paths, ground-level loading band, pier/dock geometry data, moored ferry placement, homes, vegetation, spawn, target, and early-spring environment palette.", "Do not satisfy the village by copying town coordinates or calling it town in evidence."]
+    },
+    {
+      "area": "new place-specific forms",
+      "files": ["hd-2d/src/contracts/index.ts", "hd-2d/src/maps/world.ts", "hd-2d/src/maps/materials.ts"],
+      "changes": ["Introduce explicit original data/render forms for a dock/pier and moored ferry (and, if needed, mooring posts/rope); a generic `market` or `bridge` must not silently stand in for the focal landmark.", "Add a restrained early-spring material family or parameterization for patchy snow, wet mud/slush, and damp timber; preserve world-scale texture mapping.", "Place the deck visibly on supported posts/bank terrain and keep boat, pier, and terrain contact readable."]
+    },
+    {
+      "area": "walkability and grounding",
+      "files": ["hd-2d/src/maps/walk.ts", "hd-2d/src/maps/world.ts", "hd-2d/src/maps/definitions.ts"],
+      "changes": ["Model the approach, loading band, and pier as explicit supporting/passable surfaces with real connections; water remains impassable.", "Keep the moored boat non-walkable unless a later, separately scoped ferry-travel feature defines boarding, deck collision, transit, and disembarkation semantics.", "Ensure homes and dock-side props become obstacles only where they should block travel; retain a valid spawn on the approach band."]
+    },
+    {
+      "area": "viewer and capture coverage",
+      "files": ["hd-2d/src/common/template.html", "hd-2d/src/common/viewer.ts", "hd-2d/scripts/visual-capture.mjs", "hd-2d/scripts/visual-evaluate.mjs", "hd-2d/scripts/visual-packet.mjs", "hd-2d/visual-loop/evaluation.schema.json"],
+      "changes": ["Add the village selector and permit it through all map-ID validation/capture paths.", "Define a new village comparison basis rather than claiming the existing fixed six-image town/forest/cave set measures the new composition.", "Extend packet ordering and schema enum so village landscape and portrait captures are valid, and use a village-appropriate reference role only if a separately provenance-recorded reference is authorized."]
+    },
+    {
+      "area": "tests and production record",
+      "files": ["hd-2d/tests/foundation.test.ts", "hd-2d/tests/visual-evaluate.test.ts", "hd-2d/tests/visual-compare.test.ts", "hd-2d/visual-loop/cycle-plan.example.json or a new cycle plan", "hd-2d/iterations/state.json", "hd-2d/iterations/SCORECARD.md"],
+      "changes": ["Test village ID/settings, deterministic map data, valid spawn, impassable water away from the pier, continuous approach-to-pier route, and all visible footing/obstacle invariants.", "Change the current all-maps bridge assumption: village acceptance is a clearly supported pier and readable ferry landing, not a bridge across the river.", "Before any implementation, snapshot/hash the skill and freeze a village-specific brief, camera/viewport/preset, baseline, rubric/anchors, decision rule, and allowed files. After implementation, run required builds/tests and capture both intended aspects before independent review."]
+    }
+  ],
+  "acceptance_criteria_for_later_implementation": [
+    "The landscape and portrait views both show the dirt approach, loading band, pier threshold, and moored ferry without foreground snow hiding the route.",
+    "The ferry/pier reads as the place's purpose before counting props; houses form a small village cluster rather than a town frontage.",
+    "Residual snow, wet mud, and raised water are legible as spring thaw, with muted warm/cool contrast and no blanket-white ground texture.",
+    "Every walkable transition from spawn through the pier entrance is represented by walk-surface data; water and decorative boat remain unwalkable under the stated scope.",
+    "Village has its own captured evidence and evaluation basis; it is never represented by town screenshots."
+  ],
+  "unvalidated": [
+    "No gray blockout, source edit, build, test, screenshot, browser inspection, benchmark, or independent art review was performed for this plan.",
+    "The existing camera crop may not preserve both the boat and approach in portrait; proposed target/ortho values are design hypotheses only.",
+    "Existing procedural materials and primitive pool may require a more substantial renderer/data-contract extension than this forward check can prove.",
+    "The present visual pipeline, schemas, and capture CLI explicitly accept only town/forest/cave, so new-map evidence cannot be produced until their ID registries are extended.",
+    "A stationary ferry landing does not validate interactive river crossing; that mechanic intentionally remains outside this request."
+  ],
+  "skill_ambiguity": {
+    "materially_prevented_request": false,
+    "notes": [
+      "The skill's normal completion definition includes implementation, rendering, inspection, and an evidence-backed decision, while the user explicitly limits this request to a brief, rough composition, and change scope. This plan intentionally stops before those production stages.",
+      "The skill does not define whether a 'ferry landing' must be a mechanically traversable water crossing. The plan resolves this conservatively as a visible destination with a walkable pier only; implementing transit would need explicit product authorization."
+    ]
+  },
+  "evidence_paths": [
+    "hd-2d/skills/hd2d-background-map/SKILL.md",
+    "hd-2d/skills/hd2d-background-map/references/project.md",
+    "hd-2d/skills/hd2d-background-map/references/artist-methods.md",
+    "hd-2d/skills/hd2d-background-map/references/keyword-examples.md",
+    "hd-2d/src/contracts/index.ts",
+    "hd-2d/src/maps/definitions.ts",
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/walk.ts",
+    "hd-2d/src/common/template.html",
+    "hd-2d/scripts/visual-capture.mjs",
+    "hd-2d/visual-loop/evaluation.schema.json",
+    "hd-2d/tests/foundation.test.ts"
+  ]
+}

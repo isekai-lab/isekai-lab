@@ -1,0 +1,22 @@
+{
+  "sourceHashes": [
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "3734b9e391ae67436d0ddd065bac22fb96b4fe939a309376e27ece5a5691717c"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e50354517296833254056bc25365020f1ba57636123dd8f41542a304b5c059ef"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "htmlSha256": "5d6d18b5a823bcb74db6f907ef146094a7a71fafcba85f77297836e9cc4e18a4",
+  "htmlBytes": 7536674,
+  "contentId": "e6b00534becd2f9b",
+  "cameraPreparationOnly": true,
+  "basis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0-cave-routeframe1",
+  "comparison": "Do not compare to original camera scores. Candidate must have identical report.camera/settings/time/viewport."
+}

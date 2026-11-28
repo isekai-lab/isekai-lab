@@ -1,0 +1,999 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1742,
+      "sha256": "dfa65f0d323b9f2f43bd5df1fc1887ac4d79faab3bc8d59fe7a9bd5f5681ae84"
+    },
+    {
+      "path": "baseline/cave-light-portrait.json",
+      "bytes": 1183,
+      "sha256": "ef1836e05c01930e7cf0a62c20c2388ffa8b41f7e4ff1590a01352dcf38db679"
+    },
+    {
+      "path": "baseline/cave-light-portrait.png",
+      "bytes": 232331,
+      "sha256": "ec09f190a98a9b1e8c6d9b615c8ec4481a67250247fcceb68b024488535d7054"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.json",
+      "bytes": 1144,
+      "sha256": "6ad2ffd6fa53d5916550390c64387cc567d889a3ec751352ae6fde5ccb692f94"
+    },
+    {
+      "path": "baseline/cave-standard-landscape.png",
+      "bytes": 732586,
+      "sha256": "3d473a0d69df9b0821a914199983bc912bf68209d031de95d78643ef619ad1d1"
+    },
+    {
+      "path": "baseline/forest-light-portrait.json",
+      "bytes": 1188,
+      "sha256": "a656aa89c964f9d2fd7a8f3fc855f88af57b83557794c7374db45281645d1a57"
+    },
+    {
+      "path": "baseline/forest-light-portrait.png",
+      "bytes": 135906,
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.json",
+      "bytes": 1134,
+      "sha256": "3fc98770caafdb6679b6b8fb80fb7e6d810b7ea3f5b2745cc4a94fb347198064"
+    },
+    {
+      "path": "baseline/forest-standard-landscape.png",
+      "bytes": 446120,
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "baseline/manifest.json",
+      "bytes": 3069,
+      "sha256": "8a6f391ac84ee8acdbd9575ccde3430174c145a6128a104036db4981f6d9daca"
+    },
+    {
+      "path": "baseline/town-light-portrait.json",
+      "bytes": 1167,
+      "sha256": "99123af3556015f087198b2faebd1fc6894e6ee33bf09c76dd7e0db63414d83c"
+    },
+    {
+      "path": "baseline/town-light-portrait.png",
+      "bytes": 132183,
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "baseline/town-standard-landscape.json",
+      "bytes": 1164,
+      "sha256": "c68bf9834c8a6b0b6d4aaa04e25b88b4f23ec68133a55b8fc0d40bccc0f11e9c"
+    },
+    {
+      "path": "baseline/town-standard-landscape.png",
+      "bytes": 775788,
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "baseline-maps.html",
+      "bytes": 13482346,
+      "sha256": "28a13f317f3001e9510323b42f919937cc96b90312b2079727d05af2aea2157d"
+    },
+    {
+      "path": "baseline-source/hd-2d/scripts/build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "baseline-source/hd-2d/src/common/viewer.ts",
+      "bytes": 21401,
+      "sha256": "6ded21c7777e561f69a9a0b19deb291d056ec8040e28531e2a36d5cc28ce9870"
+    },
+    {
+      "path": "baseline-source/hd-2d/src/maps/definitions.ts",
+      "bytes": 10282,
+      "sha256": "f1a443a9769723060a0522fec204e12da8defec42fb4cb790f9d600054a655dd"
+    },
+    {
+      "path": "baseline-source/hd-2d/src/maps/materials.ts",
+      "bytes": 13418,
+      "sha256": "fd89da04df40d91d737ed76bba7fc595301840c25768c6eb960d8a59a52873f8"
+    },
+    {
+      "path": "baseline-source/hd-2d/src/maps/world.ts",
+      "bytes": 41356,
+      "sha256": "be40e3081da0d034c664638338ad1095ff747c640cbfa1661c1403a4118a8a9f"
+    },
+    {
+      "path": "baseline-verification.json",
+      "bytes": 724,
+      "sha256": "8f59371a5dbf0c621b194be31a83540e61016784ec93e0ec6eed863153c3257b"
+    },
+    {
+      "path": "brief.md",
+      "bytes": 1933,
+      "sha256": "251b5443a75f4c4fd0f233b1b9ee8ca248fc51dce48ccd048b9565434ae42271"
+    },
+    {
+      "path": "browser-qa.json",
+      "bytes": 1623,
+      "sha256": "5b63101597b48e8bf92b7d1aae72920cb741a64d449d4428340a393ed76e2164"
+    },
+    {
+      "path": "build-review.mjs",
+      "bytes": 9461,
+      "sha256": "7b3a85921e8511d871c090049e17aa82b68babcb151fa9d90910d63df29f9226"
+    },
+    {
+      "path": "candidate/cave-light-portrait.json",
+      "bytes": 1154,
+      "sha256": "8e6fca66362be8a13bd162677b405a97e95e6d9eefc41d04071ef3c1568b2dc4"
+    },
+    {
+      "path": "candidate/cave-light-portrait.png",
+      "bytes": 177001,
+      "sha256": "08e754bad246ed0797dc2d1373fca5cedcb8595310d559023bebc147bc3f820c"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.json",
+      "bytes": 1193,
+      "sha256": "68178f5395154fb28b09329c64d30d93367a8df4ac2009bd3037b74dc45157a2"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.png",
+      "bytes": 605863,
+      "sha256": "3707c43034d24292b6ab89c4e1170a9ff51578d492d38854a4594f265fac0a02"
+    },
+    {
+      "path": "candidate/forest-light-portrait.json",
+      "bytes": 1173,
+      "sha256": "0bd2ce50e5cfe44628b9e616f87c31ba29e61b1a22edf18f0a2f77b8dbff8b59"
+    },
+    {
+      "path": "candidate/forest-light-portrait.png",
+      "bytes": 135906,
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.json",
+      "bytes": 1149,
+      "sha256": "bb9da0f29fcb46f76d090aebe2a19229ff6f70b77a8353a726b9c31b0cedf7e6"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.png",
+      "bytes": 446120,
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "candidate/manifest.json",
+      "bytes": 3081,
+      "sha256": "957e93b2c3a2e6da02e32a52e3b4b477fe6ed773e0f85693939494605d1193c5"
+    },
+    {
+      "path": "candidate/town-light-portrait.json",
+      "bytes": 1186,
+      "sha256": "649c987793081df049f8ff3a09811081d81d9975bef633f98dbd8f303310551f"
+    },
+    {
+      "path": "candidate/town-light-portrait.png",
+      "bytes": 132183,
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "candidate/town-standard-landscape.json",
+      "bytes": 1182,
+      "sha256": "21c1ffba495bf4fadd1fb652ff9623890e6a5e5ac572faa238a93202a6a2b8b3"
+    },
+    {
+      "path": "candidate/town-standard-landscape.png",
+      "bytes": 775788,
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "candidate-integration-contact-failure/manifest.json",
+      "bytes": 1352,
+      "sha256": "d17c0f9a6ec2ff395a8a6ecf4775c4550c447eb51c501372590f65a1d2d6c5e0"
+    },
+    {
+      "path": "candidate-pre-integration/cave-light-portrait.json",
+      "bytes": 1183,
+      "sha256": "8518d28014782488a867ca0d83788f665b3a57599ae016c995c1c199f9d6f4f4"
+    },
+    {
+      "path": "candidate-pre-integration/cave-light-portrait.png",
+      "bytes": 176976,
+      "sha256": "6579b9fe805d6a783d55e3ca848e730e05597ec812d14c9b798af30cdc33f06d"
+    },
+    {
+      "path": "candidate-pre-integration/cave-standard-landscape.json",
+      "bytes": 1153,
+      "sha256": "f70aaab7d1d298201b52236d91fba26c72ca9835774d4bea7bc4c0b81b42319f"
+    },
+    {
+      "path": "candidate-pre-integration/cave-standard-landscape.png",
+      "bytes": 542310,
+      "sha256": "4b80b039bc0b242e50aab600a5d653d7a7f6a431a9bb3696c9f6a70fc383fc1d"
+    },
+    {
+      "path": "candidate-pre-integration/forest-light-portrait.json",
+      "bytes": 1156,
+      "sha256": "ac96877c445c4d848fca65c86ccdba8ae64a6c315f00ba104d76ad0414098f29"
+    },
+    {
+      "path": "candidate-pre-integration/forest-light-portrait.png",
+      "bytes": 135906,
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "candidate-pre-integration/forest-standard-landscape.json",
+      "bytes": 1132,
+      "sha256": "48db76014d287db36b2cccb4c794edefc75fd7e6fbeb17050932bac56a6064d7"
+    },
+    {
+      "path": "candidate-pre-integration/forest-standard-landscape.png",
+      "bytes": 446120,
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "candidate-pre-integration/manifest.json",
+      "bytes": 3073,
+      "sha256": "197ace6f62ee52b8d5d8aa5ced5124d3e3add2c8bd54031963e0265ce3d4e3fb"
+    },
+    {
+      "path": "candidate-pre-integration/town-light-portrait.json",
+      "bytes": 1182,
+      "sha256": "565990b95aed16ce7759eaddf340b74ac2bdbf123de80dd8592d42dce7c69fd1"
+    },
+    {
+      "path": "candidate-pre-integration/town-light-portrait.png",
+      "bytes": 132183,
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "candidate-pre-integration/town-standard-landscape.json",
+      "bytes": 1164,
+      "sha256": "8073e7c0aa07d1fa1dc4dca55e590c0b029d34376aff179370d2ada0b3fc85f5"
+    },
+    {
+      "path": "candidate-pre-integration/town-standard-landscape.png",
+      "bytes": 775788,
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "candidate-source/hd-2d/scripts/build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "candidate-source/hd-2d/src/common/viewer.ts",
+      "bytes": 22980,
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "candidate-source/hd-2d/src/maps/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "candidate-source/hd-2d/src/maps/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "candidate-source/hd-2d/src/maps/materials.ts",
+      "bytes": 16283,
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "candidate-source/hd-2d/src/maps/world.ts",
+      "bytes": 42063,
+      "sha256": "0b8b93ec7f7856ebf942dd5ae71be975022594b7ca739541114a65689c6e83b5"
+    },
+    {
+      "path": "candidate-source-hashes.json",
+      "bytes": 1011,
+      "sha256": "a83aa745963999353e4d1380f08aa3ecd1c73b4f95f7f49c29432aba22b6b50c"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 24551,
+      "sha256": "30e478d11ca1c3ab2405d710eb263aee3ddf6af3d2d8b0f22ffe6e77e3203fd1"
+    },
+    {
+      "path": "capture-conditions.json",
+      "bytes": 1717,
+      "sha256": "dfac553771cb13442c244506210f5c38da22b6f94fec0600dbf4f0aa071fece1"
+    },
+    {
+      "path": "capture-local.mjs",
+      "bytes": 11010,
+      "sha256": "2f20257c19b4c1ada7e0444603a01ca5d05613d50aa034b8c802a5d18bd5a19c"
+    },
+    {
+      "path": "capture-wrapper.json",
+      "bytes": 523,
+      "sha256": "09e1ab17c4fbaf104e06a928c56c2ada52e58d481818b90b4f6f36ca33992591"
+    },
+    {
+      "path": "controls-comparison.json",
+      "bytes": 423,
+      "sha256": "abaf5669e1fbb884f92c9973e22ee25ab42ced3d7bc9f829df5b4de3896b1cdb"
+    },
+    {
+      "path": "dof-implementation-research.json",
+      "bytes": 1996,
+      "sha256": "fbd8364789b71afa268c8030179ebd3b9c9b7065a2e86b943ffd7550e606dac3"
+    },
+    {
+      "path": "effects-off-cave.png",
+      "bytes": 727426,
+      "sha256": "4742b4236bd78577e5d4853a531adade343deb9c5dfd6441d16e435f9a701623"
+    },
+    {
+      "path": "final-consistency.json",
+      "bytes": 2294,
+      "sha256": "f6af2ef89acb23675108b7224bacf55e2de4e5195bf2779245c216c9564339ba"
+    },
+    {
+      "path": "final-integration/maps.html",
+      "bytes": 13487177,
+      "sha256": "eba122b970a8822617109c77057cd9110083fce8617af076a913e113a0bdc7fa"
+    },
+    {
+      "path": "final-integration/source/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "final-integration/source/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "final-integration/source/materials.ts",
+      "bytes": 16283,
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "final-integration/source/viewer.ts",
+      "bytes": 22980,
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "final-integration/source/world.ts",
+      "bytes": 42118,
+      "sha256": "c83412faf3ae651648f427eb65f1fca7c78f5b2c7e52860570c5c56c88cf36ba"
+    },
+    {
+      "path": "final-integration-v2/brief.json",
+      "bytes": 4147,
+      "sha256": "b41691d82b70dc8cd6547effc471a6e195b2e13eb77cd3152d1e284cc83ed8b4"
+    },
+    {
+      "path": "final-integration-v2/implementation-checks.json",
+      "bytes": 1742,
+      "sha256": "c9915863920ce15fc7fe96e87d4e7481d95cd9d82b28f88f82b1ef02d9c21030"
+    },
+    {
+      "path": "final-integration-v2/maps.html",
+      "bytes": 13487136,
+      "sha256": "0a272d53ba1bf767107c20442abdc13d5130294549f2d5d857e1036ae50ca409"
+    },
+    {
+      "path": "final-integration-v2/source/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "final-integration-v2/source/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "final-integration-v2/source/materials.ts",
+      "bytes": 16283,
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "final-integration-v2/source/viewer.ts",
+      "bytes": 22980,
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "final-integration-v2/source/world.ts",
+      "bytes": 42063,
+      "sha256": "0b8b93ec7f7856ebf942dd5ae71be975022594b7ca739541114a65689c6e83b5"
+    },
+    {
+      "path": "final-integration-v2/wet-patch-contact.json",
+      "bytes": 878,
+      "sha256": "468f8a6d6ea75f7240a435640650444fbbbda113ce5ef0c07a85c8097946d7c8"
+    },
+    {
+      "path": "final-source/brief.json",
+      "bytes": 1713,
+      "sha256": "9bfead62312d1aafd2203e9cfe38dfd766cce8a04d53712056dcc9c17ce83785"
+    },
+    {
+      "path": "final-source/implementation-checks.json",
+      "bytes": 824,
+      "sha256": "584ea68acd6ba27c95925b59974be83bd1cd8f88e0d4dd41f20711a02a50c21a"
+    },
+    {
+      "path": "final-source/maps.html",
+      "bytes": 13486168,
+      "sha256": "751a749a52bb08db9faf01da4472f3eb3fa585ffbbbfa5f8d38b1f80d7e404a1"
+    },
+    {
+      "path": "final-source/source/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "final-source/source/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "final-source/source/materials.ts",
+      "bytes": 15189,
+      "sha256": "180de7c1b0dc7277e879bfc0a96822d76841fea5a959b90236aae9a3d49c34d5"
+    },
+    {
+      "path": "final-source/source/viewer.ts",
+      "bytes": 22415,
+      "sha256": "83cd2dec14799fd36feff5b2f7c96a050f930fa423c658d982f437a9b76f0e72"
+    },
+    {
+      "path": "final-source/source/world.ts",
+      "bytes": 41042,
+      "sha256": "5999154b0da54f87b5d2d2100676cdd7d8756e8c9c8d59d0ae4a31dfffc49459"
+    },
+    {
+      "path": "handoff.md",
+      "bytes": 4088,
+      "sha256": "8c41ae83d168fd2c9a52233d8ef92b1a62db481991f88c469680229cb5b920e7"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9645,
+      "sha256": "ab51d9429cd2af8ce2b8ef4fa2b996569345b3545117c4745d0ef548e0ff10dc"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/scripts/build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/src/common/viewer.ts",
+      "bytes": 22980,
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/src/maps/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/src/maps/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/src/maps/materials.ts",
+      "bytes": 16283,
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "integration-contact-failure-source/hd-2d/src/maps/world.ts",
+      "bytes": 42118,
+      "sha256": "c83412faf3ae651648f427eb65f1fca7c78f5b2c7e52860570c5c56c88cf36ba"
+    },
+    {
+      "path": "integration-contact-failure-source-hashes.json",
+      "bytes": 1011,
+      "sha256": "9b99e13636363e536a9dbd5e8fd16efab49ddb5336f78bfb98edb1ed18e3f372"
+    },
+    {
+      "path": "integration-contact-failure.patch",
+      "bytes": 24607,
+      "sha256": "8140955b29b5ebc13939fac51c774e125a14468d2b722c7893f6aa67c928a342"
+    },
+    {
+      "path": "integration-contact-review.json",
+      "bytes": 812,
+      "sha256": "d2536bc878e447a5728188f9ca28a4158fe9ff0af188554c13f74a09cbe86600"
+    },
+    {
+      "path": "live-map-screen.png",
+      "bytes": 601724,
+      "sha256": "32f5a0815eeda0f0028d877e78cef5713fce1e48c696c9a9cf98110048b2d3ee"
+    },
+    {
+      "path": "local-link-check.json",
+      "bytes": 37,
+      "sha256": "3b8e9c3c6eebf24c8552e7cf8d6068ccf0fa6bb8f78c7e7590a7c16c2e5c45e4"
+    },
+    {
+      "path": "maps.html",
+      "bytes": 13487136,
+      "sha256": "0a272d53ba1bf767107c20442abdc13d5130294549f2d5d857e1036ae50ca409"
+    },
+    {
+      "path": "navigation-comparison.json",
+      "bytes": 165,
+      "sha256": "6009fbb43ea24c28ff985706d14f7e89fcd78774143ae9288775fe8d99bebf1d"
+    },
+    {
+      "path": "navigation-freeze.json",
+      "bytes": 31366,
+      "sha256": "9d8b77338e3a20566e316831f48292968bea5a4394c515a4fecf14ef34b193f5"
+    },
+    {
+      "path": "option-a-review.json",
+      "bytes": 692,
+      "sha256": "80367ba8be366ae5cadcc52d29d51fe606d19655691b0c2b2854d800d933f113"
+    },
+    {
+      "path": "option-b-review.json",
+      "bytes": 631,
+      "sha256": "63d420efe1af4e6f51279f4fdc1357f3015792a7d130722a9148196564cf82d3"
+    },
+    {
+      "path": "option-capture-conditions.json",
+      "bytes": 351,
+      "sha256": "01594415fc04ca0c2227bbc7700ab4db8dcc75a0075ffdd612466fbed1999292"
+    },
+    {
+      "path": "option-identity-verification.json",
+      "bytes": 360,
+      "sha256": "83cabcffc34ccdc55d47d7aa0f9eb53f1d2cdf1fc4bbf31c3a5f51c03dcf0841"
+    },
+    {
+      "path": "options/a/brief.json",
+      "bytes": 875,
+      "sha256": "b639f8f081e2508ff7eaf0737512f38714b5b3494f91fd7eb03b280f3f9ef387"
+    },
+    {
+      "path": "options/a/capture/cave-light-portrait.json",
+      "bytes": 1188,
+      "sha256": "81bbff8a2100d549649f1d907e9bb3d57d41db769ba7f2a6f0a6e304b13e4c93"
+    },
+    {
+      "path": "options/a/capture/cave-light-portrait.png",
+      "bytes": 210265,
+      "sha256": "6c940adc78a26923207ab525b5d5b27728be2f8de6c63a8c9915ac75c5f0fd8b"
+    },
+    {
+      "path": "options/a/capture/cave-standard-landscape.json",
+      "bytes": 1199,
+      "sha256": "0ca41d87d2800d82bdfe08fa6bd9458dd58b32cb0b4ab89d8a183c67243417ea"
+    },
+    {
+      "path": "options/a/capture/cave-standard-landscape.png",
+      "bytes": 608945,
+      "sha256": "66816aae416a170b606c48b8e4eee63372c06ed4a292a6bd6c24749959a94903"
+    },
+    {
+      "path": "options/a/capture/manifest.json",
+      "bytes": 1684,
+      "sha256": "e42b80f0aa8044f8776c60fd544d9254127d76457480e5fcf7e0a9e1a0d289db"
+    },
+    {
+      "path": "options/a/maps.html",
+      "bytes": 13485096,
+      "sha256": "49f39de0bd6bfe871c98a3aa6c5d6b834a6f0a0f883a7ddf7e17bf505aa765bf"
+    },
+    {
+      "path": "options/a/source/cave-atmosphere.ts",
+      "bytes": 5553,
+      "sha256": "80b38226781f00eabd1d2d1e94fc4c40a18c8d3d72e33f6f43cff7a307b1c472"
+    },
+    {
+      "path": "options/a/source/definitions.ts",
+      "bytes": 10287,
+      "sha256": "ce687469d1b5a5b45a91fd334a80745e75870dbb4cfc6fd06d8356001bd973a8"
+    },
+    {
+      "path": "options/a/source/materials.ts",
+      "bytes": 13861,
+      "sha256": "43fb83c49bd1faeb3f0057dc49b05c4aa00412090029cb295fa05389d60046d1"
+    },
+    {
+      "path": "options/a/source/viewer.ts",
+      "bytes": 21401,
+      "sha256": "6ded21c7777e561f69a9a0b19deb291d056ec8040e28531e2a36d5cc28ce9870"
+    },
+    {
+      "path": "options/a/source/world.ts",
+      "bytes": 40396,
+      "sha256": "4e671a27d8d82a70d116db3f7bdd9b461ac35c50cb7a60278ae2c762ab6f851a"
+    },
+    {
+      "path": "options/b/brief.json",
+      "bytes": 909,
+      "sha256": "21ce6ce6f07e698840970f74125533f4d592efd6bbc4c3ea71283f6eba7097a2"
+    },
+    {
+      "path": "options/b/capture/cave-light-portrait.json",
+      "bytes": 1169,
+      "sha256": "c0a8ab0354a3986677179f8de1b2b730acec6ff878f0dc35b12a03a3741b78ac"
+    },
+    {
+      "path": "options/b/capture/cave-light-portrait.png",
+      "bytes": 205223,
+      "sha256": "69eeb10cfec7fd88804bc18e39467ce5705d4e211aaf037f165dfd23b2ede65c"
+    },
+    {
+      "path": "options/b/capture/cave-standard-landscape.json",
+      "bytes": 1199,
+      "sha256": "5f00156305c8bb967deee4e941eda91f344560cc4c596cca9633281e3cda0b9f"
+    },
+    {
+      "path": "options/b/capture/cave-standard-landscape.png",
+      "bytes": 610578,
+      "sha256": "ad46026c98cb9a4c56144e0b82c02898d5f134fb9904de91272e088bccdde9b9"
+    },
+    {
+      "path": "options/b/capture/manifest.json",
+      "bytes": 1684,
+      "sha256": "58f6b52a24c08e148efcf0920fd90134f075d7f135bae18dae4f51bd138904d8"
+    },
+    {
+      "path": "options/b/maps.html",
+      "bytes": 13485096,
+      "sha256": "538a541b4139290166821af3d083838b6b3ecc4d4ac9bc2950f8c1de6802c418"
+    },
+    {
+      "path": "options/b/source/cave-atmosphere.ts",
+      "bytes": 5553,
+      "sha256": "a84c9fa21a47f238ede839824e3d2ed7d54aec1e5c52da5f722d481cef3b7a2f"
+    },
+    {
+      "path": "options/b/source/definitions.ts",
+      "bytes": 10287,
+      "sha256": "ce687469d1b5a5b45a91fd334a80745e75870dbb4cfc6fd06d8356001bd973a8"
+    },
+    {
+      "path": "options/b/source/materials.ts",
+      "bytes": 13861,
+      "sha256": "43fb83c49bd1faeb3f0057dc49b05c4aa00412090029cb295fa05389d60046d1"
+    },
+    {
+      "path": "options/b/source/viewer.ts",
+      "bytes": 21401,
+      "sha256": "6ded21c7777e561f69a9a0b19deb291d056ec8040e28531e2a36d5cc28ce9870"
+    },
+    {
+      "path": "options/b/source/world.ts",
+      "bytes": 40396,
+      "sha256": "4e671a27d8d82a70d116db3f7bdd9b461ac35c50cb7a60278ae2c762ab6f851a"
+    },
+    {
+      "path": "options/c/brief.json",
+      "bytes": 898,
+      "sha256": "f29189ac4bcceabb6a979ce581e901d52b540ae8524eafde1601752b6a94bae9"
+    },
+    {
+      "path": "options/c/capture/cave-light-portrait.json",
+      "bytes": 1188,
+      "sha256": "265c5257fc6aa25a2be9c84be1aefc96bfc001f263d5a8286c7960d77d6035a7"
+    },
+    {
+      "path": "options/c/capture/cave-light-portrait.png",
+      "bytes": 211163,
+      "sha256": "33e80aaf07acc864e266081037313fa5ad4594ad7389134265efdd53041ea359"
+    },
+    {
+      "path": "options/c/capture/cave-standard-landscape.json",
+      "bytes": 1198,
+      "sha256": "d2785e30ab8d9d062a5b7bec31de1ae165e2cdc79eb25d7831b9a26f61572d94"
+    },
+    {
+      "path": "options/c/capture/cave-standard-landscape.png",
+      "bytes": 608883,
+      "sha256": "38cf940e29b118ee4946f72b8e982ce3c908964d5d5393fd701754ffd1739f90"
+    },
+    {
+      "path": "options/c/capture/manifest.json",
+      "bytes": 1684,
+      "sha256": "7aa36b0ec5fe453590d2ae5f68868109ea29bd56daba1cbb71f9bc415e118a37"
+    },
+    {
+      "path": "options/c/maps.html",
+      "bytes": 13485096,
+      "sha256": "50d8a75d55c64d22aaa4c86d7249b4d934b532f43d63a655565d23f797cb81fe"
+    },
+    {
+      "path": "options/c/source/cave-atmosphere.ts",
+      "bytes": 5553,
+      "sha256": "fd51d8fe89c57714750d1ff556599da1fe740bbab6e3682c57e8c964542bd602"
+    },
+    {
+      "path": "options/c/source/definitions.ts",
+      "bytes": 10287,
+      "sha256": "ce687469d1b5a5b45a91fd334a80745e75870dbb4cfc6fd06d8356001bd973a8"
+    },
+    {
+      "path": "options/c/source/materials.ts",
+      "bytes": 13861,
+      "sha256": "43fb83c49bd1faeb3f0057dc49b05c4aa00412090029cb295fa05389d60046d1"
+    },
+    {
+      "path": "options/c/source/viewer.ts",
+      "bytes": 21401,
+      "sha256": "6ded21c7777e561f69a9a0b19deb291d056ec8040e28531e2a36d5cc28ce9870"
+    },
+    {
+      "path": "options/c/source/world.ts",
+      "bytes": 40396,
+      "sha256": "4e671a27d8d82a70d116db3f7bdd9b461ac35c50cb7a60278ae2c762ab6f851a"
+    },
+    {
+      "path": "options-summary.json",
+      "bytes": 728,
+      "sha256": "3a337ad52ef55f5266d64c7f85b3b8336bf6c9fb3b2e6ba44a52ab66374ed3de"
+    },
+    {
+      "path": "parent-review.json",
+      "bytes": 4702,
+      "sha256": "91c31cb3954489a9680482abdfe7aeed3246d6a7a02a3b6828c035dca640a4ca"
+    },
+    {
+      "path": "plan.json",
+      "bytes": 2710,
+      "sha256": "c47f8f5bcaa2b5295343b05d1ecc0271a47292b6be1232cb71a9b6177fa00142"
+    },
+    {
+      "path": "pre-integration-controls.json",
+      "bytes": 295,
+      "sha256": "ced761bf92ae269e9eefb8d4efe9b76dcaccafa3837767fecaddbdd5daaf74a5"
+    },
+    {
+      "path": "pre-integration-review.json",
+      "bytes": 1292,
+      "sha256": "a136a71277368cdd71b97a42b2f69803717e1af195f2e183d112bdfe9029a474"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/scripts/build.mjs",
+      "bytes": 2425,
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/src/common/viewer.ts",
+      "bytes": 22415,
+      "sha256": "83cd2dec14799fd36feff5b2f7c96a050f930fa423c658d982f437a9b76f0e72"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/src/maps/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/src/maps/definitions.ts",
+      "bytes": 10283,
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/src/maps/materials.ts",
+      "bytes": 15189,
+      "sha256": "180de7c1b0dc7277e879bfc0a96822d76841fea5a959b90236aae9a3d49c34d5"
+    },
+    {
+      "path": "pre-integration-source/hd-2d/src/maps/world.ts",
+      "bytes": 41042,
+      "sha256": "5999154b0da54f87b5d2d2100676cdd7d8756e8c9c8d59d0ae4a31dfffc49459"
+    },
+    {
+      "path": "pre-integration-source-hashes.json",
+      "bytes": 1011,
+      "sha256": "26ac8ecbad20361e23e73b9100bd82f905bd04c258ea57436960bb4436fd73db"
+    },
+    {
+      "path": "pre-integration.patch",
+      "bytes": 22029,
+      "sha256": "7d8e7a7af31e42a1bd34d48b811e98e244e48c28d85bdc6f1a150f89511bb94f"
+    },
+    {
+      "path": "protected-source-verification.json",
+      "bytes": 520,
+      "sha256": "dc3d8cf1d0b94add16478018453b8ce3db5643d3583f0efa617b56f96d980f27"
+    },
+    {
+      "path": "qa-cave-settings.json",
+      "bytes": 143,
+      "sha256": "0c8af94a5f6701ef74c6cf49b9d370b3d66e4dca43dffd2e5647d5c5b4e66a88"
+    },
+    {
+      "path": "render-cost.json",
+      "bytes": 4581,
+      "sha256": "c71b246e3d59e7e0fed10148d47ba1c04ee2815080b279c894cd80e0162433ad"
+    },
+    {
+      "path": "research.json",
+      "bytes": 3462,
+      "sha256": "d7032a14cb21d725c450364d3a3bda3a3b7830949772ee2dc2bba37089a85ecb"
+    },
+    {
+      "path": "review-page.png",
+      "bytes": 582163,
+      "sha256": "8575d9642c38adddd79000f55145d5d284913d0980e4e68ffaf1c5c87d835abe"
+    },
+    {
+      "path": "runner-before.json",
+      "bytes": 347,
+      "sha256": "6992efadd51350ca4844c6e844c3bd96acb33f9199830ea8ac2e1b2cfc7f14f2"
+    },
+    {
+      "path": "selected-structure/brief.json",
+      "bytes": 1348,
+      "sha256": "abcec946d8ec1fd08070489ff6a7426261159c7699717ad605c09b614eb76c79"
+    },
+    {
+      "path": "selected-structure/capture/cave-light-portrait.json",
+      "bytes": 1183,
+      "sha256": "ba1d8978da46ff0ecc6fbc4cf83dccd6f68368dd1da1b2df46b69aa5a78e7c77"
+    },
+    {
+      "path": "selected-structure/capture/cave-light-portrait.png",
+      "bytes": 229091,
+      "sha256": "88debbb4656660d63354173d6510283c701f448346b331c2471f540b1a452854"
+    },
+    {
+      "path": "selected-structure/capture/cave-standard-landscape.json",
+      "bytes": 1136,
+      "sha256": "250aa989c02db2b1fe0f2f36d5699f4793b794fad8c820c2adc95174d1e5d642"
+    },
+    {
+      "path": "selected-structure/capture/cave-standard-landscape.png",
+      "bytes": 606681,
+      "sha256": "acb71919b9dbf8e5e746fd51d018128d7696d67ae0aa45669ba1917b1d8ca937"
+    },
+    {
+      "path": "selected-structure/capture/manifest.json",
+      "bytes": 1693,
+      "sha256": "aa852e31cdb4d0b65075f5cecb543dd424a273517ca8bd0e437408adccce395b"
+    },
+    {
+      "path": "selected-structure/maps.html",
+      "bytes": 13485503,
+      "sha256": "f8f1bc136116768dd855bc727ac33f773f507aad35deb71b14b4a5df31c6064a"
+    },
+    {
+      "path": "selected-structure/source/cave-atmosphere.ts",
+      "bytes": 5612,
+      "sha256": "4f5561a830cf33fd82e0147d47bf5f664a367213d881bb2a0f4f179dfd3e4069"
+    },
+    {
+      "path": "selected-structure/source/definitions.ts",
+      "bytes": 10284,
+      "sha256": "42e25e003c598b613fd343193573eba9884045dddc77fb93608462bf93c22a20"
+    },
+    {
+      "path": "selected-structure/source/materials.ts",
+      "bytes": 14558,
+      "sha256": "605e4933ddce1652cd42198a2c7299c49c2ac0bae3bc4f54456851c194496623"
+    },
+    {
+      "path": "selected-structure/source/viewer.ts",
+      "bytes": 21544,
+      "sha256": "f07b678543ed6c02c893e14d608fad2653df00689d0cd25b8370e8592222edf8"
+    },
+    {
+      "path": "selected-structure/source/world.ts",
+      "bytes": 40484,
+      "sha256": "8a09e42ecce8ad275f783c7d19bb07bea8c642818bbeaa4297f83bfe14b5718b"
+    },
+    {
+      "path": "selected-structure-review.json",
+      "bytes": 1046,
+      "sha256": "3173210cd41335b078f202c67a94889dc765bf059498da1efad70e9fc3dd9cc9"
+    },
+    {
+      "path": "selected-structure-v2/brief.json",
+      "bytes": 1325,
+      "sha256": "1cfaa0833d0dd780517274939895b060d5ca26c29bbda92b421fd67b881ef5c6"
+    },
+    {
+      "path": "selected-structure-v2/capture/cave-light-portrait.json",
+      "bytes": 1166,
+      "sha256": "dc9d40c2333d8decaeb9d5fb3acff9748f031604794a451300ea7ec36f229fd7"
+    },
+    {
+      "path": "selected-structure-v2/capture/cave-light-portrait.png",
+      "bytes": 231332,
+      "sha256": "9ac630ea7ccc94e94c10bd9ad2c4c572200ef167767d9ee3906220e298389865"
+    },
+    {
+      "path": "selected-structure-v2/capture/cave-standard-landscape.json",
+      "bytes": 1166,
+      "sha256": "e106d057749199685529e3cc7112fe58b6878fed5bdcf69d1465408f5fb00350"
+    },
+    {
+      "path": "selected-structure-v2/capture/cave-standard-landscape.png",
+      "bytes": 592233,
+      "sha256": "dfd1a978957ce05c3aed807818526a687e08e3d47f7c1783923187953fc3eae8"
+    },
+    {
+      "path": "selected-structure-v2/capture/manifest.json",
+      "bytes": 1696,
+      "sha256": "d2b875d769e68161a9ebe7ce79a4265176929540e2a26e30f7e7d5d4c91888b7"
+    },
+    {
+      "path": "selected-structure-v2/maps.html",
+      "bytes": 13485536,
+      "sha256": "7e6f86976dc1ec169d54f60858d81087c98399bf1e6517ad0a2c53d460aefd90"
+    },
+    {
+      "path": "selected-structure-v2/source/cave-atmosphere.ts",
+      "bytes": 5589,
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "selected-structure-v2/source/definitions.ts",
+      "bytes": 10284,
+      "sha256": "42e25e003c598b613fd343193573eba9884045dddc77fb93608462bf93c22a20"
+    },
+    {
+      "path": "selected-structure-v2/source/materials.ts",
+      "bytes": 14810,
+      "sha256": "e04e2fc41b8236be5fdf2d09a193205274dab115e87a1e63fa8f4c54a99d7214"
+    },
+    {
+      "path": "selected-structure-v2/source/viewer.ts",
+      "bytes": 21765,
+      "sha256": "82b4d5e983c8ef54ef94278fe2a15fab5a56b16dd16ee9603e0bbf7858b4bb3a"
+    },
+    {
+      "path": "selected-structure-v2/source/world.ts",
+      "bytes": 40484,
+      "sha256": "8a09e42ecce8ad275f783c7d19bb07bea8c642818bbeaa4297f83bfe14b5718b"
+    },
+    {
+      "path": "selected-structure-v2-review.json",
+      "bytes": 1265,
+      "sha256": "e13dc07d67ca452ca55132ff870d0c18f89a9520beca98461dd3026ca8f5abec"
+    },
+    {
+      "path": "selection-review.json",
+      "bytes": 1426,
+      "sha256": "00ecd5b848a367c6e888c6b7eb2040e6846aa201559a03d99ada9f93d105af51"
+    },
+    {
+      "path": "skill-retention.json",
+      "bytes": 1106,
+      "sha256": "14d7b812aa732318e9b6ff0054d15be75cf5c32283445ddc492b2fc4445ce824"
+    },
+    {
+      "path": "skill-snapshot.md",
+      "bytes": 7934,
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    },
+    {
+      "path": "source-freeze.json",
+      "bytes": 2095,
+      "sha256": "c8c7f30a0e18da22cabcbbb7dea9dec31e13b703da592882eb3717ae0029078b"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1627,
+      "sha256": "3d7763ea60ad9b810f99568f9d6d57517e273b8967771dc3b228613b9165f436"
+    },
+    {
+      "path": "verify-browser.mjs",
+      "bytes": 7803,
+      "sha256": "25758aee0509d7ad63d9caefcc526c1a6db39f5fe8dd7f94204a77da9a0ff2df"
+    },
+    {
+      "path": "verify-evidence.py",
+      "bytes": 5549,
+      "sha256": "36fa53dbbeaf79037b76a22f21d370dcf1f962c5176b5bba65c51b54cf2ab36a"
+    },
+    {
+      "path": "wet-patch-contact.json",
+      "bytes": 304,
+      "sha256": "3759c2a6ef86279c463a8850736841e35092f5fdfa1bce997a4d3dabbb41d410"
+    },
+    {
+      "path": "work-state.json",
+      "bytes": 1984,
+      "sha256": "4385b5e7f65dfb4aafd5e5c85a3b6ad993012dd746ec167858cc5c3f3fbb88d7"
+    }
+  ]
+}

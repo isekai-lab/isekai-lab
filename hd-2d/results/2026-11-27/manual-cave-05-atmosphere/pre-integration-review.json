@@ -1,0 +1,22 @@
+{
+  "decision": "Reject as final adoption; preserve candidate before integration repair",
+  "image": "candidate-pre-integration/cave-standard-landscape.png",
+  "contentId": "306a11e7707d9ece",
+  "observedGains": [
+    "Raised and secondary crystal brightness differentiated",
+    "Distance haze modestly softens rear texture",
+    "Solid low dark framing, route and local warm surface light retained"
+  ],
+  "blockingAgainstIntent": [
+    "Declared tighter landscape camera did not change actual camera: ortho[-14,14,7.875,-7.875] matches v2",
+    "Wide tabletop/stage boundary still apparent"
+  ],
+  "implementationCauses": [
+    "Common camera max(world.bounds, desiredHalfHeight*aspect) clamps out cave halfheight6.6",
+    "50mm optics at30m focus likely create near negligible CoC; no visible DOF contribution established"
+  ],
+  "nextAction": "Sol worker bounded integration repair for cave camera clamp, scale-appropriate restrained native DOF, selective lit wet/worn finish and cave-only secondary material scope. Parent captures repaired final6.",
+  "independentScore": null,
+  "portraitInspected": "candidate-pre-integration/cave-light-portrait.png",
+  "portraitResult": "Widened portrait includes full bridge, player, stairs and raised threshold; preserve these values in repair"
+}

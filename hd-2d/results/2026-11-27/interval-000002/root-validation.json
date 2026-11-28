@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-27T01:31:48.349248+00:00",
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "log": "root-build.log"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 1,
+      "log": "root-test.log"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "log": "root-typecheck.log"
+    }
+  ],
+  "finiteRepair": {
+    "command": "node --disable-warning=ExperimentalWarning --test 3min-rpg/tests/serve.test.ts",
+    "reason": "Only failure was loopback bind EPERM; narrow auto-reviewed rerun approved.",
+    "exitCode": 0,
+    "log": "root-serve-escalated.log"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:15:37.194134+00:00",
+  "judgment": "reject",
+  "repairsUsed": 1,
+  "imagesOpened": [
+    "candidate/cave-standard-landscape.png",
+    "candidate/cave-light-portrait.png"
+  ],
+  "observations": [
+    "Landscape: after extending front section around camera eyes, a huge low ceiling plane still dominates nearly whole upper/left image and masks upper landing/lantern/masonry.",
+    "Portrait: ceiling/wall material occupies essentially entire image; actor, stair and bridge route are completely hidden. Hard route-readability failure.",
+    "The remaining scene is a broad repeated brown texture over a few planar facets, not the target irregular natural contours and layered receding shelves.",
+    "No lighting, camera, blur or fog changes. No admissible geometric/depth improvement. Stop after1 repair; second repair not justified as another coverage parameter change."
+  ],
+  "nextAction": "Author one closed irregular wall-to-ceiling corner with an attached narrow ledge at actor scale behind the raised landing; inspect both frozen raw cave views before extending it into an enclosure."
+}

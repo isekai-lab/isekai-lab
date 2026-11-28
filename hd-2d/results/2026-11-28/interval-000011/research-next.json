@@ -1,0 +1,33 @@
+{
+  "accessedAt": "2026-11-28T08:24:58.023461+00:00",
+  "accessedDateJst": "2026-11-28",
+  "queries": [
+    "日本 石工 石垣 切込接ぎ 打込接ぎ 加工 目地 石の面 文化財 職人 公式 作り方",
+    "石積み 石壁 背景 描き方 イラスト メイキング ゲーム 日本 石畳 石材 目地 背景 作り方"
+  ],
+  "observedDefect": "固定参考画の左上の石壁は石ごとに面と目地が読める。採用実画面の石壁は一様な茶の色域に寄り、縮小時に岩棚の上面と同化しやすい。",
+  "sources": [
+    {
+      "author": "石川県・河北門復元工事の担当者",
+      "type": "復元設計と施工の一次資料",
+      "url": "https://www.pref.ishikawa.lg.jp/eizen/sintyoku/kahokumon/documents/kahokumon-shiryou1.pdf",
+      "method": "施工記録は石の中央と周縁に異なる手加工を使い、狭い合端を調整して積む。設計図では寸法の異なる平石を一部で組み合わせる。",
+      "adaptation": "石の広い中心面と細い継ぎ目を別に描く。欠けや加工の跡は一部へ寄せる。実寸や歴史的な配置は転用しない。"
+    },
+    {
+      "author": "仙台市教育局文化財課",
+      "type": "仙台城石垣修復の一次調査",
+      "url": "https://www.city.sendai.jp/shisekichosa/kurashi/manabu/kyoiku/inkai/bunkazai/bunkazai/joseki/shokunin/index.html",
+      "method": "角は長辺を交互に振り、稜線を細く加工する。職人の鏨跡を調査している。",
+      "adaptation": "同じ調子の大きな縁取りを全石に回さず、既存UVで見える箇所に細い加工跡を試す。算木積みや刻印の再現は今回の材質境界外。"
+    },
+    {
+      "author": "アズマ",
+      "type": "イラスト制作会社アットの制作者による石畳実演",
+      "url": "https://www.illust-factory.com/blog-illustrator/2024/03/29/post-3710/",
+      "method": "図形に色を置いた後、目地色を別に足す。完成画の視点に合わせて柄の見え方を確認する。",
+      "adaptation": "石色と目地色を独立に調整して実画面で確認する。規則的な扇形や2D遠近変形の流用は見送る。"
+    }
+  ],
+  "nextHypothesis": "既存のマップ用石積みUVで、石の中心面と狭い目地の色を分けた切石素材を一案作り、横・縦の固定実画面で上面の石畳と石壁が読み分けられるか確認する。"
+}

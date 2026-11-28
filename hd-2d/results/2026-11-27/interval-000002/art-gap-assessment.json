@@ -1,0 +1,18 @@
+{
+  "recordedAt": "2026-11-27T01:30:57.205Z",
+  "inspection": "Parent viewed all six original PNGs and all three retained reference anchors this interval.",
+  "town": {
+    "landscape": "Connected architecture reads, but vast repetitive paving dominates and contact/value hierarchy is weak.",
+    "portrait": "Large empty bands and cropped buildings; route still legible."
+  },
+  "forest": {
+    "landscape": "Repeated isolated ball canopies, sparse enclosure and hard tiled platform edges.",
+    "portrait": "Sparse tree grouping and empty frame; bridge reads but lacks forest depth."
+  },
+  "cave": {
+    "landscape": "Floor rectangular grain competes with route; back wall is a zigzag curtain and discrete pillars do not enclose chamber.",
+    "portrait": "Same broad floor repetition and thin enclosure; central bridge/stair route needs to stay open."
+  },
+  "selected": "Cave connected enclosure and broad value structure are largest remaining gap; preserve camera and six-condition basis.",
+  "referenceUse": "Composition/material/light criticism only; no asset copying."
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "manual-cave-01",
+  "owner": "manual-art-parent",
+  "startedAt": "2026-11-27T03:55:38.560864+00:00",
+  "mode": "User-requested manual art study outside the stopped automatic runner; original accepted maps and old pending measurement remain intact.",
+  "question": "Can selecting among three value blockouts and authoring one asymmetrical enclosing cave produce an obviously more intentional scene?",
+  "evaluationBasis": "manual-cave-study-v1-original-geometry-camera-light; independent from the historical six-view ordinal series",
+  "brief": {
+    "place": "Underground stream crossing and crystal alcove used by travelers",
+    "mood": "Quiet blue mineral light, warm human lantern, deep cool enclosure",
+    "route": "weathered bridge -> worn stairs -> illuminated crystal alcove",
+    "focalLandmark": "One asymmetrical crystal shrine cut into connected rock",
+    "scale": "One small original cloaked traveler",
+    "materials": "layered fractured rock, worn stone steps, rough wood, quiet dark water"
+  },
+  "allowedFiles": [
+    "hd-2d/src/cave-study/*",
+    "hd-2d/scripts/build-cave-study.mjs",
+    "hd-2d/scripts/capture-cave-study.mjs",
+    "package.json additive npm scripts",
+    "hd-2d/README.md additive study link",
+    "hd-2d/LICENSES.md additive original-art provenance",
+    "hd-2d/results/2026-11-27/manual-cave-01/*",
+    "hd-2d/scripts/build-progress.mjs additive optional review link and declared-map thumbnails"
+  ],
+  "stages": [
+    "Three genuinely distinct actual 3D blockouts: alcove, arch, bend; capture both orientations",
+    "Parent selects from actual rendered images before final details",
+    "Finish one selected layout, inspect form/grounding/light/route and make finite visual repairs",
+    "Build and required checks, clean landscape/portrait captures, offline review page and inspectable standalone scene"
+  ],
+  "acceptance": [
+    "Overlapping foreground/middle/background rock reads at small scale",
+    "Bridge/stairs/landing readable and supported; focal crystal destination visible",
+    "Broad rock planes described by light; no blackout masking missing forms",
+    "Quiet material and authored irregular silhouette rather than repeated cones/ridges",
+    "Offline standalone render with no external assets; original maps unchanged",
+    "Parent image review and user preference pending are reported separately from technical completion"
+  ],
+  "decisionRule": "Manual prototype selection only. Do not claim formal adoption into accepted maps or an ordinal improvement score. Prior external-review payload denial remains in force; no external reviewer is invoked.",
+  "expectedEvidence": [
+    "blockouts for 3 layouts in both orientations",
+    "selection.json with visual reasons",
+    "candidate/manifest.json and two final PNGs",
+    "source hashes, validation, parent visual observations, provenance and offline index.html"
+  ],
+  "nextAction": "User visual review of this one manual prototype; keep automatic runner stopped",
+  "reviewPage": "hd-2d/results/2026-11-27/manual-cave-01/index.html",
+  "mapIds": [
+    "cave"
+  ],
+  "assetIntervention": "After precheck03 retained a primitive-stage appearance, parent authorized one original generated slate albedo asset on unchanged 3D rock geometry. New asset and own source directories only; no bitmap backdrop."
+}

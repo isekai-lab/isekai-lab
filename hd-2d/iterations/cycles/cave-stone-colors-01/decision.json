@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-stone-colors-01",
+  "completedAt": "2026-11-28T11:57:58.347Z",
+  "operation": {
+    "status": "completed",
+    "summary": "石ごとの白・灰・黄土色を写真由来の素材で描き分け、同じ光・形で実描画比較。両画角で色のまとまりが読めるため次の床制作基準に採用。配置・照明・法線・艶は変更せず、旧10画面との一致を確認。"
+  },
+  "nextAction": "次は岩の灰色・茶色と明暗のまとまりへ広げる。岩のUVアトラスと既存の断面位置を保ち、色を細かな汚れではなく断面単位で変える。床の成果を固定した上で岩だけの前後を比較する。艶・物体配置・光の追加や自動ループ再開は行わない。",
+  "owner": "parent-art-review",
+  "uncertainty": "Qualitative parent judgment, no independent art score, target parity or general skill improvement. Finite tiling and AI microdetail drift remain. Real phone/Safari/GPU/load-speed unmeasured; large56.1MB HTML. Two tooling30s timeouts preserved; full34 checks pass at90s after parallel captures finish. Source palette is opt-in; original09ab dist retained, automatic runner stopped.",
+  "baselineId": "d81b1030ed5b5f2b",
+  "candidateId": "5c68eb70e1e91d1f",
+  "measurement": {
+    "metrics": {
+      "actualViews": 12,
+      "paletteViews": 2,
+      "colorOnlyPhotoPngIdentical": 2,
+      "rawPngIdentical": 2,
+      "noncavePngIdentical": 4,
+      "legacyLitPngIdentical": 2,
+      "geometryFixed": true,
+      "normalAndParallaxOff": true,
+      "rootTestsPassed": 42,
+      "hdTestsPassed": 65,
+      "runtimeChecksPassed": 34,
+      "reportChecksPassed": 12,
+      "imagegenCalls": 1,
+      "artRepairs": 0,
+      "defaultPromotion": false,
+      "targetParity": false,
+      "htmlBytes": 56115374
+    },
+    "judgment": "adopt",
+    "rationale": "Stone-sized intrinsic value/temperature families visibly separate in native landscape and portrait more clearly than prior normal-only change, without changing light/geometry/UV. Adopt the color-authoring basis, not a target-parity or default-promotion claim."
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/index.html",
+      "sha256": "1e7238621bb82a74c5991ef5644cdf096b57981d8105da481b3936e43aed0918",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/report.md",
+      "sha256": "e884ad22470908273d891c6d9253fe26251c7d1db1e4bc16cfec64e617e1e115",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/plan.json",
+      "sha256": "4e208a85f7e1cd1c29d3b60b8d104384d0de938dc5051b7aec95420ae11169e8",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/frozen-inputs.json",
+      "sha256": "d8d7e5510cdcc213d7f7f6d48e8a94846d330fe7fd5386b770285bef336ad43e",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/identity.json",
+      "sha256": "8a5f242dc84d862e9fac60de43642998f970a6aa5cd4fbdd4da1cf5f6fdbb2c0",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/preflight-identity.json",
+      "sha256": "b4f8d3daaa5386867353d9063779e314dc193958ec9646a0c0e59f814ce4ca74",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/preflight-identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/research.json",
+      "sha256": "e80b684b20b45d001cb9a0db3ff9e70957e242b78aae666e6cbb128388721d93",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/image-prompts.json",
+      "sha256": "ac3782bbd05baa6a711d6341caa4af5128f49d95ce68ea47d25aca3eb1555a42",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/image-prompts.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/art-review.json",
+      "sha256": "8899bfb048e62f9eaba7e055a3041c00bf7b3524d6b9a74467c5d17e394dbdb4",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/comparison.json",
+      "sha256": "d0ed40da959eb6358c09ef428fb0fb78ff09bcb8d5992e2ff3d2cb2ca635b118",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/validation.json",
+      "sha256": "82bb5e6872303e6f52d1bca638e356cb58eb070fae257c9413e20b7f78759166",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/asset-provenance.json",
+      "sha256": "721d421850c268b5d9e43e18779022e7bf2413fda3f83e104cb7c61224041e83",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/asset-provenance.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/skill-decision.json",
+      "sha256": "2e66855e3593fd3e12b7013b02073f8b4f62139c77bba9c4fe2808b2a1c3eb1c",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/skill-decision.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/handoff.json",
+      "sha256": "1a7852d27e7c7b8a9c0fd8be9d5f1d5e739f64faa278bba9b00ac7f1e596c63c",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/handoff.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/browser-qa.json",
+      "sha256": "9754e8c104e97ac71920e25061fb541fb149297b47a55c3b960889f990bd9aa2",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/browser-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/report-qa.json",
+      "sha256": "a03505c8f824d4c2effc0661124f209d4b0e05569bcc1ccb50ca1c7e61b1122b",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/report-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/candidate/manifest.json",
+      "sha256": "67fb0f6248077dcc6adcb5781c9e07abf2d1a31baace78ac6694a2b959ff8a30",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/palette/manifest.json",
+      "sha256": "3b683f6fc0af9221eae17efe9e9deb4db5548b2bed6a6722c33914500e4617c7",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/palette/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/color-control/manifest.json",
+      "sha256": "8078137939db24e33523a40abc5785326439742abdabecfd75c322ec73e57b9a",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/color-control/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/controls/manifest.json",
+      "sha256": "e83c1f7e107a44d756bc3dfc5fd015eca2baa9fd2721f56f2c18b37a5422705f",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/controls/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-stone-colors-01/legacy/manifest.json",
+      "sha256": "f09c7f5147cc27b911cf9fbf00e0750c85f60ebcb0e7fdf070fb73a7b773bfca",
+      "scorecardPath": "../results/2026-11-28/cave-stone-colors-01/legacy/manifest.json"
+    }
+  ]
+}

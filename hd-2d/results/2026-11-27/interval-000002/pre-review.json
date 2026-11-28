@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-11-27T01:39:32.866610+00:00",
+  "reviewer": "interval parent",
+  "inspected": "All six baseline/candidate PNGs and three frozen reference anchors",
+  "blockingDefects": [],
+  "route": "Both cave views preserve actor, bridge, ascending stair and raised platform; no new main-route occlusion. Far enclosure is behind the route.",
+  "positive": "Quieter floor removes the oversized rectangular slab repetition; central travel band and light accents separate more clearly.",
+  "concerns": [
+    "Rear rock reads as a large textured sloping sheet rather than authored geological masses.",
+    "Landscape side buttresses terminate in hard triangular silhouette edges; dark corner seam looks artificial.",
+    "Portrait still presents a broad patterned wall and sparse middle space, rather than distinct enclosing depth layers."
+  ],
+  "controls": "Four town/forest PNG hashes exactly match historical baseline. All six camera/viewport/settings/time/preset conditions equal.",
+  "decision": "Admit one independent fixed-rubric review; ordinary art shortcomings are not unusable-scene blockers. No adoption yet."
+}

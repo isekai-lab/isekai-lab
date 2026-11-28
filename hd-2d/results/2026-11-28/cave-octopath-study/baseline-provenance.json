@@ -1,0 +1,42 @@
+{
+  "contentId": "59e4cd6962e4c9d5",
+  "capture": "Retained priorfinal6, not claimed fresh. Current working source/html identities verified against it before edits.",
+  "source": "hd-2d/results/2026-11-27/manual-cave-05-atmosphere/candidate-source-hashes.json",
+  "files": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "0b8b93ec7f7856ebf942dd5ae71be975022594b7ca739541114a65689c6e83b5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-atmosphere.ts",
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "c5040092af90cd28114af941e5d3a42f4c22e2391498b12b9cfd11454e1b8a82"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "sha256": "efaea6cff2bfca08b1879795c4e68363f020f3f1af54b97d3319f75cb8427628"
+    }
+  ],
+  "freshCapture": {
+    "directory": "baseline-native",
+    "executionStatus": "success",
+    "captures": 6,
+    "protocol": "native ANGLE Metal protocol2; frozen59e4 HTML served over isolatedlocalhost",
+    "retainedOlderCapture": "baseline directory remains historical SwiftShader; not used for newpixelregression"
+  }
+}

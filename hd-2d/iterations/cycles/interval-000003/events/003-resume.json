@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "resumed",
+  "at": "2026-11-28T03:25:15.906Z",
+  "previousState": "waiting",
+  "owner": "cave-loop-restart-parent",
+  "operation": "Obtain explicit approval to send the saved baseline/candidate PNGs, three retained reference anchors and frozen rubric to independent Codex review. Follow interval-000003/handoff.json to reconcile this paused cycle and register a new interval; reuse captures after hash verification, without claiming them fresh.",
+  "toolsLaunched": false
+}

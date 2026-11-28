@@ -1,0 +1,7 @@
+{
+  "skillVersion": "0.7",
+  "changed": false,
+  "reason": "Matched source normal/height and controlled albedo-only comparison made the limited effect visible, but this material did not establish an artistic advance at target scale. No validated general art recipe or skill improvement claimed. Keep hypothesis/evidence/decision separate.",
+  "implementationLesson": "Source maps must share UV and height/normal orientation; material-only clone should avoid invoking RawTexture.clone. Source code comments and numeric audits preserve this repair.",
+  "artisticOutcome": "defer; no further parameter tuning this cycle"
+}

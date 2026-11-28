@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-11-28T05:12:42.354029+00:00",
+  "queries": [
+    "洞窟 背景 描き方 奥行き メイキング 制作者 天井"
+  ],
+  "trigger": "Actual pass1 has a front-rim beam and a black unbounded rear wedge; one evidence-directed structural repair.",
+  "sources": [
+    {
+      "url": "https://mvg-museum.sakura.ne.jp/wp/2023/03/28/how-to-make-a-cave-exit/",
+      "owner": "masuda / MVG博物館, filmmaker own production",
+      "type": "Japanese firsthand miniature cave-set making-of written transcript",
+      "opened": true,
+      "technique": "Fit ceiling stones into supporting enclosure and close unintended gaps; check final frame with a person as scale cue.",
+      "adaptation": "Seal unintended rear view through cavity while preserving the actor as scale; no additional rock decoration before projected cavity works.",
+      "rejected": "Temporary disconnected miniature construction, lighting and compositing are not runtime geometry or raw-stage evidence."
+    }
+  ],
+  "negativeFindings": [
+    "manga-materials.net/cave open timed out; snippet not treated as method.",
+    "NICKER/吉田誠治 videos not watched, no claims about observed painting process."
+  ],
+  "repairMethod": "Move front annulus out of both fixed view frusta and give actual camera-eye clearance within interior; inspect rear closure winding/coverage. Existing3-section construction retained, no random placement/camera/light changes.",
+  "limits": "Projection adjustment is project-specific geometry reasoning, not a prescription claimed from the miniature article."
+}

@@ -1,0 +1,29 @@
+{
+  "note": "Skill v0.7 unchanged; no claim of skill improvement from this material trial.",
+  "files": [
+    {
+      "path": "hd-2d/skills/hd2d-background-map/SKILL.md",
+      "sha256": "260a4c8a12dc7532896db9db13ea9e5fb37f18c2abeef2e2376ca45bfae00cb2"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/japanese-art-direction.md",
+      "sha256": "939dcd7785591fd641e8425814da0dc6d220c66fb83ae8531242275c28e95d2b"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/cell-boundary-shapes.md",
+      "sha256": "c097e7e805c19351e94f599a5fd0642baeefe8000ebb2366708446b75f450f62"
+    }
+  ]
+}

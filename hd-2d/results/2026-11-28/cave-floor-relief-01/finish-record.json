@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-floor-relief-01",
+  "operation": {
+    "status": "completed",
+    "summary": "対応する色・法線・高さを艶なし固定光で比較。全景の立体感は不足し、美術採用を保留。パララックスは見送り、再構築のメモリ漏れは修正し従来8画面との一致を確認。"
+  },
+  "owner": "parent-art-review",
+  "baselineId": "09abdd55b3d55eca",
+  "candidateId": "d81b1030ed5b5f2b",
+  "nextAction": "床の対応マップ方式は比較手段として残す。次は法線強度の追い込みではなく、固定目標にある中規模の石の面と深い目地を持つ写真由来素材1組を選び、色だけ／法線ありで比較する。床の差が読めるようになってから木橋へ広げる。艶と自動ループ再開は保留。",
+  "uncertainty": "Parent qualitative review only; no independent art score or target parity. Real phone/Safari/GPU performance unmeasured. Concurrent QA means timings are not controlled performance evidence. Default/legacy pixels preserved and automatic runner stopped. Source includes explicit opt-in study; ordinary dist stays09ab.",
+  "measurement": {
+    "judgment": "defer",
+    "rationale": "Matched maps respond to frozen light, but whole-map plane/joint relief remains weak against fixed reference. One amplitude repair does not establish adequate art improvement; POM boundary mismatch and small benefit do not justify adoption. Preserve comparison, avoid unlimited intensity tuning.",
+    "metrics": {
+      "finalActualViews": 14,
+      "rawPngByteIdentical": 2,
+      "noncavePngByteIdentical": 4,
+      "legacyLitPngByteIdentical": 2,
+      "geometryFixed": true,
+      "allPixelsUnchangedAfterLifecycleRepair": 14,
+      "rootTestsPassed": 42,
+      "hdTestsPassed": 65,
+      "runtimeChecksPassed": 46,
+      "reportChecksPassed": 11,
+      "normalLiveTextureCountStable": 48,
+      "artRepairs": 1,
+      "normalStrength": 1,
+      "parallaxAdopted": false,
+      "beautyPromotion": false,
+      "targetParity": false,
+      "htmlBytes": 51790826
+    }
+  },
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/index.html",
+      "sha256": "edf2968922daec971e54dcb2383a34e8f39313807bca7fa413af24071a87a85e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/report.md",
+      "sha256": "5741d9f170d5a635735fb6b3d4f2c81d02fa192bb1660e5294ac6b81d180cf03"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/plan.json",
+      "sha256": "e5e74f2cf549619bb6525395c7fbee135ef05ffe504e7f6f01f3b861a83344d6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/research.json",
+      "sha256": "6bc14f8a4a4a4b998509bb98ce86a2822a75db2dd6a93e5af53608d8a264fa42"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/art-review.json",
+      "sha256": "8ea1e66559e27531a7e45300b54dbaa87f39868e8c05d61cb4a1205fbe80fbd4"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/comparison.json",
+      "sha256": "834fc4c7307eb93bb07bf9d689c992c1420999442aff47c4fb9a120f51e9a99f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/validation.json",
+      "sha256": "ee2ef60efc592d44b5209aa0f64ef9dd3d4aae59982807696a9eae33b501d866"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/identity.json",
+      "sha256": "a8623c3be86351a3484e2032a06a35d5aab561252b44abee1824784755d446c8"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/frozen-inputs.json",
+      "sha256": "5ae5028441ded41b5d528fb9ac3c609067ec4e99d7501b09be113a365772ad97"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/asset-provenance.json",
+      "sha256": "6e94e483b86f5d99c04640fdeec998213b1fba4688002e8daef9c98cf450a3aa"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/normal-orientation-audit.json",
+      "sha256": "7276ee0a6e9f0941bf502c6c6ec818f96d9ae3d00ed5457e759045a7da0d68d1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/parent-data-audit.json",
+      "sha256": "110a6a9e8c8e9c950cfca585b138c166e784c5805cf9c90899fe95d476889dfc"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/repair-plan.json",
+      "sha256": "b9269856aa616cec52ca5b5888de0b9bea2bea84a889396c61b139977d8ed2f0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/skill-decision.json",
+      "sha256": "7407151d3f9148392e985648c1e1f66f6224e0dad24bd57ecb87cfbb19ff3018"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/handoff.json",
+      "sha256": "f3ca945c2b6c644579bfe3a08b5fcaa4a4d9da33d6f8a12ec1316f1df605d5b1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/browser-qa.json",
+      "sha256": "1b1e3738506561f5ed77ca9d6fa677a7b1bca763cca3414ffc3dcd60b148490e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/report-qa.json",
+      "sha256": "f89807299f2965ac25059830e5f7361ecfc11b7b6a0ff5f68c5a9d3fe9281bd9"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/candidate/manifest.json",
+      "sha256": "fab7a726ec2e257c0d6c7e5cb7e8e5a0d4db783db53ee1377e7269db6f5f24c4"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/variants/color/manifest.json",
+      "sha256": "0898b7ec301c7fa8a537b7fc59ceceb222d4a0f715c5522d2d51be35b7783043"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/variants/normal/manifest.json",
+      "sha256": "4f65fbb1dc6fc180eec824a8017bde203ca95276ec7c7302aa1716c5404abb0a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/variants/parallax/manifest.json",
+      "sha256": "eefff386c049f48b3fcb5db2818172f7112e3e4b0f80b497d7423311f141fe17"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/controls/manifest.json",
+      "sha256": "2b26096deb1cb7346366246ed30151ed8f34f09bfe582e194ea79efc457f44b9"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-floor-relief-01/legacy/manifest.json",
+      "sha256": "d3405cbd02fab886668d95b38566f6e26c236e135e44e3e9b455fbda2ede9938"
+    }
+  ]
+}

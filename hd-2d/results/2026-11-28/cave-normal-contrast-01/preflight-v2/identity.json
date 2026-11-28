@@ -1,0 +1,13 @@
+{
+  "frozenAt": "2026-11-28T09:36:46.668749+00:00",
+  "contentId": "090efce5285cd5de",
+  "probe": ".local/artifacts/cave-normal-contrast-01/maps.html",
+  "htmlSha256": "761da7147cd7f19fc12d74039b54bc137c6b0a65d7e06313164550286ac71560",
+  "source": {
+    "hd-2d/src/common/viewer.ts": "9ded50b64c5324226f536ba5521d5b91c9776e047bf5c88e37d2ffc47812baa4",
+    "hd-2d/src/maps/cave-normal-study.ts": "4b7eca3265b17ac9913e81d9afae8d445ed790b9b21a13ccc3662feb528cef79"
+  },
+  "defaultRawRestored": true,
+  "calibration": "Only clayDiffuse #aaa094->#777777; ordinary lighting1.65/.18 and textured modes unchanged",
+  "hook": false
+}

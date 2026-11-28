@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:02:36.222146+00:00",
+  "provider": {
+    "head": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "clean": true
+  },
+  "outerControllerTouched": false,
+  "baselineReused": true,
+  "implementationOwner": "terra_worker /root/shell",
+  "operations": [
+    {
+      "command": "npm run hd2d:preview",
+      "result": "sandbox EPERM listen127.0.0.1:4310",
+      "session": 76350
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "result": "narrow auto-review approved; own localhost preview running",
+      "session": 6052
+    },
+    {
+      "command": "protocol3 nativeMetal cave2 first pass",
+      "status": "approved capture, consistent two-image ID50db76eb59975394; actual PNGs opened, rejected; subsequent saved source/HTML IDc41515c749a14667 mismatch labeled",
+      "session": 42883
+    },
+    {
+      "command": "protocol3 nativeMetal cave2 repair1",
+      "status": "approved capture; final2 PNGs inspected, rejected for route occlusion; exact frozen IDd11db3228fe8e63a",
+      "session": 51349
+    },
+    {
+      "command": "protocol3 nativeMetal town,forest4",
+      "status": "approved capture; six final conditions match, all4 controls byte-identical and parent opened all4",
+      "session": 66392
+    },
+    {
+      "command": "Stop only own preview via Ctrl-C",
+      "session": 6052,
+      "result": "stopped after captures"
+    },
+    {
+      "command": "npm test > worker/final-npm-test.log",
+      "owner": "terra_worker",
+      "status": "sandbox listenEPERM; log41/42 passed; terminal metadata erroneously0; preserved exact log"
+    },
+    {
+      "command": "npm test > worker/npm-test-approved.log",
+      "owner": "interval parent",
+      "status": "narrow auto-review approved; exit0;42/42 passed"
+    }
+  ],
+  "documentationNotes": [
+    "Optional japanese-tech-writing/yomiyasu unavailable per pinned setup; direct Japanese report review.",
+    "i-have-adhd writing guide read; controller schema takes priority.",
+    "Local Mac guide read; no Claude launch or global configuration changes."
+  ],
+  "priorReceipts": [
+    {
+      "schemaVersion": 1,
+      "controllerOutcome": "completed",
+      "artOutcome": "rejected",
+      "summary": "Completed interval-000004. Rejected the candidate and one repair for unnatural walls and unsupported ceiling surfaces. Preserved six captures; four town/forest controls matched exactly. Restored the starting source, passed required checks, and rebuilt progress.",
+      "nextAction": "Build one closed rear-rock blockout connecting ceiling, wall and ledges; inspect both unchanged raw cave views before adding scan relief.",
+      "freshEvidence": [
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/index.html",
+          "summary": "Japanese report with target, before/after images and rejection reasons."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/loop-review.json",
+          "summary": "First policy interval review and changed hypothesis."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/research.json",
+          "summary": "Fresh Japanese primary-source research."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/research-repair1.json",
+          "summary": "Repair-specific research and rejected methods."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/comparison.json",
+          "summary": "Six matching conditions and four identical controls."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000004/validation.json",
+          "summary": "Required checks passed; restored source and HTML verified."
+        },
+        {
+          "path": "hd-2d/iterations/cycles/interval-000004/decision.json",
+          "summary": "Supported CLI completion and rejection record."
+        }
+      ],
+      "hardBlocker": null
+    },
+    {
+      "schemaVersion": 1,
+      "controllerOutcome": "completed",
+      "artOutcome": "rejected",
+      "summary": "Completed interval-000005. Rejected the candidate and one repair for broad repetitive walls and incomplete portrait enclosure. Preserved six captures; four town/forest controls matched exactly. Restored the starting source, passed all required checks, and rebuilt progress.",
+      "nextAction": "Build one closed U-shaped rear enclosure with side returns and a central buttress; calculate both frozen cameras’ coverage and inspect two raw cave views before adding scan relief.",
+      "freshEvidence": [
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/index.html",
+          "summary": "Japanese report with embedded target, initial, previous and current images."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/loop-review.json",
+          "summary": "Second policy interval review and changed hypothesis."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/research.json",
+          "summary": "Fresh Japanese primary-source research."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/research-repair1.json",
+          "summary": "Repair-specific research and adaptation."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/comparison.json",
+          "summary": "Six matching capture conditions and four identical controls."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000005/validation.json",
+          "summary": "Required checks passed; restored source and target verified."
+        },
+        {
+          "path": "hd-2d/iterations/cycles/interval-000005/decision.json",
+          "summary": "Supported CLI completion and rejection record."
+        }
+      ],
+      "hardBlocker": null
+    },
+    {
+      "schemaVersion": 1,
+      "controllerOutcome": "completed",
+      "artOutcome": "rejected",
+      "summary": "Completed interval-000006. Rejected the candidate and one repair. Preserved six final captures; four controls matched exactly. Restored initial sources, passed all required checks, recorded three-interval stagnation, and rebuilt progress.",
+      "nextAction": "Build one watertight cavern shell from three unequal wall-to-ceiling cross-sections around a bounded recessed cleft; inspect both frozen raw cave views before adding texture relief.",
+      "freshEvidence": [
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/index.html",
+          "summary": "Japanese report with target, initial, previous two intervals and current images."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/loop-review.json",
+          "summary": "Three-interval stagnation review and changed construction hypothesis."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/research.json",
+          "summary": "Fresh Japanese primary-source research."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/research-repair1.json",
+          "summary": "Repair-specific research and rejected alternatives."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/research-cadence.json",
+          "summary": "Conservative stagnation research supporting a different geometry method."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/comparison.json",
+          "summary": "Six matching capture conditions and four identical controls."
+        },
+        {
+          "path": "hd-2d/results/2026-11-28/interval-000006/validation.json",
+          "summary": "All required checks passed; restored source and target identities verified."
+        }
+      ],
+      "hardBlocker": null
+    }
+  ],
+  "characterTransfer": "Read character-art skill and loop04 parent review: weight-bearing big form before detail; loop04 deferred, no blanket character success claim.",
+  "artGate": {
+    "pass1": "reject",
+    "repair1": "reject",
+    "repairsUsed": 1,
+    "secondRepair": "not used; occlusion and broad plane form require changed bounded hypothesis"
+  },
+  "candidateFrozen": true,
+  "finalCandidateId": "d11db3228fe8e63a",
+  "controlsParentOpened": 4,
+  "restoration": {
+    "all14FrozenSourceHashesMatch": true,
+    "fixedTargetUnchanged": true,
+    "selectedHtmlMatchesInitial": true,
+    "record": "worker/restoration.json"
+  },
+  "finalValidation": "All6 required checks passed on restored initial source; root42/42,HD2D55/55.",
+  "reportPackaging": {
+    "embeddedPngs": 13,
+    "runtimeExternalImageDependencies": 0,
+    "containsTargetInitialPreviousCurrentAndControls": true
+  },
+  "operationalOutcome": "completed",
+  "artOutcome": "rejected",
+  "skillDecision": "Retainv0.4; no generalized success claim."
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-material-sandwich-01",
+  "operation": {
+    "status": "completed",
+    "summary": "Built two inferred appearance references and four serial material-only runtime probes under unchanged scene/camera. Saved12 actual captures, found density/color alone insufficient and oversizedsource texture rejected; one floor-scale calibration retained only for inspection. Defaultmaterialsource and HTML restored exactly; automated loop stays stopped."
+  },
+  "owner": "material-study-parent",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "3779bbab3ea0c571",
+  "nextAction": "Keep layout and automation fixed. Next finite study should distinguish stone paving, earth, rock and wood material roles on existing surfaces and author a coherent source texture set; no mesh additions/removals, new editor or NN.",
+  "uncertainty": "Reference neutralization/style transfer is inferred with residual shading/detail drift, no physical albedo truth or independent quality score. Runtime material quality remains below target; diagnostic candidate not adopted.",
+  "measurement": {
+    "judgment": "defer",
+    "rationale": "Comparison workflow and frozen-layout controls are verified; source appearance/material-role coherence still falls short. Keep current1510 rather than promoting a generated reference or diagnostic probe.",
+    "metrics": {
+      "materialProbes": 4,
+      "actualCaptures": 12,
+      "geometrySourceFrozen": true,
+      "sameCameraSettings": true,
+      "sourceProbeNoncaveByteIdentical": 4,
+      "HDtestsPassed": 56,
+      "defaultSourceRestored": true,
+      "adopted": false
+    }
+  },
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/index.html",
+      "sha256": "d06c0bb5e8d6aa08334e7ac27183346c7b17171f4e3b0e523460cade27bb49e0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/report.md",
+      "sha256": "4977062017b6b50e44eb2258edc9fdb632e19e0bcabe721c0cba8baf706f8336"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/art-review.json",
+      "sha256": "7d5004b74fc41e043df7be4ec2c8f120eff28363e915a89ab4935431ba071084"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/comparison.json",
+      "sha256": "f5166b82f7399f22afd23427323633d836eea9eafae2af2fbe88db7b02833728"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/validation.json",
+      "sha256": "e456457f2a419e88c299d393e9ef8554accc97de0dbf0cbd6db0b9961208f85b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/capture-conditions.json",
+      "sha256": "11f0501e5a93da8affe9fe24cc8dc06a2d1a4b5bda9c898e4fef07224d1544d4"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/restoration.json",
+      "sha256": "a8a496ccb34f2396025c76b7a8494868f36da1334c9d7cd97ece749a76ab3edf"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/image-provenance.json",
+      "sha256": "1c06056bd33dd6cb19efa069773513b6c875948dd1ef27fcaa35ee526567d14b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/research.json",
+      "sha256": "a0ca24c397e0dbcb04240c0d1822df30a8723d5d6dcccc4e03f480753396bd89"
+    }
+  ]
+}

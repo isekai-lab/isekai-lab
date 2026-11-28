@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "stopped",
+  "intervalSequence": 3,
+  "consecutiveFailures": 0,
+  "currentIntervalId": null,
+  "lastOperation": "stop-no-live-owner",
+  "reason": "Graceful stop requested.",
+  "nextAction": "Resume when ready.",
+  "updatedAt": "2026-11-27T03:53:16.753Z",
+  "sessionId": "13a4ea2f-b561-4630-97d6-23184596e867"
+}

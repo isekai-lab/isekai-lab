@@ -1,0 +1,60 @@
+{
+  "restoredSourceFreezeExactMatch": true,
+  "checks": [
+    {
+      "command": "npm run build",
+      "status": "passed",
+      "log": "root-build-final.log"
+    },
+    {
+      "command": "npm test",
+      "status": "passed-after-parent-approved-rerun",
+      "rawSandboxStatus": "EPERM 127.0.0.1; 41/42",
+      "parentLog": "npm-test-approved.log",
+      "rawLog": "npm-test-sandbox-final.log"
+    },
+    {
+      "command": "npm run typecheck",
+      "status": "passed",
+      "log": "root-typecheck-final.log"
+    },
+    {
+      "command": "npm run hd2d:build",
+      "status": "passed",
+      "log": "hd2d-build-final.log"
+    },
+    {
+      "command": "npm run hd2d:typecheck",
+      "status": "passed",
+      "log": "hd2d-typecheck-final.log"
+    },
+    {
+      "command": "npm run hd2d:test",
+      "status": "passed-parent-dedicated-rerun",
+      "tests": 55,
+      "passed": 55,
+      "failed": 0,
+      "exitCode": 0,
+      "log": "worker/hd2d-test-parent.log",
+      "originalPartialEvidence": "worker/hd2d-test-partial.md"
+    }
+  ],
+  "status": "passed",
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T04:32:51.121128+00:00",
+  "summaryJapanese": "復元後の通常ビルド・型検査、HD-2Dビルド・型検査は通過。通常テストは親の限定的な承認付き再実行で42/42通過。HD-2Dテストは委任側の終了ログ欠損を記録し、既存プロセスの終了確認後、親が専用ログ付きで再実行して55/55通過・終了0を確認した。復元後の全凍結ソース・単体HTML・固定ターゲットのハッシュは開始時点と一致。候補の美術ゲートは不合格のため、全検証の通過を美術改善とは扱わない。",
+  "selectedHtmlExactMatch": true,
+  "allFrozenSourcesExactMatch": true,
+  "fixedTargetExactMatch": true,
+  "repositoryTests": {
+    "passed": 42,
+    "failed": 0,
+    "log": "worker/npm-test-approved.log"
+  },
+  "candidateChecks": {
+    "mapsBuild": "passed; worker/build-repair1.log",
+    "hd2dTypecheck": "passed; worker/typecheck-repair1.log",
+    "topology": "worker/topology-repair1.json:0 bad edges,0 zero-area triangles"
+  },
+  "candidateFullValidation": "Not run after failed actual-image art gate; full required checks are on restored selected source."
+}

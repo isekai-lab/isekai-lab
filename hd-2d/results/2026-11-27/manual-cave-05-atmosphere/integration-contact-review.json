@@ -1,0 +1,11 @@
+{
+  "decision": "reject prior integration snapshot before final adoption",
+  "contentId": "cde5951040019ef3",
+  "contactEvidence": "wet-patch-contact.json",
+  "observed": "Upper new wet rock center outside actual raised support; foot patch supported correctly",
+  "requiredRepair": "Remove upper patch or relocate with support-height proof; leave original route/supports untouched",
+  "captureFailure": "First local capture failed #benchmark click actionability default30s; no PNG completed. Preserve manifest, use same protocol with90s interaction wait for software shader initialization.",
+  "sourceSnapshot": "final-integration/",
+  "captureAttempt": "candidate-integration-contact-failure/",
+  "approvalState": "No new automatic approval rejection; own attempted kill found capture process already exited"
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "caseId": "cycle-02-before",
+  "judgments": [
+    {
+      "imageLabel": "candidate:town:landscape:c750f3c047f7cc32:8d4c2320406df1a9",
+      "mapId": "town",
+      "orientation": "landscape",
+      "scores": {
+        "compositionDepth": 2,
+        "materialPixels": 2,
+        "lightingContact": 2,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "The small foreground houses, central canal crossing and raised rear houses create three layers. The wide cobbled apron and exposed diagonal perimeter leave those layers loosely connected.",
+        "materialPixels": "Roof tiles, timber braces and cobbles read as distinct materials. The paving repeats across large areas, and evenly spaced cyan dashes make the canal look patterned.",
+        "lightingContact": "Warm windows and bridge lanterns stand out against cool masonry. The lanterns show little spill on the bridge deck, and the broad paving reads at a nearly uniform value.",
+        "routeReadability": "The central bridge connects two visible banks. Similar values on the deck, landing and retaining walls make the approach to the left-side stairs harder to trace.",
+        "sceneIdentity": "Lit timber houses, market awnings and two bridges establish a canal town. Repeated house fronts and the broad empty apron weaken the sense of a specific waterfront district."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Frame the lower canal with a quay wall and foreground dock edge so the street reads as part of a larger waterfront.",
+        "Carry a distinct paving band across both central bridge landings and up the terrace stairs. Add small lantern pools at the bridge thresholds.",
+        "Break the water dashes into irregular ripple clusters and vary cobble sizes near the quay and storefronts."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "imageLabel": "candidate:town:portrait:c95e77869940cade:8d4c2320406df1a9",
+      "mapId": "town",
+      "orientation": "portrait",
+      "scores": {
+        "compositionDepth": 1,
+        "materialPixels": 2,
+        "lightingContact": 2,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "The bridge and raised roofs provide some layering, but the district sits in a diagonal belt between large blank fields. The broad lower paving ends at a bare edge.",
+        "materialPixels": "Roof tiles, braces and cobbles remain distinguishable. Dense speckling competes with masonry edges at this scale, and canal highlights repeat in regular rows.",
+        "lightingContact": "Warm windows separate the houses from the cool street. Weak shading at wall bases and bridge landings gives the structures little local grounding.",
+        "routeReadability": "The lantern pair clearly marks the central bridge. The stairs and plaza use similar grey patterns, and the right landing reaches the frame edge before its continuation becomes clear.",
+        "sceneIdentity": "Shuttered windows, market awnings and the canal crossing establish an inhabited waterfront. The visible center has few distinctive features beyond the bridge."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Center the portrait framing on the bridge and terrace steps, and use a foreground parapet and a rear roof silhouette to occupy the blank fields.",
+        "Differentiate the bridge deck and stair treads from the plaza with larger pixel clusters and clearer edge values.",
+        "Place a small warm light pool at each bridge approach and darken the wall bases where they meet the paving."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "imageLabel": "candidate:cave:landscape:0bbcc67ff92d7bdb:8d4c2320406df1a9",
+      "mapId": "cave",
+      "orientation": "landscape",
+      "scores": {
+        "compositionDepth": 2,
+        "materialPixels": 1,
+        "lightingContact": 1,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "The stream, left raised ledge and rear cliff establish successive planes. A wide tiled foreground and an exposed floor perimeter flatten the chamber into a stage.",
+        "materialPixels": "The floor repeats rectangular motifs at uniform spacing. Fine vertical striping on the rear wall and simple cones by the stream convey little rock fracture or bedding.",
+        "lightingContact": "Amber lanterns and cyan spill on the stream establish a warm and cool split. The rear wall and freestanding blocks merge into dark silhouettes, obscuring their faces and bases.",
+        "routeReadability": "The brown approach connects the raised left ledge, steps and wooden bridge. Past the bridge, the narrow brown strip blends into the surrounding grey floor.",
+        "sceneIdentity": "A subterranean stream, blue crystals and stalagmites establish a cave. The angular wall and isolated upright blocks have few visible joins or strata tying them into an enclosing rock mass."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Join the rear wall and side blocks with stepped rock shelves and fractured strata, and bring a low rock silhouette into the foreground.",
+        "Replace the repeated floor rectangles with irregular stone clusters that follow the banks and ledge bases.",
+        "Lift the rear rock faces with cool fill and place amber spill across the stair landing and bridge approach to reveal their connections."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "imageLabel": "candidate:cave:portrait:ababf79b1a14b43f:8d4c2320406df1a9",
+      "mapId": "cave",
+      "orientation": "portrait",
+      "scores": {
+        "compositionDepth": 1,
+        "materialPixels": 1,
+        "lightingContact": 1,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "The stream, stairs and rear wall give some height separation, but the enclosure occupies a narrow central belt with large dark fields above and below and a visible floor edge.",
+        "materialPixels": "The rear wall reads as a finely striped plane, the floor repeats pale rectangles, and the blue crystals have broad simple facets.",
+        "lightingContact": "The central cyan water highlight and amber lamp register clearly. The cliff and right-side blocks are dark enough that their surface transitions and ground contacts are difficult to read.",
+        "routeReadability": "The stair flight, brown approach and bridge are traceable across the visible center. The far landing has little separation from the dark bank.",
+        "sceneIdentity": "The stream, crystal cluster and uneven back wall indicate an underground passage. The open perimeter and upright block shapes weaken the enclosed cavern silhouette."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Frame the stair and bridge with a ceiling overhang and near rock shelf, keeping the walking surface clear.",
+        "Show broad rock faces and irregular strata at portrait scale with restrained cool fill and warmer light on the stair treads.",
+        "Extend a continuous, lighter rock shelf from the far bridge landing to establish the next visible stretch of passage."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "imageLabel": "candidate:forest:landscape:d4c03a310a90a651:8d4c2320406df1a9",
+      "mapId": "forest",
+      "orientation": "landscape",
+      "scores": {
+        "compositionDepth": 2,
+        "materialPixels": 2,
+        "lightingContact": 2,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "Foreground trunks partly overlap the river, and the bridge leads toward an elevated ruin at upper right. Evenly spaced trees and broad exposed ground reduce woodland enclosure.",
+        "materialPixels": "Bark bands, crown clusters and bridge planks distinguish the main materials. The crowns repeat rounded forms and the stream repeats bright, regularly spaced dash rows.",
+        "lightingContact": "Tree shadows project consistently toward the right and connect to trunks. Similar illumination across the crossing and raised ruin leaves the destination weakly emphasized.",
+        "routeReadability": "The tan trail leads across the wooden bridge to a visible fork and stairs. The ruin wall masks the final portion of the uphill branch, while the right branch ends on open grass.",
+        "sceneIdentity": "The riverside trail and raised stone ruin suggest a woodland crossing. Sparse undergrowth, uniform tree forms and a simple rectangular wall give the landmark little local character."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Cluster trees and understory along the outer banks, varying crown height and silhouette while keeping both bridge entrances clear.",
+        "Give the upper branch a visible landing and an opening in the ruin wall, then use a modest patch of canopy light to guide the eye from bridge to stairs.",
+        "Replace the stream's evenly spaced dashes with irregular highlights concentrated around rocks and the bridge supports."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "imageLabel": "candidate:forest:portrait:69ed2e241259d015:8d4c2320406df1a9",
+      "mapId": "forest",
+      "orientation": "portrait",
+      "scores": {
+        "compositionDepth": 2,
+        "materialPixels": 2,
+        "lightingContact": 2,
+        "routeReadability": 2,
+        "sceneIdentity": 2
+      },
+      "evidence": {
+        "compositionDepth": "Near trees frame the diagonal stream, with the crossing in the middle and the raised ruin above it. Large blank areas and the exposed lower terrain edge interrupt that depth.",
+        "materialPixels": "Bark, plank railings and foliage are identifiable. Repeated rounded crowns, regular water bands and fine speckling on the stair and path limit surface variation.",
+        "lightingContact": "Shadows beside the central and upper-right trunks share a direction and anchor the trees. The bridge, trail and ruin receive similar light, leaving little focal separation.",
+        "routeReadability": "The bridge and tan path give a clear line into the fork. The upper wall hides where the steps lead, and the right branch reaches the frame edge without a visible destination cue.",
+        "sceneIdentity": "The wooded stream and stone terrace make the setting recognizable. The exposed rectangular ruin and sparse low vegetation leave the crossing generic."
+      },
+      "blockingVisualDefects": [],
+      "nextChanges": [
+        "Use foreground bank vegetation and a staggered rear canopy to frame the bridge-to-ruin diagonal and cover the exposed terrain edge.",
+        "Clarify the uphill tread edges and show the ruin threshold from the fork. Add a small patch of filtered light to the landing.",
+        "Group foliage into varied leaf clusters and concentrate broken water highlights near the banks."
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "notes": [
+    "The six judgments are subjective and based on visible background art in each candidate's own framing. The references anchor artistic principles, with the cave reference used for rock and lighting only."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 1,
+  "startedAt": "2026-11-27T01:47:13.887Z",
+  "executionStatus": "error",
+  "url": "http://127.0.0.1:4310/maps.html",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile"
+  },
+  "measurement": "Headless Chrome software/CPU scene.render wall-time and frame intervals only; not real-phone, GPU, or device performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [],
+  "finishedAt": "2026-11-27T01:47:14.393Z",
+  "error": "browserType.launchPersistentContext: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> <local-path>\n<launched> pid=93861\nCall log:\n\u001b[2m  - <launching> <local-path>\n\u001b[2m  - <launched> pid=93861\u001b[22m\n\u001b[2m  - [pid=93861] <gracefully close start>\u001b[22m\n\u001b[2m  - [pid=93861] <kill>\u001b[22m\n\u001b[2m  - [pid=93861] <will force kill>\u001b[22m\n\u001b[2m  - [pid=93861] exception while trying to kill process: Error: kill EPERM\u001b[22m\n\u001b[2m  - [pid=93861] <process did exit: exitCode=null, signal=SIGABRT>\u001b[22m\n\u001b[2m  - [pid=93861] starting temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=93861] finished temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=93861] <gracefully close end>\u001b[22m\n"
+}

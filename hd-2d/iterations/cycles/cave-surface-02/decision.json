@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-surface-02",
+  "completedAt": "2026-11-28T07:02:06.118Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Fixed-layout material pass: original paving/masonry/wood textures, v1 rejected, one repair adopted after actual landscape/portrait judgment; final6 native views and runtime/source invariants passed. New material-only unlimited policy prepared with3 consecutive non-improved pause. No geometry/editor/NN changes."
+  },
+  "nextAction": "Start new cave-surface-2026-11-28 policy at outer interval9 using accepted7772. Research one rock material-family coherence deficit against fixed same-layout reference; preserve native atlas UV and all geometry/camera/walk data.",
+  "owner": "surface-parent-art-review",
+  "uncertainty": "Bounded floor/masonry/wood gain only, no target parity; scanned-rock/paving style gap and raw stair markings remain. Parent qualitative actual-image review, no independent art score. Real phone not tested.",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "7772d41a9124fe24",
+  "measurement": {
+    "metrics": {
+      "actualCaptures": 10,
+      "finalCaptures": 6,
+      "noncaveByteIdentical": 4,
+      "caveV2ByteIdentical": 2,
+      "geometrySourceFrozen": true,
+      "runtimeGeometryProofPassed": true,
+      "sameCameraSettings": true,
+      "rootTestsPassed": 42,
+      "HDtestsPassed": 65,
+      "artRepairs": 1,
+      "adopted": true,
+      "targetParity": false
+    },
+    "judgment": "adopt",
+    "rationale": "Both raw orientations improve walking-surface/material coherence and replace circuit-like bridge marks with readable wood after one repair. Geometry unchanged, no noncave regression. Adoption is local material gain rather than benchmark convergence."
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/index.html",
+      "sha256": "1eacd11f47749d1cf8b73a0c5a89b3e663f0872b0c005c704543ac82abed7d24",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/report.md",
+      "sha256": "c728c5d8387e6d0bce34d01ce969ffd26da7e89f8379b2ce3cff37f847665746",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/art-review.json",
+      "sha256": "1c78221a95e35659b0913acc915b2a88ca168a68086bf0ff0d198da87778a572",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/art-review-v1.json",
+      "sha256": "a0ced50512707c9a66b5e11bb3af945e7f9b320330d0bba55425f4a2375c7e4d",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/art-review-v1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/comparison.json",
+      "sha256": "737d0f0fdfd7995a24b9f3b581bc2bbc2d2396ab15c9af0255de238ab664d2b5",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/validation.json",
+      "sha256": "cc88ff12ce3fbb9b56751af2030752083bc089819b8181b07b84081d797814df",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/identity.json",
+      "sha256": "8141e0f3aaefa2560ce72c33e6179b778fd78e600b9419d9fc6cb6edb695a4ca",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/frozen-invariant-audit.json",
+      "sha256": "f83523ee3b50e20b61860f12e4d24b1aa29b4b792943e533ec69c383939ebdfe",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/frozen-invariant-audit.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/asset-provenance.json",
+      "sha256": "d2b63f0a3b7ddba019ce0ead79248fe4eada460e4049e94c3d20e26ad0ce0053",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/asset-provenance.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/image-prompts.json",
+      "sha256": "784ec89b583174f078f3f378fa2ab0a2ea306f252c1a5637ad2b031fc9253e19",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/image-prompts.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/research.json",
+      "sha256": "b2965aa19c5a5d11343d02358f69d53c501cf3a720af3b7542e9b658b33158a4",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/launch-policy.json",
+      "sha256": "e8029685d81f6f1bfbab389274be0a67b4afb2e0491bba3c2f459279753ac031",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/launch-policy.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/loop-task.md",
+      "sha256": "8f913448c08c8b8930803cc8ce058a7386799c79c89855d2f4ecc47b53282c79",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/loop-task.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/browser-qa.json",
+      "sha256": "20fef4be84111bd156755709dd774a7618617564d9ad82820401a4b1b7d0aa0d",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/browser-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-surface-02/report-qa.json",
+      "sha256": "74d0bf7f29b361b98e0b469ffa37bb304ca5be0f086d9ad83bd3302431aa9a79",
+      "scorecardPath": "../results/2026-11-28/cave-surface-02/report-qa.json"
+    }
+  ]
+}

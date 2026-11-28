@@ -1,0 +1,62 @@
+{
+  "recordedAt": "2026-11-27T01:32:19.324936+00:00",
+  "scope": "Renderer sources outside allowed files remain fixed",
+  "files": [
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "c5040092af90cd28114af941e5d3a42f4c22e2391498b12b9cfd11454e1b8a82"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "hd-2d/src/entries/characters.ts",
+      "sha256": "3b31e51da6f57c26f7556ed7d9c892cbc7ecc0348f4f40867be164dd0254cbb8"
+    },
+    {
+      "path": "hd-2d/src/entries/index.ts",
+      "sha256": "c68d41a6d772db4a27d0572353469b1cdc8ab90eba00a2d4c2b5e854e61f109f"
+    },
+    {
+      "path": "hd-2d/src/entries/maps.ts",
+      "sha256": "af7d2d56823b2d485635f8f2c53d3f129babf7ee7e4858aab042373d275bdacd"
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "sha256": "efaea6cff2bfca08b1879795c4e68363f020f3f1af54b97d3319f75cb8427628"
+    },
+    {
+      "path": "hd-2d/src/common/settings.ts",
+      "sha256": "269313774cf28c1682d1773206b8986917574f7b406158c0fb959bb0543383d6"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "594812fdcd911e02289f4283725d9597395ccc71ed25dcb78501bd6e4a8a4245"
+    },
+    {
+      "path": "hd-2d/src/common/benchmark.ts",
+      "sha256": "a209239cb07779cb0f7f291997dcc6c4726de01dba6252ada268bf1204a6f6c0"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "ce5d146b9392fadf5e82e3db09d6d7bf699df69f441bfeb124db33ded93e9595"
+    },
+    {
+      "path": "hd-2d/src/fixtures/walk-course-visual.ts",
+      "sha256": "e85d06226d48b51ecca058e07cf92ac68d07d2c9b5ffbff1a5d383316b635f42"
+    },
+    {
+      "path": "hd-2d/src/fixtures/walk-course.ts",
+      "sha256": "50960951015d8e7154c1eecb44b95e28e20fdb486c59d32aeb65fb400cbbf9e7"
+    },
+    {
+      "path": "hd-2d/src/characters/visual.ts",
+      "sha256": "1eae25bbbd94159ce5e28fe9f5a0110e1ab9bbc7430e4b86361aab9ec2c88255"
+    },
+    {
+      "path": "hd-2d/src/characters/controller.ts",
+      "sha256": "2ce581d830c0091decfae884a2646d3e4b48efff47cfe04ec5ab48c37cf60bde"
+    }
+  ]
+}

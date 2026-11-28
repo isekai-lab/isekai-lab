@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-11-28T07:44:33.563127+00:00",
+  "artVerdict": "reject",
+  "adoptionGateRun": false,
+  "root": {
+    "build": true,
+    "typecheck": true,
+    "testsPassed": 42,
+    "testLog": "qa/root-test-approved.log"
+  },
+  "hd2d": {
+    "fullBuild": true,
+    "typecheck": true,
+    "testsPassed": 65,
+    "testLog": "qa/hd-test-repair1.log",
+    "isolatedMapsHtmlMatchesFrozenCandidate": true
+  },
+  "captures": {
+    "nativeRenderer": "Chrome ANGLE/Metal",
+    "protocol": 3,
+    "caveViewsPerCandidate": 2,
+    "caveGeometryMatchesBaseline": true,
+    "baselineControlsReused": 4,
+    "newControlViews": 0
+  },
+  "browser": {
+    "nativeCaveOnly": true,
+    "uiRebuildDisposalAndCharactersRegressionRun": false,
+    "realMobileDeviceTested": false
+  },
+  "operations": {
+    "rootTests": "Initial npm test hit listen EPERM on 127.0.0.1. The narrow auto-reviewed same test run passed.",
+    "nativeCapture": "Initial loopback server hit listen EPERM on 127.0.0.1:4337. Narrow auto-reviewed Chrome native capture passed for both candidates with chromiumSandbox enabled.",
+    "selection": "The ordinary accepted maps.html did not need to be overwritten or restored. Builds ran in isolated scratch trees.",
+    "track": "This check record supports a rejected art outcome. Full adoption-only capture and browser gates were not run."
+  }
+}

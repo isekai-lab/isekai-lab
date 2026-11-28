@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-stone-colors-01",
+  "owner": "parent-art-review",
+  "question": "Can intrinsic color variation by stone (offwhite/gray/ochre) approach the fixed target more clearly than normal-map or lighting adjustments?",
+  "baseline": "d81b1030ed5b5f2b color-only photo floor; preserved09ab default and fixedlight controls.",
+  "evaluationBasis": "stone-cell-color-v1/fixedgeometry-UV-light-camera/nativeMetal/static0/DPR1/protocol3",
+  "decisionRule": "One floor-family imagegen edit of originalCC0 photo, at most1 visual repair. Distinguishable stone-sized colors, medium value/temperature variation, preserve cracks/shape/scale and irregular adjacency; avoid confetti, repeated colored spots, checkerboard, painted light. Compare samephoto color vs palette under same lighting, rawtexture plate and wholemap both orientations. No normals/gloss/parallax/newobjects. Verify old color2+raw2+noncave4+legacyfixedlit2 byteidentity, geometry/UV/sourcefreeze, build/tests and offlinePC/mobile. Adopt only from visible art evidence; no automatic runner restart. Rock palette follows after floor gain, separate atlas-preserving work.",
+  "nextAction": "次は岩の灰色・茶色と明暗のまとまりへ広げる。岩のUVアトラスと既存の断面位置を保ち、色を細かな汚れではなく断面単位で変える。床の成果を固定した上で岩だけの前後を比較する。艶・物体配置・光の追加や自動ループ再開は行わない。",
+  "status": "finished",
+  "startedAt": "2026-11-28T11:26:18.036Z",
+  "events": [
+    {
+      "type": "started",
+      "at": "2026-11-28T11:26:18.036Z",
+      "owner": "parent art/assets/research; terra scoped palette integration",
+      "operation": "Edit original CC0 floor photo using builtin imagegen into cell-level offwhite/gray/ochre palette; integrate opt-in floorStudy=palette and capture actual images."
+    },
+    {
+      "type": "finished",
+      "at": "2026-11-28T11:57:58.347Z",
+      "operation": "石ごとの白・灰・黄土色を写真由来の素材で描き分け、同じ光・形で実描画比較。両画角で色のまとまりが読めるため次の床制作基準に採用。配置・照明・法線・艶は変更せず、旧10画面との一致を確認。",
+      "verdict": "adopt"
+    }
+  ],
+  "finishedAt": "2026-11-28T11:57:58.347Z",
+  "verdict": "adopt"
+}

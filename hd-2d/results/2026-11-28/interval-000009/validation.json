@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-11-28T07:32:12.663014+00:00",
+  "allRequiredChecksPassed": true,
+  "root": {
+    "build": true,
+    "typecheck": true,
+    "testCount": 42,
+    "testLog": "qa/root-test-approved.log"
+  },
+  "hd2d": {
+    "fullBuild": true,
+    "typecheck": true,
+    "testCount": 65,
+    "testLog": "qa/hd-test-repair1.log",
+    "isolatedDist": true,
+    "isolatedMapsHtmlSha256": "c71827c4e403985dfec46e358bb5a442b0c3db3ddafcf48afc65be11e3e9a44c"
+  },
+  "captures": {
+    "protocol": 3,
+    "nativeBrowser": "Chrome ANGLE/Metal",
+    "finalViews": 6,
+    "acceptedCaveViewsReusedFromVisualGate": 2,
+    "noncaveViewsByteIdentical": 4,
+    "geometryBindingMatchesBaseline": true,
+    "frozenSourcesVerified": 36
+  },
+  "browser": {
+    "passed": true,
+    "checkCount": 5,
+    "realMobileDeviceTested": false,
+    "receipt": "qa/browser-qa.json"
+  },
+  "operations": {
+    "rootTest": "Sandbox EPERM on 127.0.0.1; approved exact npm test rerun passed.",
+    "nativeCapture": "Sandbox EPERM on 127.0.0.1:4329; narrow auto-reviewed steps passed. Chrome sandbox enabled, no unsafe bypass. Protocol 3 copied from cave-surface-02 with only chromiumSandbox explicitly enabled in its launch options.",
+    "pass1IsolatedTests": "Canceled on v1 rejection. Required final tests ran on the separate frozen v2 source.",
+    "distBeforeAdoption": "Regenerated during final verification; bytes exactly match frozen candidate. Preserved existing file.",
+    "independentArtScoreObtained": false
+  }
+}

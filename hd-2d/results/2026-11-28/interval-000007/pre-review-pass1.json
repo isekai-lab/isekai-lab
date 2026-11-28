@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:11:24.971532+00:00",
+  "judgment": "reject-first-pass",
+  "imagesOpened": [
+    "candidate-pass1/cave-standard-landscape.png",
+    "candidate-pass1/cave-light-portrait.png"
+  ],
+  "observations": [
+    "Upper void replaced by textured solid, but front rim appears as a huge diagonal beam/facade; ceiling does not read as an interior arch.",
+    "Landscape black triangular region behind route remains; portrait black wedge persists below the diagonal edge.",
+    "Left foreground shell descends as an exposed slab-like side, with a small bottom-left black cutout; broad repeating wall texture dominates.",
+    "Actor and route largely remain visible, but upper lantern and masonry partly masked. No admissible target-form/depth gain."
+  ],
+  "repair1": "Move/raise the front rim out of both frozen frusta so cameras view inside the cavern, resolve the rear-closure culling/coverage gap, retain thick connected profiles; no scan relief until actual enclosed-space gate.",
+  "sourceCorrespondence": {
+    "captureContentId": "50db76eb59975394",
+    "frozenHtmlContentId": "c41515c749a14667",
+    "status": "mismatch; snapshot is post-readiness perimeter UV correction, not exact captured build",
+    "scope": "Pass1 actual two PNGs are consistent with each other and valid for qualitative rejection. Its saved HTML/source are labeled post-pass1; do not claim exact reconstruction. Final repair source/HTML/capture identity must match before completion."
+  }
+}

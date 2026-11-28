@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-11-28T08:35:08.723137+00:00",
+  "accepted": {
+    "path": "hd-2d/results/2026-11-28/interval-000011/source-freeze/maps.html",
+    "sha256": "c71827c4e403985dfec46e358bb5a442b0c3db3ddafcf48afc65be11e3e9a44c",
+    "contentId": "616d8003873f7cd9"
+  },
+  "observed": {
+    "path": "hd-2d/dist/maps.html",
+    "sha256": "5fd90858e6b9f76a180a1a089800e32677aac7a34bd31d49d7cfc6b868daf79f",
+    "contentId": "41b3223aeb21441e",
+    "mtime": "2026-11-28T08:28:17.845551+00:00",
+    "bytes": 45373106
+  },
+  "protectedSourceAndTargetMatch": true,
+  "parentBuildDestination": "isolated scratch worktree",
+  "workerReportedNoDistWrite": true,
+  "ordinaryDistOverwriteAuthorized": false,
+  "action": "Preserve externally changed ordinary output. Hold capture until the adopted ordinary preview is reconciled. No visual verdict."
+}

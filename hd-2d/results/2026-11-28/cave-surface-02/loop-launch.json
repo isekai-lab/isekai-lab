@@ -1,0 +1,27 @@
+{
+  "startedAt": "2026-11-28T07:02:31.587588+00:00",
+  "launcherPid": 98209,
+  "log": ".local/hd2d-continuous/surface-resume-20261128-160231.log",
+  "unlimited": true,
+  "maxConsecutiveUnimproved": 3,
+  "policyId": "cave-surface-2026-11-28",
+  "acceptedContentId": "7772d41a9124fe24",
+  "launchEnvironment": {
+    "artifactCompatibilityFlag": "1",
+    "invokes": "Codex, not Claude Code/extension",
+    "claudeSettings": "not modified; Claude-only settings requirements in provider README do not apply to this Codex launch"
+  },
+  "command": [
+    "npm",
+    "run",
+    "hd2d:continuous",
+    "--",
+    "resume",
+    "--acknowledge-incomplete",
+    "interval-000008",
+    "--reason",
+    "Prior geometry interval8 audited and closed unknown; frozen1510 restored before manual material study. Surface02 now visibly adopted7772 with fixed layout,6 native views, source/runtime invariants and all checks passed. User conditional unlimited material-only authorization applies.",
+    "--next",
+    "Read cave-surface-02 index/art-review/comparison and new cave-surface-2026-11-28 policy. From adopted7772, inspect fixed same-layout reference; fresh Japanese primary-source research then ONE cave rock material-family coherence experiment. Only helper+new versioned textures; native atlas UV, geometry/counts/placement/camera/walk/raw rendering fixed. Keep default accepted HTML while probing. Actual cave2 review, max1 repair, adopt/reject/report+progress; no editor/NN/enclosure work."
+  ]
+}

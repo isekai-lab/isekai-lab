@@ -1,0 +1,18 @@
+{
+  "researchedAt": "2026-11-28T03:45:51.082289+00:00",
+  "phase": "evidence-directed repair1 after actual2PNG gate",
+  "query": "背景 岩 崖 描き方 大きい形 小さい形 シルエット 増山修",
+  "openedPrimaryPage": {
+    "url": "https://ichi-up.net/2015/044",
+    "ownerType": "Japanese original MUGENUP/いちあっぷ written drawing demonstration",
+    "technique": "Separate broad silhouette/volume from small surface relief; variation in volume cannot be replaced by one repeated surface pattern.",
+    "adaptation": "Keep an enclosing support volume but move it back and give visible surface smaller coherent natural form from existing authored scan geometry; preserved UVs prevent stretching procedural facade detail. This 3D method is our hypothesis, not claimed by source."
+  },
+  "reject": [
+    "Search returned third-party-hosted book PDFs of unclear hosting provenance: not opened or used.",
+    "No cast-shadow or lighting adaptation during raw stage.",
+    "No change in camera, target or original palette assets."
+  ],
+  "evidence": "pre-review-pass1.json and candidate-pass1/ actual images",
+  "newFinding": "No new validated engine method; repaired interpretation of form-first principle. Pass1 had connectivity but failed natural contour/material scale."
+}

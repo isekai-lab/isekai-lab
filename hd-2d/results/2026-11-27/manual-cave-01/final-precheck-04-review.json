@@ -1,0 +1,11 @@
+{
+  "decision": "select material intervention; repair rock face culling before delivery",
+  "progress": [
+    "Generated slate albedo gives visible coherent stone planes rather than generic untextured solids",
+    "Bridge-to-stair-to-crystal route is visible, portrait framing retained",
+    "Local light and surface separation are stronger than precheck03"
+  ],
+  "remainingBlockingDefect": "Rock masses render as open/hollow shells from actual camera, including near framing and both wall sides. Source normal-dot checks were insufficient; verify actual side/cap front-face culling.",
+  "boundedNext": "One rock-face/cap culling repair only; preserve geometry, camera, light and selected texture.",
+  "formalArtScores": null
+}

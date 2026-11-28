@@ -1,0 +1,5 @@
+{
+  "reason": "Clay must share neutral material response; original per-family ambientColor was retained and made rock brighter than equally-colored paving. Clear ambientColor for clay only to avoid confounding geometry comparison.",
+  "scope": "clay branch only; key/fill, raw/lit/normal unchanged. No extra art parameter search.",
+  "rerender": "All final views recaptured from one corrected frozen HTML; previous12 kept in preflight-v2."
+}

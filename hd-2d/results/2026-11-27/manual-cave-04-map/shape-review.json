@@ -1,0 +1,30 @@
+{
+  "decision": "Keep actual-map rock/material stage for lighting pass",
+  "imagesInspected": [
+    "shape/cave-standard-landscape.png",
+    "shape/cave-light-portrait.png"
+  ],
+  "visibleProgress": [
+    "Unequal broad rock groups replace the repeated perimeter panel/ridge row",
+    "Quieter floor and slate/stone families visibly transfer to the real map",
+    "Bridge/actor/stair/destination remain visible; no new major occlusion, hollow cap or unsupported rock observed"
+  ],
+  "remainingIssues": [
+    "Broad rock masses remain simple and dark under old light; lighting step pending",
+    "Portrait far-left platform/crystal crop is inherited from unchanged baseline camera"
+  ],
+  "captureConditions": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "sameViewportSettingsCameraTime": true
+    }
+  ],
+  "nextAction": "Complete focal/crossing light grouping after required browser/Node dependency repair.",
+  "formalArtScores": null
+}

@@ -1,0 +1,19 @@
+{
+  "verdict": "defer",
+  "operationalStatus": "complete finite material study; art adoption deferred",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "3779bbab3ea0c571",
+  "variants": {
+    "density": "068cc184958aed06",
+    "palette": "6448c15a2a47cd64",
+    "source": "3b91b9f929d73f0e",
+    "sourceCalibrated": "3779bbab3ea0c571"
+  },
+  "basis": "fixed-layout-material-v1/nativeMetal/protocol3/static0/DPR1/raw",
+  "geometryChanged": false,
+  "defaultSourceAdopted": false,
+  "scores": null,
+  "generatedImagesRole": "reference only, not runtime gain or albedo truth",
+  "noncaveControls": "source-onlyD four PNGs byte-identical; final calibration captured cave-only",
+  "nextAction": "Keep automation stopped. In a finite fixed-layout study, specify stone-paving versus earth/rock/wood material roles on existing surfaces, author a coherent original texture set using the neutral target as appearance reference, compare actual renders by material and actor-relative feature scale. Do not move/add objects or start editor work."
+}

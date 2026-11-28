@@ -1,0 +1,38 @@
+{
+  "sourceAndBuiltHtml": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "matches": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "matches": true
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "matches": true
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "matches": true
+    },
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "matches": true
+    },
+    {
+      "path": "hd-2d/dist/maps.html",
+      "matches": true,
+      "noPrivateHomePath": true
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-04-map/maps.html",
+      "matches": true,
+      "noPrivateHomePath": true
+    }
+  ],
+  "comparisonLocalLinks": {
+    "checked": 26,
+    "missing": []
+  }
+}

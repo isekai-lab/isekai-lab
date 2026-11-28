@@ -1,0 +1,73 @@
+{
+  "preview": [
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "workspace-write",
+      "exitCode": 1,
+      "failure": "listen EPERM: operation not permitted 127.0.0.1:4310"
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "single narrow require_escalated automatic review",
+      "result": "approved; localhost server listening at 127.0.0.1:4310"
+    }
+  ],
+  "baselineCapture": [
+    {
+      "command": "PLAYWRIGHT_MODULE=/tmp/hd2d-playwright/node_modules/playwright-core node hd-2d/scripts/visual-capture.mjs --url http://127.0.0.1:4310/maps.html --output hd-2d/results/2026-11-27/interval-000003/baseline",
+      "result": "Failed at browser launch before any captures; SIGABRT and kill EPERM",
+      "evidence": "baseline-launch-failure.json",
+      "next": "single narrow parent-owned auto-reviewed Chrome capture"
+    },
+    {
+      "sandbox": "single narrow automatic review approved",
+      "result": "success",
+      "captures": 6,
+      "manifest": "baseline/manifest.json"
+    }
+  ],
+  "rootChecks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm test",
+      "exitCode": 1,
+      "reason": "localhost serve tests EPERM in sandbox; other tests passed"
+    },
+    {
+      "command": "npm test",
+      "sandbox": "narrow automatic review approved",
+      "exitCode": 0,
+      "tests": 42
+    }
+  ],
+  "candidateCapture": {
+    "sandbox": "single narrow automatic review approved; only local Chrome/localhost capture, no external reviewer",
+    "status": "success",
+    "manifest": "candidate/manifest.json",
+    "captures": 6
+  },
+  "independentEvaluation": {
+    "result": "automatic review explicitly denied",
+    "evidence": "evaluation-blocker.json",
+    "retriesAfterDenial": 0
+  },
+  "candidateReviewInvocations": 0,
+  "restoration": "Only owned sources restored after candidate-hash guard; no adoption.",
+  "previewShutdown": {
+    "method": "Ctrl-C to interval-owned exec session",
+    "exitCode": 130,
+    "result": "stopped after local captures"
+  },
+  "trackedOperation": {
+    "start": "unique interval-000003 registered",
+    "halt": "waiting through supported CLI; generated state/scorecard/events only",
+    "finish": "not invoked: independent measurement remains blocked"
+  }
+}

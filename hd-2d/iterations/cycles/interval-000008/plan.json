@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000008",
+  "owner": "cave-policy-parent",
+  "question": "Can one bounded carved solid wall-to-ceiling corner with attached narrow ledge establish supported enclosure behind the raised landing while preserving both raw camera routes?",
+  "baseline": "Verified1510c7404088c3fc;14 hashes plus HTML match; six initial captures explicitly reused.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent opens actual2 cave PNGs. Reject floating/open panels, repeated facade, unsupported joins or occluded actor/stair/bridge. Adopt only visible local form/contact gain in both views, six final captures, unchanged4 controls and required checks. No score or target parity.",
+  "nextAction": "Build one carved solid corner behind raised landing, inspect both frozen raw cave views before extension."
+}

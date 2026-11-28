@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-11-28T05:32:14.003081+00:00",
+  "frozenSources": [
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/generated/rock-face-01-data.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/generated/boulder-01-data.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/scripts/import-cave-rock.mjs",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/tests/cave-winding.test.ts",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01_1k.gltf",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01.bin",
+      "matchesInitial": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/textures/boulder_01_diff_1k.jpg",
+      "matchesInitial": true
+    }
+  ],
+  "sourceMatches": 14,
+  "htmlSHA256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+  "root": {
+    "build": 0,
+    "typecheck": 0,
+    "testsPassed": 42
+  },
+  "hd2d": {
+    "build": 0,
+    "typecheck": 0,
+    "testsPassed": 56
+  },
+  "progressFocusedTestsPassed": 7,
+  "currentArtResult": "same retained1510; no new art produced by audit",
+  "automatedArtStatus": "not restarted; outerwaiting preserves incomplete8; innerstopped",
+  "browserQA": {
+    "checks": [
+      {
+        "name": "stopped and selected initial source shown",
+        "passed": true
+      },
+      {
+        "name": "rejected latest trial explicitly labeled",
+        "passed": true
+      },
+      {
+        "name": "baseline image and target loaded",
+        "passed": true
+      },
+      {
+        "name": "mobile body fits viewport",
+        "passed": true
+      },
+      {
+        "name": "audit report images loaded",
+        "passed": true
+      }
+    ],
+    "errors": [],
+    "url": "http://127.0.0.1:62948/iterations/index.html"
+  }
+}

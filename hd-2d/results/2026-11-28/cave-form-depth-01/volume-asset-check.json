@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-28",
+  "asset": {
+    "id": "boulder_01",
+    "name": "Boulder 01",
+    "author": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "metadataUrl": "https://api.polyhaven.com/info/boulder_01",
+    "filesUrl": "https://api.polyhaven.com/files/boulder_01"
+  },
+  "download": {
+    "root": ".local/repos/docs/cave-volume-assets/boulder_01",
+    "gltf": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boulder_01/boulder_01_1k.gltf",
+      "publisherMd5": "26e2eef4a1f68c9557c65cd375b21d6c",
+      "sha256": "51487934db898b4c24072780a451e34eca5c02e3ada24a62bbc600bbc4019e92"
+    },
+    "binary": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/boulder_01/boulder_01.bin",
+      "publisherMd5": "27a19fa031d8b4c3a09261f19c444dc5",
+      "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+    },
+    "diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boulder_01/boulder_01_diff_1k.jpg",
+      "publisherMd5": "25f8a843f13369d56d37f49db05ea8c3",
+      "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8"
+    },
+    "publisherMd5Verified": true
+  },
+  "gltf": {
+    "nodes": 1,
+    "nodeTransforms": [{ "name": "boulder_01", "translation": [0, 0, 0], "rotation": [0, 0, 0, 1], "scale": [1, 1, 1] }],
+    "meshes": 1,
+    "primitives": 1,
+    "materials": 1,
+    "bounds": { "min": [-0.7481597066, -0.0736429691, -0.9484404922], "max": [0.5239759088, 0.9301872253, 0.881893754] }
+  },
+  "topology": {
+    "positionMergePrecision": 0.00001,
+    "positions": 67042,
+    "uniquePositions": 33063,
+    "faces": 66122,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "edgeIncidence": { "2": 99183 }
+  },
+  "decision": "fit: closed, manifold volumetric boulder; preferable to Rock Face 01 for isolated support/foreground masses. No integration decision or source change was made."
+}

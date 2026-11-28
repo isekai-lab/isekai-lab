@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T10:49:20.331Z",
+  "executionStatus": "success",
+  "url": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Fixed-geometry cave raw/clay/ordinary-light/normal diagnostics; actual mode and preset are in exported rendering metadata; no shadow/fog/post. Other maps lit regression controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:49:42.578Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:49:59.838Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "rawImage": "town-standard-landscape-raw.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:14.770Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "rawImage": "town-light-portrait-raw.png",
+      "report": "town-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:30.082Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "rawImage": "forest-standard-landscape-raw.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:45.233Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "rawImage": "forest-light-portrait-raw.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:51:00.149Z"
+    }
+  ],
+  "finishedAt": "2026-11-28T10:51:00.151Z"
+}

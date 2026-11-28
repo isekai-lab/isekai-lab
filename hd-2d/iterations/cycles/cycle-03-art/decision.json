@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cycle-03-art",
+  "completedAt": "2026-11-26T18:27:17.213Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Researched Japanese primary sources and character-art transfers; implemented cave candidate, rejected oversized-pattern pre-review, repaired and evaluated six views once, rejected final candidate and restored selected baseline; prepared unbounded outer runner and verified live search."
+  },
+  "nextAction": "Continue existing-map art work under art-priority.md. Selected source is974ba74f8e1dd6de; cycle03 candidate rejected. Do not repeat texture-only repair. Plan a substantial cave foreground/middle/focal composition and continuous enclosure, using deliberate reframing as a new basis if necessary; preserve original navigation and fixed benchmark history. Fresh Japanese primary-source research and character-art process transfer are required during ideation.",
+  "owner": "continuous-parent",
+  "uncertainty": "Subjective ordinal scores; no causal art/skill superiority claim. Four non-cave PNGs identical, but one scored differently. Continuous live smoke verified research only; indefinite art production starts after this receipt.",
+  "baselineId": "974ba74f8e1dd6de",
+  "candidateId": "650f036a3c631305",
+  "bestComparable": "No reliable overall rank; keep selected accepted baseline974ba74f8e1dd6de. Candidate650f036a3c631305 rejected.",
+  "measurement": {
+    "metrics": {
+      "scale": "ordinal0–4 mapped to0–100; higher is better, not a quality percentage",
+      "meanScoreBefore": 46.666666666666664,
+      "meanScoreAfter": 45.833333333333336,
+      "caveScoresBefore": [
+        45,
+        40
+      ],
+      "caveScoresAfter": [
+        45,
+        40
+      ],
+      "caveMaterialScores": [
+        1,
+        1
+      ],
+      "artTarget": "not met",
+      "candidateHtmlBytesDelta": 1934,
+      "otherMapPngs": "4/4 identical",
+      "selectedContentId": "974ba74f8e1dd6de"
+    },
+    "judgment": "reject",
+    "rationale": "Cave material and composition remained at baseline; no independent criterion gain. Preserve art failures, restore baseline, and choose a substantially different art hypothesis rather than counting technical completion as improvement."
+  },
+  "verdict": "reject",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/README.md",
+      "sha256": "03965e32afee489c6d11f6eae651fa9c209fc0c223e5995b91f4adf8d56d33bf",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/README.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/comparison.json",
+      "sha256": "4a3c2bfcf13e7ab449b5403f22418766edc33c44d7182af79ab367c634e65ae6",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/measurements.json",
+      "sha256": "88ea173406ab07c936a41647f83d32e681c73d2314998c1da94bb1ae09831277",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/measurements.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/research.json",
+      "sha256": "283427cc9b35240e0211db775b3c1c19c337177b5825f8e4f0d70505440fea04",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/research-repair.json",
+      "sha256": "a59f41ce6c20393a9fc2f8c0c27eee500e447b2ea97eebe6221157696c348f1b",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/research-repair.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/art-gap-assessment.json",
+      "sha256": "2bbe663320d7bcc9f2e6dcf5fcc05edc46cf63a71dce67871b31775bcfe26112",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/art-gap-assessment.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/pre-review-01.json",
+      "sha256": "adef1b7f3999b15817dda12cfe063d188635a98e732062f6a7d09d0882df1678",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/pre-review-01.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/parent-review.json",
+      "sha256": "786aeeebeee87843bd806614922de76c4b7e2c2b6eb6e1409ce557eadf564659",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/parent-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/runner-live-smoke.json",
+      "sha256": "58e12161e33f663cdf99387e01fd342d08bd554492e63023ebecf4f2d7a5ded5",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/runner-live-smoke.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/validation.json",
+      "sha256": "3f93a1afa7908b578432a093cee17b2c42418ad58b302a200fbfc272cccf48a9",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/source.json",
+      "sha256": "f9fbc10e44c1052db692ec5e1f3fe87a3d60c73c204ab040b9796d20eb136b89",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/source.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-03-art/evidence-index.json",
+      "sha256": "d5e67c28025763bd828083a3a4ff798ba1ae81fca2fcf3bac1fcac9c7138560c",
+      "scorecardPath": "../results/2026-11-27/cycle-03-art/evidence-index.json"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T03:59:58.506453+00:00",
+  "provider": {
+    "expectedHEAD": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "actualHEAD": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "clean": true
+  },
+  "priorReceiptReadOnly": "interval-000004 receipt.json and result.json read; completed/rejected, nextAction carried forward; no outer writes",
+  "implementationOwner": "terra_worker /root/rear_rock_blockout; parent owns captures/art decision/report/lifecycle",
+  "operations": [
+    {
+      "command": "npm run hd2d:preview",
+      "status": "sandbox EPERM 127.0.0.1:4310",
+      "session": 88947
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "status": "narrow require_escalated approved; running localhost only",
+      "session": 21303
+    },
+    {
+      "command": "protocol3 cave capture --url http://127.0.0.1:4310/maps.html --output interval-000005/candidate --maps cave",
+      "approval": "narrow require_escalated approved, existing prior helper SIGABRT inspected",
+      "session": 5345,
+      "status": "success;2 actual cave PNGs inspected by parent; pass1 rejected"
+    },
+    {
+      "command": "protocol3 nativeMetal cave2 repair1",
+      "status": "success;2 cave images inspected, repair1 rejected",
+      "session": 41577
+    },
+    {
+      "command": "protocol3 nativeMetal town,forest4 controls",
+      "status": "success;6 final captures total,4 controls byte-identical"
+    },
+    {
+      "command": "Stop owned preview with Ctrl-C",
+      "session": 21303,
+      "scope": "only this interval localhost preview"
+    },
+    {
+      "command": "npm test",
+      "owner": "terra_worker",
+      "status": "sandbox EPERM localhost;41/42, handed to parent"
+    },
+    {
+      "command": "npm test > worker/npm-test-approved.log",
+      "owner": "interval parent",
+      "sandbox": "narrow require_escalated auto-review approved",
+      "status": "passed42/42",
+      "exitCode": 0,
+      "session": 57273
+    },
+    {
+      "command": "npm run hd2d:test",
+      "owner": "terra_worker",
+      "status": "partial TAP output; nested exec session_id discarded so exit unknown; process observed ended by worker; not counted as pass",
+      "evidence": "worker/hd2d-test-partial.md"
+    },
+    {
+      "command": "npm run hd2d:test > worker/hd2d-test-parent.log",
+      "owner": "interval parent",
+      "status": "running with dedicated log; rerun justified by missing terminal exit evidence after original ended",
+      "session": 89693
+    },
+    {
+      "command": "read-only process inspection filtered to own HD2D test and PID30132 children",
+      "sandbox": "narrow require_escalated auto-review approved",
+      "status": "one parent test process30103/30126 and active foundation.test.ts30132 building with child30934; no overlapping original test process observed; no signals sent; build lock left intact"
+    },
+    {
+      "command": "parent HD2D test session89693 completion",
+      "status": "exit0;55/55 pass;166294.791083ms",
+      "log": "worker/hd2d-test-parent.log"
+    }
+  ],
+  "documentationNotes": [
+    "hd-2d/iterations/README.md absent; correct lifecycle documentation is hd-2d/visual-loop/iteration-README.md.",
+    "Private provider optional japanese-tech-writing/yomiyasu unavailable per setup; no installation. Direct Japanese report review.",
+    "Read local Mac runtime guide; no Claude Code or extension launched and no global settings modified.",
+    "Read i-have-adhd writing guidance for outcome/next-action-first report; final controller schema remains authoritative."
+  ],
+  "baselineReuse": {
+    "allFrozenSourceHashesMatch": true,
+    "standaloneHtmlMatches": true,
+    "contentId": "1510c7404088c3fc",
+    "initialAndPreviousSelectedSame": true
+  },
+  "outerControllerTouched": false,
+  "artGate": {
+    "pass1": "reject",
+    "reasons": [
+      "broad slope dominates landscape",
+      "portrait black wedge/exposed diagonal edge"
+    ],
+    "repairsRequested": 1,
+    "scanReliefAdded": false,
+    "repair1": "reject",
+    "repairsUsed": 1,
+    "repair2NotUsed": "Both actual projections still fail primary form criteria; more boundary or grid tweaks would repeat the same failed broad-sheet method. Terminate and change spatial construction hypothesis."
+  },
+  "finalControlsParentOpened": true,
+  "controls": "town/forest landscape/portrait4 PNGs byte-identical",
+  "diagnostic": {
+    "command": "ps filtered for own HD2D tests",
+    "status": "sandbox ps EPERM; no escalation/rerun of ps; worker independently reported original process no longer present"
+  },
+  "finalValidation": "All required checks passed on restored selected source. Exact initial sources/HTML/target verified after final tests.",
+  "sourceSelected": "1510c7404088c3fc",
+  "skillDecision": "Retain skill v0.4; local failure recorded, no generalized skill success or unsupported rule change."
+}

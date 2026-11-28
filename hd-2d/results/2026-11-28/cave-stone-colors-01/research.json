@@ -1,0 +1,41 @@
+{
+  "recordedAt": "2026-11-28",
+  "queries": [
+    "site.tips.clip-studio.com/ja-jp 石畳 色 石 描き方 メイキング",
+    "site.cgworld.jp 背景 石 色 バリエーション マテリアル メイキング",
+    "岩 描き方 灰色 茶色 色の変化 メイキング"
+  ],
+  "sources": [
+    {
+      "url": "https://c1upp.info/how-to-drawing-rock-2",
+      "creator": "0.1 / 0.1up project",
+      "read": true,
+      "method": "Organize color by coherent faces and keep plane count readable before finer edges; own Japanese artist process.",
+      "adaptation": "Borrow coherent unit-sized color groups; apply user's intrinsic per-stone color hypothesis to albedo, not a new light direction. No artist imagery reused.",
+      "limits": "Their same-facing-plane lighting procedure is not evidence for our specific 3-color mineral palette or for Octopath implementation."
+    },
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "creator": "出雲寺ぜんすけ",
+      "read": true,
+      "method": "Consult actual object photographs and background art, with structural masses before details.",
+      "adaptation": "Use licensed photo as edit target, our fixed own paintover only for color/material guidance.",
+      "limits": "Palette-specific search snippet could not be located in readable text, so not cited as direct proof."
+    },
+    {
+      "url": "https://note.com/utsurone_towa/n/n1001bd1916ce",
+      "creator": "灯和-トワ-",
+      "read": true,
+      "used": false,
+      "reason": "Search snippet suggested cobblestone color technique, but readable article text did not expose that section. No technique inferred."
+    }
+  ],
+  "negativeFindings": [
+    "First Japanese query also returned automatic translations without Japanese author evidence and paid brush assets. Neither was used or purchased."
+  ],
+  "selectedHypothesis": "User's observation: distinguish cool/warm and lighter/darker stones as coherent cells, not whole-surface tint or repeating noisy flecks.",
+  "frozen": "No light/normal/gloss/geometry/UV/camera changes. Floor first, then atlas-safe rock palette only after actual floor evidence.",
+  "characterTransfer": "Existing read-only character method of coherent color masses at actor scale; no character files/artwork/evaluations changed.",
+  "provider": "Pinned HEAD matches1f2866; preexisting dirty iterative-development-loop note unchanged from earlier turn and not relied upon.",
+  "independentReview": "Prior automatic review rejected external image-review route; not retried. Parent actual-image review, no invented score."
+}

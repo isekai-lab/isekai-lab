@@ -1,0 +1,56 @@
+{
+  "recordedAt": "2026-11-28T11:45:23.555073+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "root-build",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/root-build.log",
+      "sha256": "cf161ca03334a9af9bb31017d236d3d61591c1470e491126368d10bc02e36ae4"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f"
+    },
+    {
+      "name": "root-tests",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/root-tests.log",
+      "sha256": "21ec1f2cdde4b00699a0897c7270d5ad392361ef8afcb9b4e2ce6d9272dcb91b"
+    },
+    {
+      "name": "hd-build",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    },
+    {
+      "name": "hd-typecheck",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd-tests",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-stone-colors-01/hd-tests.log",
+      "sha256": "b77045a5add7b9e97bc06e11749bc967d842734fc420fe163700a7a6d0ec0ef5"
+    }
+  ],
+  "rootTestsPassed": 42,
+  "hdTestsPassed": 65,
+  "independentArtScore": false,
+  "realPhoneSafariGPU": "unmeasured",
+  "automaticRunner": "stopped",
+  "performance": "Concurrent tools, no controlled timing claim.",
+  "finalActualViews": 12,
+  "unchangedColorPhotoViews": 2,
+  "rawAndNoncaveUnchanged": 6,
+  "previousFixedLitUnchanged": 2,
+  "runtimeChecksPassed": 34,
+  "reportChecksPassed": 12,
+  "materialGeometryLightUVFixed": true,
+  "loadingLimit": "Initial concurrent navigation/action checks exceeded30sec. Preserved attempts; with90sec bounds matching capture, full34 checks pass after captures/build finish. Load speed and real-device performance unmeasured."
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "status": "passed on restored selected source1510c7404088c3fc",
+  "candidate": "Rejected at actual-image art gate; first and repair1 maps builds passed;6 final candidate captures successful. Full candidate checks not used as art acceptance.",
+  "selectedSourceChecks": {
+    "sourceBasis": "restored1510c7404088c3fc",
+    "sourceHashes": {
+      "hd-2d/src/maps/cave-geology.ts": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387",
+      "hd-2d/src/maps/world.ts": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    "commands": [
+      {
+        "command": "npm run build",
+        "exit": 0,
+        "status": "passed",
+        "log": "worker/log-01-build.md"
+      },
+      {
+        "command": "npm test",
+        "initialExit": 1,
+        "initialStatus": "blocked-sandbox-eperm",
+        "initialLog": "worker/log-02-test.md",
+        "approvedRerunExit": 0,
+        "approvedRerunStatus": "passed-42-of-42",
+        "approvedRerunLog": "worker/npm-test-approved.log"
+      },
+      {
+        "command": "npm run typecheck",
+        "exit": 0,
+        "status": "passed",
+        "log": "worker/log-03-typecheck.md"
+      },
+      {
+        "command": "npm run hd2d:build",
+        "exit": 0,
+        "status": "passed",
+        "log": "worker/log-04-hd2d-build.md"
+      },
+      {
+        "command": "npm run hd2d:typecheck",
+        "exit": 0,
+        "status": "passed",
+        "log": "worker/log-05-hd2d-typecheck.md"
+      },
+      {
+        "command": "npm run hd2d:test",
+        "exit": 0,
+        "status": "passed-55-of-55",
+        "log": "worker/log-06-hd2d-test.md"
+      }
+    ],
+    "mapsHtml": {
+      "expectedRestoredSha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+      "actualSha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+      "status": "verified-identical"
+    },
+    "summary": "Restored cave geology and verified source hashes. Root build, the parent-approved root-test rerun, root typecheck, HD-2D build/typecheck/test all passed. The initial sandbox EPERM is retained as historical evidence."
+  },
+  "captureVerification": {
+    "caseCount": 6,
+    "sameConditions": 6,
+    "noncaveExactPngMatches": 4,
+    "protocol": 3,
+    "browser": "Chrome158.0.8127.88 / native ANGLE Metal Apple M1",
+    "baseline": "reused after full source and HTML identity verification",
+    "candidate": "fresh6 views; b8ab1a88d9b7d42c"
+  },
+  "allFrozenSourceHashesRestored": true,
+  "fixedTargetHashUnchanged": true,
+  "gitStatusListingUnchanged": true,
+  "caveSelectedFinalViews": "baseline/ reused6 valid images; identical selected source and standalone HTML",
+  "limitations": "No independent art scores; no GPU timing or physical phone measurements; target lit appearance not judged in raw stage."
+}

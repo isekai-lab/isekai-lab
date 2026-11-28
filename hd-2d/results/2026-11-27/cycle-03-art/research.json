@@ -1,0 +1,36 @@
+{
+  "dateJst": "2026-11-27",
+  "purpose": "Strengthen existing map art toward the fixed Octopath benchmark; defer new-village production.",
+  "queries": [
+    "オクトパストラベラー 背景 HD-2D アート 背景制作 三次元 ドット CGWORLD",
+    "背景美術 ゲーム 描き方 構図 明暗 日本 メイキング",
+    "オクトパストラベラー 背景 開発インタビュー ライティング アクワイア",
+    "吉田誠治 背景 メイキング 構図 明暗",
+    "背景美術 メイキング 草薙 光 空気感 CGWORLD",
+    "オクトパストラベラー HD-2D CGWORLD ライティング 背景 インタビュー",
+    "site.tips.clip-studio.com/ja-jp 背景 メイキング lack 遠近"
+  ],
+  "pagesRead": [
+    "https://game.watch.impress.co.jp/docs/interview/1128111.html",
+    "https://tips.clip-studio.com/ja-jp/articles/1235",
+    "https://tips.clip-studio.com/ja-jp/articles/1270",
+    "https://www.gamer.ne.jp/news/202303160022"
+  ],
+  "techniques": [
+    "Balance texture resolution by final visual scale, rather than equating nearest sampling with good pixel art.",
+    "Separate depth/form groups; handle natural masses differently from precise built forms.",
+    "Integrate distant pattern/edges into the shared atmospheric palette.",
+    "Compose full scenery around scale, broad masses, focal depth and selective detail."
+  ],
+  "characterTransfer": {
+    "readOnlySources": ["docs/character-art-rsi-2026-11.md", "hd-2d/art-rsi/skills/character-art/SKILL.md", "hd-2d/art-rsi/runs/loop-04/parent-review.json"],
+    "visualReviewBy": "Terra read-only art-transfer agent",
+    "selectedImageEvidence": "hd-2d/art-rsi/runs/loop-03/review/packets/cohesion.png",
+    "transfer": "Preserve construction (camera/routes) while authoring a finished expressive composition; broad quiet value masses, weight-bearing silhouette and selective focal detail.",
+    "notTransferred": "Human proportions, direct image-generation workflow, character PNGs, or a claim that all character experiments succeeded. Loop04 was deferred."
+  },
+  "selectedHypothesis": "Cave enclosure, strata and material/value hierarchy need a coherent visual pass, not another tiny UV repair.",
+  "alternativesDeferred": ["Forest canopy/ruin destination composition is next-priority art work.", "Town waterfront rhythm/material transitions follow.", "New village/prompt vocabulary expansion is superseded by current art-quality priority."],
+  "negativeFindings": ["Some search results were paid-course summaries, localized community tutorials or news summaries; no unseen method or creator identity was inferred from them.", "The official HD-2D video entry point was found, but the video was not watched in this phase."],
+  "limits": "Primary creator explanations inform our adaptations; they do not establish internal Octopath rendering implementation or guarantee a quality gain. Fixed reference bitmaps/rubric remain unchanged."
+}

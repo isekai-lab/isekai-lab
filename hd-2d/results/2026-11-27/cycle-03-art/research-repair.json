@@ -1,0 +1,24 @@
+{
+  "dateJst": "2026-11-27",
+  "trigger": "Rendered pre-review01 giant rectangular floor patterns and regular wall grain; v0.4 finite repair ideation.",
+  "queries": [
+    "岩 描き方 面 光 亀裂 メイキング site:tips.clip-studio.com/ja-jp",
+    "岩 描き方 明暗 背景 メイキング アタリ 日本"
+  ],
+  "pagesRead": [
+    "https://blankcoin.com/?p=835",
+    "https://ichi-up.net/2015/044",
+    "https://medibangpaint.com/use/2020/06/how-to-draw-rock/"
+  ],
+  "sourceTypes": [
+    "Primary artist explanation by 出雲寺ぜんすけ",
+    "Original Japanese instructional article",
+    "Official Japanese painting-tool tutorial"
+  ],
+  "observations": [
+    "Block silhouette and major shadow to establish volume first; small surface relief follows.",
+    "Use irregular broken edges and cracks, with restrained edge/reflected-light accents rather than a regular paving grid."
+  ],
+  "adaptation": "Keep macro rock masses as supported geometry; restore compatible physical texture scale and map vertical/floor faces in dimensions appropriate to them. Use irregular, lower-contrast geological clusters; do not enlarge repeated rectangles as a substitute for composition.",
+  "notClaimed": "These 2D painting methods do not prescribe Babylon UV implementation or prove renderer quality."
+}

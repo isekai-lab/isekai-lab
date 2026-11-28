@@ -1,0 +1,60 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "queries": [
+    "\u80cc\u666f \u6d1e\u7a9f \u5ca9 \u63cf\u304d\u65b9 \u660e\u6697 \u69cb\u56f3 \u51fa\u96f2\u5bfa\u305c\u3093\u3059\u3051",
+    "\u30aa\u30af\u30c8\u30d1\u30b9\u30c8\u30e9\u30d9\u30e9\u30fc \u80cc\u666f \u30e9\u30a4\u30c6\u30a3\u30f3\u30b0 \u5ca9 \u660e\u6697 \u958b\u767a \u30a4\u30f3\u30bf\u30d3\u30e5\u30fc"
+  ],
+  "sources": [
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1235",
+      "type": "Japanese artist Toichi original making-of, published by CELSYS",
+      "observed": "Separates large background groups and treats architectural and natural forms differently; adjusts distant contrast and color.",
+      "adaptation": "Separate enclosing rock, quiet route, illuminated destination; choose composition before material detail.",
+      "decision": "Selected."
+    },
+    {
+      "url": "https://medibangpaint.com/use/2020/06/how-to-draw-rock/",
+      "type": "Official Japanese art tutorial; individual author nationality not established",
+      "observed": "Irregular silhouette first; establish light, ground contact and broad dark masses before cracks and details.",
+      "adaptation": "Author connected irregular rock volumes; face lighting and ground contact before small fractures.",
+      "decision": "Selected as supporting method, not evidence of a specific artist nationality."
+    },
+    {
+      "url": "https://ichi-up.net/2015/044",
+      "type": "Original Japanese tutorial published by MUGENUP; individual author not named",
+      "observed": "Separates large-form value changes from fine surface relief and explains direct/reflected light.",
+      "adaptation": "Use a limited family of broad lit planes; reserve small cracks for select edges near the focal region.",
+      "decision": "Selected as supporting method."
+    },
+    {
+      "url": "https://www.gamer.ne.jp/news/202303160022/",
+      "type": "Primary interview answers from Japanese director Keisuke Miyauchi",
+      "observed": "Scene density, character-relative background scale and camera angle are coordinated to create composed HD-2D scenery.",
+      "adaptation": "Independent new study basis, camera composed to show bridge/stairs/landing; actor gives scale.",
+      "decision": "Selected."
+    },
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "type": "Artist-owned Japanese rock lesson, Zensuke Izumoji",
+      "observed": "Page opened; important lesson content is image based and its full visual sequence was not inspected in this phase.",
+      "adaptation": null,
+      "decision": "Not used to infer uninspected techniques."
+    }
+  ],
+  "negativeFindings": [
+    "No renderer-specific mesh, shader or UV algorithm obtained; code translations remain testable hypotheses.",
+    "Do not infer that more search, stronger bloom or nearest sampling creates finished pixel art.",
+    "No reference artwork copied or included in deliverable."
+  ],
+  "characterTransfer": "Structure -> large value/color masses -> selective detail; preserve failed evidence; generated character quality does not validate procedural background quality.",
+  "newTest": "Three actual blockouts and one authored final scene, with visual selection before details.",
+  "referenceInspection": {
+    "path": ".local/hd2d-visual-loop/references/octopath-cave.jpg",
+    "sha256": "b02a4bf9b50c2ba6483e071f4d004a746d4fd0673a87538eae03f228c6842a0a",
+    "scope": "Local criticism only; battle UI/character ignored. Horizontal layered enclosure, dark near framing and visible light-facing rock planes inform principles, not copied geometry/texture/layout."
+  },
+  "characterSourcesReadOnly": [
+    "hd-2d/art-rsi/skills/character-art/SKILL.md",
+    "hd-2d/art-rsi/runs/loop-04/parent-review.json"
+  ]
+}

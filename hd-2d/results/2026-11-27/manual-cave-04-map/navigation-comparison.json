@@ -1,0 +1,6 @@
+{
+  "unchanged": true,
+  "baselineSha256": "600d3c5a3ec778d0a850db54180c69368fe51d91f09c255be55b0376d248dad9",
+  "candidateSha256": "600d3c5a3ec778d0a850db54180c69368fe51d91f09c255be55b0376d248dad9",
+  "scope": "All map non-environment data, camera targets and spawn/surface/connection/obstacle contracts. Cave light environment intentionally changed."
+}

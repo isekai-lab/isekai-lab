@@ -1,0 +1,105 @@
+{
+  "provider": {
+    "head": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "clean": true
+  },
+  "outerControllerTouched": false,
+  "baselineReused": true,
+  "operations": [
+    {
+      "command": "npm run hd2d:preview",
+      "status": "sandbox EPERM listen127.0.0.1:4310",
+      "exitCode": 1,
+      "session": 94835
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "status": "narrow auto-reviewed escalation approved; own localhost preview running",
+      "session": 54785
+    },
+    {
+      "command": "protocol3 nativeMetal cave2 first pass",
+      "status": "narrow auto-reviewed escalation approved; success",
+      "session": 66087,
+      "priorSandboxFailureInspected": "interval-000004/capture-sandbox-failure.json Chrome SIGABRT/killEPERM",
+      "result": "Both actual PNGs inspected; byte-identical to baseline, rejected."
+    },
+    {
+      "command": "protocol3 nativeMetal cave2 repair1",
+      "status": "narrow auto-reviewed escalation approved; success",
+      "session": 28848,
+      "result": "Parent opened both actual PNGs; rejected broad terraced facade plus capUV regression."
+    },
+    {
+      "command": "protocol3 nativeMetal town,forest4 controls",
+      "status": "narrow auto-reviewed escalation approved; success,6 total same conditions,4 controls exactly identical",
+      "session": 41698
+    },
+    {
+      "command": "Stop own localhost preview with Ctrl-C",
+      "session": 54785,
+      "exitCode": 130,
+      "scope": "only preview launched in this interval"
+    },
+    {
+      "command": "npm test",
+      "owner": "terra_worker",
+      "status": "sandbox EPERM listen127.0.0.1;41/42 passed; exact command handed to interval parent",
+      "log": "worker/final-npm-test.log"
+    },
+    {
+      "command": "npm test > worker/npm-test-approved.log",
+      "owner": "interval parent",
+      "status": "narrow auto-review approved; terminal exit0,42/42 pass",
+      "session": 30264
+    }
+  ],
+  "documentationNotes": [
+    "Optional japanese-tech-writing/yomiyasu unavailable per setup; direct Japanese report review.",
+    "i-have-adhd writing guidance read; final schema authoritative.",
+    "Local Mac runtime guide read; no Claude launch or global configuration change."
+  ],
+  "priorReceipts": [
+    {
+      "intervalId": "interval-000004",
+      "status": "completed",
+      "artOutcome": "rejected",
+      "nextAction": "Build one closed rear-rock blockout connecting ceiling, wall and ledges; inspect both unchanged raw cave views before adding scan relief."
+    },
+    {
+      "intervalId": "interval-000005",
+      "status": "completed",
+      "artOutcome": "rejected",
+      "nextAction": "Build one closed U-shaped rear enclosure with side returns and a central buttress; calculate both frozen cameras’ coverage and inspect two raw cave views before adding scan relief."
+    }
+  ],
+  "implementationOwner": "terra_worker /root/u_enclosure; parent owns capture/actual-image decision/lifecycle/report",
+  "artGate": {
+    "pass1": "reject",
+    "repairsRequested": 1,
+    "reason": "New cliff data skipped by visual guard; closed cap claim unproven.",
+    "repair1": "reject",
+    "repairsUsed": 1,
+    "repair2NotUsed": "Actual macro form fails; UV fix cannot resolve repeated terrace wall, so no further art edits."
+  },
+  "controlsParentOpened": 4,
+  "finalCandidateId": "05a9e044b471e34f",
+  "candidateFrozen": true,
+  "restoration": {
+    "scope": "Only2 allowed sources; live candidate hashes checked first",
+    "all14FrozenSourceHashesMatch": true,
+    "fixedTargetUnchanged": true,
+    "record": "worker/restoration.json"
+  },
+  "reportPackaging": {
+    "embeddedPngs": 13,
+    "externalRuntimeDependencies": 0,
+    "containsActualTargetInitialPrior2CurrentAndControls": true
+  },
+  "finalSourceIdentityVerified": true,
+  "finalValidation": "All6 required checks passed on restored initial source; root42/42,HD2D55/55. Exact sources/HTML/target verified.",
+  "skillDecision": "Retainv0.4, no generalized success or evaluation change.",
+  "operationalOutcome": "completed",
+  "artOutcome": "rejected",
+  "cadence": "stagnant across3 policy intervals; fresh conservative research saved in research-cadence.json; next geometry method changed."
+}

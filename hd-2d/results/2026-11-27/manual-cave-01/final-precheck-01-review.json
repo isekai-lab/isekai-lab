@@ -1,0 +1,17 @@
+{
+  "decision": "reject final pass; repair",
+  "inspected": [
+    "final-precheck-01/alcove-final-landscape.png",
+    "final-precheck-01/alcove-final-portrait.png"
+  ],
+  "observations": [
+    "Added oversized faceted boulders cover almost every stair tread; original clear blockout route is lost",
+    "Portrait clips the destination crystal on right edge despite width-fit intent",
+    "Water is a bright strip across uninterrupted ground rather than a recessed stream",
+    "Rock forms remain generic boulder primitives, without deliberately textured planes",
+    "Bridge and traveler are visible, and UI overlay was successfully removed"
+  ],
+  "next": "Replace final-mode geometry with corridor-aware layered enclosing rock, ground/stream banks, supported single stair flight and camera anchor fit. No additional prop pass.",
+  "sourceReview": "Current geometry and camera constraints interact, so final repair ownership transferred from Terra to Sol; parent retains art selection and image review.",
+  "formalArtScores": null
+}

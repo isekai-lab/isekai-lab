@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T04:52:11.945408+00:00",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "05a9e044b471e34f",
+  "basis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "baselineReused": true,
+  "views": [
+    {
+      "stem": "cave-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true,
+        "rendering": true
+      },
+      "pngIdentical": false,
+      "baselinePngSha256": "aa5b04c05fc6e913ab31094e6c717301d8af82dca8f06f2e6b4f13c2d7664643",
+      "candidatePngSha256": "8076509cacdb30538ba9b4e70bdb9849ad0c191480e7f6e97a876909196d536f"
+    },
+    {
+      "stem": "cave-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true,
+        "rendering": true
+      },
+      "pngIdentical": false,
+      "baselinePngSha256": "18cb18eff17677a7bd28b53d28e19d749982461ee2d0e0ce84d91569118618ac",
+      "candidatePngSha256": "2bcba79fa591bb4142090ed7ae5e8c3c320018b03cbdef10d5fcbc12eebe4941"
+    },
+    {
+      "stem": "town-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "candidatePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    },
+    {
+      "stem": "town-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "candidatePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa"
+    },
+    {
+      "stem": "forest-standard-landscape",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "candidatePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    {
+      "stem": "forest-light-portrait",
+      "sameConditions": true,
+      "checks": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "presetVersion": true,
+        "protocol": true,
+        "renderer": true
+      },
+      "pngIdentical": true,
+      "baselinePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "candidatePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8"
+    }
+  ],
+  "sameConditions": 6,
+  "unchangedNoncavePngCount": 4,
+  "candidateHtmlSha256": "50394976346531ee30d7e9a1c167be086b3ef7bac13d4ecb86d5e597cc9b0ed0",
+  "judgment": "reject",
+  "admissibleVisibleGain": false,
+  "repairsUsed": 1,
+  "rationale": "U repair covers upper void but flattens depth into repeated terrace facade; capUV regression is additional blocker. Restore initial selected source."
+}

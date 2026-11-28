@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "npm run build": {
+      "exitCode": 0
+    },
+    "npm test": {
+      "exitCode": 0,
+      "passed": 42
+    },
+    "npm run typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:test": {
+      "exitCode": 0,
+      "passed": 47
+    },
+    "targeted path-uv regression after repair": {
+      "exitCode": 0,
+      "passed": 1
+    },
+    "npm run hd2d:build": {
+      "exitCode": 0,
+      "pages": [
+        "index",
+        "maps",
+        "characters"
+      ]
+    },
+    "actual viewer offline browser QA": {
+      "exitCode": 0,
+      "passed": 16,
+      "pageErrors": 0,
+      "runtimeHttpRequests": 0,
+      "report": "browser-qa.json"
+    },
+    "source and frozen viewer identity": {
+      "passed": true,
+      "report": "final-consistency.json"
+    },
+    "comparison local links": {
+      "passed": true,
+      "missing": 0,
+      "report": "final-consistency.json"
+    },
+    "git diff --check (owned tracked files)": {
+      "exitCode": 0
+    }
+  },
+  "baselineCapture": {
+    "success": true,
+    "views": 6,
+    "contentId": "974ba74f8e1dd6de"
+  },
+  "candidate": "Selected after actual full-map landscape/portrait image review; final contentId 77dd1fd53328b654",
+  "controls": "4/4 town/forest views pixel-identical",
+  "captureConditions": "6/6 original cameras/settings/time/viewport match",
+  "navigation": "unchanged contracts, navigation-comparison.json",
+  "runner": "Unlimited runner remains stopped; one bounded manual cycle complete",
+  "preview": "Own local preview server PID 56966 terminated after verification",
+  "completedAt": "2026-11-27T08:05:11.797215+00:00"
+}

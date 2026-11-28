@@ -1,0 +1,182 @@
+{
+  "checks": [
+    {
+      "name": "color: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: color"
+    },
+    {
+      "name": "color: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "color: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "color: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "color: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "color: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "color: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "color: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 204,
+          "deleted": 159,
+          "live": 45
+        },
+        "after": {
+          "created": 368,
+          "deleted": 323,
+          "live": 45
+        }
+      }
+    },
+    {
+      "name": "palette: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: palette"
+    },
+    {
+      "name": "palette: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "palette: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "palette: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "palette: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "palette: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "palette: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "palette: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "palette: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "palette: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "palette: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "palette: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 204,
+          "deleted": 159,
+          "live": 45
+        },
+        "after": {
+          "created": 368,
+          "deleted": 323,
+          "live": 45
+        }
+      }
+    },
+    {
+      "name": "floor query guard: raw",
+      "passed": true,
+      "detail": "準備完了 · 洞窟（素材と形のみ）"
+    },
+    {
+      "name": "floor query guard: clay",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（clay: 固定標準光）"
+    },
+    {
+      "name": "floor query guard: normal",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（normal: Rock Face 法線＋固定標準光）"
+    },
+    {
+      "name": "floor query guard: off",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光） · floor: off"
+    },
+    {
+      "name": "mobile runtime fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile runtime controls collapse",
+      "passed": true
+    },
+    {
+      "name": "characters ignores cave study query",
+      "passed": true,
+      "detail": "準備完了 · 固定歩行コース"
+    },
+    {
+      "name": "characters has no cave map controls",
+      "passed": true
+    },
+    {
+      "name": "no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "no external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runtime": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html",
+  "reportUrl": "http://127.0.0.1:4328/hd-2d/results/2026-11-28/cave-stone-colors-01/index.html",
+  "expectedBuildId": "5c68eb70e1e91d1f"
+}

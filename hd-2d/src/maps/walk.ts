@@ -4,6 +4,7 @@ import type {
   WalkSample,
   WalkSurface,
 } from "../contracts/index.ts";
+import { cavePointInPolygon, caveWalkPrisms } from "./cave-geology.ts";
 
 export type HeightRegion = Readonly<{
   id: string;
@@ -81,16 +82,23 @@ export function createWalkSurface(
 
 export function createMapWalkSurface(definition: MapDefinition): WalkSurface {
   const baseId = `${definition.id}:base`;
+  const caveBase = caveWalkPrisms.filter((terrain) => terrain.walk === "base");
+  const caveUpper = caveWalkPrisms.filter((terrain) => terrain.walk === "upper");
+  const baseHeightAt = (x: number, z: number): number | undefined => definition.id === "cave"
+    ? caveBase.some((terrain) => cavePointInPolygon(x, z, terrain.outline)) ? 0 : undefined
+    : Math.abs(x) <= definition.size && Math.abs(z) <= definition.size && !isWater(definition, x, z) ? 0 : undefined;
   const regions: HeightRegion[] = [{
     id: baseId,
     priority: 0,
-    heightAt: (x, z) => Math.abs(x) <= definition.size && Math.abs(z) <= definition.size && !isWater(definition, x, z) ? 0 : undefined,
+    heightAt: baseHeightAt,
   }];
   const connections: { from: string; to: string }[] = [];
   definition.levels.forEach((level, index) => {
     const levelId = `${definition.id}:level:${index}`;
     regions.push({ id: levelId, priority: 10, heightAt: (x, z) =>
-      Math.abs(x - level.x) <= level.width / 2 && Math.abs(z - level.z) <= level.depth / 2 ? level.height : undefined });
+      definition.id === "cave"
+        ? caveUpper.some((terrain) => cavePointInPolygon(x, z, terrain.outline)) ? level.height : undefined
+        : Math.abs(x - level.x) <= level.width / 2 && Math.abs(z - level.z) <= level.depth / 2 ? level.height : undefined });
     connections.push({ from: baseId, to: levelId });
   });
   definition.stairs.forEach((stair, index) => {
@@ -115,7 +123,8 @@ export function createMapWalkSurface(definition: MapDefinition): WalkSurface {
     }));
   const candidates = [-.35, -.6, .35, .6, 0].flatMap((x) => [-.35, -.6, .35, .6, 0].map((z) => ({ x: x * definition.size, z: z * definition.size })));
   const hinted = definition.spawnHint;
-  const isValid = (point: Readonly<{ x: number; z: number }>) => !isWater(definition, point.x, point.z) && !obstacles.some((obstacle) => Math.hypot(point.x - obstacle.x, point.z - obstacle.z) <= obstacle.radius + .3);
+  const isValid = (point: Readonly<{ x: number; z: number }>) => baseHeightAt(point.x, point.z) !== undefined &&
+    !obstacles.some((obstacle) => Math.hypot(point.x - obstacle.x, point.z - obstacle.z) <= obstacle.radius + .3);
   const spawnHint = hinted && isValid(hinted) ? hinted : candidates.find(isValid);
   if (!spawnHint) throw new Error(`No valid spawn for ${definition.id}`);
   return createWalkSurface(definition.id, regions, connections, obstacles, spawnHint);

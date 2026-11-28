@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>洞窟の岩肌と石畳 · interval-000009</title>
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;background:#18191a;color:#efebe5;font:16px/1.75 system-ui,sans-serif}
+    main {max-width:1250px;margin:auto;padding:clamp(16px,4vw,44px)}
+    p,li {max-width:76ch}
+    h1 {margin:.5em 0;font-size:clamp(26px,4vw,42px);line-height:1.3}
+    h2 {margin:2em 0 .6em;font-size:1.35rem}
+    a {color:#f1c985;text-underline-offset:.18em}
+    nav {display:flex;gap:20px;flex-wrap:wrap}
+    .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+    .portrait {max-width:802px}
+    figure {margin:16px 0;background:#111214;border:1px solid #53504b}
+    .pair figure {margin:0}
+    img {width:auto;height:auto;max-width:100%;display:block;margin:auto}
+    figcaption {padding:8px 12px;border-top:1px solid #53504b;color:#d6cfc4}
+    @media(max-width:660px) {.pair {grid-template-columns:minmax(0,1fr)}}
+  </style>
+</head>
+<body><main>
+  <nav><a href="../../../iterations/index.html">改善履歴</a><a href="../cave-surface-02/index.html">前回の採用レポート</a></nav>
+  <h1>洞窟の岩肌を石畳になじませる</h1>
+  <p>2026-11-28 JST · interval-000009</p>
+  <p><strong>修正版を採用</strong>　岩壁と転石の色のばらつきを抑え、面と割れ目を保ちながら石畳になじませた。</p>
+  <p><a href="maps.html">採用版の単体HTML</a></p>
+  <h2>固定参考画と横・縦の実画面</h2>
+  <p>同じ配置から作った固定参考画は素材の見え方を比べるための生成画像です。推定の陰影と細部差を含みます。今回の前回採用版と累積比較の初期版は同一です。</p>
+  <figure><a href="../cave-material-sandwich-01/current-material-paintover-v1.png"><img src="../cave-material-sandwich-01/current-material-paintover-v1.png" alt="固定参考画 / 生成による素材の見え方" loading="lazy"></a><figcaption>固定参考画 / 生成による素材の見え方</figcaption></figure>
+  <div class="pair"><figure><a href="../cave-surface-02/candidate/cave-standard-landscape.png"><img src="../cave-surface-02/candidate/cave-standard-landscape.png" alt="累積比較の初期実画面 / 7772d41a9124fe24" loading="lazy"></a><figcaption>累積比較の初期実画面 / 7772d41a9124fe24</figcaption></figure><figure><a href="baseline/cave-standard-landscape.png"><img src="baseline/cave-standard-landscape.png" alt="前回採用の横画面 / 初期と同じ撮影を再利用" loading="lazy"></a><figcaption>前回採用の横画面 / 初期と同じ撮影を再利用</figcaption></figure></div><div class="pair"><figure><a href="baseline/cave-standard-landscape.png"><img src="baseline/cave-standard-landscape.png" alt="前回採用の実画面 / 横・標準" loading="lazy"></a><figcaption>前回採用の実画面 / 横・標準</figcaption></figure><figure><a href="candidate/cave-standard-landscape.png"><img src="candidate/cave-standard-landscape.png" alt="採用版の実画面 / 横・標準" loading="lazy"></a><figcaption>採用版の実画面 / 横・標準</figcaption></figure></div><div class="pair portrait"><figure><a href="baseline/cave-light-portrait.png"><img src="baseline/cave-light-portrait.png" alt="前回採用の実画面 / 縦・軽量" loading="lazy"></a><figcaption>前回採用の実画面 / 縦・軽量</figcaption></figure><figure><a href="candidate/cave-light-portrait.png"><img src="candidate/cave-light-portrait.png" alt="採用版の実画面 / 縦・軽量" loading="lazy"></a><figcaption>採用版の実画面 / 縦・軽量</figcaption></figure></div>
+  <h2>岩の面と割れ目</h2>
+  <ul><li>横では、左右の岩壁の青緑の帯と錆色の大きな色むらが弱まり、足場の石畳と暖灰色の範囲がそろった。層に沿う凹凸は残り、初案の丸い斑点は消えた。</li><li>横の橋奥と縦の階段脇の転石では、赤褐色の細かなむらが引き、割れ目と隣り合う岩の面を追いやすい。横384px・縦168pxに縮小しても、複数の岩塊と道筋が分かれる。</li><li>横・縦の静止画では、付け替えによる新しい継ぎ目、引き伸ばされた模様、目立つジャギーは見当たらない。木橋、石積み、通り道は前回の見え方を保つ。</li><li>固定参考画は中規模の角張った面と短い縁の明部がさらに多い。修正版にも大きく反復する壁の層と均一な階段模様が残る。</li></ul>
+  <figure><a href="variants/repair1/crops/small-landscape.png"><img src="variants/repair1/crops/small-landscape.png" alt="縮小・横（左から前回、候補）" loading="lazy"></a><figcaption>縮小・横（左から前回、候補）</figcaption></figure><figure><a href="variants/repair1/crops/small-portrait.png"><img src="variants/repair1/crops/small-portrait.png" alt="縮小・縦（左から前回、候補）" loading="lazy"></a><figcaption>縮小・縦（左から前回、候補）</figcaption></figure><figure><a href="variants/repair1/crops/landscape-wall.png"><img src="variants/repair1/crops/landscape-wall.png" alt="岩壁の部分拡大（左から固定参考画、前回、候補）" loading="lazy"></a><figcaption>岩壁の部分拡大（左から固定参考画、前回、候補）</figcaption></figure><figure><a href="variants/repair1/crops/landscape-boulder.png"><img src="variants/repair1/crops/landscape-boulder.png" alt="橋奥の転石の部分拡大（左から固定参考画、前回、候補）" loading="lazy"></a><figcaption>橋奥の転石の部分拡大（左から固定参考画、前回、候補）</figcaption></figure><figure><a href="variants/repair1/crops/portrait-boulder.png"><img src="variants/repair1/crops/portrait-boulder.png" alt="階段脇の転石の部分拡大（左から前回、候補）" loading="lazy"></a><figcaption>階段脇の転石の部分拡大（左から前回、候補）</figcaption></figure>
+  <h2>初案と検証の記録</h2>
+  <figure><a href="variants/pass1/capture/cave-standard-landscape.png"><img src="variants/pass1/capture/cave-standard-landscape.png" alt="初案の実画面 / 斑点が出て転石の面が消えたため棄却" loading="lazy"></a><figcaption>初案の実画面 / 斑点が出て転石の面が消えたため棄却</figcaption></figure>
+  <ul><li><a href="report.md">日本語レポート</a></li><li><a href="comparison.json">撮影条件・形状・対照</a></li><li><a href="validation.json">検証結果</a></li><li><a href="loop-review.json">次の仮説</a></li><li><a href="plan.json">計画</a></li><li><a href="frozen-inputs.json">固定入力</a></li><li><a href="research.json">一次資料</a></li><li><a href="research-repair1.json">修正時の一次資料</a></li><li><a href="implementation/PROVENANCE.md">初案の出自</a></li><li><a href="implementation/bake-rock-facets-v2.receipt.json">修正版の出自</a></li><li><a href="variants/pass1/art-review.json">初案の棄却理由</a></li><li><a href="candidate/manifest.json">候補の撮影記録</a></li><li><a href="qa/browser-qa.json">ブラウザー回帰</a></li></ul>
+  <p><strong>次の試行</strong>　採用版616d8003873f7cd9を基準に、既存の階段UVに合わせた石材テクスチャを1案作り、横・縦の素材色のみの実画面で踏面と蹴上げの読み分けを検証する。</p>
+</main></body></html>

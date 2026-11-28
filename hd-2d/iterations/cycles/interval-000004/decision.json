@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000004",
+  "completedAt": "2026-11-28T03:56:53.400Z",
+  "operation": {
+    "status": "completed",
+    "summary": "One bounded cave-only raw-art interval completed: initial and repair1 candidates rejected by parent actual images; fresh6 candidate views preserved,4 controls identical; own source restored, all required checks passed; Japanese report and loop review saved."
+  },
+  "nextAction": "Start one same-camera raw blockout interval that builds a closed irregular rear rock shell with connected ceiling, wall and ledge topology; inspect2 cave PNGs for open edges/contact before adding scan relief.",
+  "owner": "next-interval-parent",
+  "uncertainty": "Qualitative parent actual-image review only; no independent scores or target parity claim. Initial/previous/selected source are unchanged. Single completed policy interval does not establish a3-interval trend.",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "b8ab1a88d9b7d42c",
+  "bestComparable": "Not ranked. Keep starting working source1510c7404088c3fc; current candidates rejected.",
+  "measurement": {
+    "metrics": {
+      "admissibleVisibleGain": false,
+      "candidateFinalCaptures": 6,
+      "sameConditions": 6,
+      "unchangedNoncavePngCount": 4,
+      "repairsUsed": 1,
+      "selectedSourceUnchanged": true,
+      "repositoryTestsPassed": 42,
+      "hd2dTestsPassed": 55
+    },
+    "judgment": "reject",
+    "rationale": "Pass1 made coarse repeated terrace walls; repair1 retained the central void and exposed unsupported upper scan-strip ends. Neither meets continuous natural enclosure/support criteria in landscape and portrait. Preserve candidate, restore only owned cave-geology source."
+  },
+  "verdict": "reject",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/index.html",
+      "sha256": "ef8cddca07624e191c9b50f57ab6a9209b9d9ccf887936ef6b5e2c2d4e6b87bf",
+      "scorecardPath": "../results/2026-11-28/interval-000004/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/report.md",
+      "sha256": "c615dec2c83a08e164d8a07b033b6bc14beb75ed33a9ca8fe8445d3a491da4f2",
+      "scorecardPath": "../results/2026-11-28/interval-000004/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/loop-review.json",
+      "sha256": "241fa2670213ba0eaf6b330a5099ae5468ed55c6dbda8eee9906116b2595358b",
+      "scorecardPath": "../results/2026-11-28/interval-000004/loop-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/research.json",
+      "sha256": "2505b8ddf045b22436c47d81c71394c88118815ed34a21bea96274067240a245",
+      "scorecardPath": "../results/2026-11-28/interval-000004/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/research-repair1.json",
+      "sha256": "5585d78c7031c1b2dbd1f37ff85129501214960bcdc92afc64dd7d5b2e10944a",
+      "scorecardPath": "../results/2026-11-28/interval-000004/research-repair1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/comparison.json",
+      "sha256": "597a0851690d18acbe4c2667613d2f1d900e809f97dfbabf26a9ef2001a3ecfd",
+      "scorecardPath": "../results/2026-11-28/interval-000004/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/parent-review.json",
+      "sha256": "6fb4024cb6411df7280afc1bdaaa16947c1fcb980a93b39d197ced48cea04a73",
+      "scorecardPath": "../results/2026-11-28/interval-000004/parent-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/validation.json",
+      "sha256": "e61508df3f68bce9fbf8d1ca7eabdec6dc3a3e320c3e12193e7f74582f3d5c94",
+      "scorecardPath": "../results/2026-11-28/interval-000004/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/restoration.json",
+      "sha256": "29d44ca5804f08aa5e0cbd6564cd57c974d2741feef04b783d2ea70e50a76e85",
+      "scorecardPath": "../results/2026-11-28/interval-000004/restoration.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/candidate/manifest.json",
+      "sha256": "239e0f41c90ced28926acb569306e6fe9420b379c571e34ddc561c091fc30263",
+      "scorecardPath": "../results/2026-11-28/interval-000004/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/final-identity.json",
+      "sha256": "37418174902463d94dd1c239dc13eab83d36dd90f363797091f54c70e2f0d930",
+      "scorecardPath": "../results/2026-11-28/interval-000004/final-identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000004/operations.json",
+      "sha256": "c1c1e6fe7777bc1ceff9e73c6a668f9af6c9e716e3089e23002856e3a2ce81b9",
+      "scorecardPath": "../results/2026-11-28/interval-000004/operations.json"
+    }
+  ]
+}

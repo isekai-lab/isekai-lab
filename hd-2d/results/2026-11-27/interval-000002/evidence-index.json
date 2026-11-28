@@ -1,0 +1,365 @@
+{
+  "recordedAt": "2026-11-27T01:43:00.601341+00:00",
+  "files": [
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/README.md",
+      "sha256": "875c27476716c9910171647a8b92273361c8a5feced9829aa5f74b623b44db2f",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/art-gap-assessment.json",
+      "sha256": "f4f5d52c816e76d6dd470f11af551ddbe47c9356d28a4f4cc4827da206906df1",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/cave-light-portrait.json",
+      "sha256": "71216772ad50a091748cebd3b15c0512ddaa41bfe6940f57376dadd93ccb3cfa",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/cave-light-portrait.png",
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/cave-standard-landscape.json",
+      "sha256": "3896c36f89b13ebda28dc33ff765f0a63d99097cd0f10fc14577217c8c906417",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/cave-standard-landscape.png",
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/forest-light-portrait.json",
+      "sha256": "254220f4e9465d95930cc5e1c490d7847b634575fa1246ea0650ece3af61204b",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/forest-standard-landscape.json",
+      "sha256": "2034f4b72903de88312d3e1f35a73f2a2c78289a092569abd39f5bbd9512ee97",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/manifest.json",
+      "sha256": "4b6cb8d297c15ba3b8b4ab40c1335c0a8dc99407fddcc6ffc0ed5e473835c542",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/town-light-portrait.json",
+      "sha256": "240861a3ba53ff5a1645af67cf6d43b55ea78f6ff12a1f9c9d73b6bfd873f9c5",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/town-standard-landscape.json",
+      "sha256": "5c5c8d3870529bb501249ed13a7e46855adc40b4d9868aecafcf29b05b41c4c5",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline-html.json",
+      "sha256": "2743cfc4319893efaf7bb8b56300a0a2389c57ea57d31dab8f2a008cdfb18538",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline-source/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline-source/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline.review.json",
+      "sha256": "82e23b5c0babd27eb0a68950599806e309da7cab2a21bc604ee5e47a22e5671a",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/baseline.review.json.manifest.json",
+      "sha256": "2bac92d03dd00596b2668c9686501fc3cc1e7310cea134efda1ea02970a82ac3",
+      "origin": "reused historical input; not fresh measurement"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/cave-light-portrait.json",
+      "sha256": "3fa6dbb56abe21320f82eca5c1e136b4e5166ae2e32f4a7a3016041e763b2ace",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/cave-light-portrait.png",
+      "sha256": "6300f6713e1db3a4d842f44fdc281909dbf88cfdc565f4866630994e9fe34952",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/cave-standard-landscape.json",
+      "sha256": "3f7f93bbdec428b75bcfe4a261858aa031527ceb68c607a6f6d02cea35ece84b",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/cave-standard-landscape.png",
+      "sha256": "80c4b16cec2a285f38acd1b837f5e66f35ed8feacc4d9571a62271c16100aeae",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/forest-light-portrait.json",
+      "sha256": "363f91ec6fdb07073329c05621b61e56adc7060256b2847547fb88645a82477f",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/forest-standard-landscape.json",
+      "sha256": "77073c880c60c240b239feccf4b60cfb2d671766005c5522ddc7123cf3ea05b3",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/manifest.json",
+      "sha256": "0e94fc6f0c19e6d9af479f279e291ff1a4271bf44c233628b93c241f950454f3",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/town-light-portrait.json",
+      "sha256": "3f2154df2938619a4fa299dfc4ceeab1ca316820470ca78131798630270f8b37",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/town-standard-landscape.json",
+      "sha256": "395ca4b861af98e1149aaf345a8e2948e99476d7a3a746eb44c4151b5c3bbf5e",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate-html.json",
+      "sha256": "147d2cff0303ae96c9b7233776878c0c93d4f02cae8601c7c7492378bd435b9c",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate-source/materials.ts",
+      "sha256": "d30c57ec03ef3dcd0ed494088d6bbf7428ca9c0f7c8570a179f723f13b9514d9",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate-source/world.ts",
+      "sha256": "6ecd617c993b6af628b630851341b0ffb20d24c1c3869ff93cd8b35bc47a1d47",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate-source-hashes.json",
+      "sha256": "9d0bb38105782cc92d843d337c2b2e10a8312ef9b6184b33bdd74540f0cf75d1",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.approved.review.json",
+      "sha256": "1c62ce7770361ff23411696f886b16a922e37e50906e9d803a464bdb6af19b19",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.approved.review.json.events.jsonl",
+      "sha256": "a3da2379d001de69639a8d10710f4e497e4cd278c23730302a8d4eff9cbc8e5c",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.approved.review.json.manifest.json",
+      "sha256": "ffb8ce03a826e51411e657f5997c9f8009a8baf166722785290c70f7d320cb0d",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.packet.json",
+      "sha256": "f59a44699ae0bd1c9c0559fd298bd761c6b7e407b87ad292ec9273b56fadc061",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.patch",
+      "sha256": "c207994ed50da5ad4f31310986503caec67d04ff243decf1f22841bae78f9114",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.review.json.events.jsonl",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/candidate.review.json.manifest.json",
+      "sha256": "fbd94d569c7e0abe9578f4af74b8907eca93c0d075ad994edcbc9b6c59b95fd0",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/capture-prerequisite.json",
+      "sha256": "12ad1b38a253cdc356ed8e5983c6a587628fdb80655d495f1edee6f55bd2887d",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/comparison.json",
+      "sha256": "18d213806a504e896821fbdfe62e3b57eba699fab75e7042812d44e26bbfe492",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/evaluation-operations.json",
+      "sha256": "b3548acff82f2fc5a16a607f3e316124bc22aa7281d91cd7de03250b16fb9934",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/frozen-inputs.json",
+      "sha256": "5b7f0248943698f43dec2280f68ec3f4aab378c0409abbfd5f0d4062d4524722",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/handoff.json",
+      "sha256": "6799b5f1ac10682b33252f5dc28ee3439b67879d686eb788234f08dd1476d2e0",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/hd2d-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/hd2d-restored-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/hd2d-test-after-build.log",
+      "sha256": "a60f167b304de75d19667d74e3a4c81b01d3b25414eeaa25ed8b0720fbcd0750",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/implementation.json",
+      "sha256": "8d10de9cc60be1ef427e229e7d24399ca6b8726838c81f732ddf08a02e7fb951",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/measurements.json",
+      "sha256": "ab8ba50b277f74cba2795d0e3d3e2ba6a67f88ad5aaa658f5fddb02cb889b9bf",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/parent-review.json",
+      "sha256": "1b340bd040353ede39b72622944c0d62d60d83229d1f75257dc0cb413eccfe9b",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/plan.json",
+      "sha256": "78c6e7abbe9fc5e337954817954d8be39a506e105e89d7772f0fff90f5ea885c",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/pre-review.json",
+      "sha256": "551a4eb7e97ec86aac6b0d131bfc4114c7716e0c551f8f0b8435cdf143ac3377",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/protected-source-hashes.json",
+      "sha256": "9a8fbdef3e206f340341c62ef389ddff8b2c0745d6ad0ca500e48cd4deadd5ef",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/research.json",
+      "sha256": "e5bae7e90b47425da5eda67fa7d043922098f7f3efd589be9df4069eb3e5177f",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/restoration.json",
+      "sha256": "9f97892c7e2345c94662cd1b6472d892c77c86dd44ba20d53ce03f199a7bcbed",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/root-build.log",
+      "sha256": "2d77ef19ed8d74baddf870616b18ea88382fc53019c1a89eaeed0e8b899aed9f",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/root-serve-escalated.log",
+      "sha256": "d190f62d063d2f33bd7c89b8f2282624d8af1b18efd90edd859ed520b892c780",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/root-test.log",
+      "sha256": "c9137b990dafa63964a5c0128c0fa27032839323f82404e397a7af2643feeb29",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/root-validation.json",
+      "sha256": "05617eff3835ee7297d914142740fd24fb8b1ebe62005d6c5bf4703aeb63c1f8",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/SKILL.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/references/japanese-art-direction.md",
+      "sha256": "939dcd7785591fd641e8425814da0dc6d220c66fb83ae8531242275c28e95d2b",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/skill-before/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0",
+      "origin": "this interval artifact or frozen input"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000002/validation.json",
+      "sha256": "01aac4e745356a3a4a329b657911ba45f14e3749f2b95f24c3048fbd9d24f0f3",
+      "origin": "this interval artifact or frozen input"
+    }
+  ]
+}

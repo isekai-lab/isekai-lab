@@ -1,0 +1,33 @@
+{
+  "createdAt": "2026-11-27T03:55:38.560864+00:00",
+  "protectedExistingSources": [
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "ce5d146b9392fadf5e82e3db09d6d7bf699df69f441bfeb124db33ded93e9595"
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "sha256": "efaea6cff2bfca08b1879795c4e68363f020f3f1af54b97d3319f75cb8427628"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/SKILL.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    }
+  ],
+  "selectedAcceptedContentId": "974ba74f8e1dd6de",
+  "baselineEvidence": "hd-2d/results/2026-11-27/interval-000002/baseline",
+  "priorPendingCycle": "interval-000003; preserved without resuming or re-evaluating",
+  "outerRunner": "stopped; owner null; must remain stopped"
+}

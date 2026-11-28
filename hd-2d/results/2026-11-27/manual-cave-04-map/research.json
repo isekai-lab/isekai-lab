@@ -1,0 +1,48 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "queries": [
+    "\u30aa\u30af\u30c8\u30d1\u30b9\u30c8\u30e9\u30d9\u30e9\u30fc \u80cc\u666f \u6d1e\u7a9f \u5149 \u58c1 \u958b\u767a \u30a4\u30f3\u30bf\u30d3\u30e5\u30fc",
+    "\u80cc\u666f \u5ca9 \u30b7\u30eb\u30a8\u30c3\u30c8 \u5927\u304d\u306a\u5f62 \u660e\u6697 \u5bc6\u5ea6 \u3044\u3061\u3042\u3063\u3077"
+  ],
+  "sources": [
+    {
+      "url": "https://game.watch.impress.co.jp/docs/interview/1128111.html",
+      "type": "Primary Japanese developer interview with Takahashi/Miyauchi",
+      "observed": "Developer identifies cave light reflecting on walls as a memorable core visual achievement.",
+      "adaptation": "Cyan focal alcove and warm crossing should illuminate adjacent rock planes, not just colored crystal/lantern objects.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "type": "Original Japanese background-art tutorial published by MUGENUP",
+      "observed": "Silhouette and broad planes precede detail; variation in detail density reads more naturally than uniform detail.",
+      "adaptation": "Actual cave wall gets connected unequal ledged volumes and asymmetrical near framing, preserving a quiet route and supported shapes.",
+      "selected": true
+    },
+    {
+      "url": "https://www.gamer.ne.jp/news/202303160022/",
+      "type": "Primary Japanese director Keisuke Miyauchi interview",
+      "observed": "Scene density, character-relative scale and camera angle contribute to continuously composed HD-2D scenery.",
+      "adaptation": "Keep the same actual map camera first so shape and light interventions can be judged on full route, not a new crop.",
+      "selected": true
+    }
+  ],
+  "negativeFindings": [
+    "No videos or paid lessons viewed",
+    "No source texture/geometry algorithm taken from these pages; implementation is a project hypothesis",
+    "Prior saved GAME Watch texture-resolution attribution is not used",
+    "Do not infer benefit merely from more props, stronger bloom or darker rendering"
+  ],
+  "characterTransfer": "Read-only prior production lesson: structure -> large quiet color/value masses -> selective finish. Preserve route-scale actor and failed evidence, no generated character output used as renderer proof.",
+  "selectedHypotheses": [
+    "Transfer user-liked original materials to actual map while rebuilding repeated cave panels as connected varied large forms",
+    "Freeze selected geometry and group only cave lighting around destination and crossing"
+  ],
+  "rejectedAlternatives": [
+    "Only update standalone study again",
+    "Restart unlimited blocked runner",
+    "Replace gameplay/walking data with mismatched standalone scene",
+    "Reframe camera while claiming original conditions unchanged"
+  ],
+  "evidenceTarget": "Actual maps.html canvas, six-view baseline/final and cave-only shape midpoint, frozen HTML and source hashes."
+}

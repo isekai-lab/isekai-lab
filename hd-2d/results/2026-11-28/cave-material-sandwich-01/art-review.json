@@ -1,0 +1,18 @@
+{
+  "reviewedAt": "2026-11-28T05:56:04.430349+00:00",
+  "reviewer": "parent actual PNG inspection; no independent score",
+  "verdict": "defer",
+  "masterSource": "retain1510c7404088c3fc",
+  "observations": [
+    "Neutralized target exposes stone/material hierarchy and makes surface comparison more legible, but still retains painted crevice shading and inferred details.",
+    "Same-layout material paintover makes an appearance goal concrete while retaining the large blank region; generated edge/resolution drift prevents pixel-aligned truth claims.",
+    "Density-only changes are visible in floor/side feature scale but do not recreate intentional stone/earth/wood families.",
+    "Palette probe lightens and reduces warm bias, but intrinsic texture patterns/material assignments remain dominant.",
+    "Source-only ground probe produces oversized plate-like patches and is rejected at that density.",
+    "One floor-scale calibration reduces the patches to more legible stone-grain variation; the floor changes visibly without any new meshes. Material family coherence, photo-versus-painted detail and existing masonry/wood surfaces still do not match the reference.",
+    "Current top surfaces use caveSoil for floor roles and caveRock otherwise; both originally share the same geologyFloor image. Left stone landing and central earth route are not distinguished as distinct material intents. A next fixed-layout study should assign appropriate material families to existing surfaces, then tune their feature scale.",
+    "Object addition/removal and terrain enclosure are excluded; no adopted art-quality conclusion is based on the generated references."
+  ],
+  "nextAction": "Keep automation stopped. In a finite fixed-layout study, specify stone-paving versus earth/rock/wood material roles on existing surfaces, author a coherent original texture set using the neutral target as appearance reference, compare actual renders by material and actor-relative feature scale. Do not move/add objects or start editor work.",
+  "inference": "The sandwich workflow is concrete and inspectable, but these finite probes do not establish autonomous convergence."
+}

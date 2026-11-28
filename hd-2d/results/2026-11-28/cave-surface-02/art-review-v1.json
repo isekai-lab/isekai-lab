@@ -1,0 +1,12 @@
+{
+  "reviewedAt": "2026-11-28T06:34:20.997047+00:00",
+  "candidate": "e927257180aac307",
+  "decision": "reject-before-one-repair",
+  "observations": [
+    "Upperfloor now reads as a stone surface and constructedmasonry loses the blue fine grid; these are visible material gains.",
+    "Old caveSoil path overlays remain a broad dark straight-sided band across the new upper paving. Target appearance reference uses a coherent stone-rich surface; this mismatch is more visible after replacing the underlying material.",
+    "Wood replacement removes circuit-like lines but averages into a nearuniform brown bridge silhouette, weakening board readability.",
+    "Both originalcaveviews preserve the actor/route/rocks/empty space; no geometry/camera change used to compensate."
+  ],
+  "authorizedRepair": "One material-only repair: consistent walktop/path feature scale and stronger appropriately scaled woodgrain. No mesh changes; no automaticloop if repairfails."
+}

@@ -1,0 +1,116 @@
+{
+  "checks": [
+    {
+      "name": "drag changes the rendered camera view",
+      "passed": true
+    },
+    {
+      "name": "reset restores the original rendered view",
+      "passed": true
+    },
+    {
+      "name": "wheel changes orthographic zoom",
+      "passed": true
+    },
+    {
+      "name": "reset also restores zoom",
+      "passed": true
+    },
+    {
+      "name": "portrait canvas fills viewport",
+      "passed": true
+    },
+    {
+      "name": "offline review images load",
+      "passed": true
+    },
+    {
+      "name": "no runtime HTTP requests",
+      "passed": true
+    },
+    {
+      "name": "no browser page errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "cameraStates": [
+    {
+      "label": "qa-initial.png",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      }
+    },
+    {
+      "label": "qa-dragged.png",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      }
+    },
+    {
+      "label": "qa-reset.png",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      }
+    },
+    {
+      "label": "qa-reset-zoom.png",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      }
+    }
+  ]
+}

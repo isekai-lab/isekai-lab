@@ -1,0 +1,8 @@
+{
+  "source": "hd-2d/scripts/visual-capture.mjs",
+  "sourceSha256": "03a82e308d04b2b4c0d7b796d792ae701aba32fc86d9040a864764ded7139778",
+  "localCopy": "capture-local.mjs",
+  "onlyChange": "benchmark button click actionability timeout30s -> existing READY_TIMEOUT_MS90s",
+  "reason": "Heavy headless software shader startup stalled default click wait; no visual settings, capture protocol, sampling duration or error checks changed",
+  "protocol": "same actual-canvas screenshot after static benchmark, six presets, DPR1"
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000007",
+  "owner": "cave-policy-parent",
+  "question": "Can a thick shell lofted through three unequal cavern cross-sections produce a continuous ceiling/wall and bounded recessed cleft without a terrace facade in both frozen raw views?",
+  "baseline": "Verified1510c7404088c3fc;14 source hashes and current maps.html match; six baseline views explicitly reused.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent opens actual landscape and portrait PNGs. Reject open panels, floating geometry, equal repeated terraces, unsupported ceiling/ledge joins, dominant texture repetition or unreadable actor/stair/bridge route. Adopt only visible enclosure/form/depth gain plus six final views, unchanged4 controls and all required checks. No scores or independent review.",
+  "nextAction": "Loft a thick watertight shell through3 authored unequal wall/ceiling sections around a bounded recessed cleft; build and capture cave2 before detail.",
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 4,
+  "reviewDue": false,
+  "hypothesis": "Watertight thick shell from3 nonuniform wall-to-ceiling cross-sections, bounded rear cavity, consistent vertex correspondences and perimeter-distance UV; no new scanned relief before raw actual2-view gate.",
+  "allowedSourceFiles": [
+    "hd-2d/src/maps/cave-geology.ts",
+    "hd-2d/src/maps/world.ts"
+  ],
+  "frozenInputs": "hd-2d/results/2026-11-28/interval-000007/frozen-inputs.json",
+  "research": "hd-2d/results/2026-11-28/interval-000007/research.json",
+  "lighting": "Lights,shadow,outline,normal/AO,postprocessing off. Baked material marks retained. Cameras unchanged.",
+  "limits": {
+    "candidatePasses": 1,
+    "evidenceDirectedRepairs": 2
+  },
+  "sourceLicense": "Existing original procedural materials and recorded Poly Haven CC0 assets only. Target comparison only.",
+  "characterTransfer": "Weight-bearing silhouette and broad connected form before selective details; character files read-only."
+}

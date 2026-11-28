@@ -1,0 +1,16 @@
+{
+  "basis": "native-angle-metal-static0-viewport-canvas-v2",
+  "reason": "SoftwareSwiftShader benchmark rendered only1sample with5.5s frameinterval; locator screenshot actionability timed out. Failed capture and benchmark preserved.",
+  "changes": [
+    "ANGLE Metal native backend for art iteration",
+    "Page screenshot clipped to verified fullviewportcanvas; UIhidden exactly asbefore",
+    "Explicit new captureprotocol2, no oldordinalscoremix"
+  ],
+  "unchanged": [
+    "Same actualstandaloneHTML",
+    "Camera/settings/preset2/time0/DPR1",
+    "Same benchmark and shader-ready waits",
+    "Visible compositedcanvas ratherthanrawrender export"
+  ],
+  "controlPolicy": "Capture frozen priorbaseline and final on same new backend before claiming othermapsunchanged. No inferenceofphoneGPUperformance."
+}

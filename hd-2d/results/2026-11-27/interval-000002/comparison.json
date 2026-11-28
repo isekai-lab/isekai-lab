@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "beforeCaseId": "cycle-02-after",
+  "afterCaseId": "interval-000002-candidate",
+  "scale": "ordinal model judgment mapped to 0–100; not an objective measurement",
+  "weights": {
+    "compositionDepth": 20,
+    "materialPixels": 20,
+    "lightingContact": 20,
+    "routeReadability": 20,
+    "sceneIdentity": 20
+  },
+  "cases": [
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "before": 50,
+      "after": 50,
+      "delta": 0,
+      "deltas": {
+        "compositionDepth": 0,
+        "materialPixels": 0,
+        "lightingContact": 0,
+        "routeReadability": 0,
+        "sceneIdentity": 0
+      },
+      "blockers": [],
+      "criterionRegressions": [],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "before": 45,
+      "after": 45,
+      "delta": 0,
+      "deltas": {
+        "compositionDepth": 0,
+        "materialPixels": 0,
+        "lightingContact": 0,
+        "routeReadability": 0,
+        "sceneIdentity": 0
+      },
+      "blockers": [],
+      "criterionRegressions": [],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "before": 45,
+      "after": 35,
+      "delta": -10,
+      "deltas": {
+        "compositionDepth": -1,
+        "materialPixels": 0,
+        "lightingContact": 0,
+        "routeReadability": 0,
+        "sceneIdentity": -1
+      },
+      "blockers": [],
+      "criterionRegressions": [
+        "compositionDepth",
+        "sceneIdentity"
+      ],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "before": 40,
+      "after": 30,
+      "delta": -10,
+      "deltas": {
+        "compositionDepth": 0,
+        "materialPixels": 0,
+        "lightingContact": -1,
+        "routeReadability": 0,
+        "sceneIdentity": -1
+      },
+      "blockers": [],
+      "criterionRegressions": [
+        "lightingContact",
+        "sceneIdentity"
+      ],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "before": 50,
+      "after": 50,
+      "delta": 0,
+      "deltas": {
+        "compositionDepth": 0,
+        "materialPixels": 0,
+        "lightingContact": 0,
+        "routeReadability": 0,
+        "sceneIdentity": 0
+      },
+      "blockers": [],
+      "criterionRegressions": [],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "before": 50,
+      "after": 50,
+      "delta": 0,
+      "deltas": {
+        "compositionDepth": 0,
+        "materialPixels": 0,
+        "lightingContact": 0,
+        "routeReadability": 0,
+        "sceneIdentity": 0
+      },
+      "blockers": [],
+      "criterionRegressions": [],
+      "beforeContentId": "974ba74f8e1dd6de",
+      "afterContentId": "d1674f61d21bb085"
+    }
+  ],
+  "meanBefore": 46.666666666666664,
+  "meanAfter": 43.333333333333336,
+  "meanDelta": -3.3333333333333335,
+  "reviewRequired": true,
+  "note": "Any changed camera/viewport/preset must also be rejected by the capture review. One run per version does not estimate judge variance. Human/source review remains required."
+}

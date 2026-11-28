@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000010",
+  "completedAt": "2026-11-28T07:44:58.658Z",
+  "operation": {
+    "status": "completed",
+    "summary": "階段素材の初案と一度の修正版を洞窟の横・縦で撮影し、両案の棄却と前回採用ソースの復元を記録した。"
+  },
+  "nextAction": "前回採用版616d8003873f7cd9から、洞窟の足場側面の既存UVに大小の角張った岩面と短い斜めの割れを描く素材を1案作り、素材色のみの横・縦実画面で縦筋の反復と足場縁の読みやすさを比較する。",
+  "owner": "interval-parent",
+  "uncertainty": "固定カメラの実画像による定性判断。棄却のため新規の街・森対照、ブラウザーUI・人物回帰、スマホ実機、独立採点は未実施。",
+  "baselineId": "616d8003873f7cd9",
+  "candidateId": "02a7665940e3e350",
+  "measurement": {
+    "metrics": {
+      "artRepairs": 1,
+      "candidatesReviewed": 2,
+      "nativeCaveViewsPerCandidate": 2,
+      "geometryInvariant": true,
+      "rootTestsPassed": 42,
+      "hd2dTestsPassed": 65,
+      "selectedSourceRestored": true
+    },
+    "judgment": "reject",
+    "rationale": "初案の市松模様は解消したが、修正版の丸い模様も全段に反復し、両画角の縮小で踏面と蹴上げが一枚の面に見える。"
+  },
+  "verdict": "reject",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/index.html",
+      "sha256": "4f4974615b1a96b763dbfd90661498251d23aa295a1b4276a4abc788f16baef0",
+      "scorecardPath": "../results/2026-11-28/interval-000010/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/report.md",
+      "sha256": "44daad11d24daf2d820f8721ab8bb2215f017024dbd85bea76e5450668d7a5bb",
+      "scorecardPath": "../results/2026-11-28/interval-000010/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/plan.json",
+      "sha256": "2264d9ec6a038fd065051b3ab6e5e4ac81116a2fe681338cc0130cffcfc07578",
+      "scorecardPath": "../results/2026-11-28/interval-000010/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/frozen-inputs.json",
+      "sha256": "8fc46fcf4ec227c28be5f767a35ba0386c0176853bb24e19fb0c6501ec14a782",
+      "scorecardPath": "../results/2026-11-28/interval-000010/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/loop-review.json",
+      "sha256": "ac831dd0350e8ba975cf1e63a857fb4ae0bed2bc6607fddc42b93be337028512",
+      "scorecardPath": "../results/2026-11-28/interval-000010/loop-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/research.json",
+      "sha256": "aa84870768b7c4734e00adc374ce672a6e0db572b655061f3b66a666c2b66c40",
+      "scorecardPath": "../results/2026-11-28/interval-000010/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/research-repair1.json",
+      "sha256": "7443168cb585217835f1c756d00aeb9c8938121a959b925afb65e4fb0a336166",
+      "scorecardPath": "../results/2026-11-28/interval-000010/research-repair1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/research-next.json",
+      "sha256": "75a8af0ce376a8b613c4545989639747b02d798e9c7b8c00b5a6ac6c5a2b24b4",
+      "scorecardPath": "../results/2026-11-28/interval-000010/research-next.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/comparison.json",
+      "sha256": "d9b26451068dd0ed7aebedabc7161a468d31041bf96594df0c3502c64b90dc70",
+      "scorecardPath": "../results/2026-11-28/interval-000010/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/validation.json",
+      "sha256": "87d899b098fb426e26e62c87a9c49d49b9d3da14d3aced560f8aab3975e73768",
+      "scorecardPath": "../results/2026-11-28/interval-000010/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/identity.json",
+      "sha256": "098e6ce4fdfc3480b5df606effdf5b43d22fe4fe66e463f3c30053fd350e15e4",
+      "scorecardPath": "../results/2026-11-28/interval-000010/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/selection.json",
+      "sha256": "d8df0bf55f16db20292fa9b6cda41eeb514e8e93e8b85c2d900bc79bbaa453fa",
+      "scorecardPath": "../results/2026-11-28/interval-000010/selection.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/art-review.json",
+      "sha256": "d61ccf7629a6308751802cca745355e4ff67ef2cc7057539fc9dff385a8af3a1",
+      "scorecardPath": "../results/2026-11-28/interval-000010/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/candidate/manifest.json",
+      "sha256": "9c855437f07543259826353ad9344a76b8cb888f43f2c334322eb0eee3d19bb6",
+      "scorecardPath": "../results/2026-11-28/interval-000010/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/candidate/cave-standard-landscape.png",
+      "sha256": "080ec60ce78f3081c1befcaf8061efff45ac6629b51ad6b612b9e2b21a137cd9",
+      "scorecardPath": "../results/2026-11-28/interval-000010/candidate/cave-standard-landscape.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/candidate/cave-light-portrait.png",
+      "sha256": "dba0bbb51d5dbb5e6ce1aeccf4233e9f21dc050eded46e06cf4f9bd607001c44",
+      "scorecardPath": "../results/2026-11-28/interval-000010/candidate/cave-light-portrait.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/variants/pass1/art-review.json",
+      "sha256": "27d89998239936065597845fe442081588c0747e9319ea059e2dd12431da9470",
+      "scorecardPath": "../results/2026-11-28/interval-000010/variants/pass1/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/variants/pass1/comparison-cave.json",
+      "sha256": "5e81384fc367f7d4551d375ce24f6951d2551251f9871a7862da59f05c2ffc84",
+      "scorecardPath": "../results/2026-11-28/interval-000010/variants/pass1/comparison-cave.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/variants/pass1/capture/cave-standard-landscape.png",
+      "sha256": "e32efdce219ddb11f0927cbf0d0b76c6ef8690af8ffd3daacd63e1841987eeb5",
+      "scorecardPath": "../results/2026-11-28/interval-000010/variants/pass1/capture/cave-standard-landscape.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/variants/pass1/capture/cave-light-portrait.png",
+      "sha256": "6e1be28c172dc168771a079a6630b5347a70cded475d5ba756c37236e775a942",
+      "scorecardPath": "../results/2026-11-28/interval-000010/variants/pass1/capture/cave-light-portrait.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/implementation/PROVENANCE-stair-stone-v1.md",
+      "sha256": "0d6406ebeae83ee199e3c9d6ea7764577026fc7bfb0a5c1bb87152c15178aee2",
+      "scorecardPath": "../results/2026-11-28/interval-000010/implementation/PROVENANCE-stair-stone-v1.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000010/implementation/PROVENANCE-stair-stone-v2.md",
+      "sha256": "3830205f32509f151abb1d3d6ae3ff3cbcf01024232b165a0ca5a039202ea95c",
+      "scorecardPath": "../results/2026-11-28/interval-000010/implementation/PROVENANCE-stair-stone-v2.md"
+    }
+  ]
+}

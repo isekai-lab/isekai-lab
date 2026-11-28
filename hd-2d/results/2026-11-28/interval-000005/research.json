@@ -1,0 +1,43 @@
+{
+  "researchedAt": "2026-11-28T03:58:39.813187+00:00",
+  "dateJST": "2026-11-28",
+  "queries": [
+    "背景 岩 洞窟 描き方 大きな形 面 出雲寺ぜんすけ",
+    "背景 岩 描き方 立体 シルエット いちあっぷ"
+  ],
+  "pages": [
+    {
+      "url": "https://ichi-up.net/2020/66",
+      "owner": "有馬憲吾 / いちあっぷ original attributed demonstration",
+      "type": "Japanese background illustrator written primary demonstration; page opened",
+      "technique": "Decide silhouette and visible faces before texture and cracks; avoid equal detail everywhere.",
+      "adaptation": "Keep a connected enclosing silhouette and readable route; do not add scan patches before blockout review.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2018/049",
+      "owner": "大曽根 純 / いちあっぷ original authored demonstration",
+      "type": "Japanese concept artist written primary demonstration; page opened",
+      "technique": "Begin from a solid simple mass; cut corners while creating new planes; avoid equal-size subdivisions.",
+      "adaptation": "Build closed rear wall/ceiling volume with nonuniform supported shelves rather than equal open strips. This geometry translation is our hypothesis.",
+      "selected": true
+    }
+  ],
+  "rejectedFindings": [
+    {
+      "finding": "Lighting, reflected highlights and tone adjustment",
+      "reason": "Raw stage fixed; no darkening to hide structure."
+    },
+    {
+      "finding": "Article photo compositing step",
+      "reason": "No source artwork or new photo texture reused; existing provenance retained."
+    },
+    {
+      "finding": "Videos, book previews, secondary summaries",
+      "reason": "Unwatched or not primary method evidence."
+    }
+  ],
+  "observedDefect": "Actual initial landscape/portrait have large unbounded black far/ceiling gap. Prior rejected repair left suspended upper scan-strip edges.",
+  "newFinding": "Solid-mass corner carving is materially different from previous open patch placement. Form-first is not new, but this interval tests closed topology before scan relief.",
+  "sourceArtworkReuse": "none"
+}

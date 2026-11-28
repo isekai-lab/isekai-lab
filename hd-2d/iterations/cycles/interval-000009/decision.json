@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000009",
+  "completedAt": "2026-11-28T07:32:30.917Z",
+  "operation": {
+    "status": "completed",
+    "summary": "洞窟の岩壁・転石の素材を一案と一度の修正で比較し、実画面の限定的な改善を確認して採用した。"
+  },
+  "nextAction": "採用版616d8003873f7cd9を基準に、既存の階段UVに合わせた石材テクスチャを1案作り、横・縦の素材色のみの実画面で踏面と蹴上げの読み分けを検証する。",
+  "owner": "interval-parent",
+  "uncertainty": "中規模の角張った岩面と階段模様には差が残る。固定条件の定性確認で、実機と独立採点は未実施。",
+  "baselineId": "7772d41a9124fe24",
+  "candidateId": "616d8003873f7cd9",
+  "measurement": {
+    "metrics": {
+      "nativeFinalViews": 6,
+      "unchangedNoncavePngs": 4,
+      "matchedReviewedCavePngs": 2,
+      "geometryInvariant": true,
+      "rootTestsPassed": 42,
+      "hd2dTestsPassed": 65,
+      "browserChecksPassed": 5,
+      "artRepairs": 1
+    },
+    "judgment": "adopt",
+    "rationale": "横・縦の通常と縮小画面で壁の帯と転石の粒が弱まり、岩の面、割れ目、経路が読める。街・森と形状に回帰なし。"
+  },
+  "verdict": "adopt",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/index.html",
+      "sha256": "233db23948634bd2c14fef2181690f8935176337f3a8590635cc5df39893fb97",
+      "scorecardPath": "../results/2026-11-28/interval-000009/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/report.md",
+      "sha256": "e296f2ba6b9df5823dab046c11955fa778535123a035362576fd3b79834fc2b3",
+      "scorecardPath": "../results/2026-11-28/interval-000009/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/loop-review.json",
+      "sha256": "36d3cdf29b5f833714f0e79f4d085a6829af875c874c77b17763f91a39f69d74",
+      "scorecardPath": "../results/2026-11-28/interval-000009/loop-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/research.json",
+      "sha256": "f3e8bb79c22ec9deb6b9975351e858c3685416dfdbbcd38fb27786461853d053",
+      "scorecardPath": "../results/2026-11-28/interval-000009/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/research-repair1.json",
+      "sha256": "09a3b0d35f2777d233f0e77b786951db6f8d0f1a04902227cd241da4abb7d2bb",
+      "scorecardPath": "../results/2026-11-28/interval-000009/research-repair1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/plan.json",
+      "sha256": "b583a8e251f213c04f9769e57aed143b1d153f28513adae79ae26ca882274136",
+      "scorecardPath": "../results/2026-11-28/interval-000009/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/frozen-inputs.json",
+      "sha256": "1720ce88f480bef43e3f098d48274c7043ae9a303647d5ba63b48ce8d6276b22",
+      "scorecardPath": "../results/2026-11-28/interval-000009/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/comparison.json",
+      "sha256": "d661585d398a8d6d99cdb7c448bf4a0686b2a9ddcf50ab11a8d60c3e9b1a43f5",
+      "scorecardPath": "../results/2026-11-28/interval-000009/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/validation.json",
+      "sha256": "18148dca48dc13e4bbcb4a709afb8fc6219a0c3fccbe6b5ed74d0a15be4d84bc",
+      "scorecardPath": "../results/2026-11-28/interval-000009/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/identity.json",
+      "sha256": "887cb93ae806d610880a5fc17e702e43772924750c27dd0af6d76c3ec38c0a82",
+      "scorecardPath": "../results/2026-11-28/interval-000009/identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/art-review.json",
+      "sha256": "8f7a7a2e168e530c12fb38c4de0d18fea6d490b38b861f45b149c725fd6d34ed",
+      "scorecardPath": "../results/2026-11-28/interval-000009/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/candidate/manifest.json",
+      "sha256": "2cf1cc165ffb5af59d0f2eac6f35bc0d4a6274a8d37d7fc06a7db0a09c9d01d2",
+      "scorecardPath": "../results/2026-11-28/interval-000009/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/candidate/cave-standard-landscape.png",
+      "sha256": "f5ee9ca600919f7a0c73d1e37cd306f450d6962c8c5489ccbd987f279bd93a4e",
+      "scorecardPath": "../results/2026-11-28/interval-000009/candidate/cave-standard-landscape.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/candidate/cave-light-portrait.png",
+      "sha256": "8c9e63ed681767b5c78a612721b87f69a0327da974cd58047df1e7bb1fb655f8",
+      "scorecardPath": "../results/2026-11-28/interval-000009/candidate/cave-light-portrait.png"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/variants/pass1/art-review.json",
+      "sha256": "1990931b2a19bfa698eb95e006cdfb7239feae08c5a63e598b61af4f24f90de2",
+      "scorecardPath": "../results/2026-11-28/interval-000009/variants/pass1/art-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/implementation/bake-rock-facets-v2.receipt.json",
+      "sha256": "7769a11d25e88b7255b3be91cef1da9b42ffc0713a9e26bcd1804b0e12993d94",
+      "scorecardPath": "../results/2026-11-28/interval-000009/implementation/bake-rock-facets-v2.receipt.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/qa/browser-qa.json",
+      "sha256": "c58e052797e11ab3391cbe0c80fb6be97c05671dee177999f666aa31465f1b19",
+      "scorecardPath": "../results/2026-11-28/interval-000009/qa/browser-qa.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000009/selection.json",
+      "sha256": "cf11843279ce8ed8813b03e24bd0d1c6663c14bb08a56ac0392cb3e05d0a065a",
+      "scorecardPath": "../results/2026-11-28/interval-000009/selection.json"
+    }
+  ]
+}

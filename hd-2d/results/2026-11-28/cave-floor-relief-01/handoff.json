@@ -1,0 +1,28 @@
+{
+  "cycleId": "cave-floor-relief-01",
+  "status": "complete; beauty promotion deferred",
+  "baselineId": "09abdd55b3d55eca",
+  "candidateId": "d81b1030ed5b5f2b",
+  "selectedComparisonMode": "surfaceStudy=lit&floorStudy=normal",
+  "normalStrength": 1,
+  "ordinaryDist": "accepted09ab restored after HD foundation tests; candidate only in frozen artifact and opt-in source",
+  "automaticRunner": "stopped, ownernull; do not resume old raw-only policy",
+  "nextAction": "床の対応マップ方式は比較手段として残す。次は法線強度の追い込みではなく、固定目標にある中規模の石の面と深い目地を持つ写真由来素材1組を選び、色だけ／法線ありで比較する。床の差が読めるようになってから木橋へ広げる。艶と自動ループ再開は保留。",
+  "constraints": [
+    "no gloss/specular on stone/wood",
+    "no geometry/object/camera/light changes",
+    "no repeated intensity/noise search",
+    "wood after floor relief reads at native scale"
+  ],
+  "evidence": "index.html",
+  "finalValidation": {
+    "actualViews": 14,
+    "baselinePixelIdentity": 8,
+    "lifecyclePixelIdentity": 14,
+    "runtimeChecks": 46,
+    "reportChecks": 11,
+    "rootTests": 42,
+    "hdTests": 65
+  },
+  "capturing": "Native ANGLE/Metal, static0, DPR1, protocol3; no controlled performance claim"
+}

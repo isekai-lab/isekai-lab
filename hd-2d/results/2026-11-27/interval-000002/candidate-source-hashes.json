@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "6ecd617c993b6af628b630851341b0ffb20d24c1c3869ff93cd8b35bc47a1d47"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "d30c57ec03ef3dcd0ed494088d6bbf7428ca9c0f7c8570a179f723f13b9514d9"
+    }
+  ],
+  "protectedSourcesUnchanged": true
+}

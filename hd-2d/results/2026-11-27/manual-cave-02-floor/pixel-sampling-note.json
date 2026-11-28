@@ -1,0 +1,36 @@
+{
+  "initialBridgeRectangle": [
+    540,
+    475,
+    570,
+    510
+  ],
+  "rectangularSampleLimitation": "Contains plank gaps and mixed floor/wood edges; therefore not fully protected pixels.",
+  "woodMask": "Baseline orange wood in fixed bridge ROI, eroded by1px",
+  "roi": [
+    490,
+    400,
+    650,
+    590
+  ],
+  "testedPixels": 10847,
+  "changedWoodMaskPixels": [
+    {
+      "xy": [
+        513,
+        542
+      ],
+      "before": [
+        82,
+        58,
+        40
+      ],
+      "after": [
+        94,
+        67,
+        53
+      ]
+    }
+  ],
+  "interpretation": "Bridge source geometry/material unchanged. 10846 of10847 masked pixels are identical; one ambiguous color-mask pixel differs by13 levels. A color mask does not prove mesh identity; floor can appear through plank gaps/edges. No complete bridge pixel-identity claim."
+}

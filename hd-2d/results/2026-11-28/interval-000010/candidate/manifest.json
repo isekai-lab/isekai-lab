@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T07:41:53.507Z",
+  "executionStatus": "success",
+  "url": "http://127.0.0.1:4337/interval-000010-repair1.html",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Cave albedo/form stage (no lights/shadow/normal/AO/post/outline); other maps lit controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "02a7665940e3e350",
+      "capturedAt": "2026-11-28T07:42:09.719Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "02a7665940e3e350",
+      "capturedAt": "2026-11-28T07:42:24.483Z"
+    }
+  ],
+  "finishedAt": "2026-11-28T07:42:24.483Z"
+}

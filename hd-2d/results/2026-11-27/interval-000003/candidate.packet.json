@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "caseId": "interval-000003-b",
+  "referenceImages": [
+    {
+      "path": "../../../../.local/hd2d-visual-loop/references/octopath-03.jpg",
+      "role": "waterfront composition/material scale",
+      "mapId": "town",
+      "sourceUrl": "https://www.jp.square-enix.com/column/detail/files/OCTOPATH_03.jpg"
+    },
+    {
+      "path": "../../../../.local/hd2d-visual-loop/references/octopath-07.jpg",
+      "role": "woodland composition/route hierarchy",
+      "mapId": "forest",
+      "sourceUrl": "https://www.jp.square-enix.com/column/detail/files/OCTOPATH_07.jpg"
+    },
+    {
+      "path": "../../../../.local/hd2d-visual-loop/references/octopath-cave.jpg",
+      "role": "cave battle background rock and lighting only",
+      "mapId": "cave",
+      "sourceUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/ss_f2d62d746b4733802516c7f76120246ee3e29327.1920x1080.jpg"
+    }
+  ],
+  "candidateImages": [
+    {
+      "path": "candidate/town-standard-landscape.png",
+      "mapId": "town",
+      "orientation": "landscape",
+      "conditionId": "c750f3c047f7cc32",
+      "contentId": "0aa50cf9a8ab9df5"
+    },
+    {
+      "path": "candidate/town-light-portrait.png",
+      "mapId": "town",
+      "orientation": "portrait",
+      "conditionId": "c95e77869940cade",
+      "contentId": "0aa50cf9a8ab9df5"
+    },
+    {
+      "path": "candidate/cave-standard-landscape.png",
+      "mapId": "cave",
+      "orientation": "landscape",
+      "conditionId": "2e8bf1f2b423e969",
+      "contentId": "0aa50cf9a8ab9df5"
+    },
+    {
+      "path": "candidate/cave-light-portrait.png",
+      "mapId": "cave",
+      "orientation": "portrait",
+      "conditionId": "790deef3e969bcd7",
+      "contentId": "0aa50cf9a8ab9df5"
+    },
+    {
+      "path": "candidate/forest-standard-landscape.png",
+      "mapId": "forest",
+      "orientation": "landscape",
+      "conditionId": "d4c03a310a90a651",
+      "contentId": "0aa50cf9a8ab9df5"
+    },
+    {
+      "path": "candidate/forest-light-portrait.png",
+      "mapId": "forest",
+      "orientation": "portrait",
+      "conditionId": "69ed2e241259d015",
+      "contentId": "0aa50cf9a8ab9df5"
+    }
+  ],
+  "rubricPath": "../../../visual-loop/rubric-v1.md"
+}

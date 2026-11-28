@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000002",
+  "owner": "interval-000002-parent",
+  "question": "Can a continuous sloping cave enclosure with authored broad light-facing rock planes, quiet floor and asymmetric near framing replace the flat checkerboard stage while preserving the bridge-to-stair route?",
+  "baseline": "Latest tracked decision cycle-03-art: rejected 650f036a3c631305, selected 974ba74f8e1dd6de. Current raw source hashes match selectedSourceFiles. Six baseline images/reports and review are reused historical cycle-02 evidence, not fresh measurements.",
+  "evaluationBasis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0",
+  "decisionRule": "One candidate, six fixed captures, one independent review if pre-review has no blocking defect. Parent requires visibly stronger connected enclosing rock and depth in both cave views, compositionDepth gain of at least one ordinal level in both cave views, materialPixels no regression, continuous visible bridge/stairs/actor route, no blocking grounding/clipping/occlusion defect, and four unchanged town/forest PNGs. Otherwise preserve candidate and reject, restoring only owned files after checking candidate hashes. Scores alone do not adopt. A blocking pre-review is a finite rejection without costly evaluation.",
+  "nextAction": "Parent verifies preview prerequisite with narrow automatic review if needed; Terra implements cave-only allowed files; parent captures six fixed conditions and reviews once."
+}

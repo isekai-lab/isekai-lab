@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-28 JST",
+  "queries": [
+    "オクトパストラベラー 背景 制作 飯塚 地形 アセット 奥行き カメラ UNREAL FEST 2018"
+  ],
+  "primarySources": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER",
+      "author": "ACQUIRE Mika Iizuka; official EpicGamesJapan lecture slides",
+      "inspected": "Text pages15/24/52/54/59-63, not linked video",
+      "observed": "Slide52 explicitly separates BaseColor, lighting and post. Slide61 identifies block-like terrain as a map-editor drawback and pairs walking terrain with modular dressing. Scale/elevation/density were major early issues.",
+      "adaptation": "Freeze basecolor-only stage; fix silhouette/contacts and geometry depth before any shader. Use existing engine and licensed authored assets.",
+      "novelEvidence": "No new camera numbers or guaranteed artistic recipe. Fresh search confirms earlier production steps; isolating BaseColor is newly selected to match user explicit division of work."
+    },
+    {
+      "url": "https://polyhaven.com/a/rock_face_01",
+      "observed": "Rock Face01 by DarioBarresi, published CC0. Current reused material/model is not our own photographed work.",
+      "uncertainty": "Individual asset capture/retouch method is not verified; do not claim photo-origin alone guarantees permissions."
+    },
+    {
+      "url": "https://polyhaven.com/license",
+      "observed": "Official site declares its assets CC0 and identifies contributing artists; retain source/license records."
+    }
+  ],
+  "characterReadOnly": {
+    "report": "hd-2d/character-lab/work/nn-render/cycle-001/report.md",
+    "finding": "S0 one-pair proof; S1 unseen viewpoints still artistically rejected. FixedXYZ available; normal/depth/IDs unavailable. No ready background shading integration established.",
+    "adaptation": "Keep Raw input stable and background scope separate. No NN model or shared protocol edits."
+  },
+  "targetRole": {
+    "path": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "role": "User-selected original generated target from our scene, not an original Octopath game screenshot",
+    "transfer": "Fine broken silhouettes, continuous supported shelves, layered deep cleft; no lighting characteristics used as raw-stage pass criteria."
+  },
+  "reviewPolicy": "Parent actual-image inspection only. Previously denied external reviewer is not retried. No ordinal-score claim.",
+  "runtimeFinding": {
+    "candidate-v1": "Rejected: deep shelves project as big upper-left slabs; flank scans span the opening like suspended panels. Fine contour work alone did not prove natural depth.",
+    "cameraRecordCorrection": "Actual viewer has Scene.useRightHandedSystem=true, including previous frozen checkpoint. Old prose assuming a default-LH scene must not guide camera placement. Existing primitive-compatible winding is a separate issue; no handedness change made.",
+    "projectionAudit": "NullEngine with exact RH ArcRotate/orthographic camera projects(-1.5,.28,11.5) to(427,131). Target near far-shelf screen(800,250) corresponds to(-9.1664,-4.0474,11.5); deeper(840,170) to(-13.2976,-6.4816,18).",
+    "selectedRepair": "Recenter/shrink deep ledges and remove scans crossing the visible opening. Do not add shaders or another renderer."
+  },
+  "volumeAssetFinding": {
+    "old": "RockFace01 has886 open boundary edges; appropriate as wall patch, not isolated solid pillar",
+    "selected": "Boulder01 by Rico Cilliers / Poly Haven, CC0,0 boundary and nonmanifold edges after position merge",
+    "source": "https://polyhaven.com/a/boulder_01",
+    "methodSource": "https://docs.polyhaven.com/en/faq",
+    "photoPolicy": "Official FAQ says its materials are created photographically with manual processing, not procedurally or generativeAI. Individual model capture method is not inferred beyond official metadata.",
+    "decision": "Use closed boulder for solid isolated mass/support; keep cliff patch only for wall dressing. This replaces attempts to invent a solid form from an open scan."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "accessedAt": "2026-11-28T05:42:21.955271+00:00",
+  "queries": [
+    "site.docswell.com EpicGamesJapan OCTOPATHTRAVELER マップエディター 100",
+    "site.mapeditor.org docs layers tile objects height elevation3D",
+    "site.ldtk.io docs levels layers intgrid elevation",
+    "site.unrealengine.com octopath traveler textures resolution pixel art materials interview",
+    "site.cgworld.jp オクトパストラベラー テクスチャ 解像度 マテリアル"
+  ],
+  "openedSources": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER",
+      "owner": "Official EpicGamesJapan / ACQUIRE lead artist Mika Iizuka",
+      "verified": [
+        "p52 separates BaseColor, lighting and post",
+        "p54 some important maps use grey-model retouch as target",
+        "p59 internal editor makes100x100 blocks, inclined faces, multilevel crossings and material-blended paths",
+        "p61 editor blocks are dressed with modular assets; blockiness is an acknowledged drawback"
+      ],
+      "unverified": [
+        "Exact internal heightmap data structure",
+        "Automatic collision generation implementation",
+        "Use of Tiled or LDtk in Octopath"
+      ]
+    },
+    {
+      "url": "https://doc.mapeditor.org/en/stable/manual/layers/",
+      "owner": "Tiled official docs",
+      "verified": [
+        "Tile layers hold tile references in grids",
+        "Object layers support custom properties and polygon/polyline shapes",
+        "Group layers organize content"
+      ],
+      "adaptation": "Existing editor can author layered source data, but our custom converter must define physical elevation and build3D/walk support. Layer visual order alone is not3D elevation."
+    },
+    {
+      "url": "https://ldtk.io/docs/general/editor-components/layers/",
+      "owner": "LDtk official docs",
+      "verified": [
+        "IntGrid layers hold named integer values",
+        "Tile and Entity layers separate tiles and entities"
+      ],
+      "adaptation": "Potential authoring surface for material/elevation/surface masks; not a claim of built-in3D terrain or Octopath usage."
+    },
+    {
+      "url": "https://www.unrealengine.com/developer-interviews/octopath-traveler-ii-builds-a-bigger-bolder-world-in-its-stunning-hd-2d-style",
+      "owner": "Epic official interview with ACQUIRE",
+      "verified": [
+        "ACQUIRE says map resolution was increased while retaining an organic pixel-art impression; characters and3D backgrounds need deliberate integration"
+      ],
+      "adaptation": "Feature/pixel scale and material grouping matter; nearest filtering or simply lowering texture resolution is not sufficient."
+    }
+  ],
+  "selectedApproach": "Freeze scene. Fixed original target -> inferred neutral target -> same-layout material paintover as approximate appearance reference. Compare raw runtime variants, not generated pictures as runtime gains. Probe feature density, palette, then source texture separately.",
+  "rejectedApproaches": [
+    "Global image pixel loss between different scene layouts",
+    "Treating generated neutral target as physical albedo ground truth",
+    "Adding/removing meshes to hide material mismatch",
+    "Implementing a new editor before proving fixed-layout material process",
+    "Assuming one-value heightmap supports bridges/overhangs"
+  ],
+  "sourceNote": "A further developer interview search led to Epic/Acquire material-detail statements; only opened primary sources are treated verified here.",
+  "negativeFindings": [
+    "GAME Watch search snippet contains a director statement about texture resolution, but the freshly opened page body returned navigation/news and did not expose that interview passage. Treat as a search lead only, not fresh verified evidence; Epic official interview supports the retained material-detail finding."
+  ]
+}

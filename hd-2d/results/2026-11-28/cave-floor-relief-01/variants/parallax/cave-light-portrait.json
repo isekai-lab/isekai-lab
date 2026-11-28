@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "mapId": "cave",
+    "preset": "cave-light-portrait",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "d81b1030ed5b5f2b",
+    "buildId": "d81b1030ed5b5f2b",
+    "htmlBytes": 51790826
+  },
+  "viewport": {
+    "css": [
+      393,
+      852
+    ],
+    "render": [
+      393,
+      852
+    ],
+    "dpr": 1,
+    "quality": "light"
+  },
+  "settings": {
+    "mapId": "cave",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": true,
+    "shadows": false,
+    "effects": false,
+    "paused": true
+  },
+  "rendering": {
+    "stage": "surface-study-lit-floor-parallax",
+    "mode": "lit",
+    "floorStudy": "parallax",
+    "lighting": {
+      "direction": [
+        -0.48,
+        -1,
+        0.3
+      ],
+      "directionalIntensity": 1.65,
+      "directionalColor": "#fff0cc",
+      "hemisphericIntensity": 0.18,
+      "hemisphericColor": "#b7d0d0",
+      "hemisphericGroundColor": "#40535a"
+    },
+    "normalMapCoverage": {
+      "map": "none",
+      "materialCount": 0,
+      "meshCount": 0,
+      "excluded": [
+        "Boulder_01 (no supplied normal map)"
+      ]
+    },
+    "floorRelief": {
+      "source": "Poly Haven cobblestone_floor_001 (Rob Tuytel, CC0, 2.4 m)",
+      "sourceHashes": {
+        "diffuseSha256": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c",
+        "normalSha256": "f5c92ea5f9d09c35fee6f75884f4496a61a08ac0a1fe427d5a1ae7d1e15c4280",
+        "displacementSha256": "e0343391a1e427142c8ead671625fe8bdb1843c60360cb9562a9f65bebfb3a1b",
+        "packedRgba8Sha256": "f03d0a1567f83837ca46b01db3ec4826afb66441105d906ef53eab4f472397e1"
+      },
+      "variant": "parallax",
+      "normalMap": true,
+      "heightInNormalAlpha": true,
+      "normalStrength": 1,
+      "parallaxScaleBias": 0.015,
+      "materialCount": 3,
+      "meshCount": 4,
+      "meshes": [
+        "south-approach-shelf-top",
+        "middle-route-shelf-top",
+        "raised-destination-shelf-top",
+        "dirt-joined-path"
+      ],
+      "uvTransforms": [
+        {
+          "mesh": "south-approach-shelf-top",
+          "uScale": 1.15,
+          "vScale": 1.15,
+          "uOffset": 0,
+          "vOffset": 0
+        },
+        {
+          "mesh": "middle-route-shelf-top",
+          "uScale": 1.15,
+          "vScale": 1.15,
+          "uOffset": 0,
+          "vOffset": 0
+        },
+        {
+          "mesh": "raised-destination-shelf-top",
+          "uScale": 1.15,
+          "vScale": 1.15,
+          "uOffset": 0,
+          "vOffset": 0
+        },
+        {
+          "mesh": "dirt-joined-path",
+          "uScale": 2.6953125,
+          "vScale": 2.6953125,
+          "uOffset": 0,
+          "vOffset": 0
+        }
+      ]
+    },
+    "geometryInvariant": {
+      "passed": true,
+      "version": 1,
+      "beforeHash": "b95c7217916f0743",
+      "afterHash": "b95c7217916f0743",
+      "meshCount": 89,
+      "nodeCount": 94,
+      "geometryCount": 18
+    },
+    "note": "Fixed directional plus hemispheric light; local cave lights, fog, shadows, outlines, postprocessing, bloom, depth of field, and anti-aliasing effects are disabled."
+  },
+  "camera": {
+    "alpha": -0.72,
+    "beta": 1.08,
+    "target": [
+      -0.4,
+      1.2,
+      1.35
+    ],
+    "ortho": [
+      -4.8,
+      4.8,
+      10.406106870229006,
+      -10.406106870229006
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 531,
+  "frameIntervalMs": {
+    "p50": 16.700000002980232,
+    "p95": 34.5
+  },
+  "cpuSceneRenderMs": {
+    "p50": 1.3999999985098839,
+    "p95": 6.100000001490116
+  },
+  "drawCalls": 17,
+  "activeMeshes": 57,
+  "triangles": 817676,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

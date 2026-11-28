@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-11-27T01:41:39.669249+00:00",
+  "selection": "974ba74f8e1dd6de",
+  "method": "Verified current sources equal preserved candidate hashes, then copied only the two allowed files from frozen current baseline. No Git reset/restore/clean.",
+  "candidatePreserved": [
+    "candidate-source",
+    "candidate.patch",
+    "candidate",
+    "candidate.approved.review.json"
+  ],
+  "restoredFiles": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "protectedSourcesUnchanged": true,
+  "selectedBuildVerification": {
+    "contentId": "974ba74f8e1dd6de",
+    "htmlBytes": 7536659,
+    "htmlSha256": "d8f5156f4409e8f51fb4b7f8fe48cb7f0966b240b7048535a9e197e09ab1f9b8",
+    "matchesFrozenAcceptedHtml": true,
+    "fullBuildExitCode": 0
+  }
+}

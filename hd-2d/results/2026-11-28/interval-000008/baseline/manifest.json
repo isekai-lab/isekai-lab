@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T02:43:10.083Z",
+  "executionStatus": "success",
+  "url": "http://127.0.0.1:4310/cave-form-final-probe.html",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Cave albedo/form stage (no lights/shadow/normal/AO/post/outline); other maps lit controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:43:25.759Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:43:39.613Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:43:52.974Z"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "report": "town-light-portrait.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:44:06.319Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:44:19.701Z"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "1510c7404088c3fc",
+      "capturedAt": "2026-11-28T02:44:33.250Z"
+    }
+  ],
+  "finishedAt": "2026-11-28T02:44:33.251Z",
+  "reused": true,
+  "reusedFrom": "hd-2d/results/2026-11-28/cave-form-depth-01/candidate",
+  "reuseVerification": "../frozen-inputs.json"
+}

@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "name": "drag changes the rendered camera view",
+      "passed": true
+    },
+    {
+      "name": "reset restores the original rendered view",
+      "passed": false
+    },
+    {
+      "name": "wheel changes orthographic zoom",
+      "passed": true
+    },
+    {
+      "name": "reset also restores zoom",
+      "passed": false
+    },
+    {
+      "name": "portrait canvas fills viewport",
+      "passed": true
+    },
+    {
+      "name": "offline review images load",
+      "passed": true
+    },
+    {
+      "name": "no runtime HTTP requests",
+      "passed": true
+    },
+    {
+      "name": "no browser page errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}

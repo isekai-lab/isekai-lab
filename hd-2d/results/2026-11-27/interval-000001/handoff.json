@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "intervalId": "interval-000001",
+  "completedAt": "2026-11-26T18:31:47.058231+00:00",
+  "controllerOutcome": "waiting",
+  "artOutcome": "unknown",
+  "selectedContentId": "974ba74f8e1dd6de",
+  "completed": [
+    "Read project/continuous contracts, provider pin/clean status, skill and source notes, tracked decisions, controller state and only launched receipt. No prior completed continuous receipt exists.",
+    "Inspected all six accepted map PNGs and three reference anchors. Selected cave as largest visible gap.",
+    "Performed fresh Japanese-centered live research; verified two artist/official primary pages and retained failed leads.",
+    "Read character-art process/evidence read-only; transferred fixed-input and broad-value-mass process lessons.",
+    "Froze exact dirty accepted sources, skill and copied original baseline images/review with original timestamps/identity.",
+    "Delegated bounded implementation to available terra_worker; stopped at capture prerequisite blocker before any edits."
+  ],
+  "visualFinding": "Only accepted baseline images were reviewed: cave retains conspicuous flat tiled floor, narrow repeated rear wall, disconnected primitives and weak enclosing depth. No new candidate image exists; improvement is unknown.",
+  "hardBlocker": "The workspace-write sandbox denies the standard preview server bind: npm run hd2d:preview exits 1 with listen EPERM: operation not permitted 127.0.0.1:4310. Approval policy is never, so this session cannot obtain the permission needed for fixed capture.",
+  "nextAction": "Run a new bounded interval in an environment that permits the standard localhost preview/browser capture; verify the saved baseline hashes, start npm run hd2d:preview, then implement the saved cave enclosure/quiet-floor hypothesis and capture the fixed six views once.",
+  "worker": {
+    "role": "terra_worker",
+    "result": "Stopped before implementation; zero edits and zero validation. Reported hashes match parent verification."
+  },
+  "verification": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18",
+      "unchanged": true
+    },
+    {
+      "path": ".local/hd2d-continuous/state.json",
+      "sha256": "b9f4134cd4bbc8d042564c0edb16f7af07dfe6595c96a0eecdf4932ca17a2252",
+      "unchanged": true
+    },
+    {
+      "path": ".local/hd2d-continuous/intervals/interval-000001/receipt.json",
+      "sha256": "d2aae4a9f9afc0da6a04f0c6856d5ae43aa61cae2030cf67053eb28715e6763e",
+      "unchanged": true
+    }
+  ],
+  "omitted": {
+    "buildTestsTypecheck": "No implementation or skill source changed; not rerun for evidence-only waiting handoff.",
+    "capture": "Not launched because standard server prerequisite failed.",
+    "independentEvaluation": "Not launched; no candidate images.",
+    "realDevice": "Unmeasured."
+  },
+  "stateHandling": "Outer controller state/receipts and tracked iteration state/scorecard were read-only. No iteration start/finish mutation was run because the user forbids controller state/receipt edits. Handoff is saved independently in this evidence directory.",
+  "skillDecision": "Retained v0.4; no rendered outcome to justify skill revision.",
+  "remoteChanges": false
+}

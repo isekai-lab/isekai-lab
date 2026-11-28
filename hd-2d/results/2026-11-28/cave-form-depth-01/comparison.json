@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "verdict": "defer",
+  "operationalStatus": "complete bounded raw stage",
+  "baselineContentId": "e062fba992b687a1",
+  "candidateContentId": "1510c7404088c3fc",
+  "basis": "unlit-albedo-form/nativeMetal/protocol3/static0/DPR1; same camera per aspect",
+  "scope": "color and geometry, including one new licensed closed-volume asset",
+  "sourceKeptAsWorkingCheckpoint": true,
+  "score": null,
+  "noncave": "4 exact image matches",
+  "details": "art-review.json",
+  "technicalValidation": "validation.json"
+}

@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "name": "cave raw-material status is visible",
+      "passed": true
+    },
+    {
+      "name": "cave lighting guards are disabled",
+      "passed": true
+    },
+    {
+      "name": "exported report preserves raw cave guard",
+      "passed": true
+    },
+    {
+      "name": "exported geometry invariant passed with equal hashes",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      }
+    },
+    {
+      "name": "town restores ordinary lighting controls",
+      "passed": true
+    },
+    {
+      "name": "town to cave restores raw guards",
+      "passed": true
+    },
+    {
+      "name": "reset retains raw cave guards",
+      "passed": true
+    },
+    {
+      "name": "lightweight cave rebuild is error-free",
+      "passed": true
+    },
+    {
+      "name": "characters ignores saved cave raw guards",
+      "passed": true
+    },
+    {
+      "name": "mobile cave fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile cave controls collapse",
+      "passed": true
+    },
+    {
+      "name": "mobile cave retains raw guards",
+      "passed": true
+    },
+    {
+      "name": "standalone avoids external network",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "map switching and disposal have no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "origin": "http://127.0.0.1:51717",
+  "images": [
+    "browser-qa-desktop.png",
+    "browser-qa-mobile.png"
+  ],
+  "rawReport": "browser-qa-cave-raw-report.json"
+}

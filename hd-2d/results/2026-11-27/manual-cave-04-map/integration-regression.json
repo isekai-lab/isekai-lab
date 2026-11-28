@@ -1,0 +1,13 @@
+{
+  "command": "node --disable-warning=ExperimentalWarning --test hd-2d/tests/path-uv.test.ts",
+  "observedResult": "FAIL: ERR_UNKNOWN_FILE_EXTENSION .png",
+  "cause": "world.ts pure-geometry module imports materials.ts, which newly imported browser-only PNGs. Node cannot load PNG modules.",
+  "requiredRepair": "Move image URL imports to browser-only boundary and pass typed asset URLs explicitly through world/material factory. Preserve same rendered URLs and geometry/light settings; retain procedural fallback for Node callers without URLs. Do not alter tests or install a test-only image loader.",
+  "status": "Repaired via optional typed CaveImageAssets injected by browser viewer; no PNG import reachable from world/material Node modules.",
+  "verification": {
+    "targetedPathUvTest": "passed1/1",
+    "fullHd2dTests": "passed47/47",
+    "typecheck": "passed",
+    "renderedAssets": "Same exact source PNG URLs/tints/UVs preserved"
+  }
+}

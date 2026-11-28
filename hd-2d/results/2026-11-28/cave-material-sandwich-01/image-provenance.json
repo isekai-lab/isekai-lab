@@ -1,0 +1,37 @@
+{
+  "createdAt": "2026-11-28T05:35:23.241629+00:00",
+  "tool": "built-in image_gen",
+  "image": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/target-neutral-estimate-v1.png",
+    "sha256": "541a490445f55ad214380e44a90a4e268b705ab3331f1697541a4f4956a62fc1"
+  },
+  "input": {
+    "path": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "role": "original project-generated fixed target"
+  },
+  "purpose": "inferred neutral-material reference only; never an actual runtime render, physically recovered albedo or shipped texture",
+  "promptFile": "hd-2d/results/2026-11-28/cave-material-sandwich-01/target-neutral-prompt.txt",
+  "review": "Fog, glow and strong light pools reduced; foreground sharper. Some painted crevice shading and ambient form cues remain, fine detail inferred and contours may drift slightly. Use surface style comparison, not pixelwise truth.",
+  "currentMaterialPaintover": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+    "sha256": "aa94c0667c056f23baf18de09af1ddc2def35d71ea55ec60ad8cd3d97272099e",
+    "inputs": [
+      "hd-2d/results/2026-11-28/cave-form-depth-01/candidate/cave-standard-landscape.png",
+      "hd-2d/results/2026-11-28/cave-material-sandwich-01/target-neutral-estimate-v1.png"
+    ],
+    "purpose": "Approximate same-layout surface-style goal; not runtime output. Large empty area preserved; local geometry/scale and resolution may drift, so no pixelwise target loss claimed.",
+    "tool": "built-in image_gen",
+    "promptSummary": "Transfer only material palette/detail from neutral target onto current raw render, preserve all object positions/silhouettes and empty space, no light/post/objects."
+  },
+  "groundTextureProbe": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/assets/ground-probe-v1.png",
+    "sha256": "d196319416b00b7823c3d3b79e9e1d1950e223273fa96c2ffce61d18f75a733a",
+    "tool": "built-in image_gen",
+    "inputs": [
+      "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png"
+    ],
+    "purpose": "Actual material-source diagnostic, not automatically adopted; original generated texture, not all-photo source",
+    "limitations": "Baked local facet shading remains despite neutral request; seamlessness and compatibility with future lighting not validated."
+  }
+}

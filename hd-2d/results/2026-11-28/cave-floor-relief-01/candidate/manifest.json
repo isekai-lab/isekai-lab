@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "executionStatus": "success",
+  "contentId": "d81b1030ed5b5f2b",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:47:17.222Z",
+      "copiedFrom": "variants/normal",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html?map=cave&surfaceStudy=lit&floorStudy=normal"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:47:32.737Z",
+      "copiedFrom": "variants/normal",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html?map=cave&surfaceStudy=lit&floorStudy=normal"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "rawImage": "town-standard-landscape-raw.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:14.770Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "rawImage": "town-light-portrait-raw.png",
+      "report": "town-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:30.082Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "rawImage": "forest-standard-landscape-raw.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:50:45.233Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "rawImage": "forest-light-portrait-raw.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "d81b1030ed5b5f2b",
+      "capturedAt": "2026-11-28T10:51:00.149Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html"
+    }
+  ],
+  "sources": [
+    {
+      "path": "variants/normal/manifest.json",
+      "url": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html?map=cave&surfaceStudy=lit&floorStudy=normal",
+      "startedAt": "2026-11-28T10:46:59.128Z",
+      "finishedAt": "2026-11-28T10:47:32.741Z"
+    },
+    {
+      "path": "controls/manifest.json",
+      "url": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html",
+      "startedAt": "2026-11-28T10:49:20.331Z",
+      "finishedAt": "2026-11-28T10:51:00.151Z"
+    }
+  ],
+  "measurement": "Assembled without image editing from final same-build normal-floor cave2 and unchanged noncave4 controls. Original timestamps/URLs preserved. This is a deferred beauty candidate, not default promotion."
+}

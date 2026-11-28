@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "loop-example-01",
+  "owner": "hd2d-owner",
+  "question": "Does the candidate improve route readability without reducing scene identity?",
+  "baseline": "results/2026-11-27/loop-01 baseline",
+  "evaluationBasis": "rubric-v1-capture-v2",
+  "decisionRule": "A human decides from evidence; totals alone never adopt a change.",
+  "nextAction": "Capture fixed baseline conditions before changing map art."
+}

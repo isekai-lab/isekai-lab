@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-26T17:52:37.651Z",
+  "files": [
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/README.md",
+      "sha256": "14bc313c4df6029c4d9dcaaf6401883f68a450f06ceaa549aaab83c0f60e2740"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline-recapture.json",
+      "sha256": "249350347b84bf95c38f51ded9bbf161076c483082272040be4df35a16cae536"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline.bundle.json",
+      "sha256": "373d51b41c5acb65bfdf28d4c1eb93a8a21b95b0b1c586ace804980f585f4477"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline.review.json",
+      "sha256": "7a85f72c69bdcf5b95c67db86b82245bed6b2705d985c6223ae44fc49fa97d9d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline.review.json.manifest.json",
+      "sha256": "851ea170afe75e697c9a408585dec8af64b505db271f4de964ea59330b1621fa"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/cave-light-portrait.json",
+      "sha256": "be2da1072e458034292f85da2c2789232b522657ffc05d5f1224c60a1d03c906"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/cave-light-portrait.png",
+      "sha256": "b8d6a65af1b1d84e84f96c32b2a0f792a3cba79d5bc79826a0ac5fc1d8dc8356"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/cave-standard-landscape.json",
+      "sha256": "5ffbbdd4f391ae98e29d8aabb631648271c2fabf79e757e4d330db4ffc6d60eb"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/cave-standard-landscape.png",
+      "sha256": "a5c1d076fe9c5b3b12339d51de8d0e3d8a331a340226523cf28974f8f7a95001"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/forest-light-portrait.json",
+      "sha256": "0538eefad487e82c10009b800553b0ec7fa83db12a2363da9da7d0c4b65cc297"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/forest-light-portrait.png",
+      "sha256": "b93e2836b1dd204070c7ebd86c0e3f492081f72575a79adb64366d7bd8f86c49"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/forest-standard-landscape.json",
+      "sha256": "35296be25f65e0d11563e2fcf414803d5d199b509f1a8c620b30f689ee55969f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/forest-standard-landscape.png",
+      "sha256": "8be332cfd00b309692bdb81ba6e7ce49cda544000195d35a1b68011c076d4957"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/manifest.json",
+      "sha256": "ee7904685e989bb90361b2ba848246c42ccbafc6268d1e7bb369ae31a2162bff"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/town-light-portrait.json",
+      "sha256": "3f30e8325eae94e7214bef02e34371eeec260502a9f4c48ecfa6bba5f42433d4"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/town-light-portrait.png",
+      "sha256": "3457b348d5080fcc14ea6e536db90b356e7792c05b48ca34174daa7b636f704c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/town-standard-landscape.json",
+      "sha256": "525e9b1830dab994d6d16116481ced02b6608dfa13ea543a1179aaac455a55f9"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/baseline/town-standard-landscape.png",
+      "sha256": "883f2e3a8dcc1144778b3dd79f5a9642c3896cf64004a5d5fd0866b0e3b3c54f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/brief.json",
+      "sha256": "ae493e54ec54ae048ba342f0b5130a9c265c6246f3a98ef3bc037415ec9c3e0c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate.bundle.json",
+      "sha256": "f2fa01b22dfb272452881e3c9afc9b4173bfb4729cab5b1c2adfcff112d784b5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate.patch",
+      "sha256": "46d49b3e3829370384ce8512cf22992397816977b1a51f3938ff2c42807ec502"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate.review.json",
+      "sha256": "82e23b5c0babd27eb0a68950599806e309da7cab2a21bc604ee5e47a22e5671a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate.review.json.manifest.json",
+      "sha256": "2bac92d03dd00596b2668c9686501fc3cc1e7310cea134efda1ea02970a82ac3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-light-portrait.json",
+      "sha256": "71216772ad50a091748cebd3b15c0512ddaa41bfe6940f57376dadd93ccb3cfa"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-light-portrait.png",
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-standard-landscape.json",
+      "sha256": "3896c36f89b13ebda28dc33ff765f0a63d99097cd0f10fc14577217c8c906417"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/cave-standard-landscape.png",
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-light-portrait.json",
+      "sha256": "254220f4e9465d95930cc5e1c490d7847b634575fa1246ea0650ece3af61204b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-standard-landscape.json",
+      "sha256": "2034f4b72903de88312d3e1f35a73f2a2c78289a092569abd39f5bbd9512ee97"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/manifest.json",
+      "sha256": "4b6cb8d297c15ba3b8b4ab40c1335c0a8dc99407fddcc6ffc0ed5e473835c542"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-light-portrait.json",
+      "sha256": "240861a3ba53ff5a1645af67cf6d43b55ea78f6ff12a1f9c9d73b6bfd873f9c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-standard-landscape.json",
+      "sha256": "5c5c8d3870529bb501249ed13a7e46855adc40b4d9868aecafcf29b05b41c4c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/candidate/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/comparison.json",
+      "sha256": "279340bf78d794f2ce09290f57fa54a02a99ac8ab437f9e575a3694f294ac4bb"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/measurements.json",
+      "sha256": "c2497faf327e3a7d35fc846e978632d9cc994c7e5a79385aa85ecf06b0991c56"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/parent-review.json",
+      "sha256": "c066f8624e6525366b1b8be766521db4bb09717e60464bd0f802c48f1393a1d7"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/plan.md",
+      "sha256": "1720ad16419c9e51718af9a399b9e6bc5182a4047ebef4546dfe49c3d1ab4118"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/recapture-rescore.comparison.json",
+      "sha256": "e2a5d5704f06803f21489fe296166c1f0931dc5f100df8298f3708ca37980c2c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after.hashes.json",
+      "sha256": "5d003ac6d3730c87997a3513b7b224bd5b24e9ad730e087e51b7d9b82bbc32b8"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after/SKILL.md",
+      "sha256": "9f25e18dbbde354d281b49367d548f64bb0bc1f1980fc0a1bddc140b965aaafd"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-after/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before.hashes.json",
+      "sha256": "2c3325ed0cdec03ac6a167e6bc379ef8bd469f61136a872d7f1484743c7583f6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before/SKILL.md",
+      "sha256": "1809c4ae611271ac50c44f8ab209e3d7cf3d7f1b6578e2ea65efe3a0fb46f9f9"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-before/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-forward-check.json",
+      "sha256": "b4039475e960f63b00243dff0f54ee096a4644b551916856b10c59311e6a3a90"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/skill-update.md",
+      "sha256": "966cfc584f03660533821ca4232bf50baea2f14635e6dd126ff923b45dde6ef3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/source.json",
+      "sha256": "fac02450489f10ed2c41d3a45b9588b2f0c5e6b206fdd027777432988b27c68c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/validation-cf-check.log",
+      "sha256": "2a23ed25aef3c1d0191180e1c64ab9ab3797b88d0b28c795ef962cf4f937030a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/cycle-02/validation.json",
+      "sha256": "be08d2d00c9c4792734b69e02f9b93fd7fcd8ce2aeb4e4755b8a3ccc5594b0f1"
+    }
+  ]
+}

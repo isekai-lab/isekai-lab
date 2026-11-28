@@ -1,0 +1,121 @@
+{
+  "intervalId": "interval-000001",
+  "files": [
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/README.md",
+      "sha256": "2d7de0bb7d0ccc18a47f8fce1c6c51222b8868953a09dc5a4ad31cc196cade1c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/art-gap-assessment.json",
+      "sha256": "00b72da47efd9520de325da5ccc8d84ddd1cb3066f16c7d048205a3efae5889c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/cave-light-portrait.json",
+      "sha256": "71216772ad50a091748cebd3b15c0512ddaa41bfe6940f57376dadd93ccb3cfa"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/cave-light-portrait.png",
+      "sha256": "5fb05eb74c3313a1e4e1bbaa316a38735de91210fc115145f6f1d4b16351a885"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/cave-standard-landscape.json",
+      "sha256": "3896c36f89b13ebda28dc33ff765f0a63d99097cd0f10fc14577217c8c906417"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/cave-standard-landscape.png",
+      "sha256": "78c564926995a49df6530c6694b05eac70f4052b424e3870d2478ab64d0f0235"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/forest-light-portrait.json",
+      "sha256": "254220f4e9465d95930cc5e1c490d7847b634575fa1246ea0650ece3af61204b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/forest-light-portrait.png",
+      "sha256": "9bfed3c00d3890e1bee997f81ecb8105cc910d239681aae304754728364d8547"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/forest-standard-landscape.json",
+      "sha256": "2034f4b72903de88312d3e1f35a73f2a2c78289a092569abd39f5bbd9512ee97"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/forest-standard-landscape.png",
+      "sha256": "3f226ef7557580078446a6363094cce63717f787ecfc918d519abc3084020a84"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/manifest.json",
+      "sha256": "4b6cb8d297c15ba3b8b4ab40c1335c0a8dc99407fddcc6ffc0ed5e473835c542"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/town-light-portrait.json",
+      "sha256": "240861a3ba53ff5a1645af67cf6d43b55ea78f6ff12a1f9c9d73b6bfd873f9c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/town-light-portrait.png",
+      "sha256": "c2cc9b7726bad26f98f56936921f607f668832438edc59a204a9db3598cb5267"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/town-standard-landscape.json",
+      "sha256": "5c5c8d3870529bb501249ed13a7e46855adc40b4d9868aecafcf29b05b41c4c5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline/town-standard-landscape.png",
+      "sha256": "e784d264ccaa2b5604356b8a0070fae72e6f6dcf04138fecbda1a08a01c406ea"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline-source/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline-source/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/baseline.review.json",
+      "sha256": "82e23b5c0babd27eb0a68950599806e309da7cab2a21bc604ee5e47a22e5671a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/capture-prerequisite.json",
+      "sha256": "419e7593a5ff0df32ab2382dde895d195da7fbf452e9bf7de656741f9748453e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/frozen-inputs.json",
+      "sha256": "0b5233465c779e4f91524a3de16d843c5fd4a2cee921b5b132aa7a786cdd1e6f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/handoff.json",
+      "sha256": "029305745e763e1933a0122b5c461dca42d436cd7a2ac53426b2b4f69c8ee03a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/plan.json",
+      "sha256": "459e2701af15ad9b1380d6de9da134eee5c19e8b3296a1535b11f3991e74d636"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/research.json",
+      "sha256": "f85e4f708c1596ce23264e46fa92585b746a22acd65fb3400b68907f677000d6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/SKILL.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/agents/openai.yaml",
+      "sha256": "0bda70da8f914e7db2c4953be1a2b46446a9aa2257b584dd03badc608bab2c8d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/references/japanese-art-direction.md",
+      "sha256": "939dcd7785591fd641e8425814da0dc6d220c66fb83ae8531242275c28e95d2b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000001/skill-before/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    }
+  ]
+}

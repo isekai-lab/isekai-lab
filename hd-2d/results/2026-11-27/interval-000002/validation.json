@@ -1,0 +1,53 @@
+{
+  "recordedAt": "2026-11-27T01:43:00.601341+00:00",
+  "root": {
+    "recordedAt": "2026-11-27T01:31:48.349248+00:00",
+    "checks": [
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "root-build.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 1,
+        "log": "root-test.log"
+      },
+      {
+        "command": "npm run typecheck",
+        "exitCode": 0,
+        "log": "root-typecheck.log"
+      }
+    ],
+    "finiteRepair": {
+      "command": "node --disable-warning=ExperimentalWarning --test 3min-rpg/tests/serve.test.ts",
+      "reason": "Only failure was loopback bind EPERM; narrow auto-reviewed rerun approved.",
+      "exitCode": 0,
+      "log": "root-serve-escalated.log"
+    }
+  },
+  "candidate": {
+    "hd2dBuild": "passed, full three-page standalone build",
+    "hd2dTypecheck": "passed by Terra; implementation.json records result",
+    "hd2dTest": "42/42 passed by Terra before build and 42/42 parent post-build; hd2d-test-after-build.log",
+    "diffCheck": "passed",
+    "fixedCaptures": 6,
+    "matchingConditions": 6,
+    "unchangedControls": 4,
+    "independentReview": "approved attempt success; source-blind tool-use audit false"
+  },
+  "restoredSelection": {
+    "contentId": "974ba74f8e1dd6de",
+    "htmlBytes": 7536659,
+    "htmlSha256": "d8f5156f4409e8f51fb4b7f8fe48cb7f0966b240b7048535a9e197e09ab1f9b8",
+    "matchesFrozenAcceptedHtml": true,
+    "fullBuildExitCode": 0
+  },
+  "protectedSourceHashes": "All 14 protected sources match frozen hashes; allowed files match the accepted frozen baseline after restoration.",
+  "runtimeCleanup": "Verified interval-owned preview command/cwd/listening PID via narrow automatic approval, then SIGTERM; session exited 143 as expected. Chrome profiles closed by supported capture.",
+  "prohibitedActions": "No commits, pushes, deployments, remote state changes, controller-state writes, or character-art changes.",
+  "limitations": [
+    "Headless software/CPU performance only; no real mobile or GPU verification.",
+    "First independent invocation exited 1 without events; underlying stderr unavailable from runner, failure manifest preserved separately."
+  ]
+}

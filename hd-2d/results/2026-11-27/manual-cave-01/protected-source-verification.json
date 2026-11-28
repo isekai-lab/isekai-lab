@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/SKILL.md",
+      "unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "decision": "Select C only as a structural base; all unrefined options require finite repair",
+  "selectedOption": "c",
+  "imagesInspected": [
+    "options/a/capture/cave-standard-landscape.png",
+    "options/a/capture/cave-light-portrait.png",
+    "options/b/capture/cave-standard-landscape.png",
+    "options/b/capture/cave-light-portrait.png",
+    "options/c/capture/cave-standard-landscape.png",
+    "options/c/capture/cave-light-portrait.png"
+  ],
+  "selectionReason": "C gives the strongest overlapping threshold and partly hidden raised crystal while preserving player, bridge and stair silhouettes in landscape. A is too open; B is balanced but reads as a set of separated perimeter masses.",
+  "commonDeficits": [
+    "Slab perimeter and empty floor still apparent",
+    "Near forms insufficiently distinct/cropped",
+    "Warm light weak on surfaces",
+    "Portrait target cropped at left and empty outer bands"
+  ],
+  "repairAuthorized": "C-only darker near material and larger inward cropped framing; cave-only camera refinement including portrait target; cave-only local-light cap/priority fix; quiet focal arch material if feasible. Preserve route/supports/noncave/character assets. Capture before optical effects.",
+  "newBasis": "3 alternatives share cave05-camera1; selected structural repair may establish cave05-camera2, recorded separately. No ordinal series comparison.",
+  "independentScores": null
+}

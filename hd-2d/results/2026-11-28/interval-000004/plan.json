@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000004",
+  "owner": "cave-policy-parent",
+  "question": "Can one connected rear cavern wall and supported overhanging crown replace the upper blank void and reveal receding shelves under unchanged raw form/material conditions?",
+  "baseline": "Verified1510c7404088c3fc; initial cave-form-depth-01 candidate reused as baseline; first policy interval so previous equals initial.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent actual PNG qualitative review in both orientations. Adopt only if continuous enclosing rock and depth visibly improve without floating/exposed panels, copied-stack dominance, unsupported joins, or actor/stair/bridge occlusion; raw settings/cameras unchanged; six final views, four noncave controls pixel-identical, repository build/test/typecheck and HD2D checks pass. Maximum two evidence-directed repairs; otherwise reject/defer; no independent reviewer or scores.",
+  "nextAction": "Implement one connected rear enclosure and supported crown, then capture cave landscape and portrait for parent review.",
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 1,
+  "reviewDue": false,
+  "hypothesis": "Treat the empty upper field as a continuous concave rock envelope: coherent rear wall, overlapping offset strata and attached upper shoulder, with small natural contour relief; preserve an inner recess rather than a flat photographic plane.",
+  "allowedSourceFiles": [
+    "hd-2d/src/maps/cave-geology.ts",
+    "hd-2d/src/maps/world.ts"
+  ],
+  "frozenInputs": "hd-2d/results/2026-11-28/interval-000004/frozen-inputs.json",
+  "lighting": "Off: runtime lights, shadows, outlines, normals/AO and all postprocessing; baked source marks retained",
+  "limits": {
+    "candidatePasses": 1,
+    "evidenceDirectedRepairs": 2
+  },
+  "sourceLicense": "Existing Poly Haven Rock Face01 and Boulder01 CC0; no target pixels or new downloaded assets; source notices preserved",
+  "characterTransfer": "Read-only character skill: weight-bearing connected silhouette before selective detail; no character assets or generation route transferred."
+}

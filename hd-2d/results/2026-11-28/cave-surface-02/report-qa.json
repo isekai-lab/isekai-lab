@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "report images load",
+      "passed": true
+    },
+    {
+      "name": "all report links are local and exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "map link opens the frozen standalone build",
+      "passed": true
+    },
+    {
+      "name": "comparison slider updates split",
+      "passed": true
+    },
+    {
+      "name": "report mobile fits viewport",
+      "passed": true
+    },
+    {
+      "name": "report has no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "report avoids external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "origin": "http://127.0.0.1:51861",
+  "images": [
+    "report-qa-desktop.png",
+    "report-qa-mobile.png"
+  ]
+}

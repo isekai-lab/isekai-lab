@@ -1,0 +1,64 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "scope": "Advice and next art-direction brief only; no renderer changes or loop restart",
+  "queries": [
+    "site.unrealengine.com Octopath Traveler HD-2D lighting depth of field Acquire",
+    "site.jp.square-enix.com オクトパストラベラー HD-2D 光 被写界深度 開発"
+  ],
+  "sources": [
+    {
+      "url": "https://game.watch.impress.co.jp/docs/interview/1128111.html",
+      "creator": "Director Keisuke Miyauchi and producer Masashi Takahashi, firsthand developer interview",
+      "observed": "Developer balances texture resolution by artistic judgment; realistic water is color-stylized; early cave wall-light interaction was important to the visual direction.",
+      "adaptation": "Treat stylization as allocation: grounded surface/light behavior, deliberate forms/palette, selective focal fantasy. Test actual map composition and local light before more texture resolution.",
+      "newFinding": "Reaffirms the material/light balance and the value of proving the direction in one map; does not establish a recipe for fog or DoF."
+    },
+    {
+      "url": "https://www.jp.square-enix.com/recruit/fresh/special-contents/contents/18.html",
+      "creator": "Square Enix official program page",
+      "observed": "Page embeds a developer HD-2D interview but supplies no detailed technical transcript.",
+      "adaptation": null,
+      "newFinding": "none; embedded video not watched, no technical conclusions drawn from it."
+    }
+  ],
+  "userImageObservations": [
+    "Foreground dark forms crop into frame; the cave continues beyond the image.",
+    "Player walking band and local warm light are readable amid broad shadow.",
+    "Distant forms lose contrast in haze while near shadows remain dark.",
+    "Varied ledges and vertical drop create a layered interior rather than an isolated floor slab."
+  ],
+  "currentMapDefects": [
+    "Visible stage boundary and broad flat floor weaken enclosure.",
+    "Large rocks repeat a similarly rounded mass language despite better surface texture.",
+    "Bright uniform cyan water competes with the intended landmark.",
+    "Simple proxy actor limits comparison with finished HD-2D character integration."
+  ],
+  "selectedHypothesis": "A frightening but inviting abandoned cave: establish a dark foreground, a readable middle walking band, a partially hidden destination, and low-contrast distant enclosure before fine detail. Compare a small finite set of lighting/value options on the actual map.",
+  "proposedOrder": [
+    "Art intent and near/middle/far composition, allowing an explicitly new camera comparison basis if reframed",
+    "Choose light/shadow hierarchy from actual-map alternatives",
+    "Distance-localized haze, then restrained DoF focused on the walking band",
+    "Selective geology, wet reflections and human-use traces, followed by finished character integration"
+  ],
+  "rejectedAlternatives": [
+    {
+      "idea": "Keep an unrestricted improve-quality loop running",
+      "reason": "No stable emotional target or reliable stopping/selection criterion; local polish may leave composition unchanged."
+    },
+    {
+      "idea": "Immediately add heavy full-screen fog and blur",
+      "reason": "May hide structural problems and flatten the contrast needed for fear and route reading."
+    },
+    {
+      "idea": "Keep increasing texture resolution everywhere",
+      "reason": "Does not repair silhouette, enclosure, depth or selective detail hierarchy."
+    }
+  ],
+  "claimsNotMade": [
+    "No measured quality gain this advice turn",
+    "No independent art score",
+    "No claim to have watched developer videos",
+    "No claim that engine effects alone achieve Octopath parity"
+  ],
+  "nextBrief": "Fear mixed with curiosity: an abandoned subterranean passage. A small warm light gives safety on the walking band; beyond it a faint unnatural light marks a partly obscured destination. Near rock disappears into dark; distant rock softens in damp air. Dense wet rock detail is reserved for lit focal surfaces."
+}

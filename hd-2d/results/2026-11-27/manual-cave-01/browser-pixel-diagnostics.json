@@ -1,0 +1,74 @@
+[
+  {
+    "image": "qa-dragged.png",
+    "meanAbsoluteChannelError": [
+      18.057657335069443,
+      21.358382161458334,
+      23.358955078125
+    ],
+    "maxChannelError": [
+      [
+        0,
+        228
+      ],
+      [
+        0,
+        227
+      ],
+      [
+        0,
+        218
+      ]
+    ],
+    "changedPixels": 891590,
+    "totalPixels": 921600
+  },
+  {
+    "image": "qa-reset.png",
+    "meanAbsoluteChannelError": [
+      0.104716796875,
+      0.2564724392361111,
+      0.7194205729166666
+    ],
+    "maxChannelError": [
+      [
+        0,
+        68
+      ],
+      [
+        0,
+        88
+      ],
+      [
+        0,
+        195
+      ]
+    ],
+    "changedPixels": 4008,
+    "totalPixels": 921600
+  },
+  {
+    "image": "qa-reset-zoom.png",
+    "meanAbsoluteChannelError": [
+      0.104716796875,
+      0.2564724392361111,
+      0.7194205729166666
+    ],
+    "maxChannelError": [
+      [
+        0,
+        68
+      ],
+      [
+        0,
+        88
+      ],
+      [
+        0,
+        195
+      ]
+    ],
+    "changedPixels": 4008,
+    "totalPixels": 921600
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-11-28T05:01:00.815754+00:00",
+  "queries": [
+    "\u6d1e\u7a9f \u30e2\u30c7\u30ea\u30f3\u30b0 \u30e1\u30a4\u30ad\u30f3\u30b0 \u80cc\u666f \u30b9\u30ab\u30eb\u30d7\u30c8 \u5ca9 CGWORLD \u5236\u4f5c",
+    "site.blender.jp \u6d1e\u7a9f \u30e2\u30c7\u30ea\u30f3\u30b0 \u5ca9 \u30e1\u30a4\u30ad\u30f3\u30b0",
+    "\u6d1e\u7a9f \u30e2\u30c7\u30ea\u30f3\u30b0 \u65ad\u9762 \u5236\u4f5c Blender"
+  ],
+  "trigger": "Three previous completed policy intervals rejected; materially different construction required before hypothesis selection.",
+  "sources": [
+    {
+      "url": "https://hanamigawa2011.blogspot.com/2023/04/3d_12.html",
+      "owner": "araki minoru / \u82b1\u898b\u5ddd\u6d41\u57df\u3092\u6b69\u304f",
+      "type": "Japanese creator firsthand terrain modeling demonstration",
+      "opened": true,
+      "technique": "Draw sections in actual spatial positions in consistent endpoint direction/order, then bridge them; unequal extent can twist the surface.",
+      "adaptation": "Three unequal cavern interior cross-sections share semantically corresponding wall/roof/floor vertices and consistent order, with an outer offset, front annulus and rear closure.",
+      "limits": "Terrain reconstruction example, not proof of art quality; no addon installed or source artwork copied."
+    },
+    {
+      "url": "https://pto8913.hatenablog.com/entry/2020/07/15/201452",
+      "owner": "pto8913",
+      "type": "Japanese creator own rock modeling demonstration",
+      "opened": true,
+      "technique": "Extrusion/bevel establishes form before subdivision/displacement; excessive deformation exposes back surfaces.",
+      "adaptation": "Author major unequal rock facets first and bound relief displacement to avoid inversion; reject exposed backs.",
+      "rejected": "Repeated random displacement and copied equal terrace bands do not address cavern depth."
+    },
+    {
+      "url": "https://3dtotal.jp/tutorials/17301/",
+      "owner": "Glen Southern, author making-of hosted by3dtotal",
+      "type": "First-person artist demonstration in Japanese translation; British artist, not counted as Japanese creator",
+      "opened": true,
+      "technique": "Push and pull a tube interior into a cave, use successive depth sections and compare construction against concept before detail.",
+      "adaptation": "Loft a connected thick interior shell around a bounded receding cleft instead of stacking horizontal U prisms.",
+      "rejected": "Fog, compositing, lighting and texture projection excluded from raw stage."
+    }
+  ],
+  "negativeFindings": [
+    "radio city note article open failed Cache miss; search snippet not method evidence.",
+    "YouTube demonstrations not watched and not treated as verified method.",
+    "Paid CGWORLD class summaries not evidence of viewed techniques."
+  ],
+  "selectedMethod": "Watertight thick shell from3 nonuniform wall-to-ceiling cross-sections, bounded rear cavity, consistent vertex correspondences and perimeter-distance UV; no new scanned relief before raw actual2-view gate.",
+  "materialDifference": "Replaces height-stacked horizontal extrusions with section lofting along depth. Cross-section topology handles ceiling/wall continuity and bounded cavity together; not random placement/light/camera search.",
+  "selectionReason": "Visible recurrent defect is flat terrace facade or missing ceiling, despite coverage gains; geometry must define hollow space rather than fill it with an opaque wall."
+}

@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "report images load",
+      "passed": true
+    },
+    {
+      "name": "research links use HTTPS",
+      "passed": true
+    },
+    {
+      "name": "report links are local and resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "report links frozen diagnostic standalone",
+      "passed": true
+    },
+    {
+      "name": "report comparison slider updates",
+      "passed": true
+    },
+    {
+      "name": "same-albedo normal comparison selects exact images",
+      "passed": true
+    },
+    {
+      "name": "portrait comparison switches actual image pair",
+      "passed": true
+    },
+    {
+      "name": "report white-black toggle updates",
+      "passed": true
+    },
+    {
+      "name": "report mobile fits viewport",
+      "passed": true
+    },
+    {
+      "name": "no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "no external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runtime": "http://127.0.0.1:4327/.local/artifacts/cave-floor-relief-01/lifecycle-fixed/maps.html",
+  "reportUrl": "http://127.0.0.1:4327/hd-2d/results/2026-11-28/cave-floor-relief-01/index.html",
+  "expectedBuildId": "d81b1030ed5b5f2b"
+}

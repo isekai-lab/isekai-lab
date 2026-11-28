@@ -1,0 +1,31 @@
+{
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 3,
+  "reviewDue": true,
+  "stagnation": "stagnant",
+  "observations": [
+    "interval-000004 / policy1: actual two-view candidate/repair retained a blank upper cavity and unsupported scan ends. Rejected; selected source stayed at initial1510c7404088c3fc.",
+    "interval-000005 / policy2: actual landscape became a broad repeated material sheet; portrait retained an exposed body edge/black wedge. Rejected; no selected-source gain.",
+    "interval-000006 / policy3: first candidate was invisible and both cave PNGs exactly matched initial. Repair1 removes the upper void in both projections, but creates long repeated terrace walls and a flat frame-filling facade, with an additional capUV regression. Rejected after actual two-view inspection.",
+    "At small scene size the shift from void to wall is obvious, but natural enclosing volume and near/mid/far depth are not improved admissibly. Across all3 intervals there is no accumulated selected-source gain relative to initial. This is stagnation, not convergence.",
+    "Cameras, raw stage and capture protocol are frozen. No gain came from darkness, fog, blur or effects; the geometric coverage gain itself fails the art criteria.",
+    "Fixed target still has continuous irregular wall/ceiling contours, supported narrow ledges, bounded receding voids and coherent stone/actor scale. These remain missing. Parent qualitative review only, no independent scores or parity claim."
+  ],
+  "observationsJa": [
+    "第1回 interval-000004：横・縦の実画像に上部の空白と支えのないスキャン端が残り、不採用。初期ソースを維持した。",
+    "第2回 interval-000005：横は広い反復壁、縦は壁端と黒いくさび状の穴が残り、不採用。累積改善はなかった。",
+    "今回 interval-000006：初回候補は描画除外され、2枚とも初期PNGと同一。修復1では穴が埋まったが、長い水平段と平らな反復壁が支配的になり、床UVの伸びも加わったため不採用。",
+    "縮小しても「空白から壁になった」変化は明白だが、自然な岩の囲いと手前・中間・奥の分離は成立していない。3回とも採用中ソースは初期のままで、停滞と判断する。",
+    "カメラと生の描画条件は固定。暗さ・霧・ぼかし・効果による見かけの向上はない。今回の被覆面積の増加も、美術基準を満たす改善とは扱わない。",
+    "固定目標との差は、大小の自然な輪郭、壁と天井の連続、支えのある細い棚、囲われた奥の空間、石造物と人物の縮尺。親による定性的な確認で、独立採点や目標到達の主張はない。"
+  ],
+  "nextHypothesis": "Build one watertight cavern shell from three unequal wall-to-ceiling cross-sections around a bounded recessed cleft; inspect both frozen raw cave views before adding texture relief.",
+  "research": {
+    "path": "hd-2d/results/2026-11-28/interval-000006/research-cadence.json"
+  },
+  "intervalResearch": [
+    "hd-2d/results/2026-11-28/interval-000006/research.json",
+    "hd-2d/results/2026-11-28/interval-000006/research-repair1.json"
+  ],
+  "newMethod": "Three unequal connected cross-sections with a bounded receding cleft replace height-stacked footprint prisms; this is a different geometry construction, not more random placements or a light/camera change."
+}

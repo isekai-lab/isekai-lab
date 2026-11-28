@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000005",
+  "operation": {
+    "status": "completed",
+    "summary": "Completed one cave-only raw blockout interval; candidate and one repair rejected from actual2-view evidence. Preserved final6 captures/4 identical controls; restored only2 owned sources, required checks passed, Japanese report and loop review saved."
+  },
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "b275ca361b860fc2",
+  "owner": "next-interval-parent",
+  "uncertainty": "Parent qualitative actual-image review only. No scores/independent review/target parity claim. No cumulative selected-source gain across2 policy intervals; third-interval review remains due next. Initial HD2D worker exit evidence lost, preserved as unknown; parent dedicated rerun passed55/55.",
+  "nextAction": "Build one closed U-shaped rear enclosure with side returns and a central buttress; calculate coverage for both frozen cameras and inspect two raw cave views before adding scan relief.",
+  "bestComparable": "Not ranked; keep initial selected source1510c7404088c3fc. Current candidate rejected.",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/index.html",
+      "sha256": "7de44c57ab98413d437e7fadac704fa3a3168d4c5fe70a140c9ed2fe8f32c67f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/report.md",
+      "sha256": "1685090aad6a50169cf353638867629eb4b4c4cc784af1cb7f5a90357ce65525"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/plan.json",
+      "sha256": "b4559fce0373fe5cfbc5dd5485a34eb87f180ad39ace9029d1df743490d11b62"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/frozen-inputs.json",
+      "sha256": "87923089cbc60be9ac6492d2dd6d73553aa20c4728f7fb101f2f19271ae751bc"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/research.json",
+      "sha256": "675a3b226393cbf08f9220081b3ebc6625deeb6bdd902d8c75ee77f212f71408"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/research-repair1.json",
+      "sha256": "30bb953fb8a16addac53839f8867fb7565fc46b2cc4b27d49fb33d1a8093986b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/comparison.json",
+      "sha256": "db69c8f82a0d0608ea399fdeada4dfc74e0c6226b0ad93a3d65471c1557f87d2"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/parent-review.json",
+      "sha256": "d21861b86ead611639e08772871a04317650506dce646713d7f9ed8dbce1d116"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/loop-review.json",
+      "sha256": "ff5236e0e0d26416a492371a560432c16b24737f373b27602b75a3e8ce68899d"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/validation.json",
+      "sha256": "e0b457da07561b06438f4677109330ca0aa51c7e6fd24ea6ee32d9ab231a6244"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/final-identity.json",
+      "sha256": "deacd1df930266c8fc384e0f38960f3b87c6b62de8040e69a0ff9db24744eaa6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/operations.json",
+      "sha256": "08f45ab4520d4205322a890e814d0b3800a4b89271930f5eb8e6cc4f1835ad13"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/candidate/manifest.json",
+      "sha256": "b919626e280298f90aad1689a8647f91b1166968878042d523ee9b615668ab83"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/candidate-source-hashes.json",
+      "sha256": "739e369f8e4b734fb9577b06893ace574b64720b82348d9d0a631b14936e0938"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/candidate.patch",
+      "sha256": "f749abfb04af8653b0d8de05636772c4e081aff90d4908c23e94983ca582e159"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/worker/restoration.json",
+      "sha256": "bb13d0f0db83e525031c05e277d7cc7b02590f027120d569ae67323b02c726b2"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/worker/topology-repair1.json",
+      "sha256": "230741dbdb0af51b5b1c5343ec886fe9529e25b080f503e4ded1c095da96e7ca"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/worker/final-validation.json",
+      "sha256": "e3610060aa5816e13227ca511c9ac208bba35106dc7aa4a1a1c6a3c5c758eca5"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/worker/hd2d-test-parent.log",
+      "sha256": "a8f8956d134c5b321740796a1c7031c6c5f65b131e506e7524c201b9094c07c8"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000005/worker/npm-test-approved.log",
+      "sha256": "0be90b50337918026e3ae519a41630e7ea83b65d47776e8416ac26ef8b153767"
+    }
+  ],
+  "measurement": {
+    "metrics": {
+      "admissibleVisibleGain": false,
+      "candidateFinalCaptures": 6,
+      "sameConditions": 6,
+      "unchangedNoncavePngCount": 4,
+      "repairsUsed": 1,
+      "selectedSourceUnchanged": true,
+      "repositoryTestsPassed": 42,
+      "hd2dTestsPassed": 55
+    },
+    "judgment": "reject",
+    "rationale": "Closed manifold topology did not yield a convincing enclosing cavern in actual images. Landscape is dominated by a broad repeated material sheet; portrait retains a large black wedge and exposed straight body edge. Repair1 does not meet enclosure/depth/support criteria. Preserve rejected evidence and restore frozen source."
+  }
+}

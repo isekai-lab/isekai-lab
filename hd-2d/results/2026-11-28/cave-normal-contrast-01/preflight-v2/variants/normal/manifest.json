@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T09:40:02.542Z",
+  "executionStatus": "success",
+  "url": "http://127.0.0.1:4326/.local/artifacts/cave-normal-contrast-01/maps.html?map=cave&surfaceStudy=normal",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Fixed-geometry cave raw/clay/ordinary-light/normal diagnostics; actual mode and preset are in exported rendering metadata; no shadow/fog/post. Other maps lit regression controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "090efce5285cd5de",
+      "capturedAt": "2026-11-28T09:40:19.765Z"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "090efce5285cd5de",
+      "capturedAt": "2026-11-28T09:40:37.366Z"
+    }
+  ],
+  "finishedAt": "2026-11-28T09:40:37.368Z"
+}

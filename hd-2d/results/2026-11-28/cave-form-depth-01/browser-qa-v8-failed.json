@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "name": "cave is explicitly labeled material/form only",
+      "passed": true
+    },
+    {
+      "name": "frozen viewer matches actual captured build",
+      "passed": true
+    },
+    {
+      "name": "cave lighting/shadow/post controls are off and disabled",
+      "passed": true
+    },
+    {
+      "name": "export describes actual unlit stage",
+      "passed": true
+    },
+    {
+      "name": "settings export retains cave/camera",
+      "passed": true
+    },
+    {
+      "name": "camera controls work",
+      "passed": true
+    },
+    {
+      "name": "reset retains raw cave",
+      "passed": true
+    },
+    {
+      "name": "restoring lit preferences cannot add cave shading",
+      "passed": true
+    },
+    {
+      "name": "forest lighting controls are restored",
+      "passed": true
+    },
+    {
+      "name": "maps switch without page errors",
+      "passed": true
+    },
+    {
+      "name": "character fixture keeps its lighting controls even with cave preferences",
+      "passed": false
+    }
+  ],
+  "errors": [],
+  "network": []
+}

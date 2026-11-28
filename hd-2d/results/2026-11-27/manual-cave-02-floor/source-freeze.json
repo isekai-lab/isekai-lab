@@ -1,0 +1,31 @@
+{
+  "contentId": "78a22acb8bc9308c",
+  "htmlSha256": "5a5fb8eaf0c733d0efe504359308e4addc6f28f48d90648f2cd3df417766325d",
+  "htmlBytes": 9252132,
+  "sources": [
+    {
+      "path": "hd-2d/src/cave-study/index.ts",
+      "sha256": "699948204cc457e43bb119d861253052d8c55b6142e7a5cb96e3c6d897f65cb0"
+    },
+    {
+      "path": "hd-2d/src/cave-study/entry.ts",
+      "sha256": "358b62f46d96546960fd6016609d29740750fa7c73a46716cb67424318d5f926"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets.d.ts",
+      "sha256": "1445c907863d00c7d8db69a4e7576355dd973dece109baf8953479153718feae"
+    },
+    {
+      "path": "hd-2d/scripts/build-cave-study.mjs",
+      "sha256": "72d55be4d6db70ee1f2b98216e3c45a2d1861428df56c1104d00b44bb5f56e1f"
+    },
+    {
+      "path": "hd-2d/scripts/capture-cave-study.mjs",
+      "sha256": "89d655698f7a4b2f82487739326c2d90ecb54a3c4e089e46f4b5e6b7006f614d"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "sha256": "b0811c07e3d3a8d8872530dc11d5193f1e6b9c37cd679ab5d964de0cec93cab7"
+    }
+  ]
+}

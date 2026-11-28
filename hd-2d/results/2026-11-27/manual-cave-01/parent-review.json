@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-11-27T04:28:44.734773+00:00",
+  "decision": "Selected as delivered manual prototype; formal accepted-map adoption deferred",
+  "artOutcome": "manual prototype completed; user preference pending",
+  "selectedEvidence": "final-precheck-05; candidate PNGs are byte-identical copies",
+  "candidateContentId": "78a22acb8bc9308c",
+  "imagesInspected": [
+    "candidate/alcove-final-landscape.png",
+    "candidate/alcove-final-portrait.png"
+  ],
+  "visibleFindings": [
+    "Bridge, seven contiguous tread surfaces, supported landing and full cyan crystal are visible in both orientations",
+    "Rock sides and top caps now render as closed masses, rather than hollow shells seen in precheck04",
+    "Generated slate clusters give coherent surface marks on the actual 3D mesh; near/far rock families enclose the focal route",
+    "Warm lantern and cooler stair/landing light separate the crossing and destination; no severe overexposure or blackout obscures the route",
+    "The route corridor remains clear; large side rock overlaps avoid covering the main staircase"
+  ],
+  "remainingLimits": [
+    "This is still an angular stylized prototype; cliff silhouette and staircase edges are regular, and the water remains simple",
+    "No claim of Octopath-level finish, held-out skill generalization, objective quality gain, or user preference",
+    "Comparison with historical cave uses different geometry/camera/light, not the old frozen score series",
+    "Portrait/landscape are desktop software-rendered viewport checks, not real-phone or GPU measurements",
+    "No independent external reviewer invoked; prior denied review payload was not retried or routed elsewhere"
+  ],
+  "formalArtScores": null,
+  "originalAcceptedMaps": "Unchanged; verify source-freeze.json",
+  "automaticRunner": "stopped; never resumed during this task",
+  "skillDecision": "Canonical background skill v0.4 retained. The manual process and generated asset are tested only on this composition.",
+  "nextAction": "Ask the user to judge this one completed scene; keep automatic runner stopped. A later transfer trial should use a different composition with preserved evidence.",
+  "technicalVerification": "Root build/typecheck and 42 tests passed; HD2D build/typecheck and 47 tests passed; eight offline browser checks passed, with no HTTP requests or browser errors."
+}

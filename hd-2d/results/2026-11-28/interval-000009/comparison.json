@@ -1,0 +1,144 @@
+{
+  "stage": "final",
+  "reviewedAt": "2026-11-28T07:21:24.569446+00:00",
+  "passed": true,
+  "checks": {
+    "targetMatches": true,
+    "frozenSourcesMatch": true,
+    "policyMatches": true,
+    "candidateSourcesMatch": true,
+    "acceptedDistMatches": true,
+    "candidateHtmlMatches": true,
+    "baselineFilesMatch": true,
+    "sameProtocol": true,
+    "sameNativeBrowser": true,
+    "captureSucceeded": true
+  },
+  "baselineContentId": "7772d41a9124fe24",
+  "candidateContentId": "616d8003873f7cd9",
+  "target": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+    "sha256": "aa94c0667c056f23baf18de09af1ddc2def35d71ea55ec60ad8cd3d97272099e",
+    "role": "User-approved same-layout material appearance reference; inferred, not actualrender/albedo truth"
+  },
+  "initialCapture": "hd-2d/results/2026-11-28/cave-surface-02/candidate/cave-standard-landscape.png",
+  "baselineCaptureTimestampsReused": true,
+  "caveGeometryProofScope": "Local material binding plus frozen source checks.",
+  "cases": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "report": "cave-standard-landscape.json",
+      "beforePngSha256": "966d641208d062339f7a4f18dfa4218a6a29991e6633c86105947a13adf1b389",
+      "afterPngSha256": "f5ee9ca600919f7a0c73d1e37cd306f450d6962c8c5489ccbd987f279bd93a4e",
+      "samePixels": null,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true,
+        "matchesReviewedWinner": true
+      },
+      "geometryInvariant": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      }
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "report": "cave-light-portrait.json",
+      "beforePngSha256": "573d9d61f4b24fd49f2c7fb264c284d34e422576af6687958bcef53796e82dc5",
+      "afterPngSha256": "8c9e63ed681767b5c78a612721b87f69a0327da974cd58047df1e7bb1fb655f8",
+      "samePixels": null,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true,
+        "matchesReviewedWinner": true
+      },
+      "geometryInvariant": {
+        "passed": true,
+        "version": 1,
+        "beforeHash": "b95c7217916f0743",
+        "afterHash": "b95c7217916f0743",
+        "meshCount": 89,
+        "nodeCount": 94,
+        "geometryCount": 18
+      }
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "report": "town-standard-landscape.json",
+      "beforePngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "afterPngSha256": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "samePixels": true,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true
+      },
+      "geometryInvariant": null
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "report": "town-light-portrait.json",
+      "beforePngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "afterPngSha256": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "samePixels": true,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true
+      },
+      "geometryInvariant": null
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "report": "forest-standard-landscape.json",
+      "beforePngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "afterPngSha256": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "samePixels": true,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true
+      },
+      "geometryInvariant": null
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "report": "forest-light-portrait.json",
+      "beforePngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "afterPngSha256": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "samePixels": true,
+      "checks": {
+        "identity": true,
+        "conditions": true,
+        "rawStage": true,
+        "geometryInvariant": true,
+        "unchangedControlPixels": true
+      },
+      "geometryInvariant": null
+    }
+  ],
+  "note": "No ordinal scores or target pixel similarity. Same-pixel test is used only for unmodified town/forest controls and reproduction of the reviewed cave candidate."
+}

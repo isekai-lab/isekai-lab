@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "executionStatus": "success",
+  "contentId": "5c68eb70e1e91d1f",
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "cave-standard-landscape.png",
+      "rawImage": "cave-standard-landscape-raw.png",
+      "report": "cave-standard-landscape.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:39:01.210Z",
+      "copiedFrom": "palette",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html?map=cave&surfaceStudy=lit&floorStudy=palette"
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "cave-light-portrait.png",
+      "rawImage": "cave-light-portrait-raw.png",
+      "report": "cave-light-portrait.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:39:42.891Z",
+      "copiedFrom": "palette",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html?map=cave&surfaceStudy=lit&floorStudy=palette"
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "town-standard-landscape.png",
+      "rawImage": "town-standard-landscape-raw.png",
+      "report": "town-standard-landscape.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:46:30.589Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html"
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "town-light-portrait.png",
+      "rawImage": "town-light-portrait-raw.png",
+      "report": "town-light-portrait.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:46:54.405Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "quality": "standard",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "image": "forest-standard-landscape.png",
+      "rawImage": "forest-standard-landscape-raw.png",
+      "report": "forest-standard-landscape.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:47:23.482Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html"
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "quality": "light",
+      "viewport": [
+        393,
+        852
+      ],
+      "dpr": 1,
+      "image": "forest-light-portrait.png",
+      "rawImage": "forest-light-portrait-raw.png",
+      "report": "forest-light-portrait.json",
+      "contentId": "5c68eb70e1e91d1f",
+      "capturedAt": "2026-11-28T11:47:55.860Z",
+      "copiedFrom": "controls",
+      "originalCaptureURL": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html"
+    }
+  ],
+  "sources": [
+    {
+      "directory": "palette",
+      "url": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html?map=cave&surfaceStudy=lit&floorStudy=palette",
+      "startedAt": "2026-11-28T11:37:15.931Z",
+      "finishedAt": "2026-11-28T11:39:42.902Z"
+    },
+    {
+      "directory": "controls",
+      "url": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/preflight/maps.html",
+      "startedAt": "2026-11-28T11:42:35.540Z",
+      "finishedAt": "2026-11-28T11:47:55.868Z"
+    }
+  ],
+  "note": "Assembled palette cave2 and unchanged noncave4 from immutable preflight, byteidentical to final3 HTML. No image editing, timestamps/URLs preserved."
+}

@@ -1,0 +1,25 @@
+{
+  "gitBase": "203607a84579e1e0142dbf96c75d7a0784d57850",
+  "baselineContentId": "8d4c2320406df1a9",
+  "candidateContentId": "974ba74f8e1dd6de",
+  "runtimeChanges": "candidate.patch",
+  "files": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "hd-2d/scripts/iteration.mjs",
+      "sha256": "36d864d7b76c0347d5e7a65c1532d11eedf60c6a1c6f4cdf7135c3ca02399e50"
+    }
+  ],
+  "frozenHtmlLocation": "Local-only snapshots; hashes/bytes in baseline.bundle.json and candidate.bundle.json."
+}

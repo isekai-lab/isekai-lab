@@ -1,0 +1,67 @@
+{
+  "checks": {
+    "npm run build": {
+      "exitCode": 0
+    },
+    "npm test": {
+      "exitCode": 0,
+      "passed": 42
+    },
+    "npm run typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:build": {
+      "exitCode": 0,
+      "pages": [
+        "index",
+        "maps",
+        "characters"
+      ]
+    },
+    "npm run hd2d:test": {
+      "exitCode": 0,
+      "passed": 47
+    },
+    "git diff --check": {
+      "exitCode": 0
+    },
+    "final full6 actual-map capture": {
+      "passed": true,
+      "contentId": "59e4cd6962e4c9d5",
+      "views": 6
+    },
+    "evidence verification": {
+      "passed": true,
+      "checks": 18,
+      "report": "final-consistency.json"
+    },
+    "offline browser QA": {
+      "passed": true,
+      "checks": 18,
+      "pageErrors": [],
+      "httpRequests": [],
+      "report": "browser-qa.json"
+    },
+    "comparison local links": {
+      "passed": true,
+      "report": "local-link-check.json"
+    },
+    "retained wet patch support": {
+      "passed": true,
+      "report": "final-integration-v2/wet-patch-contact.json"
+    }
+  },
+  "scope": "One finite user-authorized art-direction pass with3 alternatives and preserved rejected repairs; unlimited runner stopped",
+  "remaining": [],
+  "phase1Checks": {
+    "hd2d:typecheck": "passed",
+    "hd2d:build maps": "passed per option",
+    "hd2d:test": "47/47 passed",
+    "git diff --check": "passed; final checks still pending"
+  },
+  "implementationReceipt": "final-integration-v2/implementation-checks.json",
+  "completedAt": "2026-11-27T11:33:39.952425+00:00"
+}

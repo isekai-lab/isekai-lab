@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "verdict": "adopt",
+  "judgmentBasis": "parent actual-image review only; no independent ordinal art score",
+  "baselineContentId": "59e4cd6962e4c9d5",
+  "candidateContentId": "14655704c38a5efe",
+  "baselineDirectory": "baseline-native",
+  "candidateDirectory": "candidate",
+  "sameCamera": "landscape only; portrait intentionally reframed",
+  "noncaveControls": "4 pixel-identical PNGs; see noncave-regression.json",
+  "cost": {
+    "standard-landscape": {
+      "sampleCount": {
+        "before": 600,
+        "after": 600
+      },
+      "frameIntervalMs": {
+        "before": {
+          "p50": 16.699999999720603,
+          "p95": 18.399999999906868
+        },
+        "after": {
+          "p50": 16.700000000186265,
+          "p95": 18.200000000186265
+        }
+      },
+      "cpuSceneRenderMs": {
+        "before": {
+          "p50": 2.7000000001862645,
+          "p95": 3.8000000002793968
+        },
+        "after": {
+          "p50": 1.7999999998137355,
+          "p95": 2.199999999254942
+        }
+      },
+      "drawCalls": {
+        "before": 76,
+        "after": 61
+      },
+      "triangles": {
+        "before": 5956,
+        "after": 849759
+      }
+    },
+    "light-portrait": {
+      "sampleCount": {
+        "before": 599,
+        "after": 599
+      },
+      "frameIntervalMs": {
+        "before": {
+          "p50": 16.699999999720603,
+          "p95": 18.59999999962747
+        },
+        "after": {
+          "p50": 16.700000000186265,
+          "p95": 18.199999999254942
+        }
+      },
+      "cpuSceneRenderMs": {
+        "before": {
+          "p50": 2.5,
+          "p95": 3.1000000000931323
+        },
+        "after": {
+          "p50": 1.5,
+          "p95": 1.900000000372529
+        }
+      },
+      "drawCalls": {
+        "before": 68,
+        "after": 51
+      },
+      "triangles": {
+        "before": 5804,
+        "after": 808771
+      }
+    }
+  },
+  "measurementLimits": "Cave captures were taken before concurrent control/QA runs. Native M1 desktop CPU scene.render/frame intervals only; no GPU timing/real-phone claim. Noncave timing is not compared.",
+  "artReview": "art-review.json",
+  "independentScore": null
+}

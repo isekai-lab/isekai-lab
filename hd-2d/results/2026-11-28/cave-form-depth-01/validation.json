@@ -1,0 +1,65 @@
+{
+  "stage": "complete bounded unlit structure study; overall art target deferred",
+  "rootChecks": {
+    "build": {
+      "exitCode": 0
+    },
+    "typecheck": {
+      "exitCode": 0
+    },
+    "test": {
+      "exitCode": 0,
+      "passed": 42
+    }
+  },
+  "rawBaseline": {
+    "contentId": "e062fba992b687a1",
+    "captureCount": 6,
+    "stage": "unlit-albedo-form"
+  },
+  "artAcceptance": "Keep as working structure checkpoint; Octopath-level visual adoption deferred",
+  "independentArtScore": null,
+  "runner": "not restarted",
+  "completedAt": "2026-11-28T02:49:12.006214+00:00",
+  "finalContentId": "1510c7404088c3fc",
+  "htmlSha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+  "hd2dChecks": {
+    "build": {
+      "exitCode": 0,
+      "pages": 3
+    },
+    "typecheck": {
+      "exitCode": 0
+    },
+    "test": {
+      "exitCode": 0,
+      "passed": 51,
+      "serial": true
+    }
+  },
+  "testHistory": "One earlier parallel run hit2 shared build-lock failures; serial final runs passed. Final browserQA corrected intentionally excluded character benchmark test and fixed actual character UIguard regression.",
+  "captures": {
+    "success": true,
+    "count": 6,
+    "protocol": 3,
+    "sameID": true
+  },
+  "browserQA": {
+    "passed": 20,
+    "failed": 0,
+    "pageErrors": [],
+    "subresourceRequests": []
+  },
+  "noncaveRegression": "4/4 PNGs pixel-identical; see noncave-regression.json",
+  "routeSupport": "9/9 contacts; see candidate-v9/support-audit.json",
+  "cleanup": {
+    "previewServer": "stopped exact owned PID64290",
+    "temporaryProbesRemoved": [
+      "cave-form-baseline-probe.html",
+      "cave-form-baseline52-probe.html",
+      "cave-form-final-probe.html",
+      "cave-form-review-probe.html"
+    ],
+    "continuousRunner": "no matching continuous-iterate/iteration process at final check"
+  }
+}

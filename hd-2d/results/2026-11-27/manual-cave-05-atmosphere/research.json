@@ -1,0 +1,55 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "queries": [
+    "背景 メイキング 洞窟 明暗 奥行き 光 闇 クリエイター",
+    "site.tips.clip-studio.com/ja-jp 背景 空気遠近 近景 中景 遠景 lack",
+    "site.cgworld.jp オクトパストラベラー 被写界深度 ライティング"
+  ],
+  "sources": [
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1235",
+      "creator": "⑪ / Toichi, original making-of published by CELSYS",
+      "observed": "Separates large background groups, softens the distant upper space, integrates dark distant shapes with surrounding colors, then roughens stairs and adds concentrated light.",
+      "adaptation": "Separate near framing, middle walk/stairs and distant enclosure. Compare silhouettes/values before adding haze and focus effects. Add worn/wet detail on lit landing only.",
+      "novelFinding": "Application is specifically to cave mood and staged finish; source already in prior reference notes. No claim of a new discovered algorithm."
+    },
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1270",
+      "creator": "lack, original making-of published by CELSYS",
+      "observed": "Separates parts before painting and integrates patterns with a light atmospheric-color gradient.",
+      "adaptation": "Suppress distant surface contrast instead of applying uniform gray fog to every layer."
+    },
+    {
+      "url": "https://game.watch.impress.co.jp/docs/interview/1128111.html",
+      "creator": "Octopath director Miyauchi and producer Takahashi, firsthand interview",
+      "observed": "Texture resolution and realistic/color-stylized water balanced by artistic judgment; early cave wall-light interaction important.",
+      "adaptation": "Dim the uniform cyan river and concentrate cool light near a hidden destination; judge actual map pixels."
+    }
+  ],
+  "negativeFindings": [
+    "Generic localized community tutorials returned; did not infer Japanese authorship from language.",
+    "No new concrete Japanese technical DoF settings were established; exact Babylon implementation must be checked in installed source.",
+    "No linked videos watched or source artwork copied."
+  ],
+  "characterTransfer": {
+    "readOnlySources": [
+      "hd-2d/art-rsi/skills/character-art/SKILL.md",
+      "hd-2d/art-rsi/runs/loop-03/parent-review.json",
+      "hd-2d/art-rsi/runs/loop-04/parent-review.json"
+    ],
+    "hypothesis": "Construction and broad quiet value masses before selective focal finish; shared shadow/highlight vocabulary across stone, wood and route. Compare at small size.",
+    "limits": "Character selections are specific preferences, loop04 contour gain deferred and judge sensitivity uncertain. No transfer of human proportions or generation success claims."
+  },
+  "selectedHypothesis": "Fear plus curiosity from a dark cropped foreground, a small warm readable crossing/stair band, and a partly hidden faint cool destination in layered enclosure.",
+  "alternatives": [
+    "A diagonal foreground threshold",
+    "B light island with side chasm framing",
+    "C S-depth via cropped buttress"
+  ],
+  "rejected": [
+    "Unbounded quality loop without stable intent",
+    "Full-screen heavy fog/blur hiding structural errors",
+    "Increasing every texture resolution"
+  ],
+  "evaluation": "Actual map landscape and portrait captures; new cave camera comparison basis, never mix old ordinal series. Final full6 controls and route checks."
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000007",
+  "operation": {
+    "status": "completed",
+    "summary": "Completed one cave-only interval; rejected3-section shell and1 repair after actual2-view review; preserved6 final exact-ID captures and4 identical controls; restored only2 owned sources; all6 required checks passed; fresh Japanese report/research/trend review saved."
+  },
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "d11db3228fe8e63a",
+  "owner": "next-interval-parent",
+  "uncertainty": "Parent qualitative actual-image review; no independent score/real-device/target parity. First-pass saved source/HTML mismatched captures and is explicitly labeled; final6 exact-source identity verified. No adopted source gain across4 policy intervals.",
+  "nextAction": "Author one closed irregular wall-to-ceiling corner with an attached narrow ledge at actor scale behind the raised landing; inspect both frozen raw cave views before extending it into an enclosure.",
+  "bestComparable": "Not ranked; keep initial working source1510c7404088c3fc.",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/index.html",
+      "sha256": "4e141e4f643eb64b44e8af909ca5f4f30aeac1e05419481299df2492f9438f7c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/report.md",
+      "sha256": "f0e7e10412281e9648f7fab86c4a55cb2341e1436ceef765b46589c9951cb4de"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/plan.json",
+      "sha256": "26509d4ad5a4bd0cbca5106190e750ce0bc4f048859e45804af6569c4a259f14"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/frozen-inputs.json",
+      "sha256": "5715ae86230b8c46cfc34cd37e5f4f55e9f09042fa950fdae27bca156a271db6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/research.json",
+      "sha256": "85a1d12ec2f3ad904ca3c407f1f1e8a3fc4196b7237f283d10c88105fc55b7f0"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/research-repair1.json",
+      "sha256": "00ceb2581bcefd31c7400a1e8f16f35e6c6adc9688d335ca8606bd35300edec1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/loop-review.json",
+      "sha256": "f79c87e00f1213de3bdac94010ce0fb985177753e13bdba1e4eba5cc861b7d89"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/comparison.json",
+      "sha256": "0804f2ee9b1eaac9e5998354da3e0de2bf7822ecd07381fcc0a77ddb06172f6f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/parent-review.json",
+      "sha256": "8f0ecd13f6907faa2be87b6b3f8030fc42304217de4f26f4aafe8a8244a807ec"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/initial-parent-review.json",
+      "sha256": "013e660087536b84ce6268dabbaf5435f71038afe39ddbba418d6c70a16d6610"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/pre-review-pass1.json",
+      "sha256": "a71c2dea4927b94cdca8b9a47ec991878b0d759ba9e55ac74262836f61a12f73"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/pre-review-repair1.json",
+      "sha256": "903ffe1ffe06bf53aa566570de9337da17da4791750e07f1a40a31dda8d1595a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/validation.json",
+      "sha256": "450c485990b40bf41cbed6dc77157b848cdc64981cc75789dde88c573fd12b7c"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/final-identity.json",
+      "sha256": "bbf0dc10746cc56c6ec149eb6983c1a75cea3a721435e08b7a93caad2115deae"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/operations.json",
+      "sha256": "1161572b53333cb6309e8bebf9f97a4a25af554d8ec8baa4cae9ee52ad97a825"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/skill-decision.json",
+      "sha256": "97d8cc8561fa445c0ed3a1a47d6599db9b3eca7a93867f3b4fc683a2c053c9cf"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/candidate/manifest.json",
+      "sha256": "ae9c6aadcf4924776faef85df60ff6d64538de191d277cdc6094b159b21e2c3a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/candidate-source-hashes.json",
+      "sha256": "ad0d5c16dd861b2efea5f6178b51c55f01ddfef3fd7745a5acf7b386b7b4100f"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/candidate.patch",
+      "sha256": "90bce93e1b882eca12637175f56c8ff8b5692cc7b0fc386a18ac2b9732f1ea1a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/pre-capture-repair1-identity.json",
+      "sha256": "65aad25fee4a9c778cd1ffed1476442211bcb989911ffd5223799793c020fd7a"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/worker/restoration.json",
+      "sha256": "eac9ea2ba244b9928ba5a261632783cf5b280e1624a189ebd4126e585d83ce95"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/worker/final-validation.json",
+      "sha256": "005441596cb9ab3f5e1357d41c921b88dcda7d8174473f1efa10ef426b99d4ed"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000007/worker/npm-test-approved.log",
+      "sha256": "e547261e564d0424f4eb038950c124011ec70cca261fedbf7ce45443c2d133bf"
+    }
+  ],
+  "measurement": {
+    "metrics": {
+      "admissibleVisibleGain": false,
+      "candidateFinalCaptures": 6,
+      "sameConditions": 6,
+      "unchangedNoncavePngCount": 4,
+      "repairsUsed": 1,
+      "selectedSourceUnchanged": true,
+      "repositoryTestsPassed": 42,
+      "hd2dTestsPassed": 55,
+      "firstPassSnapshotMismatch": true,
+      "finalCandidateIdentityVerified": true
+    },
+    "judgment": "reject",
+    "rationale": "Initial shell created a diagonal rim facade/black wedge; repair dominates landscape and fully occludes portrait actor/stair/bridge. Closed topology does not establish natural cavern depth. Stop after1 repair and restore initial source."
+  }
+}

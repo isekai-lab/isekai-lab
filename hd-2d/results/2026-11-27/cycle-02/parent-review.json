@@ -1,0 +1,33 @@
+{
+  "reviewer": "parent-codex",
+  "reviewType": "agent source and image review; not user judgment",
+  "reviewedAt": "2026-11-26T17:52:37.620Z",
+  "coverage": [
+    "town:landscape",
+    "town:portrait",
+    "forest:landscape",
+    "forest:portrait",
+    "cave:landscape",
+    "cave:portrait"
+  ],
+  "candidateDecision": "adopt",
+  "scope": "Local path-texture correction only; overall art improvement unknown.",
+  "findings": {
+    "town": "Fine road striping is replaced by readable stone clusters at a scale closer to the plaza; street silhouette, bridge approaches and visible stairs remain.",
+    "forest": "Path marks use stable spatial scale; the fork, bridge and existing raised route remain visible. The ruin wall still obscures the upper destination.",
+    "cave": "Path speckles become readable without changing the stream crossing or stairs. Dark rock planes and repetitive floor/wall patterns remain."
+  },
+  "independentEvaluation": {
+    "meanBefore": 45,
+    "meanAfter": 46.666666666666664,
+    "meanDelta": 1.6666666666666667,
+    "criterionRegressions": 0,
+    "blockingDefects": 0,
+    "materialScoreGain": 0,
+    "reviewRequired": true
+  },
+  "qualityImprovementEstablished": false,
+  "uncertainty": "The observed mean gain equals the prior-to-current re-evaluation difference on identical baseline PNGs. CLI model identity is unreported. Cave gain is in lighting despite unchanged illumination code; no causal attribution or reliable rank is established.",
+  "nextTask": "Freeze a new-map basis and create the ferry-village gray blockout using skill v0.2. No detailed texture pass, transport gameplay, or deployment.",
+  "owner": "parent-codex"
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000006",
+  "completedAt": "2026-11-28T04:57:58.594Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Completed one bounded cave-only interval: rejected invisible pass1 and terraced-U repair1 from actual two-view evidence; preserved6 final captures and4 identical controls; restored2 owned sources; all required checks passed; fresh Japanese report and3-interval stagnation review with conservative primary research saved."
+  },
+  "nextAction": "Build one watertight cavern shell from three unequal wall-to-ceiling cross-sections around a bounded recessed cleft; inspect both frozen raw cave views before adding texture relief.",
+  "owner": "next-interval-parent",
+  "uncertainty": "Parent qualitative actual-image review only, no independent scores/real-device/target parity. Coverage improved in rejected repair, but natural contour/depth criteria failed. No selected-source gain across3 policy intervals.",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "05a9e044b471e34f",
+  "bestComparable": "Not ranked; keep initial working source1510c7404088c3fc. No accepted gain across3 policy intervals.",
+  "measurement": {
+    "metrics": {
+      "admissibleVisibleGain": false,
+      "candidateFinalCaptures": 6,
+      "sameConditions": 6,
+      "unchangedNoncavePngCount": 4,
+      "repairsUsed": 1,
+      "selectedSourceUnchanged": true,
+      "repositoryTestsPassed": 42,
+      "hd2dTestsPassed": 55,
+      "threeIntervalStagnation": "stagnant"
+    },
+    "judgment": "reject",
+    "rationale": "Both actual repair PNGs replace the upper void with a broad repeated terraced facade rather than natural cavern depth; capUV regression adds a blocker. UV-only correction cannot solve macro form, so terminate after1 repair, preserve candidate, restore initial source and change geometric construction hypothesis."
+  },
+  "verdict": "reject",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/index.html",
+      "sha256": "ca2514e5fb3f7fd31cdd740705040e89b75f325c33cfa462240595aaa58d764e",
+      "scorecardPath": "../results/2026-11-28/interval-000006/index.html"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/report.md",
+      "sha256": "3c07a0a55de1a079aa1dbff5b6006f00a680f0d4d0eb4977f041ade2d012590f",
+      "scorecardPath": "../results/2026-11-28/interval-000006/report.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/plan.json",
+      "sha256": "1e8fceba22c7a18e8d82c622bf90bb97264e9a850f03f1356f0884fb455cb694",
+      "scorecardPath": "../results/2026-11-28/interval-000006/plan.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/frozen-inputs.json",
+      "sha256": "f0a9643ed4112d90ec34f318040dc2ee5cfce2442c3a10a6e891afd19727ec2a",
+      "scorecardPath": "../results/2026-11-28/interval-000006/frozen-inputs.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/research.json",
+      "sha256": "9066f0912d6ead204acab2e92231a6fae311aa3967ab641228629408184efd67",
+      "scorecardPath": "../results/2026-11-28/interval-000006/research.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/research-repair1.json",
+      "sha256": "f9ad1a5f74cb3cc21c67ae1bfa8e19face078ef2982092c6ba9bba02a91d0883",
+      "scorecardPath": "../results/2026-11-28/interval-000006/research-repair1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/research-cadence.json",
+      "sha256": "9b0c22e362b8217aee6ca54ee29b723a9e8664e585821acffcdef8e1b207a695",
+      "scorecardPath": "../results/2026-11-28/interval-000006/research-cadence.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/loop-review.json",
+      "sha256": "025317113242d0362193b1e231ab7d2e246eba601164f4f18b795519d3fa9c09",
+      "scorecardPath": "../results/2026-11-28/interval-000006/loop-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/comparison.json",
+      "sha256": "f4dcfb56facda3012f3eedcd8488939e11645ec608d03f99a1e7d235cabc8a19",
+      "scorecardPath": "../results/2026-11-28/interval-000006/comparison.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/parent-review.json",
+      "sha256": "fe38a463501fa8956a423d2fe2767a618e3150d2a37927e3cdba064993bdcd98",
+      "scorecardPath": "../results/2026-11-28/interval-000006/parent-review.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/pre-review-pass1.json",
+      "sha256": "5231c055ce0a4a9f9ca7e1fed8a80274b7b4db6fd23fbbe0ab5224d3a8907007",
+      "scorecardPath": "../results/2026-11-28/interval-000006/pre-review-pass1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/pre-review-repair1.json",
+      "sha256": "0e7a04dc33187ed75ee68974fd42e648c6663a1ce17238da410904d56e406f14",
+      "scorecardPath": "../results/2026-11-28/interval-000006/pre-review-repair1.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/validation.json",
+      "sha256": "1388fea7f0b252417bcd73680a592376e68c60bb34d7a60c4e567fff6535ac2f",
+      "scorecardPath": "../results/2026-11-28/interval-000006/validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/final-identity.json",
+      "sha256": "1187881d09f3e9d200d561ffa8d81a55caf7984ccef3a94462660c97c87abd85",
+      "scorecardPath": "../results/2026-11-28/interval-000006/final-identity.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/operations.json",
+      "sha256": "d60cdae9f31fbd1a2b12f801a47c7669a333fde98fa8a8b57e38330695c892e2",
+      "scorecardPath": "../results/2026-11-28/interval-000006/operations.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/skill-decision.json",
+      "sha256": "2741f05f17a80e508991270b44b18e70e89313c4afde0ed43446851be9a4ad34",
+      "scorecardPath": "../results/2026-11-28/interval-000006/skill-decision.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/candidate/manifest.json",
+      "sha256": "e8d76798684ac04b4a1d0c4d5b66c3a764708162301e80a0a6f4872237e8a418",
+      "scorecardPath": "../results/2026-11-28/interval-000006/candidate/manifest.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/candidate-source-hashes.json",
+      "sha256": "0485ad54c4f709eeef71b73b58f93249943cde8833e390b0ee06d0adfd056e56",
+      "scorecardPath": "../results/2026-11-28/interval-000006/candidate-source-hashes.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/candidate.patch",
+      "sha256": "c5e85f977df6b404970af7cc3e1b66c5ad36a921cc126adccd2b8b3d536261f3",
+      "scorecardPath": "../results/2026-11-28/interval-000006/candidate.patch"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/worker/camera-coverage.md",
+      "sha256": "b7c6c6f822439d6c3aa027e7306bad52348dda2b3bf86675e52b583fb298c77d",
+      "scorecardPath": "../results/2026-11-28/interval-000006/worker/camera-coverage.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/worker/repair1-projection.md",
+      "sha256": "303f63ca6b011c07224ef09fbaf67ac669000213345847a0b5b2286a7c0d3b3c",
+      "scorecardPath": "../results/2026-11-28/interval-000006/worker/repair1-projection.md"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/worker/restoration.json",
+      "sha256": "33c0bdbfb95212e0f638b34247193fc901e0c4c37d0fc84f733d46743ed165c5",
+      "scorecardPath": "../results/2026-11-28/interval-000006/worker/restoration.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/worker/final-validation.json",
+      "sha256": "204261ce880bd7daa1fbf7e68a782db0941f4577b13d11f5d45b80f733b70b69",
+      "scorecardPath": "../results/2026-11-28/interval-000006/worker/final-validation.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000006/worker/npm-test-approved.log",
+      "sha256": "2143d3ee37ab30ade5a402224f885bf7b8997d2933d65a58544975f5d33cdcd7",
+      "scorecardPath": "../results/2026-11-28/interval-000006/worker/npm-test-approved.log"
+    }
+  ]
+}

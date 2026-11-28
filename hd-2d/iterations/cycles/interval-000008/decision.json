@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000008",
+  "completedAt": "2026-11-28T05:36:47.507Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Close user-interrupted fifth automatic attempt as unknown; WIP preserved and all14 sources plus HTML restored to1510. New user direction is a separate finite fixed-layout material study, not resuming automation."
+  },
+  "nextAction": "Keep controller stopped; start finite cave-material-sandwich-01 with geometry/layout/camera frozen.",
+  "owner": "material-study-parent",
+  "uncertainty": "No candidate capture or art judgment exists for interrupted8; old controller receipt remains incomplete and must not be silently resumed.",
+  "baselineId": "1510c7404088c3fc",
+  "candidateId": "interrupted-unmeasured",
+  "measurement": null,
+  "verdict": "unknown",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000008/report.md",
+      "sha256": "9c58520c2519fb589b8caa287fdfb5608b479c390557fcf224d4a6f8fb367432",
+      "scorecardPath": "../results/2026-11-28/interval-000008/report.md"
+    },
+    {
+      "path": "hd-2d/visual-loop/replans/2026-11-28-cave-loop-audit/stop-and-restoration.json",
+      "sha256": "c5c3062d62a02b14be87296041a9da9a94322ed1fed3fe7c43b0410db3aff86b",
+      "scorecardPath": "../visual-loop/replans/2026-11-28-cave-loop-audit/stop-and-restoration.json"
+    }
+  ]
+}

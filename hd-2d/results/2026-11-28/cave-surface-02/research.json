@@ -1,0 +1,37 @@
+{
+  "accessedAt": "2026-11-28T06:22:51.567375+00:00",
+  "queries": [
+    "site.blankcoin.com 石畳 描き方 背景",
+    "site.ichi-up.net 石畳 描き方 背景",
+    "site.tips.clip-studio.com/ja-jp 木目 石 材質 テクスチャ 背景"
+  ],
+  "sources": [
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/10237",
+      "owner": "Creator ldl, Japanese own3D background material tutorial on officialCELSYS platform",
+      "opened": true,
+      "observations": [
+        "Disables contour and lighting influence to extract texture appearance separately",
+        "Separates texture adjustment layers while retaining the3D source; adjusts density/colour to control texture strength",
+        "Method explicitly applies to own supplied materials, not a universal automatic solution"
+      ],
+      "adaptation": "Keep raw scene fixed and adjust material identities/texture strength perexisting surface. No copying of provided assets, no use of its paid autoaction. Monochrome threshold/line extraction not adopted."
+    },
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER",
+      "owner": "OfficialEpicGamesJapan/ACQUIRE leadartist lecture",
+      "opened": true,
+      "observations": [
+        "Material family/master setup and worldUV separate object placement from texture mapping",
+        "BaseColor/lighting/post separated in p52"
+      ],
+      "adaptation": "One cave-only materialrecipe with actor-relative texture scale and family consistency, unchanged topology. No engine-specific exactparameter claim."
+    }
+  ],
+  "negativeFindings": [
+    "Searches did not reveal a fresh verified Japanese paving-specific article; do not claim one.",
+    "Source instructions do not prove a good texture/image will become a good runtime result; actualtwo-view gate required."
+  ],
+  "hypothesis": "Distinguish upper stone paving/stairs from earth route, replace circuit-like bridge grain and blue fine masonry with a coherent original material set. Material-only binding, no geometry changes.",
+  "characterTransfer": "Read-only prior character process: stable construction, compare actual native-scale expression, preserve rejected evidence. No character/NN assets copied/modified."
+}

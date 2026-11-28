@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-11-28T07:03:14.300464+00:00",
+  "state": {
+    "schemaVersion": 1,
+    "status": "active",
+    "intervalSequence": 9,
+    "consecutiveFailures": 0,
+    "currentIntervalId": "interval-000009",
+    "lastOperation": "child-active",
+    "reason": null,
+    "nextAction": "Read cave-surface-02 index/art-review/comparison and new cave-surface-2026-11-28 policy. From adopted7772, inspect fixed same-layout reference; fresh Japanese primary-source research then ONE cave rock material-family coherence experiment. Only helper+new versioned textures; native atlas UV, geometry/counts/placement/camera/walk/raw rendering fixed. Keep default accepted HTML while probing. Actual cave2 review, max1 repair, adopt/reject/report+progress; no editor/NN/enclosure work.",
+    "updatedAt": "2026-11-28T07:02:39.197Z",
+    "sessionId": "597158f8-50da-4087-96cc-69acd10adbc8"
+  },
+  "receipt": {
+    "schemaVersion": 1,
+    "intervalId": "interval-000009",
+    "status": "launched",
+    "sessionId": "597158f8-50da-4087-96cc-69acd10adbc8",
+    "startedAt": "2026-11-28T07:02:39.197Z",
+    "child": {
+      "pid": 98317,
+      "processFingerprint": "Sat Nov 28 16:02:40 2026"
+    },
+    "operation": "codex exec bounded background-art interval",
+    "policyId": "cave-surface-2026-11-28",
+    "artIntervalNumber": 1
+  },
+  "progressUpdated": true,
+  "scope": "material only",
+  "unlimitedCount": true,
+  "pauseAfterConsecutiveNonImproved": 3
+}

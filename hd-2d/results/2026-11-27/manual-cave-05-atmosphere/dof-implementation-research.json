@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-27",
+  "package": "@babylonjs/core",
+  "version": "9.37.2",
+  "purpose": "Verify a cave-only, restrained native depth-of-field path for the orthographic map camera before implementation.",
+  "inspectedFiles": [
+    "node_modules/@babylonjs/core/PostProcesses/RenderPipeline/Pipelines/defaultRenderingPipeline.pure.js",
+    "node_modules/@babylonjs/core/Rendering/depthRenderer.pure.js",
+    "node_modules/@babylonjs/core/Shaders/depth.vertex.js",
+    "node_modules/@babylonjs/core/Shaders/circleOfConfusion.fragment.js",
+    "node_modules/@babylonjs/core/PostProcesses/thinCircleOfConfusionPostProcess.js"
+  ],
+  "findings": [
+    "DefaultRenderingPipeline enables a DepthRenderer per camera when depthOfFieldEnabled is true.",
+    "DepthRenderer has an explicit orthographic-camera path; default stored depth is normalized linear ortho depth rather than requiring a perspective reconstruction formula.",
+    "The circle-of-confusion shader reconstructs distance from camera minZ/maxZ and normalized depth, then uses focusDistance in world units multiplied by 1000.",
+    "Low is the appropriate native blur level for the first cave trial; the default pipeline recreates its DOF effect when the blur level changes."
+  ],
+  "approvedImplementationHypothesis": {
+    "scope": "cave only, effects enabled, non-lightweight only",
+    "focus": "broad bridge/player/stair band at approximately 30000 CoC units for the current radius-30 camera",
+    "initialOptics": "Low blur; focalLength 50; lensSize 75-100; fStop 2.8-4; tune only from actual pixels",
+    "disable": "effects-off and lightweight must set depthOfFieldEnabled false"
+  },
+  "limitations": [
+    "Transparent water should remain quiet and is not a reliable focal-depth subject.",
+    "Installed-code support does not establish visible correctness; actual landscape and portrait captures must confirm focus ordering, route legibility, and cost.",
+    "No perspective-only depth equation should be added."
+  ]
+}

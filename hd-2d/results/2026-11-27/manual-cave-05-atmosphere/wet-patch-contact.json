@@ -1,0 +1,16 @@
+[
+  {
+    "x": 0.28375048337259123,
+    "z": 0.3493420197405823,
+    "expectedSupportHeight": 0,
+    "actualSupportHeight": 0,
+    "grounded": true
+  },
+  {
+    "x": 3.258994727645833,
+    "z": 1.9776299816560852,
+    "expectedSupportHeight": 1,
+    "actualSupportHeight": 0,
+    "grounded": false
+  }
+]

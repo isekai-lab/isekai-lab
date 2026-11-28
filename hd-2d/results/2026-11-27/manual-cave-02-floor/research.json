@@ -1,0 +1,44 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "queries": [
+    "site.tips.clip-studio.com/ja-jp \u80cc\u666f \u5730\u9762 \u5ca9 \u63cf\u304d\u65b9 \u63cf\u304d\u8fbc\u307f \u9060\u8fd1",
+    "\u80cc\u666f \u5730\u9762 \u8cea\u611f \u63cf\u304d\u65b9 \u30b2\u30fc\u30e0 \u5ca9 \u30c6\u30af\u30b9\u30c1\u30e3 \u660e\u6697 \u3044\u3061\u3042\u3063\u3077"
+  ],
+  "sources": [
+    {
+      "url": "https://ichi-up.net/2016/113",
+      "type": "Original Japanese illustrator Kengo Arima ground lesson published by MUGENUP",
+      "observed": "Ground starts with a broad base, then slightly darker/lighter brush masses, then smaller lines; samples surrounding palette and introduces subtle color variation.",
+      "adaptation": "Generate subdued silt/stone color masses and sparse fracture marks; keep floor contrast lower than focal route. No brush download or bitmap copying.",
+      "selected": true
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "type": "Original Japanese background-art tutorial by MUGENUP; individual author not established on page",
+      "observed": "Detail density should vary; large-to-small sequence supports balance.",
+      "adaptation": "Quiet broad floor areas with sparse embedded stone clusters, no uniform noise.",
+      "selected": true
+    },
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1235",
+      "type": "Japanese artist Toichi original making-of published by CELSYS",
+      "observed": "Large groups, natural/artificial material treatment, distant contrast and color integration.",
+      "adaptation": "Preserve liked wall, composition and existing lighting; integrate floor hue/detail into same world.",
+      "selected": true
+    }
+  ],
+  "negativeFindings": [
+    "Localized community articles and paid brush listings not adopted",
+    "No renderer-specific UV algorithm obtained; world-distance UVs are project adaptation",
+    "No linked tutorial videos watched",
+    "No reference screenshots used in generation"
+  ],
+  "characterTransfer": "Read-only prior character-art process retained: structure -> quiet masses -> selective detail; one parameter family and fixed comparisons. No generated character quality claim.",
+  "selectedHypothesis": "One original floor material, physical repeat scale and floor-only tint can lift the flat ground while retaining hierarchy.",
+  "rejectedAlternatives": [
+    "Change rock again despite user liking it",
+    "Change stairs, water and light concurrently",
+    "Add high-contrast paving/slabs or more objects"
+  ],
+  "expectedEvidence": "Same-camera baseline/candidate 1280x720 and393x852; source and scene invariant checks."
+}

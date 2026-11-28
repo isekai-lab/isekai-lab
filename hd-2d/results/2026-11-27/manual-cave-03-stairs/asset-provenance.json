@@ -1,0 +1,13 @@
+{
+  "asset": "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+  "sha256": "ce24fde929f4280f5c22d983d0764c409160ea06208a503d5181b3bb4169b1c3",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "generator": "Built-in image_gen; one text-only generation; no local project images transmitted",
+  "purpose": "Original worn worked-stone albedo on stair treads/risers/landing",
+  "promptPath": "hd-2d/results/2026-11-27/manual-cave-03-stairs/imagegen-prompt.txt",
+  "limits": "Seamless tile and diffuse-only shading are requested properties; inspect actual rendered scale/repetition. Texture cannot change the actual stair silhouette.",
+  "runtimeMapping": "World face/normal projection at1.35 world units/tile, nearest mirror wrap, tread#aebec1/riser#84999e"
+}

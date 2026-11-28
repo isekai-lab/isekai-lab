@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "name": "actual map deep-link selects cave",
+      "passed": true
+    },
+    {
+      "name": "frozen viewer matches captured build",
+      "passed": true
+    },
+    {
+      "name": "actual viewer exports cave settings",
+      "passed": true
+    },
+    {
+      "name": "actual map camera controls update",
+      "passed": true
+    },
+    {
+      "name": "reset retains cave and restores camera controls",
+      "passed": true
+    },
+    {
+      "name": "settings restore works in standard viewer",
+      "passed": true
+    },
+    {
+      "name": "switch cave/forest/town without browser errors",
+      "passed": true
+    },
+    {
+      "name": "invalid map query keeps original town default",
+      "passed": true
+    },
+    {
+      "name": "portrait actual cave viewer fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile controls initially collapse",
+      "passed": true
+    },
+    {
+      "name": "mobile controls expand",
+      "passed": true
+    },
+    {
+      "name": "actual-map comparison images load offline",
+      "passed": true
+    },
+    {
+      "name": "actual-map comparison slider works",
+      "passed": true
+    },
+    {
+      "name": "comparison page fits mobile viewport",
+      "passed": true
+    },
+    {
+      "name": "no runtime HTTP requests",
+      "passed": true
+    },
+    {
+      "name": "no browser page errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}

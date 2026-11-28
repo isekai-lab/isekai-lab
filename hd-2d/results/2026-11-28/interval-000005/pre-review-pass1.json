@@ -1,0 +1,14 @@
+{
+  "verdict": "reject",
+  "candidateContentId": "9e5df3d6e3c85006",
+  "actualImagesOpened": [
+    "candidate-pass1/cave-standard-landscape.png",
+    "candidate-pass1/cave-light-portrait.png"
+  ],
+  "observations": [
+    "Landscape upper void replaced by a broad nearly planar repeating material slope; no composed receding shelves or ceiling/wall distinction.",
+    "Portrait shows a sharp diagonal end and large black wedge above actor; closure bounds do not enclose both fixed projections.",
+    "Actor/bridge/stair route remains visible, but not sufficient for art adoption."
+  ],
+  "repair1": "Correct screen-ray coverage using actual fixed two camera matrices, then author large nonuniform wall-to-ledge-to-ceiling profile, not more patches or random scatter. Keep raw fixed; no scan relief before image gate passes."
+}

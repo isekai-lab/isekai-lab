@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "path": "hd-2d/src/cave-study/index.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+      "unchanged": true
+    }
+  ]
+}

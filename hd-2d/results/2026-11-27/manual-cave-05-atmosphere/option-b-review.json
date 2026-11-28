@@ -1,0 +1,19 @@
+{
+  "decision": "defer selection until C",
+  "imagesInspected": [
+    "options/b/capture/cave-standard-landscape.png",
+    "options/b/capture/cave-light-portrait.png"
+  ],
+  "observedGains": [
+    "Stronger side layering than A",
+    "Readable player/bridge/stairs",
+    "Less neon river"
+  ],
+  "observedDeficits": [
+    "Display-stage perimeter persists",
+    "No large distinct dark foreground group",
+    "Portrait still crops left target and has empty outer bands",
+    "Warm illumination remains weak on surfaces"
+  ],
+  "nextAction": "Inspect C; finite selected-base framing/value/portrait repair before optical effects."
+}

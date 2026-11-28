@@ -1,0 +1,4 @@
+
+> hd2d:typecheck
+> tsc --project hd-2d/tsconfig.json
+

@@ -1,0 +1,6 @@
+{
+  "version": "0.7",
+  "changed": false,
+  "reason": "One material supports user-proposed coherent stone-sized value/temperature variation. Keep it as a tested local hypothesis; no new-keyword validation or general skill improvement claim.",
+  "reusableObservation": "Judge intrinsic color at material-unit scale and actual actor scale; do not substitute pixel noise, global tint or normal feature activation for color richness."
+}

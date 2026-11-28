@@ -1,0 +1,37 @@
+{
+  "browserVersionMatches": true,
+  "rendererMatches": true,
+  "imageProtocolMatches": true,
+  "checks": [
+    {
+      "case": "town:landscape",
+      "sha256": "883f2e3a8dcc1144778b3dd79f5a9642c3896cf64004a5d5fd0866b0e3b3c54f",
+      "sameAsPrior": true
+    },
+    {
+      "case": "town:portrait",
+      "sha256": "3457b348d5080fcc14ea6e536db90b356e7792c05b48ca34174daa7b636f704c",
+      "sameAsPrior": true
+    },
+    {
+      "case": "forest:landscape",
+      "sha256": "8be332cfd00b309692bdb81ba6e7ce49cda544000195d35a1b68011c076d4957",
+      "sameAsPrior": true
+    },
+    {
+      "case": "forest:portrait",
+      "sha256": "b93e2836b1dd204070c7ebd86c0e3f492081f72575a79adb64366d7bd8f86c49",
+      "sameAsPrior": true
+    },
+    {
+      "case": "cave:landscape",
+      "sha256": "a5c1d076fe9c5b3b12339d51de8d0e3d8a331a340226523cf28974f8f7a95001",
+      "sameAsPrior": true
+    },
+    {
+      "case": "cave:portrait",
+      "sha256": "b8d6a65af1b1d84e84f96c32b2a0f792a3cba79d5bc79826a0ac5fc1d8dc8356",
+      "sameAsPrior": true
+    }
+  ]
+}

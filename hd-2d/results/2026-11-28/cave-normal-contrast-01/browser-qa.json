@@ -1,0 +1,223 @@
+{
+  "checks": [
+    {
+      "name": "clay: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（clay: 固定標準光）"
+    },
+    {
+      "name": "clay: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "clay: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "clay: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "clay: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "clay: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "clay: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "clay: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "clay: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "clay: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "clay: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "clay: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 224,
+          "deleted": 180,
+          "live": 44
+        },
+        "after": {
+          "created": 408,
+          "deleted": 364,
+          "live": 44
+        }
+      }
+    },
+    {
+      "name": "lit: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光）"
+    },
+    {
+      "name": "lit: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "lit: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "lit: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "lit: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "lit: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "lit: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "lit: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "lit: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "lit: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "lit: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "lit: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 224,
+          "deleted": 180,
+          "live": 44
+        },
+        "after": {
+          "created": 408,
+          "deleted": 364,
+          "live": 44
+        }
+      }
+    },
+    {
+      "name": "normal: visible status names the diagnostic mode",
+      "passed": true,
+      "detail": "準備完了 · 洞窟表面比較（normal: Rock Face 法線＋固定標準光）"
+    },
+    {
+      "name": "normal: fixed lighting controls are disabled",
+      "passed": true
+    },
+    {
+      "name": "normal: desktop slider is usable",
+      "passed": true
+    },
+    {
+      "name": "normal: reset retains query-selected mode",
+      "passed": true
+    },
+    {
+      "name": "normal: full saved settings retain the mode and fixed guards",
+      "passed": true
+    },
+    {
+      "name": "normal: town restores ordinary controls",
+      "passed": true
+    },
+    {
+      "name": "normal: map return restores selected mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight on retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: lightweight off retains mode",
+      "passed": true
+    },
+    {
+      "name": "normal: repeated rebuilds do not grow accessible live texture count",
+      "passed": true,
+      "detail": {
+        "before": {
+          "created": 224,
+          "deleted": 180,
+          "live": 44
+        },
+        "after": {
+          "created": 408,
+          "deleted": 364,
+          "live": 44
+        }
+      }
+    },
+    {
+      "name": "mobile runtime fits viewport",
+      "passed": true
+    },
+    {
+      "name": "mobile runtime controls collapse",
+      "passed": true
+    },
+    {
+      "name": "characters ignores cave study query",
+      "passed": true,
+      "detail": "準備完了 · 固定歩行コース"
+    },
+    {
+      "name": "characters has no cave map controls",
+      "passed": true
+    },
+    {
+      "name": "no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "no external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runtime": "http://127.0.0.1:4326/.local/artifacts/cave-normal-contrast-01/maps.html",
+  "reportUrl": "http://127.0.0.1:4326/hd-2d/results/2026-11-28/cave-normal-contrast-01/index.html",
+  "expectedBuildId": "09abdd55b3d55eca"
+}

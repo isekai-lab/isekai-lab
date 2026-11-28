@@ -1,0 +1,35 @@
+{
+  "allSixOriginalCamerasAndSettingsMatch": true,
+  "views": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "town",
+      "orientation": "landscape",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "town",
+      "orientation": "portrait",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "landscape",
+      "sameViewportSettingsCameraTime": true
+    },
+    {
+      "mapId": "forest",
+      "orientation": "portrait",
+      "sameViewportSettingsCameraTime": true
+    }
+  ]
+}

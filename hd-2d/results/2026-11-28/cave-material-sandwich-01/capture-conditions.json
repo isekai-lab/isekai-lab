@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "candidate-density",
+    "map": "cave",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-density",
+    "map": "cave",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-palette",
+    "map": "cave",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-palette",
+    "map": "cave",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "town",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": null
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "town",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": null
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "forest",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": null
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "forest",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": null
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "cave",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-source-texture",
+    "map": "cave",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-source-calibrated",
+    "map": "cave",
+    "orientation": "landscape",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  },
+  {
+    "variant": "candidate-source-calibrated",
+    "map": "cave",
+    "orientation": "portrait",
+    "cameraEqual": true,
+    "viewportEqual": true,
+    "settingsEqual": true,
+    "rawStage": "unlit-albedo-form"
+  }
+]

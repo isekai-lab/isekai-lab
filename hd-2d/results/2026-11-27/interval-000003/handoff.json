@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "intervalId": "interval-000003",
+  "controllerOutcome": "waiting",
+  "artOutcome": "unknown",
+  "selectedAcceptedContentId": "974ba74f8e1dd6de",
+  "reframedBaselineId": "e6b00534becd2f9b",
+  "unselectedCandidateId": "0aa50cf9a8ab9df5",
+  "trackedStatus": "waiting via npm run hd2d:iterate -- halt; not finished, no adoption/rejection judgment",
+  "artSummary": "Floor quieter and wall volumes deeper; dark upper faces, ridge repetition and portrait edge crops remain. Independent review unavailable, so no improvement claim.",
+  "evidenceSummary": "Six fresh reframed baseline and six fresh candidate PNGs/reports; conditions identical for all six pairs; four non-cave PNG pairs identical; all required checks passed. Original accepted sources and exact accepted HTML restored.",
+  "hardBlocker": "This action was rejected due to unacceptable risk. Reason: The command invokes Codex to process and potentially transmit local, non-public baseline images and rubric data; although the review is authorized in substance, the user did not explicitly authorize exposing that payload to this external destination. Do not bypass this rejection through a workaround or indirect execution.",
+  "approvalRequest": "Do you explicitly authorize sending the two frozen packets (baseline/candidate PNGs, retained reference anchors and rubric) to the external independent Codex reviewer?",
+  "nextAction": "After explicit payload approval, reconcile this waiting tracked cycle as unknown and register a unique new interval to evaluate only the saved packets, after source/rubric/reference/PNG hash verification. Do not recapture unchanged inputs or overwrite this interval evidence.",
+  "recoveryProcedure": [
+    {
+      "action": "Inspect this handoff, source freezes, evaluation-blocker.json, baseline/candidate manifests and all hashes. Confirm explicit transmission authorization before invoking any reviewer."
+    },
+    {
+      "action": "Reconcile the waiting tracked cycle using npm run hd2d:iterate -- resume --owner <next-parent>, then finish with operation completed/unknown and hashes of this existing evidence. This closes an incomplete measurement honestly; do not claim improvement or edit generated state manually."
+    },
+    {
+      "action": "Start a new unique tracked cycle for the next controller interval, freezing the existing packets and their provenance as reused evidence, and retain this camera basis."
+    },
+    {
+      "action": "Run the two saved visual-evaluate packets once each with explicit authorization, separate new outputs under the new interval, then compare only this same-basis pair. Do not use historical old-camera scores."
+    }
+  ],
+  "ifNotApproved": "Remain waiting; no replay, bypass or alternate external route.",
+  "futureHypothesisAfterRejection": "One asymmetric layered rock alcove around crystal landing, broad light-facing planes and grouped shadows; avoid ridge repetition and first freeze a composition showing bridge threshold plus landing.",
+  "mustPreserve": [
+    "All prior/controller artifacts; controller directory was never written",
+    "This interval original/reframed/candidate source snapshots, twelve PNGs, raw reports, failed launch and review denial",
+    "Character-art and other owners' edits; all HD2D sources now match interval-entry raw hashes"
+  ],
+  "skillDecision": "Canonical v0.4 retained unchanged; source-note attribution discrepancy documented in research.json; no skill-performance claim.",
+  "remainingWork": "Independent judgments and admissible art adoption/rejection decision only. No new implementation or capture required unless frozen evidence proves invalid."
+}

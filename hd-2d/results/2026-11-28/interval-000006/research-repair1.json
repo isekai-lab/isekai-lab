@@ -1,0 +1,25 @@
+{
+  "accessedAt": "2026-11-28T04:45:01.108311+00:00",
+  "queries": [
+    "site.cgworld.jp 洞窟 岩 ブロックアウト 背景 制作",
+    "site.blankcoin.com 岩 形 崖 描き方"
+  ],
+  "sources": [
+    {
+      "url": "https://www.art-school.co.jp/blog/manga/5556/",
+      "owner": "アートスクール大阪 instructor 長野雄志",
+      "type": "Japanese creator own written drawing demonstration on school website",
+      "opened": true,
+      "extractedTechnique": "Establish simple block volume before carving large-to-small, unequal planes. Preserve weight-bearing lower mass; equal face sizes look artificial.",
+      "adaptation": "Correct invisible U data and close bottom topology before surface detail. Check unequal macro masses and support in both actual projections. No light/shadow technique transferred."
+    }
+  ],
+  "rejectedFindings": [
+    "CGWORLD competition critique is not a cave construction demonstration.",
+    "Paid masterclass page supplies a course summary, not a watched production method.",
+    "BOOTH asset catalogs are not selected method evidence; no new assets imported."
+  ],
+  "currentDefect": "First candidate PNGs are byte-identical to baseline: all new cliff prisms skipped by visual guard. Source also lacked bottom caps.",
+  "selectedRepair": "Enable only four owned rear prisms and close matching cap topology; elevated coverage check, both raw PNGs first.",
+  "scope": "Same hypothesis and allowed2 sources; repair1 of at most2; no scan relief."
+}

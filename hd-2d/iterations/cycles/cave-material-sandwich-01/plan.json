@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-material-sandwich-01",
+  "owner": "material-study-parent; sole terra material implementation",
+  "question": "With scene geometry, object placements and camera frozen, do material feature scale and intrinsic color explain part of the gap to an inferred neutral version of the fixed target?",
+  "baseline": "Working source1510c7404088c3fc and initial nativeMetal protocol3 raw captures. Target neutralization is approximate reference only.",
+  "evaluationBasis": "fixed-layout-material-v1/protocol3/nativeMetal/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "Two material-only diagnostic variants; no geometry/object/camera/light/post modifications. Parent actual image review; unchanged geometry hashes and four noncave controls. Do not automatically adopt; keep defaultsource1510 after preserving variants. Generated target never counts as runtime improvement.",
+  "nextAction": "Density-only probe then same density plus palette probe, frozen snapshots and serialized parent captures."
+}

@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "mapId": "forest",
+    "preset": "forest-light-portrait",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "d11db3228fe8e63a",
+    "buildId": "d11db3228fe8e63a",
+    "htmlBytes": 31898757
+  },
+  "viewport": {
+    "css": [
+      393,
+      852
+    ],
+    "render": [
+      393,
+      852
+    ],
+    "dpr": 1,
+    "quality": "light"
+  },
+  "settings": {
+    "mapId": "forest",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": true,
+    "shadows": true,
+    "effects": true,
+    "paused": true
+  },
+  "camera": {
+    "alpha": -1.16,
+    "beta": 1.08,
+    "target": [
+      -0.8,
+      1,
+      0.4
+    ],
+    "ortho": [
+      -7.5,
+      7.5,
+      16.259541984732824,
+      -16.259541984732824
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 599,
+  "frameIntervalMs": {
+    "p50": 16.69999999552965,
+    "p95": 18
+  },
+  "cpuSceneRenderMs": {
+    "p50": 2.0999999940395355,
+    "p95": 2.600000001490116
+  },
+  "drawCalls": 34,
+  "activeMeshes": 227,
+  "triangles": 52600,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

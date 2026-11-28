@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-11-28T11:40:47.114699+00:00",
+  "contentId": "5c68eb70e1e91d1f",
+  "pages": {
+    "maps": {
+      "path": ".local/artifacts/cave-stone-colors-01/maps.html",
+      "contentId": "5c68eb70e1e91d1f",
+      "bytes": 56115374,
+      "sha256": "aec36af64c949e5cdc7c22f422e30b5dda77262743b72bbbff61dad7b9227e2c"
+    },
+    "index": {
+      "path": ".local/artifacts/cave-stone-colors-01/index.html",
+      "contentId": "77547dc5f2b0da87",
+      "bytes": 56115375,
+      "sha256": "6ae7a4427d132fae8a482d2079ad5328151f9f62753aa6d091e55f8948033fe5"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-stone-colors-01/characters.html",
+      "contentId": "c0650d71a027d0fe",
+      "bytes": 56115380,
+      "sha256": "354778572a059168de65bd53d1631c9fa3f077ed7dfb283dc794197563065cfb"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "0b9d14b25a52b5cc44cff3e6243e0f178dfe795b9a526d3f752f2d40c78ba4a3",
+    "hd-2d/src/maps/cave-floor-relief.ts": "da518f83832f3908b9951139fa105565de68c9106d97a5f727f94e657c7967bd",
+    "hd-2d/src/maps/cave-normal-study.ts": "ef868a19fbc15506cf2e569260628e373d29a2f647de66e638fd9f9e5cea5577",
+    "hd-2d/src/maps/cave-surface-materials.ts": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217",
+    "hd-2d/src/maps/assets/cave-palette/PROVENANCE.json": "721d421850c268b5d9e43e18779022e7bf2413fda3f83e104cb7c61224041e83",
+    "hd-2d/src/maps/assets/cave-palette/floor-stone-colors-v1.png": "752fc913446b23ef936c649d0efe1ab1b64f0899d35964e1b72ec94013a49a61"
+  },
+  "baselineId": "d81b1030ed5b5f2b",
+  "artFamily": "per-stone intrinsic color, no normal/gloss/geometry/light change"
+}

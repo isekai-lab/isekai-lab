@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-28T05:27:22.974115+00:00",
+  "reason": "User requested stop and regression audit",
+  "controller": "no live owner; waiting on interrupted interval8; do not resume",
+  "signal": "SIGINT only verified owned child45621 after graceful stop request",
+  "preserved": [
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "preservedAt": "hd-2d/visual-loop/replans/2026-11-28-cave-loop-audit/interrupted/hd-2d/src/maps/cave-geology.ts",
+      "sha256": "b9cf6404c6e23e6bbec6ebcc50617a7419c044349a01386beca4c3890e1c0a22"
+    },
+    {
+      "path": "hd-2d/dist/maps.html",
+      "preservedAt": "hd-2d/visual-loop/replans/2026-11-28-cave-loop-audit/interrupted/hd-2d/dist/maps.html",
+      "sha256": "8dcae2edc258fb3761383c46a1f45ee893b77730c8e1f05f93cee619b8823b2d"
+    }
+  ],
+  "restoredOnly": "hd-2d/src/maps/cave-geology.ts",
+  "restoredSHA256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387",
+  "guard": "Current file matched exact own-child candidate-source; all other source files already match initial; other NN controller was observed live and untouched",
+  "providerDrift": {
+    "head": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "dirtyPath": "docs/notes/2026-11-27-iterative-development-loop.md",
+    "action": "not edited or relied upon; no provider update"
+  }
+}

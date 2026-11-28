@@ -1,0 +1,19 @@
+{
+  "contentId": "5c68eb70e1e91d1f",
+  "sha256": "aec36af64c949e5cdc7c22f422e30b5dda77262743b72bbbff61dad7b9227e2c",
+  "note": "Immutable candidate copied from complete atomic HD build while unchanged-source foundation tests finish. Reuse only if final fullbuild SHA matches exactly.",
+  "pages": {
+    "maps": {
+      "sha256": "aec36af64c949e5cdc7c22f422e30b5dda77262743b72bbbff61dad7b9227e2c",
+      "contentId": "5c68eb70e1e91d1f"
+    },
+    "characters": {
+      "sha256": "354778572a059168de65bd53d1631c9fa3f077ed7dfb283dc794197563065cfb",
+      "contentId": "c0650d71a027d0fe"
+    },
+    "index": {
+      "sha256": "6ae7a4427d132fae8a482d2079ad5328151f9f62753aa6d091e55f8948033fe5",
+      "contentId": "77547dc5f2b0da87"
+    }
+  }
+}

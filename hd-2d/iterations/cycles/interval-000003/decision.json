@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000003",
+  "completedAt": "2026-11-28T03:25:16.331Z",
+  "operation": {
+    "status": "completed",
+    "summary": "Close superseded paused measurement as unknown without launching the denied independent reviewer. User now approves a separate automatic cave study based on current manually improved source1510c7404088c3fc and a fixed original target."
+  },
+  "nextAction": "Start a unique new cave-target policy interval from current1510c7404088c3fc; preserve all old denied-review evidence and do not retry it.",
+  "owner": "cave-loop-restart-parent",
+  "uncertainty": "Old independent review remains unavailable; no adopt/reject judgment for old packets. New user feedback concerns the later manual checkpoint, not this old candidate.",
+  "baselineId": "e6b00534becd2f9b",
+  "candidateId": "0aa50cf9a8ab9df5",
+  "measurement": null,
+  "verdict": "unknown",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000003/handoff.json",
+      "sha256": "cde3dae8008b7d0eb247012c08c82ce03507b7f04adcaab7fe366c6c0ea3a079",
+      "scorecardPath": "../results/2026-11-27/interval-000003/handoff.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/interval-000003/evaluation-blocker.json",
+      "sha256": "0817b7c2de9375945c27120b3ddeaedc943893551fb84ef65dabe6c26fb5fc37",
+      "scorecardPath": "../results/2026-11-27/interval-000003/evaluation-blocker.json"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-form-depth-01/final-identity.json",
+      "sha256": "3846984561b9d23da7aa0dc3ca4ae6c3f68df002f18aa9fd01398f42c2c3f8c6",
+      "scorecardPath": "../results/2026-11-28/cave-form-depth-01/final-identity.json"
+    }
+  ]
+}

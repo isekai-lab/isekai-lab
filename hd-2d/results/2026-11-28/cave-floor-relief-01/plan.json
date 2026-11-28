@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-floor-relief-01",
+  "owner": "parent art/research; sole terra implementation",
+  "question": "Can corresponding albedo/normal/height information on existing walktops give convincing matte stone relief under frozen standard light, beyond a color-only replacement?",
+  "baseline": "09abdd55b3d55eca fixedlit cave accepted by user; native frozen preceding captures reused. Raw/noncave09ab controls preserved.",
+  "evaluationBasis": "matte-floor-relief-v1/nativeMetal/protocol3/static0/DPR1/fixedGeometryUVLightCamera",
+  "decisionRule": "Compare originalfloor vs matchedphoto albedo-only vs same+normal vs same+normal+nativeparallax. Judge medium stone planes/rounded edges/recessed joints at actor-relative scale in landscape andportrait, not fine grain or blanket contrast. Keep light/materialgloss off and scene fixed. At most1 evidence-directed repair, then explicitadopt/reject/defer. No promotion solely fromfeature/testsuccess. Adoptionrequires geometry/sourceproof, legacyraw2+noncave4 andfixedlit2 byteidentity, root/HDchecks, browser PC/mobile/offline. Keep automaticrunner stopped. Onefloorfamilyfirst; woodnext after acceptedfloor method.",
+  "nextAction": "Import verified photo-based CC0 matched1K floor maps, implement opt-in matte color/normal/parallax cases using existing StandardMaterial, freeze HTML andinspect actual2views each.",
+  "reviewPage": "hd-2d/results/2026-11-28/cave-floor-relief-01/index.html",
+  "allowedFiles": [
+    "hd-2d/src/maps/cave-floor-relief.ts",
+    "hd-2d/src/maps/assets/cave-floor-relief/*",
+    "hd-2d/src/maps/cave-normal-study.ts",
+    "hd-2d/src/common/viewer.ts"
+  ],
+  "excluded": [
+    "wood/gloss",
+    "geometry/editor/character/NN",
+    "camera/lightpreset",
+    "original surface helper and old assets"
+  ],
+  "assetChoice": "Poly Haven cobblestone_floor_001 byRobTuytel, matchingdiffuse/nor_gl/displacement; provenance/checksumsrequired",
+  "startedAt": "2026-11-28T10:20:55.436401+00:00"
+}

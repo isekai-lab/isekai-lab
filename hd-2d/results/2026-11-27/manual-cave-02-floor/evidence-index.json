@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "selection": "Parent-selected manual material stage; formal historical-loop art score not claimed",
+  "files": [
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/README.md",
+      "sha256": "eed96b50942825a86e8e51a605e4ecbb9a94d049d081f74fc7fda3e84e494928",
+      "bytes": 1603
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/asset-provenance.json",
+      "sha256": "a21cdb62dc9e2d663b8c460e142d9aac877e75f4d554a7ff657cb073cffba3c4",
+      "bytes": 762
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/baseline/alcove-final-landscape.png",
+      "sha256": "6053550b7d5717473519e466fb3b658857712b086dcc50c959bcf81a14148edd",
+      "bytes": 582658
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/baseline/alcove-final-portrait.png",
+      "sha256": "ca7d5f7672fd62f90231ad8295426ca4e3a86c60376b51aa83372695d9250c71",
+      "bytes": 157883
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/baseline/manifest.json",
+      "sha256": "47fa5b69fd126e6efd8953aa4bbd8ffb936b6698456db94e5b71ed551feb1ec3",
+      "bytes": 2699
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/baseline/scene.html",
+      "sha256": "5a5fb8eaf0c733d0efe504359308e4addc6f28f48d90648f2cd3df417766325d",
+      "bytes": 9252132
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/baseline-source.ts",
+      "sha256": "699948204cc457e43bb119d861253052d8c55b6142e7a5cb96e3c6d897f65cb0",
+      "bytes": 24098
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/browser-qa.json",
+      "sha256": "3efafedfdcd136aa53de8e9aa98f7e6d455e5319ba20e645df755921a06bad9e",
+      "bytes": 2253
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/build-review.mjs",
+      "sha256": "4a56c7b0317bcaa13b81491323c8bf737b2813ca3fdf11e8fb8c23b85dce0d91",
+      "bytes": 6557
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate/alcove-final-landscape.png",
+      "sha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "bytes": 898511
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate/alcove-final-portrait.png",
+      "sha256": "0d578a43aaecec2adeaf05628ffac97e5cda74642ea13b63705a8905f840c0f7",
+      "bytes": 294437
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate/manifest.json",
+      "sha256": "a7ddea60cbdf0de594145fd3f95aa2a04c10b44a6a0dfba7683cd2c380c06f35",
+      "bytes": 2464
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate/raw-manifest.json",
+      "sha256": "3650015986f0b8edceef00f03927c139e373b8839420b479862235f6d48d72ff",
+      "bytes": 2109
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate-01/alcove-final-landscape.png",
+      "sha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "bytes": 898511
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate-01/alcove-final-portrait.png",
+      "sha256": "0d578a43aaecec2adeaf05628ffac97e5cda74642ea13b63705a8905f840c0f7",
+      "bytes": 294437
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate-01/manifest.json",
+      "sha256": "3650015986f0b8edceef00f03927c139e373b8839420b479862235f6d48d72ff",
+      "bytes": 2109
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate-source-hashes.json",
+      "sha256": "a6396508d6245a3beebe95eff3980857848df1db080a4e7ab7998f60c28c2a69",
+      "bytes": 318
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate-source.ts",
+      "sha256": "13d756404d52b83da853a6ab409600e5d887715f9696a2618418323eb81c03f2",
+      "bytes": 24860
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/candidate.patch",
+      "sha256": "8637bf89970286cdf6f33465924a376b267d44a9266f99b0c7bc13c45ceb673b",
+      "bytes": 4065
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/imagegen-prompt.txt",
+      "sha256": "c03cf818f6a0367f81ca8fe2b87451c460ab8d7571b78617b48831b5dac575c5",
+      "bytes": 1551
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/index.html",
+      "sha256": "c0fb9e36805f9564da784712e63baf32310e7703d480df1f0b62f447b4cb8fcc",
+      "bytes": 6238
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/invariants.json",
+      "sha256": "bc056f27333f2a613fbb69b248bb9a71bd09b7f56307672b07414e87fa34aa28",
+      "bytes": 1538
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/parent-review.json",
+      "sha256": "5861216fde527723b734f0acaed6356ebda4b985240a937da857cf806d4a2afd",
+      "bytes": 1680
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/pixel-sampling-note.json",
+      "sha256": "9c324013ae12f77322e793ad2075b35e88b1402d462d3e9b3dc6270e10445723",
+      "bytes": 847
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/plan.json",
+      "sha256": "431fac47e0bdaad31ed3d1a24864dadff9859ff9fb53b544cc1c6fd19383fb5e",
+      "bytes": 2182
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/qa-dragged.png",
+      "sha256": "e48672f20e816217212e39aa4b2579e03a7b6dc61f3a57f8966db9ef5e37717f",
+      "bytes": 935705
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/qa-initial.png",
+      "sha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "bytes": 898511
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/qa-reset-zoom.png",
+      "sha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "bytes": 898511
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/qa-reset.png",
+      "sha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "bytes": 898511
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/research.json",
+      "sha256": "9c67f246b2481049672481082d0c98755f33e9a1ec746891fa1afc50e00a7dcf",
+      "bytes": 2640
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/review-page.png",
+      "sha256": "671abbf1a034c986d8ec7d54581f0dfe2288f8b0420cc6aacf196e36f66301b4",
+      "bytes": 638362
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/scene.html",
+      "sha256": "c76a94f0a250ca53098f6828664bdd3eb356af359f1313ad8d9409dc4ab537f5",
+      "bytes": 11339925
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/skill-snapshot.md",
+      "sha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e",
+      "bytes": 7934
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/source-freeze.json",
+      "sha256": "bac64686998300877deb57255503169f09adde6bdb28b5dae569dd1859fe0c7d",
+      "bytes": 1056
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/user-feedback.json",
+      "sha256": "83cd57524779b6d2b5e3a7184ed2276ee0a92d10deb6404415d37a4f219559a0",
+      "bytes": 480
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/validation.json",
+      "sha256": "47e1b11bcfa8ca8fb802da527b9c8154fe3924405ae47fa80a3210f77dc4686e",
+      "bytes": 1394
+    },
+    {
+      "path": "hd-2d/results/2026-11-27/manual-cave-02-floor/verify-browser.mjs",
+      "sha256": "e047621ed5bc28881a0522935037af02d9e6111a3acc38d8981852ec15974400",
+      "bytes": 5229
+    }
+  ]
+}

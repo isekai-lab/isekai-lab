@@ -1,0 +1,238 @@
+{
+  "recordedAt": "2026-11-28T07:35:43.803763+00:00",
+  "selectedContentId": "616d8003873f7cd9",
+  "selectedReceipt": ".local/hd2d-continuous/intervals/interval-000009/receipt.json",
+  "acceptedHtmlSha256": "c71827c4e403985dfec46e358bb5a442b0c3db3ddafcf48afc65be11e3e9a44c",
+  "target": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+    "sha256": "aa94c0667c056f23baf18de09af1ddc2def35d71ea55ec60ad8cd3d97272099e",
+    "role": "User-approved same-layout material appearance reference; inferred, not actualrender/albedo truth"
+  },
+  "initialCapture": "hd-2d/results/2026-11-28/cave-surface-02/candidate/cave-standard-landscape.png",
+  "initialCaptureSha256": "966d641208d062339f7a4f18dfa4218a6a29991e6633c86105947a13adf1b389",
+  "files": [
+    {
+      "path": "hd-2d/src/maps/cave-surface-materials.ts",
+      "sha256": "6768ffeecb96f2274ff406c138a0511bd094dce6454ed2bd76d9b7f27517e217"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/paving-v1.png",
+      "sha256": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+      "sha256": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/masonry-v1.png",
+      "sha256": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/rock-face-facets-v2.png",
+      "sha256": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/boulder-facets-v2.png",
+      "sha256": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e"
+    },
+    {
+      "path": "hd-2d/visual-loop/cave-loop-policy.json",
+      "sha256": "e8029685d81f6f1bfbab389274be0a67b4afb2e0491bba3c2f459279753ac031"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/SKILL.md",
+      "sha256": "824f024cfb94dafeb502f449e3eb54803a888640e2dd64866c75a48a5d5ca993"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/artist-methods.md",
+      "sha256": "0a8d6e56d5d605cfb4b75aa4c58a3d8b0469a342c4382113aed7114dcc5d5982"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/cell-boundary-shapes.md",
+      "sha256": "fa55db402f5ee46f7137e0293fbc4508d89cc6cea3742a63787f1674ddf351db"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/japanese-art-direction.md",
+      "sha256": "939dcd7785591fd641e8425814da0dc6d220c66fb83ae8531242275c28e95d2b"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/keyword-examples.md",
+      "sha256": "ed7bd5fb6558a18c5e1087056d7ac2e4ac5797259e61d8b317533293db726461"
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/references/project.md",
+      "sha256": "9c18fead196dc4c0ecd88fd35a6f71e21ca9afe4e54f4a97234545bc657b4df0"
+    }
+  ],
+  "policyFrozenFilesVerified": [
+    {
+      "path": "hd-2d/scripts/build-progress.mjs",
+      "sha256": "baf5a7bac754dbdb9c044e3058e90088d5a3d528dcd089955e6e3d46d6bfbe48"
+    },
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "sha256": "b7671e17d3fa58f891d5e471a6b10452f32011315ebaf386d73a6ac53fda78db"
+    },
+    {
+      "path": "hd-2d/scripts/continuous-iterate.mjs",
+      "sha256": "c43723cb16e498fe61c8831ad106697b29f121aae4f624d3116bfdeba62d5808"
+    },
+    {
+      "path": "hd-2d/scripts/continuous-policy.mjs",
+      "sha256": "772a5b037d240d283cd32dc37e2d5f8f1a700bfb8f3bb304b6ce11325c97b9da"
+    },
+    {
+      "path": "hd-2d/scripts/iteration.mjs",
+      "sha256": "a89f10c7e373ea45840bf0531325d3aa2f884d691ee06b277d25d351a3f4499a"
+    },
+    {
+      "path": "hd-2d/scripts/visual-capture.mjs",
+      "sha256": "03a82e308d04b2b4c0d7b796d792ae701aba32fc86d9040a864764ded7139778"
+    },
+    {
+      "path": "hd-2d/src/common/cave-geometry-invariant.ts",
+      "sha256": "99671b4e570709394d53acb21b95925536f56264f4e48942bb08850d49ecdc01"
+    },
+    {
+      "path": "hd-2d/src/common/settings.ts",
+      "sha256": "269313774cf28c1682d1773206b8986917574f7b406158c0fb959bb0543383d6"
+    },
+    {
+      "path": "hd-2d/src/common/template.html",
+      "sha256": "5fd035fe17aa668d0f3096c0d1ea8a98646fe9d21377a64b689650edd3363c23"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "540a4e12352bf6b225183597739c68398180e3a9aaef140397af24bf27aca8b7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "sha256": "182699c91aea865fd82da85e8679c3dd3e210bc78b89e8a2510c4082e8574a67"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-limestone-albedo-v1.png",
+      "sha256": "9eee218a078d4837ecde5f2a12458c74da4d0ab14fa0abeab01aaa4184dc7ae3"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-scale-traveler-v1.png",
+      "sha256": "1731ecc464f9f59fa508c6e8f663518574f03d34e2dc4f942aad5aba6031bbe3"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/PROVENANCE.json",
+      "sha256": "d2b63f0a3b7ddba019ce0ead79248fe4eada460e4049e94c3d20e26ad0ce0053"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/masonry-v1.png",
+      "sha256": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/paving-v1.png",
+      "sha256": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v1.png",
+      "sha256": "ed282a15ca12d9895696ae74fcf7809bb00f0e910a357fb38fb13187a3d7bcea"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+      "sha256": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/LICENSE.txt",
+      "sha256": "3879fa92578554a3e7c79f0f7862ef9e31972a8f7cda6fa0373cefa736e0003a"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01.bin",
+      "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/boulder_01_1k.gltf",
+      "sha256": "51487934db898b4c24072780a451e34eca5c02e3ada24a62bbc600bbc4019e92"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-boulder-01/textures/boulder_01_diff_1k.jpg",
+      "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/LICENSE.txt",
+      "sha256": "6598ceae974ac83772a373278cab8b2fc2310bb1940ed2573c5e59b97edb411b"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.bin",
+      "sha256": "873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.gltf",
+      "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_arm_1k.jpg",
+      "sha256": "59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_diff_1k.jpg",
+      "sha256": "41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+      "sha256": "9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "sha256": "de64c0bf57fc7d315926a765b51b49ef607f30b48b705307fd4f0992aba1f387"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/generated/boulder-01-data.ts",
+      "sha256": "142940c80795cd46e574620b284215210ed007ddb91256cb69144c4860d0eae1"
+    },
+    {
+      "path": "hd-2d/src/maps/generated/rock-face-01-data.ts",
+      "sha256": "d1d7b81274bc66d2983859daefe88bc28ed17260feb57e901cf9a26def013f31"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "23d540a69f32be2124413018f1a0edbf863b5da8edc4091c15a0058d39cf5189"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "7da3dd16753e830508b90c95160e7806b02511524a1e46d56ef7132b2e122b57"
+    },
+    {
+      "path": "hd-2d/visual-loop/continuous-task.md",
+      "sha256": "8f913448c08c8b8930803cc8ce058a7386799c79c89855d2f4ecc47b53282c79"
+    }
+  ],
+  "baselineReuse": {
+    "source": "hd-2d/results/2026-11-28/interval-000009/candidate",
+    "reusesOriginalTimestamps": true,
+    "files": {
+      "baseline/cave-light-portrait-raw.png": "bb223de147c752c148769993d748e48713b8386bbe5f1901d4457a0a2b0747d3",
+      "baseline/cave-light-portrait.json": "fd196edd2e6533fc6f552864b83a9baacc4c110f6d1f389644a1dcefaab57da0",
+      "baseline/cave-light-portrait.png": "8c9e63ed681767b5c78a612721b87f69a0327da974cd58047df1e7bb1fb655f8",
+      "baseline/cave-standard-landscape-raw.png": "91918933e4489770ea3e34af8e1cbaba84291e29908e8b11147f213200dbccbb",
+      "baseline/cave-standard-landscape.json": "1544b5e93a228cf0e400add73cbbb3a83bd6ee34f1cb269c7aa94c82a42c4612",
+      "baseline/cave-standard-landscape.png": "f5ee9ca600919f7a0c73d1e37cd306f450d6962c8c5489ccbd987f279bd93a4e",
+      "baseline/forest-light-portrait-raw.png": "5a213d77beafbf1fb6aa36e9e978758bad2f2354a37618421a809248d59f1f09",
+      "baseline/forest-light-portrait.json": "c0e12ef066b34d805f8591b6f23dc68592a759b215f849132c8f144424858d0e",
+      "baseline/forest-light-portrait.png": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "baseline/forest-standard-landscape-raw.png": "5899e2eb14301e17b9672c7d32d5ef3fe79edd09b4ed0aa147b5b11bef3d552d",
+      "baseline/forest-standard-landscape.json": "70f9f286c15e2534210dbea3056feab30de903c2861c99cdb6f4de05e855add5",
+      "baseline/forest-standard-landscape.png": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1",
+      "baseline/manifest.json": "2cf1cc165ffb5af59d0f2eac6f35bc0d4a6274a8d37d7fc06a7db0a09c9d01d2",
+      "baseline/town-light-portrait-raw.png": "4c343b4d30881348094bb122d3b8b8de589a6e5e978e4a04e3eecbf612d372f7",
+      "baseline/town-light-portrait.json": "ba219d31858615c0fcb990e468d4247eea8d82fcca95bf5d99a9bb270be9377b",
+      "baseline/town-light-portrait.png": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "baseline/town-standard-landscape-raw.png": "15040b97f6b94a028ebb5f158e7a13aaa9c27a47533adc323b31114ec57f102f",
+      "baseline/town-standard-landscape.json": "4007fd5ca666337c1121646c1f5b4a315a366d6d1d8a84a5982c43081aa6061d",
+      "baseline/town-standard-landscape.png": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2"
+    }
+  }
+}

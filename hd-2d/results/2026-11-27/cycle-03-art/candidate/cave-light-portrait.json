@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "mapId": "cave",
+    "preset": "cave-light-portrait",
+    "presetVersion": 2,
+    "schemaVersion": 1,
+    "contentId": "650f036a3c631305",
+    "buildId": "650f036a3c631305",
+    "htmlBytes": 7538593
+  },
+  "viewport": {
+    "css": [
+      393,
+      852
+    ],
+    "render": [
+      393,
+      852
+    ],
+    "dpr": 1,
+    "quality": "light"
+  },
+  "settings": {
+    "mapId": "cave",
+    "zoom": 1,
+    "yaw": 0,
+    "dusk": false,
+    "lightweight": true,
+    "shadows": true,
+    "effects": true,
+    "paused": true
+  },
+  "camera": {
+    "alpha": -1.18,
+    "beta": 1.1,
+    "target": [
+      -0.4,
+      1.1,
+      0.1
+    ],
+    "ortho": [
+      -7.2,
+      7.2,
+      15.609160305343512,
+      -15.609160305343512
+    ]
+  },
+  "time": {
+    "animation": "paused-static",
+    "seconds": 0
+  },
+  "sampleCount": 401,
+  "frameIntervalMs": {
+    "p50": 24,
+    "p95": 28.700000002980232
+  },
+  "cpuSceneRenderMs": {
+    "p50": 1.1000000014901161,
+    "p95": 1.2999999970197678
+  },
+  "drawCalls": 46,
+  "activeMeshes": 131,
+  "triangles": 5380,
+  "note": "CPU scene.render wall time and frame intervals; no GPU timing or automatic art score."
+}

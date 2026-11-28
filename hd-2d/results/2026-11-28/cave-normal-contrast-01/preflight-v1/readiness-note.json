@@ -1,0 +1,8 @@
+{
+  "bundleId": "299dc2a78ca1cc6b",
+  "clayNativeViews": 2,
+  "lit": "benchmark failed90s while scene pending; no comparable completed capture",
+  "firstLaunch": "Playwright path missing before browser launch; explicit installed module then used",
+  "sourceReadinessDefect": "One-pass material rebind observes a mutated proxy material on later instances, creating clone chains; Sol investigating exact pending resource.",
+  "artDecision": "No artistic adoption from this preflight; bright clay faces need light review after functioning textured proof."
+}

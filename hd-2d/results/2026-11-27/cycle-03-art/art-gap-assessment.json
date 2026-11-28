@@ -1,0 +1,34 @@
+{
+  "reviewedAt": "2026-11-26T18:04:37.069Z",
+  "reviewer": "Terra read-only art-direction agent",
+  "editsMade": false,
+  "currentMapEvidence": "hd-2d/results/2026-11-27/cycle-02/candidate/",
+  "characterEvidence": "hd-2d/art-rsi/runs/loop-03/review/packets/cohesion.png",
+  "gaps": {
+    "town": "Uniform cobble frequency and flat water strip dominate the full frame; architecture lacks a clearly grouped focal waterfront.",
+    "forest": "Repeated dispersed tree units, quiet-but-uncomposed carpet, and an upper ruin that hides the destination.",
+    "cave": "Repeated floor/wall fields, rectilinear repeating enclosure silhouette, sparse light anchors."
+  },
+  "priorityHypotheses": [
+    "Freeze camera/routes as construction, then compose near framing, playable middle band, landmark and quiet distant enclosure.",
+    "Replace equal-frequency global repeats with authored material planes and meaningful contact/edge transitions.",
+    "Use warm/cool form-revealing light and selective accents, not bloom that hides structural weakness."
+  ],
+  "characterTransfers": [
+    "Broad quiet color/value masses before concentrated focal detail.",
+    "Credible weight/support and asymmetric silhouette rhythm.",
+    "Separate frozen construction from finished expressive composition.",
+    "Evaluate at actual small size and preserve raw independent judgments."
+  ],
+  "notTransferable": [
+    "Character imagegen workflow as a substitute for navigable 3D maps.",
+    "Human proportions or shared-base requirements.",
+    "Claim that all character experiments succeeded; loop04 was deferred."
+  ],
+  "fixedBasisRisks": [
+    "Keep cameraTarget/yaw/beta/ortho extents, paths/stairs/bridges/levels and walk behavior fixed for this comparison.",
+    "Visual-only framing must not conceal actor, crossings or landings in either orientation.",
+    "If camera or evaluator changes in a future experiment, establish a separate basis.",
+    "Software timing is not a causal hardware-performance measurement."
+  ]
+}

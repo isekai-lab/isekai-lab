@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "npm run build": {
+      "exitCode": 0
+    },
+    "npm test": {
+      "exitCode": 0,
+      "passed": 42
+    },
+    "npm run typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:typecheck": {
+      "exitCode": 0
+    },
+    "npm run hd2d:cave-study:build": {
+      "exitCode": 0
+    },
+    "npm run hd2d:build": {
+      "exitCode": 0
+    },
+    "npm run hd2d:test": {
+      "exitCode": 0,
+      "passed": 47
+    }
+  },
+  "visualQA": "Parent inspected both orientations; selected floor-only result",
+  "invariants": "invariants.json",
+  "browserQA": {
+    "passed": true,
+    "checks": 10,
+    "details": "browser-qa.json"
+  },
+  "localLinks": {
+    "checked": 18,
+    "allPresent": true
+  },
+  "automaticRunner": {
+    "status": "stopped",
+    "owner": null,
+    "resumed": false
+  },
+  "originalMapsViewerContractsSkill": [
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/skills/hd2d-background-map/SKILL.md",
+      "unchanged": true
+    }
+  ],
+  "privateAbsolutePathCheck": true
+}

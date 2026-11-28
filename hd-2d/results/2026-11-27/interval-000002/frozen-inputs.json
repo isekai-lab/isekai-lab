@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-11-27T01:30:57.199Z",
+  "selectedContentId": "974ba74f8e1dd6de",
+  "derivedFrom": "hd-2d/iterations/cycles/cycle-03-art/decision.json",
+  "sources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "rubricSha256": "68e5cbe8c4f038821ca370a63d6d0bc10e6c53a10070039ada16546914d04339",
+  "referencesSha256": "46e93ec80fb3c1c7a02d961289a6c4ff9aebd95235b680a72f469efc97bcbf71",
+  "reuse": "interval-000001 frozen unimplemented hypothesis; old PNG timestamps and content identities retained",
+  "providerHead": "1f286601879b63888dac160e5a2ba732334b9c28",
+  "providerClean": true,
+  "controllerBoundary": "All .local/hd2d-continuous owner/state/receipts read-only. Tracked iteration commands authorized."
+}

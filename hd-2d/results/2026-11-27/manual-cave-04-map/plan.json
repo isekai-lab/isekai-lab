@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "manual-cave-04-map",
+  "owner": "manual-art-parent",
+  "startedAt": "2026-11-27T07:39:16.356685+00:00",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-27/manual-cave-04-map/index.html",
+  "question": "Can actual maps.html cave gain connected varied rock silhouettes and a clear cyan destination/warm crossing light hierarchy while preserving navigation and all other maps?",
+  "evaluationBasis": "actual-maps-preset2-static0-six-views; same original camera; baseline -> rock/material stage -> lighting-only final",
+  "mode": "One bounded manual render/review cycle authorized by user; not an unlimited runner restart",
+  "allowedFiles": [
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts",
+    "hd-2d/src/maps/definitions.ts",
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/scripts/build.mjs",
+    "hd-2d/results/2026-11-27/manual-cave-04-map/*",
+    "hd-2d/README.md latest-entry link",
+    "hd-2d/visual-loop/art-priority.md current manual handoff",
+    "hd-2d/LICENSES.md additive actual-map provenance"
+  ],
+  "stages": [
+    "Freeze actual maps sources and capture all six baseline views",
+    "Actual cave material transfer and nonrepetitive connected large rock forms; old light/camera retained; capture cave pair",
+    "Lighting-only grouping after parent shape review; full six candidate capture and real viewer interaction checks",
+    "Offline before/after map report, frozen actual map HTML and source identities"
+  ],
+  "decisionRule": "Parent must inspect actual cave landscape/portrait images, not material swatches or standalone study. Keep only visible form/light gains without obscured route, floating/clipped rock, large black/overexposed regions; actual nav contracts/tests pass; town/forest controls preserved. No formal old-series independent score claim. Preserve failed candidate and make finite repair if needed.",
+  "nextAction": "Review the actual changed map using index.html or the standard maps.html?map=cave viewer. Resume future edits from final checkpoint 77dd1fd53328b654.",
+  "status": "completed"
+}

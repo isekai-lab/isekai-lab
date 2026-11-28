@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "captureProtocolVersion": 3,
+  "startedAt": "2026-11-28T09:11:31.957Z",
+  "executionStatus": "error",
+  "url": "http://127.0.0.1:4326/.local/artifacts/cave-normal-contrast-01/probe/maps.surface-study-build.html?map=cave&surfaceStudy=lit",
+  "browser": {
+    "executable": "Google Chrome",
+    "headless": true,
+    "profile": "temporary separate profile",
+    "version": "158.0.8127.88",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "measurement": "Fixed-geometry cave raw/clay/ordinary-light/normal diagnostics; actual mode and preset are in exported rendering metadata; no shadow/fog/post. Other maps lit regression controls. Headless Chrome native ANGLE/Metal; CPU scene.render wall-time and frame intervals only; not GPU timing or real-phone performance.",
+  "imageProtocol": "image is a screenshot of the visible #world canvas after static benchmark completion, with sibling UI overlays temporarily visibility-hidden; rawImage is the capture-png RenderTarget export retained as a diagnostic because it can omit post-processing.",
+  "captures": [],
+  "finishedAt": "2026-11-28T09:13:07.793Z",
+  "error": "benchmark did not complete within 90000ms state={\"status\":\"準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光）\",\"statusBad\":\"false\",\"summary\":\"シェーダー準備中…\",\"exportDisabled\":true,\"canvasClient\":[1280,720],\"canvasBacking\":[1280,720],\"window\":[1280,720,1],\"hidden\":false,\"performanceNow\":93998}; locator.waitFor: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#export-report:not([disabled])') to be visible\u001b[22m\n"
+}

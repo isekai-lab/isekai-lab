@@ -1,0 +1,29 @@
+{
+  "freshCapture": true,
+  "comparisonToPriorCheckpoint": [
+    {
+      "view": "forest-light-portrait.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    },
+    {
+      "view": "town-standard-landscape.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    },
+    {
+      "view": "town-light-portrait.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    },
+    {
+      "view": "cave-light-portrait.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    },
+    {
+      "view": "cave-standard-landscape.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    },
+    {
+      "view": "forest-standard-landscape.png",
+      "freshCaptureMatchesPreviousSelectedPng": true
+    }
+  ]
+}

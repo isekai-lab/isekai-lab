@@ -1,0 +1,23 @@
+{
+  "reviewer": "parent-codex",
+  "reviewedAt": "2026-11-26T18:27:16.770Z",
+  "verdict": "reject",
+  "candidateContentId": "650f036a3c631305",
+  "selectedContentId": "974ba74f8e1dd6de",
+  "reason": "No cave material/composition improvement was established; material stayed1/4 in both views and the scene still has repetitive forms, an open foreground and weak portrait framing. Build/UV correctness and extra rock geometry do not meet the art objective.",
+  "independentCaveScores": {
+    "baseline": [
+      45,
+      40
+    ],
+    "candidate": [
+      45,
+      40
+    ]
+  },
+  "otherMapImagesByteIdentical": true,
+  "unchangedImageJudgmentVariation": "Forest portrait50→45 despite identical PNG; not a rendered regression.",
+  "rollback": "Only two owned files restored from frozen baseline after hash checks. Candidate artifacts and pre-review failure preserved.",
+  "nextHypothesis": "Substantial cave foreground/middle/focal composition, continuous enclosure and form-revealing light; deliberate framing in a new basis if needed. No repeat of texture-only recipe.",
+  "skillRevision": "0.3→0.4 from observed oversized pattern failure plus fresh Japanese rock-method research; not proof of general skill improvement."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "option": "a",
+    "htmlHashMatches": true,
+    "sourceHashesMatch": true,
+    "captureMatchesHtml": true
+  },
+  {
+    "option": "b",
+    "htmlHashMatches": true,
+    "sourceHashesMatch": true,
+    "captureMatchesHtml": true
+  },
+  {
+    "option": "c",
+    "htmlHashMatches": true,
+    "sourceHashesMatch": true,
+    "captureMatchesHtml": true
+  }
+]

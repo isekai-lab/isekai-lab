@@ -1,0 +1,79 @@
+{
+  "recordedAt": "2026-11-28T10:24:41.374757+00:00",
+  "queries": [
+    "site.docswell.com EpicGamesJapan 石畳 ノーマル ハイト マテリアル",
+    "site.cgworld.jp 石畳 ハイトマップ ノーマル プロシージャル",
+    "site.cgworld.jp 石畳 ハイト ノーマル マテリアル Substance",
+    "石畳 \"ハイト\" \"ノーマル\" CGWORLD メイキング",
+    "site.polyhaven.com/a cobblestone floor",
+    "site.polyhaven.com license CC0 textures photogrammetry",
+    "site.doc.babylonjs.com parallax alpha normal StandardMaterial"
+  ],
+  "sources": [
+    {
+      "url": "https://yoshikawastudio.com/height-bump-normal-displacement-map/",
+      "creator": "Yoshikawa Studio",
+      "read": true,
+      "method": "Own practical brick-plane comparison: corresponding height/normal data, non-color normal sampling, correct OpenGL/DirectX convention; normals change light response without changing silhouette.",
+      "adaptation": "Same albedo-only control, then matched GL normal under frozen light; keep numeric maps linear; check direction and silhouette unchanged.",
+      "limits": "Their Blender settings and numeric comparisons are not Babylon settings or evidence of our renderer."
+    },
+    {
+      "url": "https://polyhaven.com/a/cobblestone_floor_001",
+      "creator": "Rob Tuytel / Poly Haven",
+      "read": true,
+      "method": "Matched downloadable diffuse, OpenGL normal, displacement maps; author, dimensions and CC0 shown on asset page.",
+      "adaptation": "Use original matched 1K maps, verify downloaded bytes and provenance; no roughness/specular use."
+    },
+    {
+      "url": "https://polyhaven.com/license",
+      "creator": "Poly Haven",
+      "read": true,
+      "method": "Downloaded asset files CC0. Website thumbnails are distinct website content.",
+      "adaptation": "Use actual downloaded source maps, retain attribution despite CC0, do not use preview illustration as a texture."
+    },
+    {
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/parallaxMapping",
+      "creator": "Babylon.js documentation",
+      "read": true,
+      "method": "StandardMaterial normal-map alpha can store height for native parallax/occlusion mapping.",
+      "adaptation": "Pack existing GL normal RGB and actual displacement alpha as numeric data; modest optional height shift, same UV, no geometry or collision change."
+    },
+    {
+      "url": "https://cgworld.jp/feature/202003-cgw259t2kyoto-2.html",
+      "creator": "CGWORLD Kyoto asset making-of",
+      "read": false,
+      "failure": "Indexed search snippet promising matched color/normal/height bake, but repeated open returned HTTP400. Not used as read evidence."
+    },
+    {
+      "url": "https://docs.polyhaven.com/en/technical-standards/textures",
+      "creator": "Poly Haven Wiki",
+      "read": false,
+      "failure": "No readable web text. Do not infer exact per-asset acquisition method solely from site general policy."
+    }
+  ],
+  "negativeFindings": [
+    "First broad Japanese searches mostly returned unrelated/English documentation; specific Japanese height/normal comparison found primary creator material.",
+    "No inference that Octopath used this exact material/pipeline. No purchased or game texture reused."
+  ],
+  "selectedHypothesis": "Matte matched stone normals can express rounded planes and recessed joints at actor-relative scale, beyond an albedo-only replacement. Optional parallax must earn its use in actual views.",
+  "rejectedAlternatives": [
+    "Gloss/specular to manufacture contrast: user explicitly postponed; stone/wood remain matte.",
+    "Object scatter, altered layout, camera or brighter/darker global light: outside authorized scope.",
+    "Generate height from albedo brightness: untrustworthy and unnecessary with matched source height."
+  ],
+  "characterTransfer": "Reuse earlier documented actor-relative small-view and selective-detail principle only; no character source, evaluation or image edited. No new character-art claim.",
+  "independentReview": "Prior automatic approval review rejected external image-review route; not retried. Parent visual judgment remains qualitative.",
+  "technicalFinding": {
+    "normalR_vs_negativeHeightColumnGradient": 0.7112147193,
+    "normalG_vs_negativeHeightRowGradient": -0.7435045034,
+    "normalG_vs_positiveHeightRowGradient": 0.7435045034,
+    "consequence": "Because both original diffuse and normal-height upload use invertY=false and floor U=X,V=Z, select invertNormalMapX=false, invertNormalMapY=true. This is a data/basis correction before artistic evaluation, not contrast tuning.",
+    "parallaxCaution": "Native POM uses the same TBN for ray coordinates; inspect normal-only against POM and defer height if its relief is unconvincing. No custom shader or brightness-derived height."
+  },
+  "singleArtRepair": {
+    "cause": "At native camera scale normal strength0.65 gave only modest differences beyond albedo.",
+    "change": "Restore original normal amplitude1.0 once, keeping map data and all light/geometry/UV unchanged.",
+    "result": "Still modest at full-map scale. Do not escalate intensity/noise as a substitute for authored stone/joint relief. Beauty promotion deferred."
+  }
+}

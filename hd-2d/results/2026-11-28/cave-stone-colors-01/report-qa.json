@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "name": "report images load",
+      "passed": true
+    },
+    {
+      "name": "research links use HTTPS",
+      "passed": true
+    },
+    {
+      "name": "report links are local and resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "report links frozen diagnostic standalone",
+      "passed": true
+    },
+    {
+      "name": "report comparison slider updates",
+      "passed": true
+    },
+    {
+      "name": "same-photo palette comparison selects exact images",
+      "passed": true
+    },
+    {
+      "name": "portrait comparison switches actual image pair",
+      "passed": true
+    },
+    {
+      "name": "texture repetition toggle updates",
+      "passed": true
+    },
+    {
+      "name": "report white-black toggle updates",
+      "passed": true
+    },
+    {
+      "name": "report mobile fits viewport",
+      "passed": true
+    },
+    {
+      "name": "no page or console errors",
+      "passed": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "name": "no external network",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runtime": "http://127.0.0.1:4328/.local/artifacts/cave-stone-colors-01/maps.html",
+  "reportUrl": "http://127.0.0.1:4328/hd-2d/results/2026-11-28/cave-stone-colors-01/index.html",
+  "expectedBuildId": "5c68eb70e1e91d1f"
+}

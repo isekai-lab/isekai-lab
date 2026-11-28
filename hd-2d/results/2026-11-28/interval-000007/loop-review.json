@@ -1,0 +1,28 @@
+{
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 4,
+  "reviewDue": false,
+  "stagnation": "stagnant",
+  "observations": [
+    "Previous completed policy window (intervals000004–000006) had no admissible adopted gain; selected source remains initial1510c7404088c3fc.",
+    "Current interval changed construction materially from height-stacked U footprints to unequal depth-lofted thick profiles, supported by fresh primary research before selection.",
+    "Actual pass1 became a diagonal rim facade with a black wedge; repair1 occludes upper landing in landscape and the entire actor/stair/bridge route in portrait. Both rejected; no accumulated selected-source gain.",
+    "At small viewing size there is obvious added rock coverage but no admissible natural contour/contact/depth gain. Fixed cameras/raw stage unchanged; apparent difference is not caused by darkness, lighting or effects.",
+    "The selected target remains continuous naturally varied enclosing rock and supported narrow shelves around layered bounded space. The next task reduces scope to one sculpted load-bearing corner/ledge instead of another global tube/coverage parameter search."
+  ],
+  "observationsJa": [
+    "前の完了3回（interval-000004〜000006）は採用可能な改善がなく、初期1510c7404088c3fcを維持した。",
+    "今回は新しい一次資料を読んでから、水平U字の積層から奥行き断面の厚い殻へ構築方法を変えた。",
+    "初回は斜めの梁と黒い穴、修復1は縦画面の人物・通路の全面遮蔽となり、ともに不採用。累積改善はない。",
+    "縮小しても被覆面積の変化は見えるが、自然な岩の輪郭・接触・奥行きの改善ではない。カメラ・生の描画条件は固定し、暗さ・効果による見かけの差はない。",
+    "次は全体の管形状を再調整せず、荷重を支える岩の角と接続棚を1区画だけ造形して両画面で検証する。"
+  ],
+  "nextHypothesis": "Author one closed irregular wall-to-ceiling corner with an attached narrow ledge at actor scale behind the raised landing; inspect both frozen raw cave views before extending it into an enclosure.",
+  "research": {
+    "path": "hd-2d/results/2026-11-28/interval-000007/research.json"
+  },
+  "repairResearch": {
+    "path": "hd-2d/results/2026-11-28/interval-000007/research-repair1.json"
+  },
+  "newMethod": "This interval tested depth-lofted thick interior/outer sections instead of stacked horizontal prisms; rejected on actual views. Next tests one sculpted corner/ledge at actor scale before any whole-shell extension."
+}

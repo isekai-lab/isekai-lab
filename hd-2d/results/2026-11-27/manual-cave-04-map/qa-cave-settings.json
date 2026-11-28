@@ -1,0 +1,10 @@
+{
+  "mapId": "cave",
+  "zoom": 1,
+  "yaw": 0,
+  "dusk": false,
+  "lightweight": false,
+  "shadows": true,
+  "effects": true,
+  "paused": true
+}

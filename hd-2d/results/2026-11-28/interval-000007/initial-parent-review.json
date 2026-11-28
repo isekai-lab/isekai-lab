@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:02:53.462386+00:00",
+  "reviewer": "Interval parent, qualitative actual PNG inspection; no independent review/ordinal scores",
+  "openedImages": [
+    "../cave-octopath-study/paintover-v1.png",
+    "baseline/cave-standard-landscape.png",
+    "baseline/cave-light-portrait.png",
+    "../interval-000006/candidate/cave-standard-landscape.png",
+    "../interval-000006/candidate/cave-light-portrait.png"
+  ],
+  "baselineObservations": [
+    "Landscape: broad flat black upper void between two visibly repeated open scan wall stacks; actor, stair and bridge remain identifiable.",
+    "Portrait: large black upper area, right scan wall cropped, free-standing central outcrop; no enclosing ceiling or receding connected cavern.",
+    "Initial and current selected source have identical14 frozen source hashes and maps HTML; actual initial evidence is admissible current baseline."
+  ],
+  "previousObservations": [
+    "Prior interval repair replaces black void with continuous coverage, but equal horizontal terrace bands span almost full frame with stretched top faces.",
+    "Portrait reads as broad repeated wall surface behind actor instead of hollow receding enclosure. No adopted gain; initial source restored."
+  ],
+  "targetObservations": [
+    "Original project paintover has continuous wall-to-ceiling masses and narrow attached rock shelves overlapping a deep bounded cleft.",
+    "Unequal contour sizes and tier depths produce near/mid/far separation; small actor and stone stair establish shared material scale.",
+    "Lit atmosphere is outside raw comparison gate; structural enclosure, contacts and depth remain the relevant target qualities."
+  ],
+  "largestDeficit": "An enclosing ceiling/wall structure that defines hollow depth, not blank clearColor or broad sheet.",
+  "selectedHypothesis": "Three unequal corresponding interior sections, thick outer wall, front annulus and rear closure."
+}

@@ -1,0 +1,19 @@
+{
+  "policyId": "cave-target-2026-11-28",
+  "artIntervalNumber": 1,
+  "reviewDue": false,
+  "stagnation": "uncertain",
+  "observations": [
+    "First completed policy attempt: initial and previous are the same1510c7404088c3fc actual cave images.",
+    "Current initial candidate filled the void using visually coarse terraces and was rejected; repair1 left a central hole and unsupported scan-strip ends in actual landscape/portrait and was also rejected.",
+    "No admissible gain and no accumulated selected-source change. One interval does not establish a three-interval trend; this is not improvement or target convergence.",
+    "Camera/raw rendering were unchanged. No apparent gain from darkness, fog, blur or effects. Fixed target still requires continuous enclosed volume and supported receding ledges."
+  ],
+  "nextHypothesis": "Use connected closed ceiling/wall/ledge topology in a low-detail raw blockout first; inspect support and silhouette before applying finite scan relief. This replaces prism-band-plus-open-patch assembly.",
+  "research": {
+    "path": "hd-2d/results/2026-11-28/interval-000004/research.json"
+  },
+  "repairResearch": {
+    "path": "hd-2d/results/2026-11-28/interval-000004/research-repair1.json"
+  }
+}

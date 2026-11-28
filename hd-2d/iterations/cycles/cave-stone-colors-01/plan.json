@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cave-stone-colors-01",
+  "owner": "parent art/assets/research; terra scoped palette integration",
+  "question": "Can intrinsic color variation by stone (offwhite/gray/ochre) approach the fixed target more clearly than normal-map or lighting adjustments?",
+  "baseline": "d81b1030ed5b5f2b color-only photo floor; preserved09ab default and fixedlight controls.",
+  "evaluationBasis": "stone-cell-color-v1/fixedgeometry-UV-light-camera/nativeMetal/static0/DPR1/protocol3",
+  "decisionRule": "One floor-family imagegen edit of originalCC0 photo, at most1 visual repair. Distinguishable stone-sized colors, medium value/temperature variation, preserve cracks/shape/scale and irregular adjacency; avoid confetti, repeated colored spots, checkerboard, painted light. Compare samephoto color vs palette under same lighting, rawtexture plate and wholemap both orientations. No normals/gloss/parallax/newobjects. Verify old color2+raw2+noncave4+legacyfixedlit2 byteidentity, geometry/UV/sourcefreeze, build/tests and offlinePC/mobile. Adopt only from visible art evidence; no automatic runner restart. Rock palette follows after floor gain, separate atlas-preserving work.",
+  "nextAction": "Edit original CC0 floor photo using builtin imagegen into cell-level offwhite/gray/ochre palette; integrate opt-in floorStudy=palette and capture actual images."
+}

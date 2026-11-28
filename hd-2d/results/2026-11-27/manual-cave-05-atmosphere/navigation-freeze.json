@@ -1,0 +1,1544 @@
+{
+  "town": {
+    "definition": {
+      "id": "town",
+      "name": "石畳の水辺街",
+      "seed": 7319,
+      "size": 16,
+      "waterway": {
+        "axis": "z",
+        "center": -3.8,
+        "width": 2.8,
+        "length": 31
+      },
+      "levels": [
+        {
+          "x": -8,
+          "z": 5.9,
+          "width": 5.4,
+          "depth": 6.2,
+          "height": 1.05,
+          "material": "stone"
+        },
+        {
+          "x": 3.6,
+          "z": 5.9,
+          "width": 12,
+          "depth": 6.2,
+          "height": 1.05,
+          "material": "stone"
+        },
+        {
+          "x": -8,
+          "z": -6.3,
+          "width": 5.4,
+          "depth": 5.5,
+          "height": 0.45,
+          "material": "stone"
+        }
+      ],
+      "paths": [
+        {
+          "points": [
+            {
+              "x": -12,
+              "z": -1.1
+            },
+            {
+              "x": -6,
+              "z": -1.1
+            },
+            {
+              "x": -3.8,
+              "z": -1.1
+            },
+            {
+              "x": 1,
+              "z": -1
+            },
+            {
+              "x": 10,
+              "z": -1
+            }
+          ],
+          "width": 2.75,
+          "material": "cobble"
+        },
+        {
+          "points": [
+            {
+              "x": -7,
+              "z": -1.1
+            },
+            {
+              "x": -6.2,
+              "z": 0.3
+            },
+            {
+              "x": -6.2,
+              "z": 2.8
+            },
+            {
+              "x": -6.1,
+              "z": 4.6
+            },
+            {
+              "x": -5.6,
+              "z": 6.4
+            }
+          ],
+          "width": 1.25,
+          "material": "cobble"
+        },
+        {
+          "points": [
+            {
+              "x": 3,
+              "z": -1
+            },
+            {
+              "x": 3.15,
+              "z": 0.3
+            },
+            {
+              "x": 3.15,
+              "z": 2.8
+            },
+            {
+              "x": 3.2,
+              "z": 4.1
+            }
+          ],
+          "width": 1.25,
+          "material": "cobble"
+        },
+        {
+          "points": [
+            {
+              "x": -7.1,
+              "z": -1.1
+            },
+            {
+              "x": -7.1,
+              "z": -1.85
+            },
+            {
+              "x": -7.1,
+              "z": -3.55
+            },
+            {
+              "x": -8,
+              "z": -5.2
+            }
+          ],
+          "width": 1.1,
+          "material": "cobble"
+        }
+      ],
+      "stairs": [
+        {
+          "x": -6.2,
+          "z": 1.55,
+          "rotation": 0,
+          "width": 1.45,
+          "run": 2.5,
+          "rise": 1.05,
+          "steps": 6
+        },
+        {
+          "x": 3.15,
+          "z": 1.55,
+          "rotation": 0,
+          "width": 1.45,
+          "run": 2.5,
+          "rise": 1.05,
+          "steps": 6
+        },
+        {
+          "x": -7.1,
+          "z": -2.7,
+          "rotation": 3.141592653589793,
+          "width": 1.3,
+          "run": 1.7,
+          "rise": 0.45,
+          "steps": 4
+        }
+      ],
+      "bridges": [
+        {
+          "x": -3.8,
+          "z": -1.1,
+          "rotation": 0,
+          "length": 4.2,
+          "width": 2.25,
+          "deckHeight": 0.42,
+          "style": "stone"
+        },
+        {
+          "x": -3.8,
+          "z": 6.4,
+          "rotation": 0,
+          "length": 4.1,
+          "width": 1.75,
+          "deckHeight": 1.36,
+          "style": "wood"
+        }
+      ],
+      "placements": [
+        {
+          "kind": "house",
+          "x": -8.2,
+          "z": 4.7,
+          "height": 1.05,
+          "scale": 1.18,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "house",
+          "x": -0.55,
+          "z": 5.7,
+          "height": 1.05,
+          "scale": 1.04,
+          "rotation": 0.08,
+          "variant": 2
+        },
+        {
+          "kind": "house",
+          "x": 5.8,
+          "z": 5.4,
+          "height": 1.05,
+          "scale": 1.25,
+          "rotation": -0.15,
+          "variant": 1
+        },
+        {
+          "kind": "house",
+          "x": 8.6,
+          "z": -5.5,
+          "height": 0,
+          "scale": 0.82,
+          "rotation": 3.041592653589793,
+          "variant": 2
+        },
+        {
+          "kind": "house",
+          "x": -9.8,
+          "z": -6.5,
+          "height": 0.45,
+          "scale": 0.72,
+          "rotation": 0.12,
+          "variant": 1
+        },
+        {
+          "kind": "market",
+          "x": -9,
+          "z": 1.15,
+          "height": 0,
+          "scale": 0.85,
+          "rotation": 0.12,
+          "variant": 0
+        },
+        {
+          "kind": "market",
+          "x": 5.3,
+          "z": 1.05,
+          "height": 0,
+          "scale": 0.78,
+          "rotation": -0.15,
+          "variant": 1
+        },
+        {
+          "kind": "lantern",
+          "x": -5.4,
+          "z": -1.9,
+          "height": 0,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": -1.7,
+          "z": -1.9,
+          "height": 0,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": -3.4,
+          "z": 5.3,
+          "height": 1.05,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": 3.5,
+          "z": 5.3,
+          "height": 1.05,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "barrels",
+          "x": -9,
+          "z": -4.5,
+          "height": 0.45,
+          "scale": 0.85,
+          "rotation": 0.2,
+          "variant": 0
+        },
+        {
+          "kind": "barrels",
+          "x": 3.8,
+          "z": -4.3,
+          "height": 0,
+          "scale": 0.75,
+          "rotation": -0.3,
+          "variant": 0
+        },
+        {
+          "kind": "barrels",
+          "x": 7.2,
+          "z": 2.1,
+          "height": 0,
+          "scale": 0.65,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -9.2,
+          "z": -7.5,
+          "height": 0,
+          "scale": 0.75,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": 9.4,
+          "z": 3.1,
+          "height": 0,
+          "scale": 0.72,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": -8.9,
+          "z": 2.3,
+          "height": 0,
+          "scale": 0.8,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "flowers",
+          "x": -5.1,
+          "z": 3.1,
+          "height": 1.05,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "flowers",
+          "x": 5.4,
+          "z": 3.1,
+          "height": 1.05,
+          "scale": 0.9,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "shrub",
+          "x": -11.2,
+          "z": -1.8,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": 11.2,
+          "z": -1.2,
+          "height": 0,
+          "scale": 1.2,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "flowers",
+          "x": -10.4,
+          "z": -2.4,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "barrels",
+          "x": 10.1,
+          "z": -2.8,
+          "height": 0,
+          "scale": 0.8,
+          "rotation": -0.2,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": 6.7,
+          "z": -1.8,
+          "height": 0,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        }
+      ],
+      "spawnHint": {
+        "x": 1.2,
+        "z": -1.1
+      }
+    },
+    "walk": {
+      "id": "town",
+      "surfaceIds": [
+        "town:base",
+        "town:level:0",
+        "town:level:1",
+        "town:level:2",
+        "town:stairs:0",
+        "town:stairs:1",
+        "town:stairs:2",
+        "town:bridge:0",
+        "town:bridge:1"
+      ],
+      "connections": [
+        {
+          "from": "town:base",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:base",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:base",
+          "to": "town:level:2"
+        },
+        {
+          "from": "town:base",
+          "to": "town:stairs:0"
+        },
+        {
+          "from": "town:stairs:0",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:stairs:0",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:stairs:0",
+          "to": "town:level:2"
+        },
+        {
+          "from": "town:base",
+          "to": "town:stairs:1"
+        },
+        {
+          "from": "town:stairs:1",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:stairs:1",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:stairs:1",
+          "to": "town:level:2"
+        },
+        {
+          "from": "town:base",
+          "to": "town:stairs:2"
+        },
+        {
+          "from": "town:stairs:2",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:stairs:2",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:stairs:2",
+          "to": "town:level:2"
+        },
+        {
+          "from": "town:base",
+          "to": "town:bridge:0"
+        },
+        {
+          "from": "town:bridge:0",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:bridge:0",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:bridge:0",
+          "to": "town:level:2"
+        },
+        {
+          "from": "town:base",
+          "to": "town:bridge:1"
+        },
+        {
+          "from": "town:bridge:1",
+          "to": "town:level:0"
+        },
+        {
+          "from": "town:bridge:1",
+          "to": "town:level:1"
+        },
+        {
+          "from": "town:bridge:1",
+          "to": "town:level:2"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "town:obstacle:0",
+          "x": -8.2,
+          "z": 4.7,
+          "radius": 1.7109999999999999
+        },
+        {
+          "id": "town:obstacle:1",
+          "x": -0.55,
+          "z": 5.7,
+          "radius": 1.508
+        },
+        {
+          "id": "town:obstacle:2",
+          "x": 5.8,
+          "z": 5.4,
+          "radius": 1.8125
+        },
+        {
+          "id": "town:obstacle:3",
+          "x": 8.6,
+          "z": -5.5,
+          "radius": 1.1889999999999998
+        },
+        {
+          "id": "town:obstacle:4",
+          "x": -9.8,
+          "z": -6.5,
+          "radius": 1.044
+        },
+        {
+          "id": "town:obstacle:5",
+          "x": -9.2,
+          "z": -7.5,
+          "radius": 0.5249999999999999
+        },
+        {
+          "id": "town:obstacle:6",
+          "x": 9.4,
+          "z": 3.1,
+          "radius": 0.504
+        }
+      ],
+      "spawn": {
+        "x": 1.2,
+        "y": 0,
+        "z": -1.1,
+        "surfaceId": "town:base"
+      }
+    }
+  },
+  "forest": {
+    "definition": {
+      "id": "forest",
+      "name": "薄明の森",
+      "seed": 1847,
+      "size": 19,
+      "waterway": {
+        "axis": "z",
+        "center": 1.4,
+        "width": 2.5,
+        "length": 38
+      },
+      "levels": [
+        {
+          "x": -7,
+          "z": 5.6,
+          "width": 7.5,
+          "depth": 6.5,
+          "height": 0.5,
+          "material": "grass"
+        },
+        {
+          "x": 7.8,
+          "z": -5.8,
+          "width": 5.3,
+          "depth": 5.5,
+          "height": 0.35,
+          "material": "grass"
+        }
+      ],
+      "paths": [
+        {
+          "points": [
+            {
+              "x": -7.5,
+              "z": -8.5
+            },
+            {
+              "x": -5,
+              "z": -5.4
+            },
+            {
+              "x": -5.7,
+              "z": -2
+            },
+            {
+              "x": -2.7,
+              "z": 0.5
+            },
+            {
+              "x": -0.25,
+              "z": 0.6
+            }
+          ],
+          "width": 1.75,
+          "material": "dirt"
+        },
+        {
+          "points": [
+            {
+              "x": 3.05,
+              "z": 0.6
+            },
+            {
+              "x": 5,
+              "z": 2.4
+            },
+            {
+              "x": 7.8,
+              "z": 2.1
+            },
+            {
+              "x": 9.4,
+              "z": 4.7
+            }
+          ],
+          "width": 1.45,
+          "material": "dirt"
+        },
+        {
+          "points": [
+            {
+              "x": -2.9,
+              "z": 0.8
+            },
+            {
+              "x": -4.2,
+              "z": 0.75
+            },
+            {
+              "x": -4.2,
+              "z": 2.35
+            },
+            {
+              "x": -5.1,
+              "z": 3.5
+            },
+            {
+              "x": -6.8,
+              "z": 5.7
+            },
+            {
+              "x": -8.7,
+              "z": 7.2
+            }
+          ],
+          "width": 1.45,
+          "material": "dirt"
+        }
+      ],
+      "stairs": [
+        {
+          "x": -4.2,
+          "z": 1.55,
+          "rotation": 0,
+          "width": 1.75,
+          "run": 1.6,
+          "rise": 0.5,
+          "steps": 4
+        }
+      ],
+      "bridges": [
+        {
+          "x": 1.4,
+          "z": 0.6,
+          "rotation": 0,
+          "length": 3.3,
+          "width": 1.45,
+          "deckHeight": 0.32,
+          "style": "wood"
+        }
+      ],
+      "placements": [
+        {
+          "kind": "ruin",
+          "x": -5.7,
+          "z": 2.4,
+          "height": 0.5,
+          "scale": 1.05,
+          "rotation": -0.18,
+          "variant": 0
+        },
+        {
+          "kind": "ruin",
+          "x": 6.2,
+          "z": 5.8,
+          "height": 0,
+          "scale": 0.68,
+          "rotation": 1.5707963267948966,
+          "variant": 1
+        },
+        {
+          "kind": "stump",
+          "x": -0.8,
+          "z": -3.2,
+          "height": 0,
+          "scale": 0.85,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -9.3,
+          "z": -7.5,
+          "height": 0,
+          "scale": 1.25,
+          "rotation": 0.2,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -5.2,
+          "z": -8.6,
+          "height": 0,
+          "scale": 0.9,
+          "rotation": -0.1,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": 0.1,
+          "z": -9.2,
+          "height": 0,
+          "scale": 1.18,
+          "rotation": 0,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": 6,
+          "z": -8,
+          "height": 0,
+          "scale": 1.05,
+          "rotation": 0.3,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": 9.1,
+          "z": -4.8,
+          "height": 0.35,
+          "scale": 1.28,
+          "rotation": 0,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": 9.6,
+          "z": 1.8,
+          "height": 0,
+          "scale": 0.95,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": 8.4,
+          "z": 7.7,
+          "height": 0,
+          "scale": 1.25,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": 2.5,
+          "z": 9.1,
+          "height": 0,
+          "scale": 1.08,
+          "rotation": 0,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": -3.4,
+          "z": 9.4,
+          "height": 0.5,
+          "scale": 1.3,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -9.5,
+          "z": 7.1,
+          "height": 0.5,
+          "scale": 1.15,
+          "rotation": 0,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": -10.2,
+          "z": 1.2,
+          "height": 0,
+          "scale": 0.92,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": -8.6,
+          "z": 4.8,
+          "height": 0.5,
+          "scale": 1.2,
+          "rotation": 0.2,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": 6.8,
+          "z": 8.5,
+          "height": 0,
+          "scale": 1.12,
+          "rotation": -0.15,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -11.2,
+          "z": -4.2,
+          "height": 0,
+          "scale": 0.86,
+          "rotation": 0.12,
+          "variant": 1
+        },
+        {
+          "kind": "tree",
+          "x": -11.4,
+          "z": 5.8,
+          "height": 0,
+          "scale": 0.94,
+          "rotation": -0.18,
+          "variant": 0
+        },
+        {
+          "kind": "tree",
+          "x": -1.1,
+          "z": 10.3,
+          "height": 0,
+          "scale": 0.9,
+          "rotation": 0.08,
+          "variant": 2
+        },
+        {
+          "kind": "tree",
+          "x": 10.8,
+          "z": 6.1,
+          "height": 0,
+          "scale": 0.86,
+          "rotation": -0.12,
+          "variant": 1
+        },
+        {
+          "kind": "shrub",
+          "x": -8.8,
+          "z": 7.8,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": 7.1,
+          "z": 8.9,
+          "height": 0,
+          "scale": 1.05,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "rock",
+          "x": -2,
+          "z": 5.3,
+          "height": 0,
+          "scale": 0.9,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "rock",
+          "x": 5.4,
+          "z": 3.9,
+          "height": 0,
+          "scale": 0.72,
+          "rotation": 0.4,
+          "variant": 0
+        },
+        {
+          "kind": "rock",
+          "x": 4.1,
+          "z": -2.8,
+          "height": 0,
+          "scale": 0.82,
+          "rotation": -0.2,
+          "variant": 0
+        },
+        {
+          "kind": "rock",
+          "x": -6.5,
+          "z": -4.1,
+          "height": 0,
+          "scale": 0.55,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": -7.5,
+          "z": -1,
+          "height": 0,
+          "scale": 1.15,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": 5.8,
+          "z": -0.4,
+          "height": 0,
+          "scale": 0.9,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "shrub",
+          "x": 3.7,
+          "z": 6.8,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "flowers",
+          "x": -3.7,
+          "z": -5.1,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "flowers",
+          "x": 4.2,
+          "z": 1.2,
+          "height": 0,
+          "scale": 0.8,
+          "rotation": 0,
+          "variant": 1
+        },
+        {
+          "kind": "log",
+          "x": -7.6,
+          "z": 0.5,
+          "height": 0,
+          "scale": 0.85,
+          "rotation": 0.45,
+          "variant": 0
+        },
+        {
+          "kind": "log",
+          "x": 6.8,
+          "z": 6.1,
+          "height": 0,
+          "scale": 0.7,
+          "rotation": -0.2,
+          "variant": 0
+        }
+      ],
+      "spawnHint": {
+        "x": -4.7,
+        "z": -1.1
+      }
+    },
+    "walk": {
+      "id": "forest",
+      "surfaceIds": [
+        "forest:base",
+        "forest:level:0",
+        "forest:level:1",
+        "forest:stairs:0",
+        "forest:bridge:0"
+      ],
+      "connections": [
+        {
+          "from": "forest:base",
+          "to": "forest:level:0"
+        },
+        {
+          "from": "forest:base",
+          "to": "forest:level:1"
+        },
+        {
+          "from": "forest:base",
+          "to": "forest:stairs:0"
+        },
+        {
+          "from": "forest:stairs:0",
+          "to": "forest:level:0"
+        },
+        {
+          "from": "forest:stairs:0",
+          "to": "forest:level:1"
+        },
+        {
+          "from": "forest:base",
+          "to": "forest:bridge:0"
+        },
+        {
+          "from": "forest:bridge:0",
+          "to": "forest:level:0"
+        },
+        {
+          "from": "forest:bridge:0",
+          "to": "forest:level:1"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "forest:obstacle:0",
+          "x": -5.7,
+          "z": 2.4,
+          "radius": 0.735
+        },
+        {
+          "id": "forest:obstacle:1",
+          "x": 6.2,
+          "z": 5.8,
+          "radius": 0.476
+        },
+        {
+          "id": "forest:obstacle:2",
+          "x": -9.3,
+          "z": -7.5,
+          "radius": 0.875
+        },
+        {
+          "id": "forest:obstacle:3",
+          "x": -5.2,
+          "z": -8.6,
+          "radius": 0.63
+        },
+        {
+          "id": "forest:obstacle:4",
+          "x": 0.1,
+          "z": -9.2,
+          "radius": 0.826
+        },
+        {
+          "id": "forest:obstacle:5",
+          "x": 6,
+          "z": -8,
+          "radius": 0.735
+        },
+        {
+          "id": "forest:obstacle:6",
+          "x": 9.1,
+          "z": -4.8,
+          "radius": 0.8959999999999999
+        },
+        {
+          "id": "forest:obstacle:7",
+          "x": 9.6,
+          "z": 1.8,
+          "radius": 0.6649999999999999
+        },
+        {
+          "id": "forest:obstacle:8",
+          "x": 8.4,
+          "z": 7.7,
+          "radius": 0.875
+        },
+        {
+          "id": "forest:obstacle:9",
+          "x": 2.5,
+          "z": 9.1,
+          "radius": 0.756
+        },
+        {
+          "id": "forest:obstacle:10",
+          "x": -3.4,
+          "z": 9.4,
+          "radius": 0.9099999999999999
+        },
+        {
+          "id": "forest:obstacle:11",
+          "x": -9.5,
+          "z": 7.1,
+          "radius": 0.8049999999999999
+        },
+        {
+          "id": "forest:obstacle:12",
+          "x": -10.2,
+          "z": 1.2,
+          "radius": 0.644
+        },
+        {
+          "id": "forest:obstacle:13",
+          "x": -8.6,
+          "z": 4.8,
+          "radius": 0.84
+        },
+        {
+          "id": "forest:obstacle:14",
+          "x": 6.8,
+          "z": 8.5,
+          "radius": 0.784
+        },
+        {
+          "id": "forest:obstacle:15",
+          "x": -11.2,
+          "z": -4.2,
+          "radius": 0.602
+        },
+        {
+          "id": "forest:obstacle:16",
+          "x": -11.4,
+          "z": 5.8,
+          "radius": 0.6579999999999999
+        },
+        {
+          "id": "forest:obstacle:17",
+          "x": -1.1,
+          "z": 10.3,
+          "radius": 0.63
+        },
+        {
+          "id": "forest:obstacle:18",
+          "x": 10.8,
+          "z": 6.1,
+          "radius": 0.602
+        },
+        {
+          "id": "forest:obstacle:19",
+          "x": -2,
+          "z": 5.3,
+          "radius": 0.63
+        },
+        {
+          "id": "forest:obstacle:20",
+          "x": 5.4,
+          "z": 3.9,
+          "radius": 0.504
+        },
+        {
+          "id": "forest:obstacle:21",
+          "x": 4.1,
+          "z": -2.8,
+          "radius": 0.574
+        },
+        {
+          "id": "forest:obstacle:22",
+          "x": -6.5,
+          "z": -4.1,
+          "radius": 0.385
+        }
+      ],
+      "spawn": {
+        "x": -4.7,
+        "y": 0,
+        "z": -1.1,
+        "surfaceId": "forest:base"
+      }
+    }
+  },
+  "cave": {
+    "definition": {
+      "id": "cave",
+      "name": "灯火の晶洞",
+      "seed": 3901,
+      "size": 14,
+      "waterway": {
+        "axis": "x",
+        "center": -3.4,
+        "width": 2.5,
+        "length": 28
+      },
+      "levels": [
+        {
+          "x": 4.5,
+          "z": 4.8,
+          "width": 6,
+          "depth": 5.5,
+          "height": 1,
+          "material": "stone"
+        }
+      ],
+      "paths": [
+        {
+          "points": [
+            {
+              "x": -11,
+              "z": -6.5
+            },
+            {
+              "x": -6,
+              "z": -4.3
+            },
+            {
+              "x": -3.4,
+              "z": -3.4
+            },
+            {
+              "x": 0,
+              "z": -0.6
+            },
+            {
+              "x": 3.4,
+              "z": 2.5
+            },
+            {
+              "x": 7,
+              "z": 5.4
+            }
+          ],
+          "width": 1.65,
+          "material": "dirt"
+        }
+      ],
+      "stairs": [
+        {
+          "x": 1.8,
+          "z": 1.1,
+          "rotation": 0.78,
+          "width": 1.5,
+          "run": 2.8,
+          "rise": 1,
+          "steps": 5
+        }
+      ],
+      "bridges": [
+        {
+          "x": -3.4,
+          "z": -3.4,
+          "rotation": 1.5707963267948966,
+          "length": 3.6,
+          "width": 1.45,
+          "deckHeight": 0.38,
+          "style": "wood"
+        }
+      ],
+      "placements": [
+        {
+          "kind": "caveWall",
+          "x": -10,
+          "z": 7.2,
+          "height": 0,
+          "scale": 1.35,
+          "rotation": 0.05,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": -6.2,
+          "z": 8,
+          "height": 0,
+          "scale": 1.25,
+          "rotation": -0.05,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": -2.2,
+          "z": 8.4,
+          "height": 0,
+          "scale": 1.3,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": 2,
+          "z": 8.2,
+          "height": 0,
+          "scale": 1.3,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": 6.2,
+          "z": 7.7,
+          "height": 0,
+          "scale": 1.3,
+          "rotation": 0.05,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": 10,
+          "z": 6.5,
+          "height": 0,
+          "scale": 1.4,
+          "rotation": -0.1,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": -11.2,
+          "z": 2.8,
+          "height": 0,
+          "scale": 1.2,
+          "rotation": 1.5707963267948966,
+          "variant": 0
+        },
+        {
+          "kind": "caveWall",
+          "x": 11,
+          "z": 1.8,
+          "height": 0,
+          "scale": 1.25,
+          "rotation": 1.5707963267948966,
+          "variant": 0
+        },
+        {
+          "kind": "caveArch",
+          "x": -8.4,
+          "z": 5.8,
+          "height": 0,
+          "scale": 0.72,
+          "rotation": 0.28,
+          "variant": 0
+        },
+        {
+          "kind": "stalagmite",
+          "x": -6.2,
+          "z": 1.6,
+          "height": 0,
+          "scale": 1.15,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "stalagmite",
+          "x": 5.5,
+          "z": -2.8,
+          "height": 0,
+          "scale": 1.1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "crystal",
+          "x": -1.2,
+          "z": -4.6,
+          "height": 0,
+          "scale": 1.15,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "crystal",
+          "x": 5.8,
+          "z": 3.6,
+          "height": 1,
+          "scale": 0.95,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": 0.2,
+          "z": -0.4,
+          "height": 0,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "lantern",
+          "x": 4.8,
+          "z": 4.5,
+          "height": 1,
+          "scale": 1,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "ruin",
+          "x": 6.7,
+          "z": 5.2,
+          "height": 1,
+          "scale": 0.9,
+          "rotation": 0,
+          "variant": 0
+        },
+        {
+          "kind": "rock",
+          "x": -8,
+          "z": 3.5,
+          "height": 0,
+          "scale": 1.2,
+          "rotation": 0,
+          "variant": 0
+        }
+      ],
+      "spawnHint": {
+        "x": -0.7,
+        "z": -0.8
+      }
+    },
+    "walk": {
+      "id": "cave",
+      "surfaceIds": [
+        "cave:base",
+        "cave:level:0",
+        "cave:stairs:0",
+        "cave:bridge:0"
+      ],
+      "connections": [
+        {
+          "from": "cave:base",
+          "to": "cave:level:0"
+        },
+        {
+          "from": "cave:base",
+          "to": "cave:stairs:0"
+        },
+        {
+          "from": "cave:stairs:0",
+          "to": "cave:level:0"
+        },
+        {
+          "from": "cave:base",
+          "to": "cave:bridge:0"
+        },
+        {
+          "from": "cave:bridge:0",
+          "to": "cave:level:0"
+        }
+      ],
+      "obstacles": [
+        {
+          "id": "cave:obstacle:0",
+          "x": -10,
+          "z": 7.2,
+          "radius": 2.295
+        },
+        {
+          "id": "cave:obstacle:1",
+          "x": -6.2,
+          "z": 8,
+          "radius": 2.125
+        },
+        {
+          "id": "cave:obstacle:2",
+          "x": -2.2,
+          "z": 8.4,
+          "radius": 2.21
+        },
+        {
+          "id": "cave:obstacle:3",
+          "x": 2,
+          "z": 8.2,
+          "radius": 2.21
+        },
+        {
+          "id": "cave:obstacle:4",
+          "x": 6.2,
+          "z": 7.7,
+          "radius": 2.21
+        },
+        {
+          "id": "cave:obstacle:5",
+          "x": 10,
+          "z": 6.5,
+          "radius": 2.38
+        },
+        {
+          "id": "cave:obstacle:6",
+          "x": -11.2,
+          "z": 2.8,
+          "radius": 2.04
+        },
+        {
+          "id": "cave:obstacle:7",
+          "x": 11,
+          "z": 1.8,
+          "radius": 2.125
+        },
+        {
+          "id": "cave:obstacle:8",
+          "x": -6.2,
+          "z": 1.6,
+          "radius": 0.8049999999999999
+        },
+        {
+          "id": "cave:obstacle:9",
+          "x": 5.5,
+          "z": -2.8,
+          "radius": 0.77
+        },
+        {
+          "id": "cave:obstacle:10",
+          "x": 6.7,
+          "z": 5.2,
+          "radius": 0.63
+        },
+        {
+          "id": "cave:obstacle:11",
+          "x": -8,
+          "z": 3.5,
+          "radius": 0.84
+        }
+      ],
+      "spawn": {
+        "x": -0.7,
+        "y": 0,
+        "z": -0.8,
+        "surfaceId": "cave:base"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "frozenAt": "2026-11-28T06:50:44.350976+00:00",
+  "source": {
+    "hd-2d/src/common/viewer.ts": "540a4e12352bf6b225183597739c68398180e3a9aaef140397af24bf27aca8b7",
+    "hd-2d/src/common/cave-geometry-invariant.ts": "99671b4e570709394d53acb21b95925536f56264f4e48942bb08850d49ecdc01",
+    "hd-2d/src/maps/cave-surface-materials.ts": "867941177f60d5d3a3542f391f118f8d6a28752bfa9851e3acd7141dcddeb57d"
+  },
+  "htmlSha256": "ee0c0735e7b7ef78023801e457cdfe2645cbc8dae4a44fa65f710efc8d28de0d",
+  "materialPixels": "same v2; only frozen geometry guard added",
+  "contentId": "7772d41a9124fe24"
+}

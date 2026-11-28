@@ -1,0 +1,21 @@
+{
+  "basis": "protocol3/nativeMetal same-camera static0 DPR1; same rendering for controls",
+  "checks": [
+    {
+      "view": "town-standard-landscape.png",
+      "pixelIdentical": true
+    },
+    {
+      "view": "town-light-portrait.png",
+      "pixelIdentical": true
+    },
+    {
+      "view": "forest-standard-landscape.png",
+      "pixelIdentical": true
+    },
+    {
+      "view": "forest-light-portrait.png",
+      "pixelIdentical": true
+    }
+  ]
+}

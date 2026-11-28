@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T03:39:34.031917+00:00",
+  "operations": [
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "workspace-write",
+      "exitCode": 1,
+      "error": "listen EPERM: operation not permitted 127.0.0.1:4310"
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "narrow require_escalated auto-review",
+      "status": "approved and running",
+      "ownedSession": 84921,
+      "url": "http://127.0.0.1:4310",
+      "scope": "localhost only; no remote changes"
+    },
+    {
+      "command": "protocol3 capture --url http://127.0.0.1:4310/maps.html --output interval-000004/candidate --maps cave",
+      "sandbox": "workspace-write",
+      "exitCode": 1,
+      "error": "Chrome launch SIGABRT; attempted cleanup kill EPERM; no images. Exact helper manifest preserved in capture-sandbox-failure.json."
+    },
+    {
+      "command": "same protocol3 localhost cave capture",
+      "sandbox": "narrow require_escalated auto-review",
+      "status": "approved; running2 cave views",
+      "ownedSession": 3565
+    },
+    {
+      "command": "protocol3 localhost native Metal capture cave2",
+      "sandbox": "narrow approved require_escalated",
+      "status": "success",
+      "session": 3565,
+      "pass": 1
+    },
+    {
+      "command": "protocol3 localhost native Metal capture cave2",
+      "sandbox": "narrow require_escalated auto-review",
+      "status": "approved/running",
+      "session": 73265,
+      "pass": "repair1"
+    },
+    {
+      "command": "protocol3 native Metal cave2 repair1",
+      "sandbox": "narrow approved escalation",
+      "status": "success",
+      "session": 73265,
+      "pass": "repair1"
+    },
+    {
+      "command": "protocol3 native Metal town,forest4 final controls",
+      "sandbox": "narrow auto-reviewed escalation",
+      "status": "approved/running",
+      "session": 83397
+    },
+    {
+      "command": "protocol3 native Metal town,forest4 controls",
+      "status": "success; final6 total",
+      "session": 83397,
+      "sourceContentId": "b8ab1a88d9b7d42c"
+    },
+    {
+      "command": "Stop owned preview via Ctrl-C",
+      "status": "stopped own session84921; exit130",
+      "session": 84921
+    },
+    {
+      "command": "npm test",
+      "owner": "terra_worker",
+      "status": "sandbox EPERM; 41/42 tests; stopped for parent handoff",
+      "log": "worker/log-02-test.md"
+    },
+    {
+      "command": "npm test > worker/npm-test-approved.log",
+      "owner": "interval parent",
+      "sandbox": "narrow require_escalated auto-review",
+      "status": "approved and passed42/42",
+      "exitCode": 0,
+      "log": "worker/npm-test-approved.log"
+    }
+  ],
+  "provider": {
+    "expectedHEAD": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "actualHEAD": "1f286601879b63888dac160e5a2ba732334b9c28",
+    "clean": true,
+    "changed": false
+  },
+  "documentationNotes": [
+    "hd-2d/iterations/README.md does not exist; used hd-2d/visual-loop/iteration-README.md, the documented controller contract.",
+    "Private provider optional japanese-tech-writing/yomiyasu skills unavailable; no installation; Japanese report checked directly.",
+    "Local Mac runtime guide read; no Claude Code or extension launched and no global configuration modified."
+  ],
+  "baseline": {
+    "origin": "hd-2d/results/2026-11-28/cave-form-depth-01/candidate",
+    "reused": true,
+    "reason": "All frozen runtime source hashes and maps HTML match final identity1510c7404088c3fc. Same raw settings/cameras; source capture protocol3 native Metal.",
+    "imageHashes": {
+      "forest-light-portrait.png": "a1748904c4343ebb7a1f9b49497be65dbecdd1b7b082a7186a1483fc6a77cbd8",
+      "town-standard-landscape.png": "6a4f2b0c4b951935dee421f44d767e1f10e04f9a2471908de6647be4c06048b2",
+      "town-light-portrait.png": "f05577f317f78dc1b4ccf55c3f1d5927080fc9ecefbe06d051ba325625ce52aa",
+      "cave-light-portrait.png": "18cb18eff17677a7bd28b53d28e19d749982461ee2d0e0ce84d91569118618ac",
+      "cave-standard-landscape.png": "aa5b04c05fc6e913ab31094e6c717301d8af82dca8f06f2e6b4f13c2d7664643",
+      "forest-standard-landscape.png": "586bb3ee392e1d82710292ae84cc17e8b8d2d6c32b2078cad8a6e8e22911c8f1"
+    },
+    "currentDistVerifiedBeforeCandidateBuild": {
+      "sha256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+      "equalsInitial": true
+    }
+  },
+  "priorReceiptPolicyAudit": {
+    "readOnly": true,
+    "previousPolicyCompletedCount": 0,
+    "olderReceipts": "interval-000001 waiting preview EPERM; interval-000002 completed/rejected pre-policy; interval-000003 waiting external independent-review denial; historical target policy is later.",
+    "currentOuterInterval": "interval-000004",
+    "priorNextAction": "Resume when ready.",
+    "carriedForward": "Resume from current1510c7404088c3fc; actual current image requires first enclosure deficit before any stair study.",
+    "externalReviewer": "Not invoked. Prior denial preserved; contract now specifies parent qualitative image review."
+  },
+  "implementationOwner": {
+    "role": "terra_worker",
+    "task": "/root/cave_enclosure",
+    "allowedSources": [
+      "hd-2d/src/maps/cave-geology.ts",
+      "hd-2d/src/maps/world.ts"
+    ],
+    "parentResponsibility": "plan, immutable target and source freeze, localhost capture approval, actual-image art decisions, final validation/report/controller lifecycle",
+    "strategyReceiptAt": "2026-11-28T03:43:22.156617+00:00",
+    "strategy": "One connected concave rear envelope in four attached strata, supported side shoulders/crown, route/camera fixed; parent will reject planar facades or repeated-copy dominance."
+  },
+  "artGate": {
+    "initialPass": "rejected",
+    "repair1": "rejected",
+    "repairsUsed": 1,
+    "remainingRepairNotUsed": "Fundamental open surface/volume support problem remains; terminate hypothesis rather than more placement tweaks.",
+    "fullCandidateValidation": "Not warranted after blocking art gate; maps build passed. Required final repository checks will run on restored selected source."
+  },
+  "finalValidation": "All required checks passed after guarded source restoration. Initial EPERM retained; parent narrow npm test escalation passed42/42. Full HD2D55/55 pass.",
+  "sourceSelected": "1510c7404088c3fc, exact initial source+HTML"
+}

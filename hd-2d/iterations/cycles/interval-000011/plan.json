@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000011",
+  "owner": "interval-parent",
+  "question": "歩行足場の側面で、細い縦筋を大小の角張った色面と短い斜めの割れに置き換えると、岩の面と上縁が横・縦で読みやすくなるか。",
+  "baseline": "616d8003873f7cd9。interval-000009の同一HTMLの6条件を撮影時刻つきで再利用。",
+  "evaluationBasis": "fixed-layout-material-v2/nativeMetal/protocol3/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "横1280×720標準・縦393×852軽量の原寸と横384px・縦168pxの縮小で、断面の面の大小と上面との境界が明瞭になること。連続する継ぎ目、反復柄、引き伸ばし、橋や経路の読みにくさは棄却。根拠が明確な修正を最大1回。採用前には6画面、対照4枚の完全一致、ソースと形状照合、ビルド・テスト・型検査、UIと人物回帰を完了する。",
+  "nextAction": "3つの歩行足場の側面に限り、既存UVに大小の角張った色面と短い斜めの割れを描いた素材を一案作り、洞窟の固定2画角で検証する。"
+}

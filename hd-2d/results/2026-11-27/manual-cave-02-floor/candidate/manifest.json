@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "executionStatus": "success",
+  "sourceHash": "c76a94f0a250ca53098f6828664bdd3eb356af359f1313ad8d9409dc4ab537f5",
+  "htmlSha256": "c76a94f0a250ca53098f6828664bdd3eb356af359f1313ad8d9409dc4ab537f5",
+  "url": "http://127.0.0.1:4310/cave-study.html?layout=alcove&detail=final&static=1",
+  "layout": "alcove",
+  "detail": "final",
+  "static": true,
+  "mapId": "cave",
+  "browser": {
+    "channel": "chrome",
+    "headless": true,
+    "renderer": "SwiftShader"
+  },
+  "captures": [
+    {
+      "mapId": "cave",
+      "orientation": "landscape",
+      "viewport": [
+        1280,
+        720
+      ],
+      "image": "alcove-final-landscape.png",
+      "bytes": 898511,
+      "pngSha256": "ccfd283d3ce820304e36d689a4f4e6d4da82b73f0c0a4e490f014bbc743f794a",
+      "framing": "landscape cave crossing: foreground rock layers frame a clear bridge-stair route into the asymmetric crystal alcove",
+      "camera": {
+        "alpha": -1.34,
+        "beta": 1.01,
+        "radius": 15.4,
+        "target": [
+          0.05,
+          1.5,
+          1.62
+        ],
+        "ortho": [
+          -8.31111111111111,
+          8.31111111111111,
+          -4.675,
+          4.675
+        ]
+      },
+      "source": "original-procedural-meshes",
+      "contentId": "f7f9bf7f21ca0a70",
+      "quality": "standard",
+      "dpr": 1
+    },
+    {
+      "mapId": "cave",
+      "orientation": "portrait",
+      "viewport": [
+        393,
+        852
+      ],
+      "image": "alcove-final-portrait.png",
+      "bytes": 294437,
+      "pngSha256": "0d578a43aaecec2adeaf05628ffac97e5cda74642ea13b63705a8905f840c0f7",
+      "framing": "portrait route fit: traveler, full bridge, contiguous stair and complete crystal; side walls intentionally cropped",
+      "camera": {
+        "alpha": -1.49,
+        "beta": 1.045,
+        "radius": 15.4,
+        "target": [
+          0.3,
+          1.47,
+          1.55
+        ],
+        "ortho": [
+          -2.156426056338028,
+          2.156426056338028,
+          -4.675,
+          4.675
+        ]
+      },
+      "source": "original-procedural-meshes",
+      "contentId": "f7f9bf7f21ca0a70",
+      "quality": "standard",
+      "dpr": 1
+    }
+  ],
+  "blockedNetworkRequests": [],
+  "errors": [],
+  "finishedAt": "2026-11-27T05:18:36.081Z",
+  "contentId": "f7f9bf7f21ca0a70",
+  "derivedFrom": "../candidate-01/manifest.json",
+  "derivation": "Byte-identical selected captures with contentId from verified HTML, not recaptured"
+}

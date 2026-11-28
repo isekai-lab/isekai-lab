@@ -1,0 +1,9 @@
+{
+  "asset": "Rock Face01",
+  "positionMergePrecision": 1e-05,
+  "uniquePositions": 10530,
+  "faces": 20174,
+  "boundaryEdges": 886,
+  "nonmanifoldEdges": 2,
+  "inference": "boundary edges imply this is not a sealed volume; using as isolated pillar requires support/masking, not just a soil cap"
+}

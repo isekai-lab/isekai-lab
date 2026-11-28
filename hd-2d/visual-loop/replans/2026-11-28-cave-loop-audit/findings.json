@@ -1,0 +1,91 @@
+{
+  "recordedAt": "2026-11-28T05:30:51.097911+00:00",
+  "controller": "stopped execution; outer waiting incomplete8; no owner; do not resume",
+  "completedPolicyIntervals": 4,
+  "adopted": 0,
+  "rejected": 4,
+  "interrupted": 1,
+  "selectedContentId": "1510c7404088c3fc",
+  "selectedHTMLSHA256": "1f69a95b19d10750a6e0aa05586036e7593eef5d01e729699317514977834399",
+  "facts": [
+    {
+      "finding": "Four completed attempts all rejected and restored initial source",
+      "evidence": [
+        "hd-2d/results/2026-11-28/interval-000004/comparison.json",
+        "hd-2d/results/2026-11-28/interval-000005/report.md",
+        "hd-2d/results/2026-11-28/interval-000006/loop-review.json",
+        "hd-2d/results/2026-11-28/interval-000007/parent-review.json"
+      ]
+    },
+    {
+      "finding": "Cadence detects stagnation and requires research presence; rejected completed intervals continue without a stop gate",
+      "evidence": [
+        "hd-2d/scripts/continuous-policy.mjs",
+        "hd-2d/scripts/continuous-iterate.mjs"
+      ]
+    },
+    {
+      "finding": "Different topology algorithms still tried to cover upper blank region; final seventh portrait entirely obscures actor/route",
+      "evidence": [
+        "hd-2d/results/2026-11-28/interval-000006/research-cadence.json",
+        "hd-2d/results/2026-11-28/interval-000007/loop-review.json",
+        "hd-2d/results/2026-11-28/interval-000007/candidate/cave-light-portrait.png"
+      ]
+    },
+    {
+      "finding": "Latest image panel showed rejected or in-progress candidates with no adjacent verdict; fixed in this audit",
+      "evidence": [
+        "hd-2d/scripts/build-progress.mjs",
+        "hd-2d/tests/progress.test.ts"
+      ]
+    },
+    {
+      "finding": "Interval7 initial capture overlapped later UV build, initial exact snapshot identity unknown; final verified and all rejected",
+      "evidence": [
+        "hd-2d/results/2026-11-28/interval-000007/operations.json",
+        "hd-2d/results/2026-11-28/interval-000007/report.md"
+      ]
+    },
+    {
+      "finding": "Interrupted8 WIP preserved and only verified child-owned geology restored",
+      "evidence": [
+        "hd-2d/visual-loop/replans/2026-11-28-cave-loop-audit/stop-and-restoration.json"
+      ]
+    }
+  ],
+  "inference": "Unchanged loop has low autonomous recovery prospects: defect detection works, but translating art references into controllable authored scene forms has not produced an adopted gain. Research presence alone does not validate effective strategy.",
+  "implementedNow": [
+    "Stop outer and active child; preserve WIP; restore known working source",
+    "Progress distinguishes selected working image from rejected/completed trials; excludes active incomplete trials"
+  ],
+  "recommendedBeforeRestart": [
+    "Prove one target-matched corner/ledge with existing quality rock assets under art direction; no whole-shell redesign",
+    "State visible silhouette, contact, negative-space and route requirements in both views before implementation",
+    "Freeze source/build/capture as one immutable candidate and verify hashes across capture",
+    "Pause for plan review after three consecutive rejected attempts; not implemented as new controller behavior in this audit"
+  ],
+  "research": {
+    "queries": [
+      "site.docswell.com EpicGamesJapan オクトパストラベラー 地形 レタッチ モジュラー",
+      "site.ichi-up.net 岩 塊 シルエット 描き方 背景"
+    ],
+    "openedSources": [
+      {
+        "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER",
+        "owner": "ACQUIRE lead artist Mika Iizuka / official Epic Games Japan lecture",
+        "observation": "p54 grey-model retouch provides a specific shape target; p61 walking scaffold dressed with modular assets, not treating editor blocks as finished visible rock"
+      },
+      {
+        "url": "https://ichi-up.net/2020/66",
+        "owner": "Background illustrator Kengo Arima",
+        "observation": "Choose an observed rock shape and silhouette before texture; avoid uniform fine detail across all areas"
+      },
+      {
+        "url": "https://blankcoin.com/?p=835",
+        "owner": "Background artist Zennosuke Izumoji",
+        "observation": "Observe real/photo and background-art references; plan form and support/contact. The loop citing this did not itself prove transfer into its mesh."
+      }
+    ],
+    "conclusion": "Primary sources do not imply that automatic closed-mesh coverage creates composition. Need a demonstrated local translation first; no video watched or copied artwork assets."
+  }
+}

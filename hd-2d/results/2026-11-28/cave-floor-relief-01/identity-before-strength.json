@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-11-28T10:39:58.857628+00:00",
+  "contentId": "837d887cbcd8be59",
+  "pages": {
+    "index": {
+      "path": ".local/artifacts/cave-floor-relief-01/pre-repair-standalone/index.html",
+      "contentId": "4dbe13e27d743905",
+      "bytes": 51789735,
+      "sha256": "c7469d440e81ebb371dfe3f5f7be2e4188bd933ba0427ce88c27bbfcae29a05b"
+    },
+    "maps": {
+      "path": ".local/artifacts/cave-floor-relief-01/pre-repair-standalone/maps.html",
+      "contentId": "837d887cbcd8be59",
+      "bytes": 51789734,
+      "sha256": "70f1e7fd0b8d94b82e0558d7e4723b0cbd54d79ba9ee35ea65271bae8209309a"
+    },
+    "characters": {
+      "path": ".local/artifacts/cave-floor-relief-01/pre-repair-standalone/characters.html",
+      "contentId": "e05570fa0b452627",
+      "bytes": 51789740,
+      "sha256": "0594b0a6b3876c5d63138fbfcdd89fd8ed46bed5f5150bb04e3da31b0a3bc2d2"
+    }
+  },
+  "source": {
+    "hd-2d/src/common/viewer.ts": "a33ab88e59e4fab6cc862b3a98ec44dc10061f8f44adb16809b5f4a14256dc87",
+    "hd-2d/src/maps/cave-normal-study.ts": "2d4d699e12d35c0bb17020eaabd6dfd221737835f49c12f6cd04b8cf0e5be2ef",
+    "hd-2d/src/maps/cave-floor-relief.ts": "78c113fc780cce250214286922895071ec9beaadc9c4756b862491ca8ac7a976",
+    "hd-2d/src/maps/assets/cave-floor-relief/PACKING-AUDIT.json": "b6813d28633d799e03146791711379c4762f5cb88a559246662931fe15c4f234",
+    "hd-2d/src/maps/assets/cave-floor-relief/PROVENANCE.json": "6e94e483b86f5d99c04640fdeec998213b1fba4688002e8daef9c98cf450a3aa",
+    "hd-2d/src/maps/assets/cave-floor-relief/NORMAL-ORIENTATION-AUDIT.json": "7276ee0a6e9f0941bf502c6c6ec818f96d9ae3d00ed5457e759045a7da0d68d1",
+    "hd-2d/src/maps/assets/cave-floor-relief/normal-height-data.ts": "372104b9513b8bccb4deed0d7f906648fff46d0fae27f8bb575e0b64d47bc5c0",
+    "hd-2d/src/maps/assets/cave-floor-relief/cobblestone_floor_001_nor_gl_1k.jpg": "f5c92ea5f9d09c35fee6f75884f4496a61a08ac0a1fe427d5a1ae7d1e15c4280",
+    "hd-2d/src/maps/assets/cave-floor-relief/cobblestone_floor_001_disp_1k.jpg": "e0343391a1e427142c8ead671625fe8bdb1843c60360cb9562a9f65bebfb3a1b",
+    "hd-2d/src/maps/assets/cave-floor-relief/cobblestone_floor_001_diff_1k.jpg": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c"
+  },
+  "sourceFreezeNote": "Parent directly verifies source hashes; ignores worker manifest self-entry with empty-file checksum."
+}

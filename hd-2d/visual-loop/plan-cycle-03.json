@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cycle-03",
+  "owner": "parent-codex",
+  "question": "Can background-map skill v0.2 turn village / snowmelt / ferry-landing input into a coherent original gray blockout, with a legible approach and destination in two aspect ratios?",
+  "baseline": "New-map experiment: no village image baseline exists. Preserve accepted three-map content 974ba74f8e1dd6de as regression evidence. The planning-only proposal hd-2d/results/2026-11-27/cycle-02/skill-forward-check.json is already exposed development input, not a holdout.",
+  "evaluationBasis": "village-gray-blockout-v1-unmeasured; freeze camera, aspect ratios, supporting-surface rules and a new-map evaluation contract before implementing. Do not compare totals directly with the preset2 three-map rubric series.",
+  "decisionRule": "Parent reviews original blockout images in landscape and portrait for ferry-focused composition, continuous approach/loading-band/pier threshold, grounded structures and a distinct small-village rhythm. Record missing baseline and all unmeasured art/performance properties. No ferry transport mechanic, detailed texture pass, or deployment in this bounded task.",
+  "nextAction": "Read skill v0.2 and the planning-only village proposal; select the coarse arrival-bank composition and freeze a new-map contract. Delegate one minimal original village blockout plus explicit identity/capture integration. Capture its two views and retain the existing six-view regression set before deciding. Extend current map-ID/capture registries honestly; never rename town screenshots as village evidence."
+}

@@ -1,0 +1,34 @@
+{
+  "cycleId": "cave-stone-colors-01",
+  "status": "complete",
+  "judgment": "adopt per-stone intrinsic palette as next floor authoring basis; no default promotion",
+  "baselineId": "d81b1030ed5b5f2b",
+  "candidateId": "5c68eb70e1e91d1f",
+  "selectedQuery": "map=cave&surfaceStudy=lit&floorStudy=palette",
+  "automaticRunner": "stopped; no policy/contract restart",
+  "ordinaryDist": "accepted09ab retained; source only opt-in palette",
+  "nextAction": "次は岩の灰色・茶色と明暗のまとまりへ広げる。岩のUVアトラスと既存の断面位置を保ち、色を細かな汚れではなく断面単位で変える。床の成果を固定した上で岩だけの前後を比較する。艶・物体配置・光の追加や自動ループ再開は行わない。",
+  "inputs": "Original CC0 photo + original project-generated palette reference; built-in imagegen, PNG unmodified",
+  "constraints": [
+    "geometry/layout/UV/camera/light fixed",
+    "normal/parallax/gloss off",
+    "rock/wood unchanged this cycle"
+  ],
+  "validation": {
+    "actualViews": 12,
+    "controlPixelIdentity": 10,
+    "runtimeChecks": 34,
+    "reportChecks": 12,
+    "rootTests": 42,
+    "hdTests": 65
+  },
+  "knownLimits": [
+    "有限の一枚テクスチャなので繰り返し自体は残ります。色を強めると同じ石の並びも見つけやすくなり、完全に反復感を除去したとは言えません。比較ページの3×3表示で確認できます。",
+    "生成画像では元写真の微細な輪郭・汚れ・質感も少し変化します。厳密に色だけを変えた画素対照ではありません。UV・地形・配置・光は同じです。",
+    "明るい石が均等に散りすぎるとモザイク模様になります。次は同じ強さで全面を描かず、色のまとまりと静かな面を意識する必要があります。",
+    "この採用は床の色分け方を次の制作基準にする判断です。通常の表示は保持し、比較用のfloorStudy=paletteで保存しました。",
+    "目標は陰影を含む生成参考画です。美術の独立採点、実機スマホ、Safari、GPU性能は未検証です。",
+    "単体HTMLは約56.1MBです。ロード時間・実機性能は未検証です。"
+  ],
+  "loading": "Two concurrent30s tooling timeouts preserved. Full34 operations pass with90s bounds after capture/build finish. No performance claim."
+}

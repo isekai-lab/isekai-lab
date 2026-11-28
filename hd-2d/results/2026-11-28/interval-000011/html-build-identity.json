@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-11-28T08:43:02.473186+00:00",
+  "variant": "repair1-configured-build",
+  "contentId": "b7b6d04f15794298",
+  "sha256": "25204387e65cb9f3ac2ce57a0973ee1b0d18446c4fb18be087c16bcfa3e20bb0",
+  "htmlBytes": 45373243,
+  "standaloneHtml": "hd-2d/results/2026-11-28/interval-000011/maps.html",
+  "source": {
+    "hd-2d/src/maps/assets/cave-surface/boulder-facets-v2.png": "789a1ed3457dc35c75ef124c688fad80e46c83592002bef30c3936fd571bc64e",
+    "hd-2d/src/maps/assets/cave-surface/ledge-side-facets-v1.png": "265ccb080e1b8cc00b7b0aedaac249db0a7735ec5fe46dbc10f8ed189548a511",
+    "hd-2d/src/maps/assets/cave-surface/masonry-v1.png": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2",
+    "hd-2d/src/maps/assets/cave-surface/paving-v1.png": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7",
+    "hd-2d/src/maps/assets/cave-surface/rock-face-facets-v2.png": "9b5dcb147976d9f8cd4ac5b49dd6b24165f97770b2e8ea9898fc6c0e5e757bdf",
+    "hd-2d/src/maps/assets/cave-surface/wood-v2.png": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00",
+    "hd-2d/src/maps/cave-surface-materials.ts": "183d5005fb04c75f377331fbfd1f68bceeb66ec9ec77c3f67d4556227fa3a2df"
+  },
+  "configHashes": {
+    "package.json": "947c4e8a16750239c463dc5acd5bcde88a2b2d1c7bb72ae48f9255280f38ea35",
+    "tsconfig.json": "465037568bdf36d3d81d66a194cb391bd2ea450fcf00793aaeb6097f1f14cd9c",
+    "hd-2d/tsconfig.json": "94921c3378ed12fff8556bcfce4ade4fe4f22661e75dd1a0f65cb20a0dc447b1"
+  },
+  "captureStatus": "uncaptured",
+  "singlePageFreeze": {
+    "contentId": "76003e64723a6578",
+    "sha256": "334d995586069d6ac239d9eec3bd4ec244293ab09dace39b4ea89d4f3bbdc007",
+    "htmlBytes": 45373230
+  },
+  "fullBuild": {
+    "contentId": "b7b6d04f15794298",
+    "sha256": "25204387e65cb9f3ac2ce57a0973ee1b0d18446c4fb18be087c16bcfa3e20bb0",
+    "htmlBytes": 45373243
+  },
+  "preflightVariant": {
+    "contentId": "42228c239491ac16",
+    "sha256": "ec7d14b8b75eaee001ebe83dcf842788c1e8a0184db321fd3472f2f2d7bf4543",
+    "htmlBytes": 45373093
+  },
+  "ordinaryPreview": {
+    "contentId": "41b3223aeb21441e",
+    "sha256": "5fd90858e6b9f76a180a1a089800e32677aac7a34bd31d49d7cfc6b868daf79f",
+    "htmlBytes": 45373106
+  },
+  "singleAndFullBuildBytesMatch": false,
+  "normalizedBundleBytesMatch": true,
+  "ordinaryEqualsNormalizedFirstGuardFailure": true,
+  "normalization": "Remove the single strict-mode prologue and replace only the generated build-ID and byte-count attributes. The configured build copied both tsconfigs, while the first isolated maps-only freeze did not.",
+  "visualIdentityVerified": false
+}

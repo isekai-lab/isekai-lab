@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000001",
+  "owner": "parent-codex",
+  "question": "Can a continuous sloping cave enclosure with authored broad light-facing rock planes, quiet floor and asymmetric near framing replace the flat checkerboard stage while preserving the bridge-to-stair route?",
+  "baseline": "Derived from latest tracked cycle-03-art decision: selectedContentId 974ba74f8e1dd6de; exact current dirty source hashes verified against restored selectedSourceFiles. Original six PNG/report captures and review reused with original identities/timestamps, not fresh baseline measurement.",
+  "evaluationBasis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0",
+  "allowedFiles": [
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts"
+  ],
+  "frozenSource": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "decisionRule": "One candidate, six fixed captures, one independent review if pre-review has no blocking defect. Parent requires visibly stronger connected enclosing rock and depth in both cave views, compositionDepth gain of at least one ordinal level in both cave views, materialPixels no regression, continuous visible bridge/stairs/actor route, no blocking grounding/clipping/occlusion defect, and four unchanged town/forest PNGs. Otherwise preserve candidate and reject, restoring only owned files after checking candidate hashes. Scores alone do not adopt. A blocking pre-review is a finite rejection without costly evaluation.",
+  "nextAction": "Terra implements only allowed source files; parent builds/captures/reviews, does not duplicate implementation. Preserve camera, definitions, navigation, lights and evaluator.",
+  "expectedEvidence": [
+    "source snapshots/hashes and candidate.patch",
+    "research.json and six-view gap assessment",
+    "fixed candidate PNGs/report JSON",
+    "pre-review and independent review or explicit omitted reason",
+    "validation and parent decision"
+  ],
+  "boundedLimits": "One coherent implementation, one capture of each condition; no score-seeking rerun. Interrupted capture/review inspected before any finite repair. No controller/receipt writes, remote changes, character-art edits, commit or deploy."
+}

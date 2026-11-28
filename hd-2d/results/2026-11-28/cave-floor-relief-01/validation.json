@@ -1,0 +1,61 @@
+{
+  "recordedAt": "2026-11-28T10:48:54.962136+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "root-build",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-build.log",
+      "sha256": "a44db75f61862e2ea24641f4ed5c212ff6893c24c394df3969900616f8160ec0"
+    },
+    {
+      "name": "root-typecheck",
+      "status": "pass (independent rerun exit0)",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-typecheck.log",
+      "sha256": "8fa1cf5506304e8abac55868e7f1a136c9b1dde57a3981a382da4c21ea129a6f"
+    },
+    {
+      "name": "root-tests",
+      "status": "pass42; native repeat after sandbox bind EPERM",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/root-tests.log",
+      "sha256": "02c068f465e4c43c5f2c814327131fc1da50dee06cf11baec3f5909ec2914060"
+    },
+    {
+      "name": "hd-build",
+      "status": "pass all3 standalone pages",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/hd-build.log",
+      "sha256": "b6f1258439c59100bd7fda0df147b993489938845f2af3c2525ef9cc99284a7c"
+    },
+    {
+      "name": "hd-typecheck",
+      "status": "pass",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/hd-typecheck.log",
+      "sha256": "7d5cb2715e64f501e63c578e99064543466a62324b85db3c2722464f397201dd"
+    },
+    {
+      "name": "hd-tests",
+      "status": "pass65",
+      "log": "hd-2d/results/2026-11-28/cave-floor-relief-01/hd-tests.log",
+      "sha256": "1c7a95f4af8cb8f1c1ab8bec0ac53391832902fdb25bdd55f78a5669a2cbaadb"
+    }
+  ],
+  "runtimeQA": {
+    "checksPassed": 46,
+    "errors": 0,
+    "externalRequests": 0,
+    "normalLiveTextureCountStable": 48,
+    "colorLiveTextureCountStable": 45
+  },
+  "limits": [
+    "No independent art score or target parity",
+    "No real phone, Safari or GPU timing. Concurrent QA means benchmark timings are not a controlled performance result."
+  ],
+  "automaticRunner": "stopped",
+  "ordinaryDist": "Retained exact09ab accepted pages; no beauty promotion.",
+  "finalActualViews": 14,
+  "studyViews": 6,
+  "controlsByteIdenticalToAcceptedBaseline": 8,
+  "allFinalImagesByteIdenticalAfterLifecycleFix": 14,
+  "reportChecksPassed": 11,
+  "artisticJudgment": "defer beauty promotion"
+}

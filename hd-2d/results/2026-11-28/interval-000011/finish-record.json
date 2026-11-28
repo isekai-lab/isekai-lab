@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000011",
+  "operation": {
+    "status": "completed",
+    "summary": "足場側面の案を棄却し、採用版616d8003873f7cd9を維持しました。横・縦で縦筋は減りましたが、平らな多角形の反復が残り、石畳と転石から浮きました。形状ハッシュは両画角で一致し、ルート42件とHD-2D 65件のテストが通過しました。"
+  },
+  "baselineId": "616d8003873f7cd9",
+  "candidateId": "b7b6d04f15794298",
+  "nextAction": "採用版616d8003873f7cd9を基準に、壊れた石壁の既存UVに合わせ、石の中心面と細い目地を個別に描いた切石材を1案作る。横の原寸・縮小で石畳との読み分けを確認し、縦は経路の対照にする。実画像で判定済みの連続未改善は2件。",
+  "owner": "interval-parent",
+  "uncertainty": "固定2画角の原寸と縮小による定性判断。棄却のため新規の街・森対照、UI・人物回帰、実機、独立採点は未実施。",
+  "evidence": [
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/index.html",
+      "sha256": "ad52d547aa08f3c9ba8cec633f512f83a95719a49ce2114bb82b8180aa2edad7"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/report.md",
+      "sha256": "23d460107e17ac58483609f8b6768466780c1542681045b68ea3062cd653392e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/loop-review.json",
+      "sha256": "739cfbc16b8c84f7a039d4bfc94527c2b5896a9c77f80369282cb5bca6e6c2f1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/research.json",
+      "sha256": "ea356e1721e83a358e8d406675bc38db08f9648d4c3956e3abd9a2f5dd4d999b"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/research-next.json",
+      "sha256": "c8feef434ddd69a1839aad08adcae061d02a080ad6803c9dd9c5bf808cd49db4"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/plan.json",
+      "sha256": "8357df2faaae3aec2f97c7f68a6b1211505d3db730f429076beada71fe0546ba"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/frozen-inputs.json",
+      "sha256": "776a0efd22c7c65344dd318ef8761f46e5103db77793c0a5ae198c3a49af4c78"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/comparison.json",
+      "sha256": "5f3b6f07c4b6ffe2bd950bde1662c293b5844c24ee6b6ce6cd9c8e8700bdb0f2"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/art-review.json",
+      "sha256": "41d7e635377271cad6a0429519905cc7edcbc0e599dee5d8988661ddffbb3ba6"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/validation.json",
+      "sha256": "0afdd345a76f4b33c19045973cb68ac204456e2cca48a0774d800b76889949c3"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/selection.json",
+      "sha256": "29169594371dff36d63862e0d5a8b27412d8f06412f3e3b1661b92621ed15739"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/dist-drift.json",
+      "sha256": "ce9803388438204952aeb1d517cfa9d17b9a5310830049647ce8e6e954292c27"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/preview-reconciled.json",
+      "sha256": "c8e1c91a754b190b8f5d77621205859f4c6796e8021ca04dadbcf622d2c35f06"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/html-build-identity.json",
+      "sha256": "13ca928b6692eae6a673ef55959db1efb6bb2cd056fda9a218185be7ba476dc1"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate/manifest.json",
+      "sha256": "ffcfd18254329ca91bfbc881de92c5e8aadbff5ba69ff210cbf5fee88363401e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate/cave-standard-landscape.png",
+      "sha256": "bd29b3e8a54a48694d045b1f659bd7f4af358a0961538421894b683b6878c109"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate/cave-light-portrait.png",
+      "sha256": "fcaf2da1968e7329aa163336333b1f6594a7b97462d9cf1170b83780f4cfe55e"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate-crops/ledge-landscape.png",
+      "sha256": "f925151841230887867cbcd09ccb062263281401c6226208309f960b007297bd"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate-crops/route-portrait.png",
+      "sha256": "c5efa62599bfc40ab467444f36eddc086b5dfa47f22e6dac6a35935e766d3e96"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate-crops/small-landscape.png",
+      "sha256": "1c4b8ef56b333beb9d2544e49ed76e0cff6d7bd5464e6278a0fd6484061f3ac2"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/candidate-crops/small-portrait.png",
+      "sha256": "861fd257aedf21cbab489864fd50b7f399426c0a06da72eec7bf422a087a5097"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/variants/pass1/capture/manifest.json",
+      "sha256": "3acdcbb0b8872847b492362da8a1491cab5d3fe8f262edb2fa0fe0f4ce529176"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/implementation/guard-correction-v1.json",
+      "sha256": "f85ead42a956387109f176b914e390cf638a3a905f163fe3df87a0290a57fb41"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/interval-000011/implementation/PROVENANCE-ledge-side-facets-v1.md",
+      "sha256": "24cc45c2914b45f9d81c50d1aaa01ee8e2a3f045b80698e50e7fc6dcecc07cab"
+    }
+  ],
+  "measurement": {
+    "judgment": "reject",
+    "rationale": "横・縦で縦筋を減らしたが、平らな多角形の反復が残り、石畳・転石と粒度がつながらない。",
+    "metrics": {
+      "nativeCaveViews": 2,
+      "geometryInvariant": true,
+      "technicalCorrections": 1,
+      "artTextureRepairs": 0,
+      "rootTestsPassed": 42,
+      "hd2dTestsPassed": 65,
+      "selectedIdentityVerified": true,
+      "visualUnimprovedStreak": 2
+    }
+  }
+}

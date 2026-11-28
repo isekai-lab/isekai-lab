@@ -1,0 +1,12 @@
+{
+  "pass": 1,
+  "decision": "reject-first-pass; bounded repair needed",
+  "observations": [
+    "Upper black void is filled, actor/stair/bridge still visible.",
+    "Broad concentric extruded bands dominate image as terraced retaining walls, not natural continuous cavern.",
+    "Same procedural wall texture repeats symmetrically at oversized scale and clashes with existing scanned rock columns.",
+    "Rear wall comes too close to the actor; deeper shelves/recess are compressed. No convincing ceiling overhang."
+  ],
+  "repairBudgetUsed": 0,
+  "next": "One evidence-directed geometric/material repair; retain concave envelope but break large planar bands into smaller natural geological contour and scanned relief with a deeper inner recess."
+}

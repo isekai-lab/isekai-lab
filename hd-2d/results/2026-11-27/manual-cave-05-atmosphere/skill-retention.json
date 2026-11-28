@@ -1,0 +1,14 @@
+{
+  "decision": "retain canonical skill0.4 unchanged",
+  "skillSha256": "3036b3ab991cb2123fa3e11ec261e73b904144f9d6462b97b21755fbc779945e",
+  "reason": "Current instructions already require composition before detail and inspection of actual map pixels. This run found implementation errors via those checks; no new general skill claim is established.",
+  "observedFailures": [
+    "Near dark material exposed culled shell faces",
+    "Narrow portrait reframing clipped bridge while showing destination",
+    "Declared landscape halfheight was overridden by shared world.bounds clamp",
+    "Native optics chosen without world-distance scale gave unestablished visible blur"
+  ],
+  "localHandoffLesson": "Always compare camera values exported by the actual rendered benchmark, not only environment/config values; check foreground solid volume and both route endpoints in both orientations before finalizing.",
+  "skillEffect": "Helped structure finite alternatives and actual-image rejection; overall art quality and cross-keyword generalization remain unmeasured.",
+  "heldOutValidation": "not performed"
+}

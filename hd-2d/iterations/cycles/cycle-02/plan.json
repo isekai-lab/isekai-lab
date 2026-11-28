@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "cycle-02",
+  "owner": "parent-codex",
+  "question": "Can world-distance UVs remove compressed path detail without harming routes? Apply background-map skill v0.1; skill generalization is unmeasured.",
+  "baseline": "8d4c2320406df1a9; frozen HTML 8a67ba4e20a03974b441fa1ea6834092a02d8c98727be811889469ba280b60f9; fresh baseline six PNGs are identical to loop-01 accepted candidate-02.",
+  "evaluationBasis": "rubric-v1-anchors-v1-preset2-capture1-chrome158-swiftshader-six-static0",
+  "decisionRule": "Parent reviews six actual PNG pairs, independent criteria and blockers, plus scene cost. Adopt local repair only with reduced compression and no new material/route/grounding defect. Missing measurement unknown; no automatic deployment. Full frozen plan: hd-2d/results/2026-11-27/cycle-02/plan.md",
+  "nextAction": "Baseline capture and independent review already complete. Terra implements path-only UV candidate using the frozen skill v0.1; parent captures six candidate views and evaluates once."
+}

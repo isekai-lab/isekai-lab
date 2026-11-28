@@ -1,0 +1,16 @@
+{
+  "scope": "preflight actual landscape only; final portrait/regressions pending",
+  "observations": [
+    "既存法線と標準光で、踏面と蹴上げが分かれ、橋の板・手すりの向きと岩の面・割れ目が明暗で読める。",
+    "岩と歩行面の明るい部分を保って面の暗部が増えており、一様に暗くした変化ではない。",
+    "追加法線マップの差は岩壁の小さな凹凸に限られ、全景での主な差は標準光による形状の陰影。",
+    "無地の初案だけは明るい面が白く寄る。素材あり版の光量は保持し、観察用の無地材だけ中間の無彩色へ一度較正する。"
+  ],
+  "calibration": {
+    "clayDiffuse": "#aaa094 -> #777777",
+    "lighting": "unchanged1.65 directional +.18 hemispheric",
+    "litNormalPixels": "must remain identical to corrected preflight where same capture conditions permit"
+  },
+  "provisionalSelected": "lit; normal also saved for controlled comparison",
+  "notClaimed": "target parity, final cave lighting, all-map normal coverage, independent art score"
+}

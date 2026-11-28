@@ -1,0 +1,69 @@
+{
+  "protectedFiles": [
+    {
+      "path": "hd-2d/src/cave-study/entry.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets.d.ts",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/scripts/build-cave-study.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/scripts/capture-cave-study.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "unchanged": true
+    }
+  ],
+  "captureConditions": [
+    {
+      "orientation": "landscape",
+      "sameCameraAndViewport": true
+    },
+    {
+      "orientation": "portrait",
+      "sameCameraAndViewport": true
+    }
+  ],
+  "nonFloorPixelSamples": [
+    {
+      "name": "left rock interior",
+      "rectangle": [
+        345,
+        140,
+        430,
+        245
+      ],
+      "byteIdenticalPixels": true
+    },
+    {
+      "name": "right rock interior",
+      "rectangle": [
+        970,
+        250,
+        1030,
+        365
+      ],
+      "byteIdenticalPixels": true
+    },
+    {
+      "name": "crystal interior",
+      "rectangle": [
+        775,
+        140,
+        795,
+        215
+      ],
+      "byteIdenticalPixels": true
+    }
+  ],
+  "bridgeSampleLimitation": "pixel-sampling-note.json",
+  "sourceDiffReview": "Only floor image import, floor-only UV helper/calls and ground texture/material/tint changed. All geometry, lights, camera and other materials unchanged.",
+  "floorMapping": "world x,z /4, texture scale1; nearest sampling mirrored wrap; diffuse tint#a5b1aa"
+}

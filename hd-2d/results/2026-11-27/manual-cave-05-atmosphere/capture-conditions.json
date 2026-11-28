@@ -1,0 +1,84 @@
+{
+  "baselineFinal": [
+    {
+      "view": "cave-standard-landscape",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": false
+      },
+      "caveCameraChangeAuthorized": true
+    },
+    {
+      "view": "cave-light-portrait",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": false
+      },
+      "caveCameraChangeAuthorized": true
+    },
+    {
+      "view": "town-standard-landscape",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": true
+      },
+      "caveCameraChangeAuthorized": false
+    },
+    {
+      "view": "town-light-portrait",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": true
+      },
+      "caveCameraChangeAuthorized": false
+    },
+    {
+      "view": "forest-standard-landscape",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": true
+      },
+      "caveCameraChangeAuthorized": false
+    },
+    {
+      "view": "forest-light-portrait",
+      "equal": {
+        "viewport": true,
+        "settings": true,
+        "time": true,
+        "camera": true
+      },
+      "caveCameraChangeAuthorized": false
+    }
+  ],
+  "options": [
+    {
+      "view": "cave-standard-landscape",
+      "allThreeEqual": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true
+      }
+    },
+    {
+      "view": "cave-light-portrait",
+      "allThreeEqual": {
+        "camera": true,
+        "viewport": true,
+        "settings": true,
+        "time": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "baselineContentId": "974ba74f8e1dd6de",
+  "candidateContentId": "650f036a3c631305",
+  "candidatePatch": "candidate.patch",
+  "files": [
+    {
+      "path": "hd-2d/scripts/continuous-iterate.mjs",
+      "sha256": "3bd1b941948ba13f482bea273f996057a4f220bb7e0d15ee7452ecaa6fef6131"
+    },
+    {
+      "path": "hd-2d/visual-loop/continuous-task.md",
+      "sha256": "f52288967d3ba49322b083690363e1e53b03c3b6af166825a3c2676dceccc997"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "bb95a0e2327a6bf7acbda241f376ad01e2c996288ea80ded37b995cc9b684f30"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "4077b6c384f769d117e4c8bdc96bfee380b4c8ee95e2247847fc77ff49e7314f"
+    }
+  ],
+  "scope": "Hashes above identify evaluated rejected candidate, not the subsequently restored selection.",
+  "selectedContentId": "974ba74f8e1dd6de",
+  "selection": "Restored only the two owned source files from their pre-implementation snapshots after verifying the candidate hashes. Prior cycle02 UV work and all unrelated edits preserved.",
+  "selectedSourceFiles": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ]
+}

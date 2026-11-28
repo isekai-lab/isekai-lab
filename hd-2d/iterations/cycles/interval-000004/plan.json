@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000004",
+  "owner": "cave-policy-parent",
+  "question": "Can one connected rear cavern wall and supported overhanging crown replace the upper blank void and reveal receding shelves under unchanged raw form/material conditions?",
+  "baseline": "Verified1510c7404088c3fc; initial cave-form-depth-01 candidate reused as baseline; first policy interval so previous equals initial.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent actual PNG qualitative review in both orientations. Adopt only if continuous enclosing rock and depth visibly improve without floating/exposed panels, copied-stack dominance, unsupported joins, or actor/stair/bridge occlusion; raw settings/cameras unchanged; six final views, four noncave controls pixel-identical, repository build/test/typecheck and HD2D checks pass. Maximum two evidence-directed repairs; otherwise reject/defer; no independent reviewer or scores.",
+  "nextAction": "Implement one connected rear enclosure and supported crown, then capture cave landscape and portrait for parent review."
+}

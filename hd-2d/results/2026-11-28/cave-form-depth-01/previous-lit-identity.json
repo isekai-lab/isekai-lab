@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "candidate": "candidate-v11",
+  "decision": "adopted bounded improvement checkpoint; not final Octopath-equivalent art",
+  "contentId": "14655704c38a5efe",
+  "html": {
+    "path": "hd-2d/results/2026-11-28/cave-octopath-study/candidate-v11/maps.html",
+    "bytes": 25054795,
+    "sha256": "1ffa15dcd90b0c32ea26ce6594c29c8b71e69ff7c1e83354c1ff9e7a2e7a7207"
+  },
+  "capture": {
+    "manifest": "hd-2d/results/2026-11-28/cave-octopath-study/candidate-v11/native-capture/manifest.json",
+    "executionStatus": "success",
+    "conditions": [
+      {
+        "mapId": "cave",
+        "orientation": "landscape",
+        "quality": "standard",
+        "viewport": [
+          1280,
+          720
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "cave-standard-landscape.png",
+        "report": "cave-standard-landscape.json"
+      },
+      {
+        "mapId": "cave",
+        "orientation": "portrait",
+        "quality": "light",
+        "viewport": [
+          393,
+          852
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "cave-light-portrait.png",
+        "report": "cave-light-portrait.json"
+      },
+      {
+        "mapId": "town",
+        "orientation": "landscape",
+        "quality": "standard",
+        "viewport": [
+          1280,
+          720
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "town-standard-landscape.png",
+        "report": "town-standard-landscape.json"
+      },
+      {
+        "mapId": "town",
+        "orientation": "portrait",
+        "quality": "light",
+        "viewport": [
+          393,
+          852
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "town-light-portrait.png",
+        "report": "town-light-portrait.json"
+      },
+      {
+        "mapId": "forest",
+        "orientation": "landscape",
+        "quality": "standard",
+        "viewport": [
+          1280,
+          720
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "forest-standard-landscape.png",
+        "report": "forest-standard-landscape.json"
+      },
+      {
+        "mapId": "forest",
+        "orientation": "portrait",
+        "quality": "light",
+        "viewport": [
+          393,
+          852
+        ],
+        "dpr": 1,
+        "contentId": "14655704c38a5efe",
+        "image": "forest-light-portrait.png",
+        "report": "forest-light-portrait.json"
+      }
+    ]
+  },
+  "frozenRoot": "hd-2d/results/2026-11-28/cave-octopath-study/candidate-v11/source",
+  "counts": {
+    "build-input": 1,
+    "importer": 1,
+    "runtime-source": 8,
+    "test": 1,
+    "total": 11
+  },
+  "totalFrozenBytes": 1408287,
+  "files": [
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "category": "build-input",
+      "bytes": 2444,
+      "sha256": "b7671e17d3fa58f891d5e471a6b10452f32011315ebaf386d73a6ac53fda78db"
+    },
+    {
+      "path": "hd-2d/scripts/import-cave-rock.mjs",
+      "category": "importer",
+      "bytes": 3723,
+      "sha256": "e9c5602846e427314bc1a580873f6a0f9711b9fa7a03af168de538d45c5e6da8"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "category": "runtime-source",
+      "bytes": 26110,
+      "sha256": "932b275f3835ee757f312583ec3b9aa6477ae24f2ee99fa9568c80a922434007"
+    },
+    {
+      "path": "hd-2d/src/maps/assets.d.ts",
+      "category": "runtime-source",
+      "bytes": 70,
+      "sha256": "27199f8e0664677a003d177b385de4cb251a408e90c75fdb8dbdf3b860a114ad"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-geology.ts",
+      "category": "runtime-source",
+      "bytes": 8028,
+      "sha256": "521d95b33939499bc61e6c8f7a5d06d6cfaab1d32128743d5651e744beec8d7e"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "category": "runtime-source",
+      "bytes": 10094,
+      "sha256": "852b50b1cfe07811b43a2a2199e590736de89d7fb4c0c573a97736c0ae5cf4b4"
+    },
+    {
+      "path": "hd-2d/src/maps/generated/rock-face-01-data.ts",
+      "category": "runtime-source",
+      "bytes": 1284302,
+      "sha256": "d1d7b81274bc66d2983859daefe88bc28ed17260feb57e901cf9a26def013f31"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "category": "runtime-source",
+      "bytes": 18483,
+      "sha256": "cd846d911fb4c57de78fe1b11e6b58f1d2e867b807a1531422f458e727df1d09"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "category": "runtime-source",
+      "bytes": 6479,
+      "sha256": "1a8567b52e59de75556abd227d99a1c16ddb76920c53fa2c6d172255b43fac18"
+    },
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "category": "runtime-source",
+      "bytes": 46222,
+      "sha256": "91b047b715ec77809f5da1b8fe1ec6a38c20d3e082416e45ec7dbfa7b9f53e48"
+    },
+    {
+      "path": "hd-2d/tests/cave-winding.test.ts",
+      "category": "test",
+      "bytes": 2332,
+      "sha256": "e2c6ff662f20d5a6c9cf97a488ff4e9d3c95a3d2fe9d6f84f8738174bbd9c86f"
+    }
+  ],
+  "assetReferences": [
+    {
+      "path": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+      "bytes": 1565576,
+      "sha256": "08d8771b1463d11afb8d7a7d4c836c6f0186215802adad4bd39c80f3a7d6d956"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "bytes": 1323888,
+      "sha256": "b0811c07e3d3a8d8872530dc11d5193f1e6b9c37cd679ab5d964de0cec93cab7"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+      "bytes": 1566880,
+      "sha256": "ce24fde929f4280f5c22d983d0764c409160ea06208a503d5181b3bb4169b1c3"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "bytes": 2362033,
+      "sha256": "182699c91aea865fd82da85e8679c3dd3e210bc78b89e8a2510c4082e8574a67"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-limestone-albedo-v1.png",
+      "bytes": 3114581,
+      "sha256": "9eee218a078d4837ecde5f2a12458c74da4d0ab14fa0abeab01aaa4184dc7ae3"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-scale-traveler-v1.png",
+      "bytes": 534659,
+      "sha256": "1731ecc464f9f59fa508c6e8f663518574f03d34e2dc4f942aad5aba6031bbe3"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/LICENSE.txt",
+      "bytes": 593,
+      "sha256": "6598ceae974ac83772a373278cab8b2fc2310bb1940ed2573c5e59b97edb411b"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.bin",
+      "bytes": 476436,
+      "sha256": "873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.gltf",
+      "bytes": 2793,
+      "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_arm_1k.jpg",
+      "bytes": 693610,
+      "sha256": "59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_diff_1k.jpg",
+      "bytes": 853749,
+      "sha256": "41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+      "bytes": 1023400,
+      "sha256": "9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97"
+    }
+  ],
+  "buildAndProvenanceReferences": [
+    {
+      "path": "hd-2d/LICENSES.md",
+      "bytes": 2883,
+      "sha256": "cf6c595abbedd5a998af9e0ec2f319b69c3c7106e1b653b53929e933e8bd1cb8"
+    },
+    {
+      "path": "hd-2d/tsconfig.json",
+      "bytes": 190,
+      "sha256": "94921c3378ed12fff8556bcfce4ade4fe4f22661e75dd1a0f65cb20a0dc447b1"
+    },
+    {
+      "path": "package.json",
+      "bytes": 3018,
+      "sha256": "dae878a3ba66cc1315d91224041cf4a7cbe536bfbaa0a30e94fd2db420401e46"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 140757,
+      "sha256": "e9763ba1499b22810d6ef591fdc62c1ad6a49080cb31f550e29628c23e0d3765"
+    },
+    {
+      "path": "hd-2d/results/2026-11-28/cave-octopath-study/capture-native.mjs",
+      "bytes": 11249,
+      "sha256": "8218287a595befc0904c70ec83302b5482a2ffe149096dcd141af3199ab0449c"
+    }
+  ],
+  "validationBeforeFreeze": [
+    {
+      "command": "npm run hd2d:typecheck",
+      "result": "pass"
+    },
+    {
+      "command": "npm run hd2d:test",
+      "result": "pass",
+      "tests": 49,
+      "failures": 0
+    },
+    {
+      "command": "npm run hd2d:build",
+      "result": "pass",
+      "pages": [
+        "index",
+        "maps",
+        "characters"
+      ]
+    },
+    {
+      "check": "full-build maps content ID equals captured content ID",
+      "result": "pass",
+      "contentId": "14655704c38a5efe"
+    },
+    {
+      "check": "hd-2d/dist/maps.html byte-equals hd-2d/dist/cave-final-probe.html",
+      "result": "pass"
+    }
+  ],
+  "knownArtLimits": [
+    "The route masonry remains flatter and more regular than the authored cliff modules.",
+    "Repeated seams remain visible across some instanced rock faces.",
+    "The light hierarchy remains a bounded normal-view finish, not an Octopath-equivalent final lighting pass."
+  ]
+}

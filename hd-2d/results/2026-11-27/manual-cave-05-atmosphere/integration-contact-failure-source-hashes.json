@@ -1,0 +1,31 @@
+{
+  "contentId": "cde5951040019ef3",
+  "htmlSha256": "eba122b970a8822617109c77057cd9110083fce8617af076a913e113a0bdc7fa",
+  "htmlBytes": 13487177,
+  "sources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "c83412faf3ae651648f427eb65f1fca7c78f5b2c7e52860570c5c56c88cf36ba"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "db2564751706bc10670ece3821b8c554c9105b02552aece01a8b05fbecb043a0"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "b0a657f6bd5479e88f3070682d461ebbaa82edabf776d8f665d8752355b497dc"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "3808aff4fc411c83b6ab47572d32051cd1f9f100a822fe152870131b8d3b5c81"
+    },
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "sha256": "e9ed0b763b827f724ab8e7888a18f294e0602585751412ce170619682d8da61c"
+    },
+    {
+      "path": "hd-2d/src/maps/cave-atmosphere.ts",
+      "sha256": "36160f05215ebb1c9480220db3270c59e51be42a9ffe3c4aeef8464cad45ecd9"
+    }
+  ]
+}

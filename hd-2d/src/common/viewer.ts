@@ -8,22 +8,153 @@ import {
     DirectionalLight,
     Engine,
     HemisphericLight,
+    Material,
+    Mesh,
+    MeshBuilder,
     Plane,
     Scene,
     SceneInstrumentation,
     ShadowGenerator,
+    StandardMaterial,
+    Texture,
+    TransformNode,
     Vector3,
 } from "@babylonjs/core";
 import { defaultSettings, type MapId, type ViewerSettings } from "../contracts/index.ts";
 import { maps } from "../maps/definitions.ts";
 import { createWorld, type WorldHandle } from "../maps/world.ts";
+import type { CaveImageAssets } from "../maps/materials.ts";
+import { applyCaveSurfaceMaterials } from "../maps/cave-surface-materials.ts";
+import { applyCaveSurfaceStudy, type CaveNormalMapCoverage, type CaveSurfaceStudyMode } from "../maps/cave-normal-study.ts";
+import type { CaveFloorReliefCoverage, CaveFloorStudyMode } from "../maps/cave-floor-relief.ts";
+import caveFloorAlbedoUrl from "../cave-study/assets/cave-floor-albedo-v1.png";
+import slateAlbedoUrl from "../cave-study/assets/slate-albedo-v1.png";
+import wornStepStoneAlbedoUrl from "../cave-study/assets/worn-step-stone-albedo-v1.png";
+import caveGeologyFloorUrl from "../maps/assets/cave-ground-albedo-v1.png";
+import caveGeologyCliffUrl from "../maps/assets/cave-limestone-albedo-v1.png";
+import caveScaleTravelerUrl from "../maps/assets/cave-scale-traveler-v1.png";
+import rockFaceDiffuseUrl from "../maps/assets/polyhaven-rock-face-01/textures/rock_face_01_diff_1k.jpg";
+import rockFaceNormalUrl from "../maps/assets/polyhaven-rock-face-01/textures/rock_face_01_nor_gl_1k.jpg";
+import boulderDiffuseUrl from "../maps/assets/polyhaven-boulder-01/textures/boulder_01_diff_1k.jpg";
 import { createCharacterFixture } from "../characters/visual.ts";
 import { createCharacterController } from "../characters/controller.ts";
 import { createWalkCourseWorld } from "../fixtures/walk-course-visual.ts";
 import { abortBenchmark, beginBenchmark, benchmarkPercentiles, BENCHMARK_PRESET_VERSION, BENCHMARK_SCHEMA_VERSION, captureBenchmark, markBenchmarkReady, type BenchmarkState } from "./benchmark.ts";
 import { benchmarkPreset, normalizeSettings } from "./settings.ts";
+import { guardCaveMaterialBinding, type CaveGeometryInvariantProof } from "./cave-geometry-invariant.ts";
 type Page = "index" | "maps" | "characters";
+const caveImageAssets = {
+    floor: caveFloorAlbedoUrl,
+    slate: slateAlbedoUrl,
+    steps: wornStepStoneAlbedoUrl,
+    geologyFloor: caveGeologyFloorUrl,
+    geologyCliff: caveGeologyCliffUrl,
+    rockFaceDiffuse: rockFaceDiffuseUrl,
+    rockFaceNormal: rockFaceNormalUrl,
+    boulderDiffuse: boulderDiffuseUrl,
+} satisfies CaveImageAssets;
 const byId = <T extends HTMLElement>(name: string): T => document.getElementById(name) as T;
+const caveUnlitStatus = "準備完了 · 洞窟（素材と形のみ）";
+const caveStudyStatus: Readonly<Record<CaveSurfaceStudyMode, string>> = {
+    clay: "準備完了 · 洞窟表面比較（clay: 固定標準光）",
+    lit: "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光）",
+    normal: "準備完了 · 洞窟表面比較（normal: Rock Face 法線＋固定標準光）",
+};
+const caveStudyLighting = Object.freeze({
+    direction: [-.48, -1, .3] as const,
+    directionalIntensity: 1.65,
+    directionalColor: "#fff0cc",
+    hemisphericIntensity: .18,
+    hemisphericColor: "#b7d0d0",
+    hemisphericGroundColor: "#40535a",
+});
+
+export function applyCaveUnlitMaterials(world: WorldHandle): () => void {
+    const guarded = guardCaveMaterialBinding(world.root, () => applyCaveSurfaceMaterials(world));
+    const disposeSurfaceMaterials = guarded.value;
+    const metadata = world.root.metadata && typeof world.root.metadata === "object" ? world.root.metadata : {};
+    world.root.metadata = { ...metadata, caveGeometryInvariant: guarded.proof };
+    // Keep the authored diffuse/albedo UV and alpha source intact, exactly once.
+    // Normal/AO/lightmap/specular/reflection contributions are excluded here.
+    const materials = new Set<Material>();
+    for (const mesh of world.root.getChildMeshes(false)) {
+        mesh.receiveShadows = false;
+        if (mesh.material)
+            materials.add(mesh.material);
+    }
+    for (const material of materials) {
+        if (!(material instanceof StandardMaterial))
+            continue;
+        material.disableLighting = true;
+        material.emissiveTexture = null;
+        material.emissiveColor = material.diffuseColor.clone();
+        material.useEmissiveAsIllumination = false;
+        material.linkEmissiveWithDiffuse = false;
+        material.ambientColor = Color3.Black();
+        material.ambientTexture = null;
+        material.lightmapTexture = null;
+        material.bumpTexture = null;
+        material.reflectionTexture = null;
+        material.specularColor = Color3.Black();
+        material.specularPower = 0;
+    }
+    return disposeSurfaceMaterials;
+}
+function applyCaveScaleTraveler(scene: Scene, root: TransformNode): () => void {
+    // The standard map only needs an actor-relative scale cue. Keep the walk
+    // controller/root and replace its yellow proxy meshes with one paper-like
+    // alpha-tested plane; this does not touch the character comparison systems.
+    for (const mesh of root.getChildMeshes(false))
+        mesh.setEnabled(false);
+    const texture = new Texture(caveScaleTravelerUrl, scene, false, true, Texture.TRILINEAR_SAMPLINGMODE);
+    texture.name = "cave-scale-traveler-crop";
+    texture.uOffset = 387 / 1254;
+    texture.uScale = 480 / 1254;
+    texture.vOffset = (1254 - 1086) / 1254;
+    texture.vScale = 925 / 1254;
+    texture.hasAlpha = true;
+    const material = new StandardMaterial("cave-scale-traveler-material", scene);
+    material.diffuseTexture = texture;
+    material.useAlphaFromDiffuseTexture = true;
+    material.transparencyMode = Material.MATERIAL_ALPHATEST;
+    material.alphaCutOff = .2;
+    material.diffuseColor = Color3.FromHexString("#5d5751");
+    material.emissiveTexture = texture;
+    material.emissiveColor = Color3.FromHexString("#968c82");
+    material.specularColor = Color3.Black();
+    material.ambientColor = Color3.FromHexString("#777067");
+    material.backFaceCulling = false;
+    const plane = MeshBuilder.CreatePlane("cave-scale-traveler", { width: .56, height: 1.08 }, scene);
+    plane.parent = root;
+    plane.position.y = .54;
+    plane.billboardMode = Mesh.BILLBOARDMODE_Y;
+    plane.material = material;
+    plane.isPickable = false;
+    return () => material.dispose(true, true);
+}
+function initialMapId(page: Page): MapId {
+    if (page === "characters")
+        return defaultSettings.mapId;
+    const requested = new URLSearchParams(location.search).get("map");
+    return requested === "town" || requested === "forest" || requested === "cave" ? requested : defaultSettings.mapId;
+}
+function caveSurfaceStudy(page: Page, mapId: MapId): CaveSurfaceStudyMode | undefined {
+    if (page === "characters" || mapId !== "cave") return undefined;
+    const requested = new URLSearchParams(location.search).get("surfaceStudy");
+    return requested === "clay" || requested === "lit" || requested === "normal" ? requested : undefined;
+}
+function caveFloorStudy(page: Page, mapId: MapId): CaveFloorStudyMode | undefined {
+    // Floor comparison is deliberately nested under the fixed-lit cave stage;
+    // all raw, unlit, clay, and legacy normal diagnostics remain unchanged.
+    if (caveSurfaceStudy(page, mapId) !== "lit") return undefined;
+    const requested = new URLSearchParams(location.search).get("floorStudy");
+    return requested === "color" || requested === "normal" || requested === "parallax" || requested === "palette" ? requested : undefined;
+}
+function caveStatus(page: Page, mapId: MapId): string {
+    const study = caveSurfaceStudy(page, mapId);
+    const floor = caveFloorStudy(page, mapId);
+    return study ? `${caveStudyStatus[study]}${study === "lit" ? ` · floor: ${floor ?? "off"}` : ""}` : caveUnlitStatus;
+}
 function download(blob: Blob, name: string): void { const url = URL.createObjectURL(blob); const anchor = document.createElement("a"); anchor.href = url; anchor.download = name; anchor.click(); URL.revokeObjectURL(url); }
 function downloadUrl(url: string, name: string): void {
     const anchor = document.createElement("a");
@@ -37,7 +168,7 @@ export function startViewer(page: Page): void {
     const live = byId<HTMLOutputElement>("live-fps");
     const summary = byId<HTMLOutputElement>("benchmark-summary");
     const controls = byId<HTMLElement>("controls");
-    let settings: ViewerSettings = { ...defaultSettings };
+    let settings: ViewerSettings = { ...defaultSettings, mapId: initialMapId(page) };
     let engine: Engine;
     let scene: Scene;
     let world: WorldHandle;
@@ -48,6 +179,10 @@ export function startViewer(page: Page): void {
     let shadows: ShadowGenerator | undefined;
     let instrumentation: SceneInstrumentation;
     let actor: ReturnType<typeof createCharacterFixture> | undefined;
+    let disposeCaveActorVisual: (() => void) | undefined;
+    let disposeCaveSurfaceMaterials: (() => void) | undefined;
+    let caveNormalMapCoverage: CaveNormalMapCoverage | undefined;
+    let caveFloorRelief: CaveFloorReliefCoverage | undefined;
     let controller: ReturnType<typeof createCharacterController> | undefined;
     let benchmark: BenchmarkState | undefined;
     let report: Record<string, unknown> | undefined;
@@ -89,8 +224,12 @@ export function startViewer(page: Page): void {
         });
         for (const key of ["dusk", "lightweight", "shadows", "effects", "paused"] as const) {
             const input = document.querySelector<HTMLInputElement>(`[data-setting="${key}"]`);
-            if (input)
-                input.checked = settings[key];
+            if (!input)
+                continue;
+            const disabledForCave = page !== "characters" && settings.mapId === "cave" && ["dusk", "shadows", "effects"].includes(key);
+            input.disabled = disabledForCave;
+            input.checked = disabledForCave ? false : settings[key];
+            input.closest("label")?.toggleAttribute("data-cave-unlit-disabled", disabledForCave);
         }
         byId<HTMLInputElement>("zoom").value = String(settings.zoom);
         byId<HTMLInputElement>("yaw").value = String(settings.yaw);
@@ -98,13 +237,23 @@ export function startViewer(page: Page): void {
     const applyCamera = () => {
         const aspect = Math.max(1, engine.getRenderWidth()) / Math.max(1, engine.getRenderHeight());
         const environment = page === "characters" ? undefined : maps[settings.mapId].environment;
+        const cavePortrait = environment?.palette === "cave" && aspect < 1;
+        const caveLandscape = environment?.palette === "cave" && aspect >= 1;
         const desiredHalfHeight = (environment?.orthoHalfHeight ?? 10) / settings.zoom;
-        const portraitWidth = (environment?.portraitHalfWidth ?? world.bounds) / settings.zoom;
-        const halfWidth = aspect < 1 ? portraitWidth : Math.max(world.bounds / settings.zoom, desiredHalfHeight * aspect);
-        camera.alpha = (environment?.cameraYaw ?? -Math.PI / 4) + settings.yaw;
+        const portraitWidth = ((cavePortrait ? 4.8 : environment?.portraitHalfWidth) ?? world.bounds) / settings.zoom;
+        // The cave composition deliberately crops its size-14 simulation bounds.
+        // Other maps keep the legacy bounds clamp unchanged.
+        const halfWidth = aspect < 1
+            ? portraitWidth
+            : caveLandscape
+                ? desiredHalfHeight * aspect
+                : Math.max(world.bounds / settings.zoom, desiredHalfHeight * aspect);
+        // Portrait turns the cave route into a vertical journey: bridge → warm stair → raised threshold.
+        // This keeps both ends in frame without widening into another empty stage band.
+        camera.alpha = (cavePortrait ? -.72 : environment?.cameraYaw ?? -Math.PI / 4) + settings.yaw;
         camera.beta = environment?.cameraBeta ?? 1.02;
         camera.radius = 30;
-        camera.setTarget(world.target);
+        camera.setTarget(cavePortrait ? new Vector3(-.4, 1.2, 1.35) : world.target);
         camera.orthoLeft = -halfWidth;
         camera.orthoRight = halfWidth;
         camera.orthoTop = halfWidth / aspect;
@@ -113,39 +262,104 @@ export function startViewer(page: Page): void {
     const applyRendering = () => {
         const environment = page === "characters" ? undefined : maps[settings.mapId].environment;
         const cave = environment?.palette === "cave";
-        sun.direction.set(settings.dusk ? -.78 : -.48, settings.dusk ? -.58 : -1, settings.dusk ? .22 : .3);
-        sun.intensity = settings.dusk ? 1.22 : environment?.sunIntensity ?? 1.55;
-        sun.diffuse = Color3.FromHexString(settings.dusk ? "#ef9d68" : environment?.sunColor ?? "#fff0cc");
-        sky.intensity = settings.dusk ? .46 : environment?.skyIntensity ?? .68;
-        sky.diffuse = Color3.FromHexString(settings.dusk ? "#7890b5" : environment?.skyColor ?? "#b7d0d0");
-        sky.groundColor = Color3.FromHexString(settings.dusk ? "#26354e" : environment?.groundColor ?? "#40535a");
-        scene.clearColor = Color4.FromHexString(cave ? "#101722ff" : settings.dusk ? "#17283cff" : `${environment?.fogColor ?? "#8aa1a8"}ff`);
+        const caveDiagnostic = cave && page !== "characters";
+        const study = caveSurfaceStudy(page, settings.mapId);
+        const unlitCave = caveDiagnostic && !study;
+        if (caveDiagnostic) {
+            sun.direction.set(...caveStudyLighting.direction);
+            sun.intensity = study ? caveStudyLighting.directionalIntensity : 0;
+            sun.diffuse = Color3.FromHexString(caveStudyLighting.directionalColor);
+            sky.intensity = study ? caveStudyLighting.hemisphericIntensity : 0;
+            sky.diffuse = Color3.FromHexString(caveStudyLighting.hemisphericColor);
+            sky.groundColor = Color3.FromHexString(caveStudyLighting.hemisphericGroundColor);
+        }
+        else {
+            sun.direction.set(settings.dusk ? -.78 : -.48, settings.dusk ? -.58 : -1, settings.dusk ? .22 : .3);
+            sun.intensity = settings.dusk ? 1.22 : environment?.sunIntensity ?? 1.55;
+            sun.diffuse = Color3.FromHexString(settings.dusk ? "#ef9d68" : environment?.sunColor ?? "#fff0cc");
+            sky.intensity = settings.dusk ? .46 : environment?.skyIntensity ?? .68;
+            sky.diffuse = Color3.FromHexString(settings.dusk ? "#7890b5" : environment?.skyColor ?? "#b7d0d0");
+            sky.groundColor = Color3.FromHexString(settings.dusk ? "#26354e" : environment?.groundColor ?? "#40535a");
+        }
+        scene.clearColor = Color4.FromHexString(cave ? "#171719ff" : settings.dusk ? "#17283cff" : `${environment?.fogColor ?? "#8aa1a8"}ff`);
         scene.fogColor = Color3.FromHexString(settings.dusk ? "#5f7184" : environment?.fogColor ?? "#8aa1a8");
         scene.ambientColor = Color3.FromHexString(settings.dusk ? "#263653" : environment?.ambientColor ?? "#6c7f80");
-        scene.fogDensity = settings.effects ? environment?.fogDensity ?? .008 : 0;
-        scene.shadowsEnabled = settings.shadows;
-        pipeline.bloomEnabled = settings.effects;
-        pipeline.bloomThreshold = .78;
-        pipeline.bloomWeight = .2;
+        scene.fogDensity = caveDiagnostic ? 0 : settings.effects ? environment?.fogDensity ?? .008 : 0;
+        scene.shadowsEnabled = caveDiagnostic ? false : settings.shadows;
+        pipeline.bloomEnabled = caveDiagnostic ? false : settings.effects;
+        // The cave lantern uses a small HDR emissive core. Give it a restrained
+        // cave-local halo while preserving the established town/forest finish.
+        pipeline.bloomThreshold = cave ? .82 : .78;
+        pipeline.bloomWeight = cave ? .26 : .2;
         pipeline.bloomKernel = settings.lightweight ? 24 : 40;
-        pipeline.samples = settings.lightweight ? 1 : 2;
-        pipeline.fxaaEnabled = !settings.lightweight;
-        scene.imageProcessingConfiguration.contrast = settings.effects ? 1.12 : 1;
-        scene.imageProcessingConfiguration.exposure = settings.dusk ? .92 : 1.02;
-        scene.imageProcessingConfiguration.vignetteEnabled = settings.effects;
+        pipeline.samples = caveDiagnostic || settings.lightweight ? 1 : 2;
+        pipeline.fxaaEnabled = caveDiagnostic ? false : !settings.lightweight;
+        pipeline.depthOfFieldEnabled = false;
+        scene.imageProcessingConfiguration.isEnabled = !caveDiagnostic;
+        scene.imageProcessingConfiguration.contrast = caveDiagnostic ? 1 : settings.effects ? 1.12 : 1;
+        scene.imageProcessingConfiguration.exposure = caveDiagnostic ? 1 : settings.dusk ? .92 : 1.02;
+        scene.imageProcessingConfiguration.vignetteEnabled = caveDiagnostic ? false : settings.effects;
         scene.imageProcessingConfiguration.vignetteWeight = 1.4;
-        scene.imageProcessingConfiguration.vignetteColor = Color4.FromHexString(settings.dusk ? "#10182bff" : "#2b3c40ff");
-        shadows?.setDarkness(settings.dusk ? .46 : .32);
+        scene.imageProcessingConfiguration.vignetteColor = Color4.FromHexString(settings.dusk ? "#10182bff" : cave ? "#171417ff" : "#2b3c40ff");
+        if (unlitCave) {
+            for (const light of scene.lights)
+                light.intensity = 0;
+        }
+        else {
+            shadows?.setDarkness(settings.dusk ? .46 : .32);
+        }
     };
     const rebuild = () => {
         cancelBenchmark("マップまたは描画条件が変わりました");
+        disposeCaveActorVisual?.();
+        disposeCaveActorVisual = undefined;
+        disposeCaveSurfaceMaterials?.();
+        disposeCaveSurfaceMaterials = undefined;
+        caveNormalMapCoverage = undefined;
+        caveFloorRelief = undefined;
         actor?.dispose();
         world?.dispose();
         world = page === "characters"
             ? createWalkCourseWorld(scene)
-            : createWorld(scene, maps[settings.mapId], settings.lightweight);
+            : createWorld(scene, maps[settings.mapId], settings.lightweight, caveImageAssets);
+        const caveDiagnostic = page !== "characters" && settings.mapId === "cave";
+        const study = caveSurfaceStudy(page, settings.mapId);
+        const floorStudy = caveFloorStudy(page, settings.mapId);
+        const unlitCave = caveDiagnostic && !study;
+        if (caveDiagnostic) {
+            // The world data still owns its ordinary lantern/crystal lights, but
+            // this diagnostic stage must not retain any of those local lights.
+            for (const light of [...scene.lights]) {
+                if (light !== sun && light !== sky)
+                    light.dispose();
+            }
+        }
         controller = createCharacterController(world.walk);
         actor = createCharacterFixture(scene, world.walk);
+        if (unlitCave) {
+            disposeCaveSurfaceMaterials = applyCaveUnlitMaterials(world);
+        }
+        else if (study) {
+            const guarded = guardCaveMaterialBinding(world.root, () => applyCaveSurfaceStudy(world, study, floorStudy));
+            disposeCaveSurfaceMaterials = guarded.value.dispose;
+            caveNormalMapCoverage = guarded.value.normalMapCoverage;
+            caveFloorRelief = guarded.value.floorRelief;
+            const metadata = world.root.metadata && typeof world.root.metadata === "object" ? world.root.metadata : {};
+            world.root.metadata = { ...metadata, caveGeometryInvariant: guarded.proof };
+        }
+        if (caveDiagnostic) {
+            for (const mesh of actor.root.getChildMeshes(false))
+                mesh.receiveShadows = false;
+        }
+        if (caveDiagnostic)
+            disposeCaveActorVisual = applyCaveScaleTraveler(scene, actor.root);
+        if (caveDiagnostic) {
+            // The actor remains the same readable unlit sprite in every cave
+            // comparison; only the environment receives the fixed study lights.
+            for (const mesh of actor.root.getChildMeshes(false))
+                if (mesh.material instanceof StandardMaterial)
+                    mesh.material.disableLighting = true;
+        }
         actor.root.position.set(controller.state.x, controller.state.y, controller.state.z);
         animationSeconds = 0;
         pointerTarget = undefined;
@@ -153,17 +367,20 @@ export function startViewer(page: Page): void {
         engine.setHardwareScalingLevel(1 / renderRatio);
         engine.resize();
         shadows?.dispose();
-        shadows = new ShadowGenerator(settings.lightweight ? 512 : 1024, sun);
-        shadows.useBlurExponentialShadowMap = !settings.lightweight;
-        shadows.blurKernel = settings.lightweight ? 4 : 12;
-        for (const mesh of world.shadowCasters)
-            shadows.addShadowCaster(mesh, false);
-        for (const mesh of actor.root.getChildMeshes(false))
-            shadows.addShadowCaster(mesh, false);
+        shadows = undefined;
+        if (!caveDiagnostic) {
+            shadows = new ShadowGenerator(settings.lightweight ? 512 : 1024, sun);
+            shadows.useBlurExponentialShadowMap = !settings.lightweight;
+            shadows.blurKernel = settings.lightweight ? 4 : 12;
+            for (const mesh of world.shadowCasters)
+                shadows.addShadowCaster(mesh, false);
+            for (const mesh of actor.root.getChildMeshes(false))
+                shadows.addShadowCaster(mesh, false);
+        }
         applyCamera();
         applyRendering();
         syncUi();
-        setStatus(page === "characters" ? "準備完了 · 固定歩行コース" : `準備完了 · ${maps[settings.mapId].name}`);
+        setStatus(page === "characters" ? "準備完了 · 固定歩行コース" : caveDiagnostic ? caveStatus(page, settings.mapId) : `準備完了 · ${maps[settings.mapId].name}`);
     };
     const finishBenchmark = () => {
         if (!benchmark || report)
@@ -190,7 +407,25 @@ export function startViewer(page: Page): void {
                 dpr: devicePixelRatio,
                 quality,
             },
-            settings: { ...settings },
+            settings: page !== "characters" && settings.mapId === "cave" ? { ...settings, dusk: false, shadows: false, effects: false } : { ...settings },
+            rendering: page !== "characters" && settings.mapId === "cave"
+                ? (() => {
+                    const study = caveSurfaceStudy(page, settings.mapId);
+                    const floorStudy = caveFloorStudy(page, settings.mapId);
+                    return study
+                        ? {
+                            stage: floorStudy ? `surface-study-${study}-floor-${floorStudy}` : `surface-study-${study}`,
+                            mode: study,
+                            floorStudy: floorStudy ?? "off",
+                            lighting: caveStudyLighting,
+                            normalMapCoverage: caveNormalMapCoverage,
+                            floorRelief: caveFloorRelief,
+                            geometryInvariant: world.root.metadata?.caveGeometryInvariant as CaveGeometryInvariantProof | undefined,
+                            note: "Fixed directional plus hemispheric light; local cave lights, fog, shadows, outlines, postprocessing, bloom, depth of field, and anti-aliasing effects are disabled.",
+                        }
+                        : { stage: "unlit-albedo-form", geometryInvariant: world.root.metadata?.caveGeometryInvariant as CaveGeometryInvariantProof | undefined, note: "素材と形のみ。lighting, shadows, fog, postprocessing, and anti-aliasing effects are disabled; baked source-texture marks remain." };
+                })()
+                : undefined,
             camera: {
                 alpha: camera.alpha,
                 beta: camera.beta,
@@ -386,7 +621,7 @@ export function startViewer(page: Page): void {
         if (matchMedia("(max-width:620px)").matches)
             controls.classList.add("collapsed");
         document.querySelector(".notice")?.remove();
-        setStatus(page === "characters" ? "準備完了 · 固定歩行コース" : `準備完了 · ${maps[settings.mapId].name}`);
+        setStatus(page === "characters" ? "準備完了 · 固定歩行コース" : settings.mapId === "cave" ? caveStatus(page, settings.mapId) : `準備完了 · ${maps[settings.mapId].name}`);
     }
     catch (error) {
         console.error(error);

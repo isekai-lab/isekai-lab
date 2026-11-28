@@ -1,0 +1,26 @@
+{
+  "options": [
+    {
+      "option": "a",
+      "label": "diagonal-aperture",
+      "htmlSha256": "49f39de0bd6bfe871c98a3aa6c5d6b834a6f0a0f883a7ddf7e17bf505aa765bf",
+      "noHazeOrDofPhase": true
+    },
+    {
+      "option": "b",
+      "label": "crossing-island",
+      "htmlSha256": "538a541b4139290166821af3d083838b6b3ecc4d4ac9bc2950f8c1de6802c418",
+      "noHazeOrDofPhase": true
+    },
+    {
+      "option": "c",
+      "label": "s-curve-platform",
+      "htmlSha256": "50d8a75d55c64d22aaa4c86d7249b4d934b532f43d63a655565d23f797cb81fe",
+      "noHazeOrDofPhase": true
+    }
+  ],
+  "chosenBase": "c",
+  "decisionFile": "selection-review.json",
+  "finalRefinementPending": false,
+  "selectedContentId": "59e4cd6962e4c9d5"
+}

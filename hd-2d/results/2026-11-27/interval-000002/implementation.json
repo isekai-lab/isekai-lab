@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000002",
+  "implementer": "terra_worker",
+  "scope": [
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts"
+  ],
+  "implementation": {
+    "world": "Cave placements now instantiate one connected rear sloping enclosure with alternating broad rock planes and asymmetrical left-near/right-far buttresses. The former repeated caveWall placement meshes are suppressed only for the cave map. Stairs, bridge, platforms, route definitions, camera, lights, and all non-cave branches remain unchanged.",
+    "materials": "caveRock now uses restrained small mineral marks at a compatible repeat scale for a quieter chamber floor. caveWall uses sparse broad facet accents intended to be revealed by the new sloped geometry rather than another masonry grid. These materials are used only by cave rendering."
+  },
+  "inputHashes": {
+    "hd-2d/src/maps/world.ts": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5",
+    "hd-2d/src/maps/materials.ts": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+  },
+  "outputHashes": {
+    "hd-2d/src/maps/world.ts": "6ecd617c993b6af628b630851341b0ffb20d24c1c3869ff93cd8b35bc47a1d47",
+    "hd-2d/src/maps/materials.ts": "d30c57ec03ef3dcd0ed494088d6bbf7428ca9c0f7c8570a179f723f13b9514d9"
+  },
+  "validation": [
+    {
+      "command": "npm run hd2d:typecheck",
+      "result": "passed"
+    },
+    {
+      "command": "npm run hd2d:test",
+      "result": "passed (42 tests); emitted only pre-existing Node localstorage-file warnings"
+    },
+    {
+      "command": "git diff --check -- hd-2d/src/maps/world.ts hd-2d/src/maps/materials.ts",
+      "result": "passed"
+    }
+  ],
+  "notRun": [
+    "Build and fixed six-view capture are owned by the parent.",
+    "No independent aesthetic evaluation was performed by the implementer."
+  ],
+  "unresolved": "Rendered composition, actor visibility, and town/forest pixel identity require the parent-owned fixed capture and review."
+}

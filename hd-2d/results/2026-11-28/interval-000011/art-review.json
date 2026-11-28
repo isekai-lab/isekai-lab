@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-11-28T08:47:34.960785+00:00",
+  "candidateContentId": "b7b6d04f15794298",
+  "decision": "reject",
+  "stage": "unlit-albedo-form",
+  "observations": [
+    "横の左足場と橋の両岸、縦の人物直下で細い縦筋は消えた。足場の上端と経路は両画角で追える。",
+    "横の左足場と縦の通路の側面では、輪郭のはっきりした広い多角形が石畳や転石の粒度から浮く。割れ目の情報は原寸でも弱く、縮小では多角形の反復が残る。",
+    "固定参考画の足場には大小の岩片と欠け、細かい面のつながりが見える。候補は面の内側がほぼ均一で、岩肌のまとまりと粒度の共通性が採用版より弱い。"
+  ],
+  "priorProposalCaptured": false,
+  "technicalCorrectionsUsed": 1,
+  "textureArtRepairs": 0,
+  "reviewer": "Parent qualitative actual PNG inspection",
+  "nativeImages": [
+    "cave-standard-landscape.png",
+    "cave-light-portrait.png"
+  ],
+  "scaledImageWidths": [
+    384,
+    168
+  ],
+  "noOrdinalScore": true
+}

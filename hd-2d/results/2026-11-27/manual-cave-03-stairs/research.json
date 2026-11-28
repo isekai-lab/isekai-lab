@@ -1,0 +1,19 @@
+{
+  "accessDate": "2026-11-27 JST",
+  "queries": [
+    "site.ichi-up.net \u77f3 \u968e\u6bb5 \u63cf\u304d\u65b9 \u8cea\u611f \u6b20\u3051",
+    "site.tips.clip-studio.com/ja-jp \u968e\u6bb5 \u63cf\u304d\u8fbc\u307f \u673d\u3061\u679c\u3066\u305f"
+  ],
+  "selectedSource": "https://howto.clip-studio.com/library/page/view/clipstudiopaint_making_toichi_008",
+  "sourceType": "Japanese artist Toichi original making-of, CELSYS official",
+  "observed": "Adds irregularity to stair surfaces to convey worn age, integrates color and light at scene scale.",
+  "adaptation": "Test shallow surface wear through original stone albedo on existing treads, risers and landing; geometry intentionally fixed in this stage.",
+  "supportingSource": "https://ichi-up.net/2016/171",
+  "supportingSourceDecision": "Perspective tutorial opened; existing stair geometry is frozen, so no perspective change adopted.",
+  "negativeFindings": [
+    "Search returned paid brushes and localized community tutorials; no assets downloaded",
+    "No new UV algorithm found; face/normal-based physical UV mapping is project adaptation",
+    "Texture wear cannot establish actual chipped silhouette; geometry remains angular and this limit is retained"
+  ],
+  "characterTransfer": "Keep construction and scene basis stable; change one material family and inspect small-view readability."
+}

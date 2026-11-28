@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "manual-cave-05-atmosphere",
+  "owner": "manual-art-parent",
+  "status": "completed",
+  "mapIds": [
+    "cave"
+  ],
+  "reviewPage": "hd-2d/results/2026-11-27/manual-cave-05-atmosphere/index.html",
+  "question": "Can dark foreground framing, readable warm walking band and a partly hidden cool destination create fear plus curiosity in the actual cave map?",
+  "brief": "An abandoned damp subterranean passage: dark cropped near rock, small warm safe walking band, a faint unnatural light beyond a partly hidden threshold, distant low-contrast enclosure. Dense wet rock detail only on lit focal planes.",
+  "input": "User approved prior three-stage plan, with supplied Octopath image as appreciation reference only, never copied as asset or layout.",
+  "baselineContentId": "77dd1fd53328b654",
+  "evaluationBasis": "manual-cave05-composition-v1-three-options-new-cave-camera-preset2-static0; no cross-series ordinal score",
+  "decisionRule": "Parent inspect landscape and portrait actual map images for all three options; select visible enclosure/depth and emotional focal hierarchy with readable actor/bridge/stairs/landing. Reject blocking occlusion, floating/unsupported structures, black route, neon water. Finite atmosphere/detail refinement then full6 regressions, all noncave pixels same, nav stable, build/tests/typecheck and offline browser checks. No claim of benchmark parity.",
+  "stages": [
+    "Freeze approved actual map and fresh baseline6",
+    "Three actual-map composition/light alternatives at shared new cave camera",
+    "Parent selection before haze/DoF/selective finish",
+    "Actual final6 captures and operational verification",
+    "Offline actual map comparison/report and final source checkpoint"
+  ],
+  "allowedFiles": [
+    "hd-2d/src/maps/world.ts",
+    "hd-2d/src/maps/materials.ts",
+    "hd-2d/src/maps/definitions.ts",
+    "hd-2d/src/common/viewer.ts",
+    "hd-2d/src/common/camera.ts",
+    "hd-2d/scripts/build.mjs",
+    "hd-2d/src/maps/cave-*.ts",
+    "hd-2d/results/2026-11-27/manual-cave-05-atmosphere/*",
+    "hd-2d/README.md latest link",
+    "hd-2d/visual-loop/art-priority.md current checkpoint"
+  ],
+  "runner": "Unlimited runner stays stopped; finite manual user-authorized work",
+  "independentReview": "Prior external-payload approval denial retained; do not retry or bypass. Parent actual-image review only; no independent score.",
+  "startedAt": "2026-11-27T10:55:00.013598+00:00",
+  "completedAt": "2026-11-27T11:33:39.952425+00:00",
+  "selectedContentId": "59e4cd6962e4c9d5",
+  "nextAction": "Review index.html or actual maps.html?map=cave. Unlimited runner remains stopped. Future work starts from frozen59e4cd source."
+}

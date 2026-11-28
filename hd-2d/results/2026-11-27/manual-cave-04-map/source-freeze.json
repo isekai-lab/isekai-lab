@@ -1,0 +1,59 @@
+{
+  "createdAt": "2026-11-27T07:39:16.313714+00:00",
+  "editableSources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    },
+    {
+      "path": "hd-2d/src/maps/definitions.ts",
+      "sha256": "0e27ca9c69ebf3f99db08c0b15b17f0d50563dd05fbc9c04fb8a6bf67683de39"
+    },
+    {
+      "path": "hd-2d/src/common/viewer.ts",
+      "sha256": "ce5d146b9392fadf5e82e3db09d6d7bf699df69f441bfeb124db33ded93e9595"
+    },
+    {
+      "path": "hd-2d/scripts/build.mjs",
+      "sha256": "59b73ae894bcb54e6c24d343ce55d4c027cde069651e336399a013f56ae3e284"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "hd-2d/src/cave-study/index.ts",
+      "sha256": "42cab148f8f89d9d3fe581d7d8b6064f31171b6993d7c7de0f8d1adbec918ff5"
+    },
+    {
+      "path": "hd-2d/src/contracts/index.ts",
+      "sha256": "efaea6cff2bfca08b1879795c4e68363f020f3f1af54b97d3319f75cb8427628"
+    },
+    {
+      "path": "hd-2d/src/maps/walk.ts",
+      "sha256": "c5040092af90cd28114af941e5d3a42f4c22e2391498b12b9cfd11454e1b8a82"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+      "sha256": "08d8771b1463d11afb8d7a7d4c836c6f0186215802adad4bd39c80f3a7d6d956"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/slate-albedo-v1.png",
+      "sha256": "b0811c07e3d3a8d8872530dc11d5193f1e6b9c37cd679ab5d964de0cec93cab7"
+    },
+    {
+      "path": "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+      "sha256": "ce24fde929f4280f5c22d983d0764c409160ea06208a503d5181b3bb4169b1c3"
+    }
+  ],
+  "priorStudy": "manual-cave-03-stairs / b42cb7e64a238aec; frozen standalone remains intact",
+  "runtimeTarget": "hd-2d/dist/maps.html; actual existing map viewer",
+  "runner": "stopped; owner null; no automatic runner needed",
+  "baselineHtml": {
+    "sha256": "d8f5156f4409e8f51fb4b7f8fe48cb7f0966b240b7048535a9e197e09ab1f9b8",
+    "contentId": "974ba74f8e1dd6de",
+    "bytes": 7536659
+  }
+}

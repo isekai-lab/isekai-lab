@@ -1,0 +1,50 @@
+{
+  "accessedDateJst": "2026-11-28",
+  "queries": [
+    "site.docswell.com EpicGamesJapan ライティング 明暗 法線 環境 アーティスト",
+    "site.cgworld.jp 石 岩 ライティング 面 法線 メイキング コントラスト",
+    "site.blog.polyphony.co.jp アーティスト ライティング コントラスト ノーマル"
+  ],
+  "sources": [
+    {
+      "author": "木村洋一 / SQUARE ENIX",
+      "type": "creator lecture, Epic Games Japan official publication",
+      "url": "https://www.docswell.com/s/EpicGamesJapan/ZRED3E-UE_UFT2025_SQEX",
+      "read": "Slide text9,14–16,22–23,26,30–31; not video",
+      "method": "Observe light direction, plane/shading boundaries and bright/dark ratio; lock exposure and avoid using white-balance grading instead of lighting. Visibility alone is not the aesthetic goal.",
+      "adaptation": "Use one frozen ordinary key/fill preset and same camera, no post/auto exposure; inspect whether planes and route read attractively at normal/small sizes.",
+      "rejected": "No Lumen/engine switch, extra objects/light blockers, fog or blackening as substitute for geometry-consistent plane contrast."
+    },
+    {
+      "author": "原田留緯利 / ATLUS",
+      "type": "technical artist lecture, Epic Games Japan official publication",
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KPGD92-UE_UFT2025_ATLUS",
+      "read": "Slide text17–27; not video",
+      "method": "Provide stable shared lighting presets to separate asset faults from scene-lighting faults. Standard engine tools suffice for a comparison environment.",
+      "adaptation": "Retain raw baseline; compare neutral material and current textured material on identical existing geometry under identical ordinary lights.",
+      "limits": "This is workflow evidence, not a recipe that guarantees this cave matches the artistic target."
+    },
+    {
+      "author": "Babylon.js",
+      "type": "official engine docs",
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/moreMaterials",
+      "method": "StandardMaterial bumpTexture uses a normal map to perturb apparent surface orientation; UV correspondence and normal convention matter.",
+      "adaptation": "Enable only existing valid RockFace normal map in separate mode. No fake height derived from RGB and no new shader."
+    },
+    {
+      "author": "Babylon.js",
+      "type": "official engine docs",
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/parallaxMapping",
+      "method": "StandardMaterial parallax shifts texture coordinates using matching height stored in normal-map alpha. Requires bumpTexture and diffuseTexture; POM samples repeatedly at additional cost.",
+      "adaptation": "Consider after normal/lighting evidence; existing RGB JPEG normal map does not supply height alpha. Do not invent matching relief from albedo or claim silhouette improvement."
+    }
+  ],
+  "targetObservations": [
+    "Reference contains broad medium-scale planes, dark short fissures and thin bright ledges. Current raw has many marks but reduced plane separation.",
+    "Reference is inferred and contains baked shape shading; not physical albedo. No full-image pixel-loss score.",
+    "Primary acceptance: more convincing and appealing plane contrast while retaining visible path/actor and material identity; darkening alone fails."
+  ],
+  "normalInAuthoring": "User accepts offline normal-informed texture work as a later option. First separate runtime geometry response from existing texture response; do not assume offline baking or parallax is necessary.",
+  "parallaxDecision": "Deferred in this first diagnostic: no verified matching height map; it changes apparent UV depth rather than establishing missing broad shape contrast. Reconsider from actual residual defects.",
+  "characterTransfer": "Use broad value masses before fine detail and inspect small views, per existing read-only character-method transfer notes. No character/NN edits."
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "intervalId": "interval-000002",
+  "controllerOutcome": "completed",
+  "artOutcome": "rejected",
+  "acceptedContentId": "974ba74f8e1dd6de",
+  "rejectedContentId": "d1674f61d21bb085",
+  "restoredSources": [
+    {
+      "path": "hd-2d/src/maps/world.ts",
+      "sha256": "e9d38ba9de40b0aefea52896ddb98dd95fccea6f57cb39582bcefce4792825d5"
+    },
+    {
+      "path": "hd-2d/src/maps/materials.ts",
+      "sha256": "85b03b4ea5e2784ef79547d49d27d4f1a70ee1dc22fcd4fd006a9fc6e312ba18"
+    }
+  ],
+  "artSummary": "Floor is quieter but broad wall sheets and pointed side panels do not produce convincing connected geology. Independent cave scores 45/40 to 35/30; composition target failed; controls identical.",
+  "nextAction": "Start a new cave-framing experiment on the restored accepted source: freeze a separate comparison basis with a tighter bridge-to-stair-to-platform camera composition in both orientations; capture baseline and candidate under that new basis before another rock-material pass. Preserve the old six-view series.",
+  "nextOwner": "next interval parent for new basis/plan, Terra for bounded implementation",
+  "mustPreserve": [
+    "All prior cycles and outer-controller owner/state/receipts",
+    "This interval candidate sources, PNGs, raw review, failed invocation and rejection",
+    "Original six-view basis and accepted baseline identity"
+  ],
+  "remainingBlocker": null
+}

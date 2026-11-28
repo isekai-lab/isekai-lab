@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-28T05:16:19.266548+00:00",
+  "reviewer": "Current interval parent; actual PNG qualitative review, no independent score",
+  "judgment": "reject",
+  "artOutcome": "rejected",
+  "repairsUsed": 1,
+  "repairsRemainingUnused": 1,
+  "reasonSecondRepairNotUsed": "Repair worsens route occlusion; further front-section coverage parameter adjustment is not a supported art hypothesis.",
+  "conclusionJa": "初回候補と修復1を不採用とした。厚い殻の閉構造は技術的には作れたが、洞窟としての囲い・奥行き・通路の読みやすさは改善していない。候補を保存し、今回変更した2ソースだけを初期状態へ戻した。必須6チェックは全て成功した。",
+  "observationsJa": [
+    "初期画像は上部に大きな黒い空白があり、目標の連続した洞窟壁・天井・細い棚がない。前回案は空白を均等な段状壁で埋め、深さを作れなかった。",
+    "初回候補は上部を覆うが、厚い斜めの梁のような端面が画面を横切る。横・縦とも奥に黒いくさび状の穴が残り、洞窟内部より大きな板状物として見える。",
+    "修復1の横画面は、低い大面積の天井が上半分と左側を占め、上段の踊り場・灯り・石造物を隠す。奥行きの異なる棚や小さな岩の輪郭は増えていない。",
+    "修復1の縦画面はほぼ全体が天井・壁の茶色い反復模様で覆われ、人物・階段・橋が見えない。通路可読性の必須条件に明確に違反する。",
+    "縮小しても「空白を覆った」変化は見えるが、自然な空洞・接合・層の奥行きへの進歩ではない。閉構造検査の成功は美術上の改善を意味しない。",
+    "照明・影・輪郭・法線/AO・霧・後処理とカメラは変更していない。暗さやぼかしで欠陥を隠す操作はない。",
+    "目標との差は、連続した自然な大中小の岩の輪郭、支えのある細い棚、境界のある深い空間、人物と石造物の一貫した縮尺。初期から採用中ソースへの累積改善は今回もない。"
+  ],
+  "nextAction": "Author one closed irregular wall-to-ceiling corner with an attached narrow ledge at actor scale behind the raised landing; inspect both frozen raw cave views before extending it into an enclosure.",
+  "nextActionJa": "上段の踊り場の背後に、人物との縮尺を合わせた「壁から天井へ続く閉じた不規則な岩塊＋接続した細い棚」を1区画だけ作り、固定した横・縦画像で確認してから囲いへ広げる。",
+  "limitationsJa": "初回の2画像の内容IDは50db76eb59975394で一致するが、完了通知後のUV再ビルドと撮影が重なり、保存HTML/ソースはc41515c749a14667の後続版だった。初回の正確なソース対応は不明とし、改善の採用根拠にしない。修復1は撮影前にソースとHTMLを固定し、6画像・ソース・HTMLのID一致を確認した。独立審査・採点・実機性能・目標到達は主張しない。",
+  "candidateId": "d11db3228fe8e63a",
+  "finalCaptureIdentityVerified": true,
+  "sameConditions": 6,
+  "unchangedNoncavePngCount": 4
+}

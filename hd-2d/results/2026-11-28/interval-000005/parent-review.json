@@ -1,0 +1,28 @@
+{
+  "verdict": "reject",
+  "candidateContentId": "b275ca361b860fc2",
+  "selectedContentId": "1510c7404088c3fc",
+  "actualImagesOpened": [
+    "candidate/cave-standard-landscape.png",
+    "candidate/cave-light-portrait.png"
+  ],
+  "repairsUsed": 1,
+  "decisionJapanese": "不採用。閉じたメッシュは成立したが、自然な洞窟の囲いと奥行きは改善したと判断できない。今回の変更を戻し、開始時点のソースを維持する。",
+  "nextActionJapanese": "奥壁を一面の格子で覆う方法を止め、左右の戻り壁と中央の岩柱がつながるU字の岩体を、両カメラの投影範囲を計算した小さなブロックアウトから検証する。",
+  "observationsJapanese": [
+    "変更前の大きな空白は横画面で岩肌に置き換わった。しかし一様な反復素材の面が画面上部を支配し、壁・棚・天井の違いが読めない。",
+    "修復で面の折れと天井の張り出しは増えたが、縦画面では左上の岩体に直線的な終端が見え、人物の上から右壁の間には広い黒い空白が残る。閉じたメッシュと画面内の囲いは別の条件だった。",
+    "左右のスキャン岩と新しい壁の素材の大きさ・色・形のつながりが弱く、目標の自然な小さな岩縁や奥へ重なる棚には達していない。",
+    "人物・橋・階段の経路と大きさは維持された。階段の灰色の塊や粗い石積みは今回の対象外として未修正。",
+    "初期および直前の選択済み画像に対して、採用できる累積の美術改善はない。暗さ、カメラ、ぼかしで良く見せたものではない。"
+  ],
+  "unresolved": [
+    "portrait still not enclosed",
+    "broad repeated material sheet",
+    "no convincing supported receding ledges",
+    "existing crude masonry/stairs unchanged"
+  ],
+  "repair2NotUsed": "Both actual projections still fail primary form criteria; more boundary or grid tweaks would repeat the same failed broad-sheet method. Terminate and change spatial construction hypothesis.",
+  "independentReview": false,
+  "scores": null
+}

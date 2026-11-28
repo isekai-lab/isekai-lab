@@ -1,0 +1,12 @@
+Rock Face 01
+Author: Dario Barresi / Poly Haven
+Source: https://polyhaven.com/a/rock_face_01
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+License information: https://polyhaven.com/license
+
+Downloaded from the official Poly Haven asset API on 2026-11-28 JST.
+The original glTF, binary geometry and 1K texture files are retained here.
+Their publisher-provided MD5 checksums were verified. The project's generated
+static mesh data is a format/coordinate conversion of this CC0 model.
+This asset is not an Octopath Traveler game asset.

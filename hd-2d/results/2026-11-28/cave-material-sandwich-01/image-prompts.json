@@ -1,0 +1,23 @@
+{
+  "toolMode": "built-in image_gen; each output retained separately",
+  "targetNeutral": {
+    "inputs": [
+      "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png"
+    ],
+    "prompt": "Edit the provided original cave paintover into a neutral material-color diagnostic of the EXACT SAME SCENE. Preserve original wide composition, camera/projection, all terrain silhouettes, stair treads, ledge boundaries, bridge and rails, every lamp/crystal/character position and size, river, far platforms and doorway. Do not add/remove/move/resize/redesign objects or fill gaps. Simulate all runtime lighting, cast shadows, AO, glow, fog/haze, bloom, grading, vignette and DoF disabled: diffuse even neutral illumination, foreground and distant surfaces equally focused, lamp glass warm base color without light pools, crystals blue base color without emission, quiet water without light reflections. Preserve intrinsic brown/grey rock/stone/wood colors and rich controlled small-scale material texture; not grey clay. Reconstruct only the minimum texture obscured by blur or haze, invent no architecture. No outlines, no new text/watermark. This is an approximately inferred albedo-like reference, NOT exact albedo recovery. Strictly keep the source scene layout and shapes; change only illumination/atmosphere/focus. One image at original wide1672x941 aspect ratio."
+  },
+  "sameLayoutMaterialReference": {
+    "inputs": [
+      "hd-2d/results/2026-11-28/cave-form-depth-01/candidate/cave-standard-landscape.png",
+      "hd-2d/results/2026-11-28/cave-material-sandwich-01/target-neutral-estimate-v1.png"
+    ],
+    "prompt": "Use case: style-transfer MATERIAL APPEARANCE ONLY. Image1 is the exact edit target, our current raw unlit runtime cave render. Image2 is only a material-style reference, an inferred neutralized original cave painting. Transfer ONLY surface-material appearance from2 to1: coherent restrained grey/brown mineral colors, readable small clustered rock fractures, worn stone floor grains and restrained pixel-art detail with purposeful medium/small material features rather than photographic noise or flat brown smears. CRITICAL: Preserve Image1's1280x720 camera, every mesh/object position/scale, terrain silhouette and border, top/side face boundaries, stairs and bridge shape, scale character, lamps, crystals and river boundaries. Preserve ALL Image1's large empty dark background area exactly; DO NOT fill that void, add walls/ceiling/rocks/plants/props, extend ledges, remodel stairs, reshape the bridge or import Image2's layout. Keep no runtime lighting, fog, DoF, bloom, glow, cast shadows, new outlines. No dramatic 3D shading; texture has only local intrinsic material variation. Change the painted surface appearance of existing faces only. Empty background and object layout are invariants. This is a diagnostic material paintover, NOT an actual game render or exact physical albedo recovery. No labels/text/watermark."
+  },
+  "groundTextureProbe": {
+    "inputs": [
+      "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png"
+    ],
+    "prompt": "Create one square tileable ground ALBEDO texture for a fixed-geometry cave game. Image1 is our original generated existing ground texture to edit; Image2 is our original generated material-style paintover reference ONLY. Change surface texture, not any scene: output a flat orthographic top-down material swatch filling the entire square, no perspective, no props, no scene composition, no border or text. Replace the soft fine brown dirt smears of1 with an intentional mix of worn irregular grey-brown stone flakes and embedded flat stone fragments separated by quiet compacted earth and sparse fine gravel, in the restrained mineral palette/detail grouping seen on2's walking surfaces. About6–10 medium stone fragments across the tile width with unequal sizes, chipped angular boundaries, small occasional cracks, moderate quiet earth gaps; avoid a uniform cobblestone grid, giant flagstones, thick mortar or repeating bands. Pixel-art-compatible clustered edge/detail marks rather than uniformly distributed digital noise. Neutral intrinsic colors; completely diffuse even illumination with no directional shadows, no highlights, no AO craters, no glow, no gradient or vignette. Seamless/tileable at all four edges, consistent physical scale. No plants/moss/crystals/objects. This is an original new texture derived from our own generated texture and reference, never copied from a commercial game. Output one square texture, not a sheet or before/after comparison."
+  }
+}

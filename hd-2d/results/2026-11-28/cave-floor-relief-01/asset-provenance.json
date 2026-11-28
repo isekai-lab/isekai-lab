@@ -1,0 +1,42 @@
+{
+  "asset": "cobblestone_floor_001",
+  "title": "Cobblestone Floor 001",
+  "creator": "Rob Tuytel",
+  "provider": "Poly Haven",
+  "sourcePage": "https://polyhaven.com/a/cobblestone_floor_001",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "physicalWidthMeters": 2.4,
+  "sourceMethod": "Official Poly Haven files API queried 2026-11-28; exact original JPEG download bytes retained unchanged. The scene uses the untouched diffuse JPEG directly; normal/height use only the separately audited numeric RGBA8 channel pack.",
+  "files": [
+    {
+      "name": "cobblestone_floor_001_diff_1k.jpg",
+      "role": "albedo",
+      "dimensions": [1024, 1024],
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_001/cobblestone_floor_001_diff_1k.jpg",
+      "md5": "ce056f65334ad835deef495c35e0b3c4",
+      "sha256": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c"
+    },
+    {
+      "name": "cobblestone_floor_001_nor_gl_1k.jpg",
+      "role": "OpenGL tangent-space normal",
+      "dimensions": [1024, 1024],
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_001/cobblestone_floor_001_nor_gl_1k.jpg",
+      "md5": "3e3bf070a31166ef8c55f9bea4cc8688",
+      "sha256": "f5c92ea5f9d09c35fee6f75884f4496a61a08ac0a1fe427d5a1ae7d1e15c4280"
+    },
+    {
+      "name": "cobblestone_floor_001_disp_1k.jpg",
+      "role": "displacement scalar",
+      "dimensions": [1024, 1024],
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_001/cobblestone_floor_001_disp_1k.jpg",
+      "md5": "285bc972b6b478744bfafa3bcec21afc",
+      "sha256": "e0343391a1e427142c8ead671625fe8bdb1843c60360cb9562a9f65bebfb3a1b"
+    }
+  ],
+  "technicalDerivative": {
+    "file": "normal-height-data.ts",
+    "semantics": "RGBA8 numeric payload only: immutable decoded nor_gl RGB copied byte-for-byte; normalized displacement red scalar copied into alpha. Alpha is height, never transparency.",
+    "audit": "PACKING-AUDIT.json"
+  }
+}

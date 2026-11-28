@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-11-26T18:23:14.238Z",
+  "checks": [
+    {
+      "command": "npm run cf:check",
+      "exitCode": 0,
+      "hd2dTests": 40,
+      "infrastructureTests": 11,
+      "buildsAndTypechecks": true
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 42
+    },
+    {
+      "command": "skill-creator quick_validate.py",
+      "exitCode": 0
+    }
+  ],
+  "controller": {
+    "newInvariantTests": 15,
+    "liveSearchSmoke": "passed, read-only one-shot",
+    "defaultUnboundedLoop": "not launched until this manual cycle is finished",
+    "guardCoverage": [
+      "single owner and PID reuse",
+      "concurrent stale recovery",
+      "graceful stop and startup stop",
+      "orphan live child preservation",
+      "completed-receipt recovery",
+      "incomplete-work acknowledgement",
+      "no automatic retries after work began",
+      "fresh durable evidence for rejection/repair",
+      "explicit schema types",
+      "status root selection",
+      "no unsafe sandbox/model override"
+    ]
+  },
+  "testRepair": "Parent added explicit types in concurrency-test callbacks after an implicit-any typecheck failure; full cf:check passed afterward.",
+  "limits": [
+    "No real-device/GPU acceptance.",
+    "No deployment or commit."
+  ],
+  "restoredBuildMatchesBaseline": true,
+  "restoredBuildAndTypecheckPassed": true
+}

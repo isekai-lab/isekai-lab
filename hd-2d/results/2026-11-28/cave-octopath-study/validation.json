@@ -1,0 +1,73 @@
+{
+  "scope": "Ordinary3D cave: lecture-guided walk terrain plus human-authored CC0 rock module with matched maps and original project materials",
+  "checks": {
+    "npm run build": {
+      "exitCode": 0
+    },
+    "npm test": {
+      "exitCode": 0,
+      "passed": 42
+    },
+    "npm run typecheck": {
+      "exitCode": 0
+    },
+    "hd2d:typecheck": {
+      "exitCode": 0
+    },
+    "hd2d:maps-build": {
+      "exitCode": 0,
+      "contentId": "14655704c38a5efe"
+    },
+    "native-capture": {
+      "executionStatus": "success",
+      "captures": 6,
+      "protocol": 2
+    },
+    "noncave-image-regression": {
+      "passed": 4,
+      "differentPixels": 0
+    },
+    "browser-qa": {
+      "passed": 17,
+      "failed": 0,
+      "pageErrors": [],
+      "subresourceRequests": []
+    },
+    "hd2d:test": {
+      "exitCode": 0,
+      "passed": 49
+    },
+    "hd2d:build": {
+      "exitCode": 0,
+      "pages": 3,
+      "contentIdStable": true
+    },
+    "frozen-viewer-hash": {
+      "passed": true,
+      "sha256": "1ffa15dcd90b0c32ea26ce6594c29c8b71e69ff7c1e83354c1ff9e7a2e7a7207"
+    },
+    "source-freeze": {
+      "passed": true,
+      "files": 11,
+      "liveFrozenHashMatch": true
+    },
+    "route-support-audit": {
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "toolSetup": {
+    "priorTmpPlaywright": "missing; no scene failure inferred",
+    "privateTool": ".local/tools/hd2d-playwright",
+    "version": "1.57.0",
+    "installation": "pinned publicregistrypackage, scriptsdisabled, root game dependencies unchanged"
+  },
+  "artAcceptance": "Parent adopted actual visible improvement checkpoint, not user acceptance or Octopath equivalence; independent art score not run",
+  "runner": "unlimitedstopped",
+  "cleanup": {
+    "ownPreviewServer": "stopped exact verified node PID21309",
+    "temporaryDistProbes": "removed3",
+    "runnerProcesses": "no matching continuous-iterate/iteration process at final check"
+  },
+  "completedAt": "2026-11-27T18:40:21.780895+00:00"
+}

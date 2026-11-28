@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "policyId": "cave-target-2026-11-28",
+  "target": {
+    "path": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "sha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+    "role": "User-selected original project paintover; fixed target, never runtime evidence or texture asset"
+  },
+  "startingContentId": "1510c7404088c3fc",
+  "initialReport": "hd-2d/results/2026-11-28/cave-form-depth-01/index.html",
+  "initialCapture": "hd-2d/results/2026-11-28/cave-form-depth-01/candidate/cave-standard-landscape.png",
+  "firstIntervalSequence": 4,
+  "reviewEvery": 3,
+  "stagnationWindow": 3,
+  "scope": "cave only; town/forest regression controls; NN/character work excluded",
+  "stage": "raw form/material first; conventional runtime lighting may be a separately frozen later study; retain raw comparison",
+  "reviewer": "Current interval parent actual-image observations; no external independent reviewer; no ordinal score claim",
+  "auditReport": "hd-2d/visual-loop/replans/2026-11-28-cave-loop-audit/index.html"
+}

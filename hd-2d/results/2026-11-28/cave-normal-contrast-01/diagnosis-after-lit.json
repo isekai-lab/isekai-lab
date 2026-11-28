@@ -1,0 +1,1348 @@
+{
+  "url": "http://127.0.0.1:4326/.local/artifacts/cave-normal-contrast-01/debug/maps.readiness-debug.html?map=cave&surfaceStudy=lit",
+  "status": "準備完了 · 洞窟表面比較（lit: 現行テクスチャ＋固定標準光）",
+  "summary": "10秒計測中…",
+  "exportDisabled": true,
+  "sceneReady": true,
+  "waitingItems": 0,
+  "pendingData": [],
+  "counts": {
+    "meshes": 92,
+    "materials": 56,
+    "textures": 43
+  },
+  "meshNotReady": [],
+  "materials": [
+    {
+      "name": "default material",
+      "className": "StandardMaterial",
+      "activeTextures": [],
+      "meshes": 0
+    },
+    {
+      "name": "grass",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-grass",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cobble",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-cobble",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "groundCobble",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-groundCobble",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "masonry",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-masonry",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "dirt",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-dirt",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "water",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-water",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveWater",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-caveWater",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "wood",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-wood",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "plaster",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-plaster",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "roof",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-roof",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "plasterWarm",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-plasterWarm",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "plasterRose",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-plasterRose",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "roofWarm",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-roofWarm",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "roofSlate",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-roofSlate",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "leaf",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-leaf",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "darkLeaf",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-darkLeaf",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "leafCard",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-leafCard",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "darkLeafCard",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-darkLeafCard",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "glow",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-glow",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "flower",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-flower",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "canvas",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-canvas",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "iron",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-iron",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveRock",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "embedded-caveRock-albedo",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 2
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveWall",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "embedded-caveWall-albedo",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveSoil",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "embedded-caveSoil-albedo",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 2
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveStep",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "embedded-caveStep-albedo",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveForeground",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-caveForeground",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveWetRock",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-caveWetRock",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveModuleRock",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "caveModuleRock-facets-v2",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        },
+        {
+          "name": "polyhaven-rock-face-01-normal-gl",
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIA…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "caveBoulderRock",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "caveBoulderRock-facets-v2",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "moss",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-moss",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "crystal",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-crystal",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "crystalCave",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-crystalCave",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "crystalFocal",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-crystalFocal",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "character-proxy",
+      "className": "StandardMaterial",
+      "activeTextures": [],
+      "meshes": 2
+    },
+    {
+      "name": "cave-surface-paving",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cave-surface-paving",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cave-surface-paving",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cave-surface-wood",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-wood-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cave-surface-masonry",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-masonry-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 0
+    },
+    {
+      "name": "cave-surface-paving-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 2
+    },
+    {
+      "name": "caveWall-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "embedded-caveWall-albedo",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 3
+    },
+    {
+      "name": "cave-surface-paving-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 7
+    },
+    {
+      "name": "caveModuleRock-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "caveModuleRock-facets-v2",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 14
+    },
+    {
+      "name": "caveBoulderRock-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "caveBoulderRock-facets-v2",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 11
+    },
+    {
+      "name": "caveWater-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-caveWater",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 1
+    },
+    {
+      "name": "cave-surface-paving-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-paving-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 3
+        }
+      ],
+      "meshes": 1
+    },
+    {
+      "name": "cave-surface-wood-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-wood-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 27
+    },
+    {
+      "name": "caveWetRock-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-caveWetRock",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 2
+    },
+    {
+      "name": "crystalCave-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-crystalCave",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 4
+    },
+    {
+      "name": "crystalFocal-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-crystalFocal",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 4
+    },
+    {
+      "name": "iron-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-iron",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 5
+    },
+    {
+      "name": "glow-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "pixel-glow",
+          "url": null,
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 4,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 3
+    },
+    {
+      "name": "cave-surface-masonry-surface-study-lit",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-surface-masonry-v1",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 5
+    },
+    {
+      "name": "cave-scale-traveler-material",
+      "className": "StandardMaterial",
+      "activeTextures": [
+        {
+          "name": "cave-scale-traveler-crop",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        },
+        {
+          "name": "cave-scale-traveler-crop",
+          "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+          "ready": true,
+          "blocking": true,
+          "internalReady": true,
+          "internalSource": 1,
+          "internalReferences": 1
+        }
+      ],
+      "meshes": 1
+    }
+  ],
+  "textures": [
+    {
+      "name": "pixel-grass",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-cobble",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-groundCobble",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-masonry",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-dirt",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-water",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-caveWater",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-wood",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-plaster",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-roof",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-plasterWarm",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-plasterRose",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-roofWarm",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-roofSlate",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-leaf",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-darkLeaf",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-leafCard",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-darkLeafCard",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-glow",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-flower",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-canvas",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-iron",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "embedded-caveRock-albedo",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 2
+    },
+    {
+      "name": "embedded-caveWall-albedo",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "embedded-caveSoil-albedo",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 2
+    },
+    {
+      "name": "embedded-caveStep-albedo",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-caveForeground",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-caveWetRock",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "polyhaven-rock-face-01-diffuse",
+      "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIA…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "polyhaven-rock-face-01-normal-gl",
+      "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIA…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "polyhaven-boulder-01-diffuse",
+      "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIA…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-moss",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-crystal",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-crystalCave",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "pixel-crystalFocal",
+      "url": null,
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 4,
+      "internalReferences": 1
+    },
+    {
+      "name": "cave-surface-paving-v1",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 3
+    },
+    {
+      "name": "cave-surface-paving-v1",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 3
+    },
+    {
+      "name": "cave-surface-paving-v1",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 3
+    },
+    {
+      "name": "cave-surface-wood-v1",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "cave-surface-masonry-v1",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "caveModuleRock-facets-v2",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "caveBoulderRock-facets-v2",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABA…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    },
+    {
+      "name": "cave-scale-traveler-crop",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABO…",
+      "ready": true,
+      "blocking": true,
+      "internalReady": true,
+      "internalSource": 1,
+      "internalReferences": 1
+    }
+  ],
+  "normalMaterials": [
+    {
+      "name": "caveModuleRock",
+      "bump": {
+        "name": "polyhaven-rock-face-01-normal-gl",
+        "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIA…",
+        "ready": true,
+        "blocking": true,
+        "internalReady": true,
+        "internalSource": 1,
+        "internalReferences": 1
+      },
+      "invertNormalMapX": true,
+      "invertNormalMapY": true,
+      "disableLighting": false,
+      "meshes": []
+    },
+    {
+      "name": "caveModuleRock-surface-study-lit",
+      "bump": {},
+      "invertNormalMapX": true,
+      "invertNormalMapY": true,
+      "disableLighting": false,
+      "meshes": [
+        "polyhaven-rock-face-01-source",
+        "polyhaven-rock-face-01-left-frame-lower",
+        "polyhaven-rock-face-01-left-frame-middle",
+        "polyhaven-rock-face-01-left-frame-upper",
+        "polyhaven-rock-face-01-right-frame-lower",
+        "polyhaven-rock-face-01-right-frame-deep-a",
+        "polyhaven-rock-face-01-right-frame-deep-b",
+        "polyhaven-rock-face-01-right-frame-middle",
+        "polyhaven-rock-face-01-right-frame-upper",
+        "polyhaven-rock-face-01-south-shelf-face-left",
+        "polyhaven-rock-face-01-south-shelf-face-right",
+        "polyhaven-rock-face-01-middle-shelf-face",
+        "polyhaven-rock-face-01-destination-face-left",
+        "polyhaven-rock-face-01-destination-face-right"
+      ]
+    }
+  ],
+  "initialCounts": {
+    "meshes": 92,
+    "materials": 55,
+    "textures": 43,
+    "ready": false
+  },
+  "browserErrors": []
+}

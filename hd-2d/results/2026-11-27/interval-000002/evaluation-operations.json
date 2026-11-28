@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-27T01:40:40.437363+00:00",
+  "attempts": [
+    {
+      "output": "candidate.review.json",
+      "executionStatus": "error",
+      "error": "codex exited 1",
+      "events": "candidate.review.json.events.jsonl",
+      "judgmentsProduced": false,
+      "elapsedSeconds": 0.43,
+      "diagnosis": "Failed before any structured event; runner does not retain stderr, so underlying cause remains unknown. Identity, manifest, log and output were inspected before one finite repair."
+    },
+    {
+      "output": "candidate.approved.review.json",
+      "authorization": "single narrow auto-reviewed escalation approved",
+      "samePacket": true,
+      "sameRubric": true,
+      "scope": "Independent read-only ephemeral reviewer with frozen images only",
+      "status": "success",
+      "audit": {
+        "toolUseDetected": false,
+        "model": "not-reported-by-cli"
+      }
+    }
+  ]
+}

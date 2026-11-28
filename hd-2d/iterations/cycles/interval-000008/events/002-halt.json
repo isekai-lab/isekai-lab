@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "type": "halted",
+  "at": "2026-11-28T05:27:24.933Z",
+  "state": "stopped",
+  "reason": "User observed worsening rejected candidates and requested pause; child interrupted and own WIP preserved for audit.",
+  "nextAction": "Keep automation stopped. Review cave-loop audit and prove one bounded art method before any restart."
+}

@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-11-27T01:31:31.272Z",
+  "attempts": [
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "workspace-write",
+      "exitCode": 1,
+      "reason": "listen EPERM: operation not permitted 127.0.0.1:4310"
+    },
+    {
+      "command": "npm run hd2d:preview",
+      "sandbox": "single narrow auto-reviewed require_escalated",
+      "outcome": "approved and running",
+      "bind": "127.0.0.1:4310"
+    }
+  ],
+  "parentOwnsCapture": true,
+  "delegation": {
+    "role": "terra_worker",
+    "scope": "cave-only world.ts and materials.ts",
+    "owner": "cave_enclosure",
+    "modelOverride": false
+  },
+  "historicalReceipt": "interval-000001 did not attempt narrow escalation; its evidence remains untouched",
+  "browserPreflight": {
+    "command": "node .local/hd2d-interval-000002/browser-preflight.mjs",
+    "sandboxAttempt": {
+      "exitCode": 1,
+      "reason": "Chrome exited with SIGABRT before page creation; raw log retained local-only."
+    },
+    "narrowAutoReviewedAttempt": {
+      "exitCode": 0,
+      "browserVersion": "158.0.8127.88",
+      "status": "launch-success"
+    },
+    "capturePerformed": false,
+    "basis": "Browser version exactly matches historical baseline. Existing capture protocol unchanged."
+  }
+}

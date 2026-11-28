@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000006",
+  "owner": "cave-policy-parent",
+  "question": "Does a closed U-shaped enclosing rock with two side returns and central buttress eliminate exposed edges in both frozen projections while preserving layered depth?",
+  "baseline": "Verified1510c7404088c3fc; initial and current selected source unchanged; baseline six views reused after full source/HTML hash match.",
+  "evaluationBasis": "cave-policy-raw-form-v1-nativeMetal-protocol3-static0-DPR1-fixed-initial-cameras",
+  "decisionRule": "Parent actual PNG qualitative review of landscape and portrait; reject floating geometry, open panels, repeated stack dominance, unsupported joins or route occlusion. Adopt only visible enclosure/form/depth gain, six final views and unchanged four town/forest controls with required checks passing. At most two evidence-directed repairs. No scores or independent review.",
+  "nextAction": "Calculate both frozen camera coverages and build one closed U-shaped rear enclosure with side returns and a central buttress; capture both cave views."
+}

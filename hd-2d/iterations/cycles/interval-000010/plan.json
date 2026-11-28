@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "cycleId": "interval-000010",
+  "owner": "interval-parent",
+  "question": "階段UVの段鼻に沿って石の欠けと擦れを置き、広い石面を残すと、踏面と蹴上げが横・縦で見分けられるか。",
+  "baseline": "616d8003873f7cd9、interval-000009 の同一HTMLによる6条件の実撮影を再利用",
+  "evaluationBasis": "fixed-layout-material-v2/nativeMetal/protocol3/static0/DPR1/raw/noordinalscore",
+  "decisionRule": "横・縦の原寸と縮小で段鼻・踏面・蹴上げが読み取れ、周辺の石材色になじむこと。強い帯、反復、継ぎ目、引き伸ばし、経路や橋の視認性の低下は棄却。画像から原因が特定できる修正は最大1回。採用には固定ソース、形状検査、4対照および回帰試験の完了が必要。",
+  "nextAction": "既存の階段用ボックスUVに合わせたオリジナルの石テクスチャ1案を凍結し、固定した洞窟の2画面で比べる。"
+}

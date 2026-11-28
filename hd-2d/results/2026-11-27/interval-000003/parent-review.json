@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-27T01:55:44.763228+00:00",
+  "status": "defer pending explicitly authorized independent review",
+  "controllerOutcome": "waiting",
+  "artOutcome": "unknown",
+  "imagesReviewed": "Parent inspected all six accepted historical views, all six fresh reframed baseline views, all six fresh candidate views and three retained reference anchors.",
+  "visibleObservations": [
+    "Candidate floor loses the large checkerboard patches and reads quieter in both cave views.",
+    "The perimeter has greater front-to-back depth and sloping faceted feet, but upper faces remain very dark and repeated ridge peaks still look synthetic. No reference-level finish is established.",
+    "Actor, lantern, staircase and focal crystal landing remain visible. Portrait bridge continues beyond right frame, and the far side of the destination platform is cropped; this pre-existing new-basis limitation must be considered before adoption. No new scene-blocking occlusion or grounding defect was identified in parent pre-review.",
+    "All four town/forest PNGs are byte-identical to the freshly captured reframed baseline."
+  ],
+  "independentMeasurement": {
+    "available": false,
+    "reason": "Explicit automatic approval denial; see evaluation-blocker.json",
+    "scores": null
+  },
+  "acceptance": "Not determined: required independent composition/material comparisons absent. Technical success and quieter pixels do not authorize adoption.",
+  "selectedOriginalContentId": "974ba74f8e1dd6de",
+  "reframedBaselineId": "e6b00534becd2f9b",
+  "unselectedCandidateId": "0aa50cf9a8ab9df5",
+  "skillDecision": "Retain canonical v0.4 unchanged. No generalization or skill-performance claim. Candidate and all failures retained.",
+  "futureArtHypothesisIfCandidateRejected": "Build one asymmetrically layered rock alcove around the crystal landing with broad light-facing planes and controlled shadow groups; remove the repeated ridge rhythm rather than another texture-only pass. Freeze a camera basis that shows both bridge threshold and landing before implementation.",
+  "assetProvenance": "Original procedural geometry/material edits; retained copyrighted references used only for local criticism and not copied into game assets.",
+  "sourceReview": "Candidate changes confined to cave wall geometry/materials plus explicitly frozen cave camera preparation; no navigation, light, evaluator or character-art changes."
+}

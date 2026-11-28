@@ -1,0 +1,37 @@
+{
+  "generator": "Built-in image_gen, two text-only original asset generations, no local image payload",
+  "assets": [
+    {
+      "stage": "manual-cave-02-floor",
+      "asset": {
+        "asset": "hd-2d/src/cave-study/assets/cave-floor-albedo-v1.png",
+        "sha256": "08d8771b1463d11afb8d7a7d4c836c6f0186215802adad4bd39c80f3a7d6d956",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "generator": "Built-in image_gen, one text-only generation, no local project images sent",
+        "purpose": "Quiet compacted cave-floor albedo on existing horizontal 3D floor faces only",
+        "promptPath": "hd-2d/results/2026-11-27/manual-cave-02-floor/imagegen-prompt.txt",
+        "limits": "Seamlessness and diffuse-only shading were requested; actual repetition/scale must be checked on landscape and portrait PNGs. No reuse of third-party bitmap or old rock asset changes."
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: original seamless square ALBEDO texture for the horizontal floor of a real-time HD-2D fantasy cave, not an illustration of a scene.\nSubject: worn cave ground of compacted mineral silt and weathered flat blue-grey rock, a subtle mix of dry dusty patches and slightly darker damp patches. A few small flattened angular stones are embedded flush with the ground, with rare short irregular hairline fractures. Mostly broad quiet uninterrupted ground: about 75 percent calm color masses and 25 percent selective medium detail. Floor should feel traversable, not a pile of rock slabs. Muted desaturated neutral slate-grey, smoky blue-grey and a little warm grey-brown silt, all in a narrow medium-dark value range. Keep contrasts subtle and shadow areas open so real-time light can shade the material.\nStyle: tasteful original hand-painted pixel-art texture with crisp coherent clusters, similar to a deliberately painted 128x128 texture enlarged with nearest-neighbor pixels. Flat orthographic top-down material, edge-to-edge, opposite edges seamless. No perspective, no geometry silhouette, no 3D lighting, no directional highlights, no cast shadows, no baked ambient occlusion, no vignetting, no wet shiny reflections. Do not paint a road or focal point into the tile. No bricks, paving grid, checkerboard, large repeated slabs, moss carpet, grass, plants, props, characters, text, border, symbols, watermark or franchise assets. This quiet ground supports a more detailed rock wall and a clear bridge-stair route.\n"
+    },
+    {
+      "stage": "manual-cave-03-stairs",
+      "asset": {
+        "asset": "hd-2d/src/cave-study/assets/worn-step-stone-albedo-v1.png",
+        "sha256": "ce24fde929f4280f5c22d983d0764c409160ea06208a503d5181b3bb4169b1c3",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "generator": "Built-in image_gen; one text-only generation; no local project images transmitted",
+        "purpose": "Original worn worked-stone albedo on stair treads/risers/landing",
+        "promptPath": "hd-2d/results/2026-11-27/manual-cave-03-stairs/imagegen-prompt.txt",
+        "limits": "Seamless tile and diffuse-only shading are requested properties; inspect actual rendered scale/repetition. Texture cannot change the actual stair silhouette."
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: original seamless square ALBEDO texture for worn worked-stone stair treads, risers and a small landing in a real-time HD-2D fantasy cave.\nSubject: continuous neutral grey stone surface with faint warm grey mineral variation, fine pores, sparse short hairline fractures and very small worn chips. Human-worked stone that has been walked on for many years, smoother and calmer than a natural rock wall; very subtle dusty abrasion. Broad quiet mid-light grey masses, low-to-moderate contrast. A limited palette of ash grey, muted blue-grey and a touch of warm limestone-grey, without yellow or green saturation.\nStyle: original carefully painted crisp pixel-art material with coherent clusters, like a hand-painted 128x128 tile enlarged with nearest-neighbor pixels. Texture covers the whole square edge to edge and opposite edges should tile seamlessly. Flat orthographic surface, evenly diffuse albedo. No perspective, no staircase illustration, no stone block outlines, no brick/masonry grid or mortar, no repeated emblem, no big crack splitting the tile, no border bevel, no directional light, no cast shadow, no vignetting or glossy reflection. No objects, rubble, characters, text, watermark or franchise assets. Keep detail restrained so the individual stair top and front planes remain legible under real-time cool cave and warm lantern lights.\n"
+    }
+  ]
+}
