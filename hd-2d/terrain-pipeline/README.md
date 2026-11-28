@@ -2,7 +2,7 @@
 
 AI agentが保存可能なマップJSONを作り、以後をルールで生成する試作です。洞窟の足場・川・橋・石段を題材にしています。
 
-最新は [形状研究06](iterations/target-06/index.html) です。研究05の大きな岩塊・尾根・棚を保ち、上面から崖へ折れる縁を局所的に丸めました。土の縁は岩より広く柔らかくし、岩壁へ回り込む形状として独立レビューで局所採用しています。[拡大した前後比較](../dist/terrain-rim-compare.html) も用意しました。質感・照明は固定で、色のブレンドは未実装です。
+採用済みの最新は [形状研究06](iterations/target-06/index.html) です。研究05の大きな岩塊・尾根・棚を保ち、上面から崖へ折れる縁を局所的に丸めました。土の縁は岩より広く柔らかくし、岩壁へ回り込む形状として独立レビューで局所採用しています。[拡大した前後比較](../dist/terrain-rim-compare.html) も用意しました。質感・照明は固定で、色のブレンドは未実装です。
 
 ```text
 参考画像・制作指示
@@ -12,6 +12,8 @@ AI agentが保存可能なマップJSONを作り、以後をルールで生成�
   → 材質生成／橋・階段などの部品展開
   → オフライン3D表示・メッシュ／高さ画像の書き出し
 ```
+
+[奥へ下がる遠景と天井の実験08](iterations/target-08/index.html) も追加しました。遠景の抜けは改善しましたが、板状の反復が残るため既定採用は保留しています。プレビューの比較は `http://127.0.0.1:4310/terrain-cavern-study.html` です。
 
 ## 開く
 
@@ -74,7 +76,7 @@ PLAYWRIGHT_MODULE=/path/to/playwright-core node hd-2d/terrain-pipeline/scripts/v
 ## 現段階の制約
 
 - 参考画像の美術水準には未到達です。格子由来の岸の輪郭、大きな平面、岩の造形・材質の反復が残ります。
-- 各地形層は高さ場＋周囲の断面です。下面の蓋は未生成です。複雑な洞窟天井、横穴、連続した張り出しを自由に彫るボリューム地形ではありません。
+- 各地形層は高さ場＋周囲の断面です。`bottomCap` と上下の高さ場で閉じたスラブ・起伏した天井を作れます。任意の横穴や分岐した空洞を自由に彫るボリューム地形ではありません。
 - 高さPNGの外部読込、法線／roughnessテクスチャ、PBR、地形LOD、衝突／ナビゲーション出力は未実装です。
 - 経路接続はagentが配置します。橋・階段の端点を地形に自動適合させる仕組みや意味的な経路検証は次段階です。
 
@@ -108,4 +110,66 @@ node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/examples/mu
 
 プレビュー起動後のURL：`http://127.0.0.1:4310/terrain-multilevel.html`。単体の下面は `http://127.0.0.1:4310/terrain-multilevel-isolated.html?view=under`。`Underside` ボタンでも下から確認でき、`test-upper-floor` のチェックを外すと下層を見られます。
 
-床の下面は `terrain.bottomCap:true` で生成します。対象は `profile` のない石造などの地形層で、岩の変形済み下面を閉じる機能ではありません。フラグ省略時の形は変わりません。
+床の下面は `terrain.bottomCap:true` で生成します。石造などの無変形層に加え、端点オフセットが0の明示的な `section` を持ち、`baseInset` を使わない岩の輪郭でも下面を閉じられます。フラグ省略時の形は変わりません。
+
+## 奥へ下がる洞窟と天井の実験08
+
+旧来の全体自動フレームとは別に、`sceneView` で通路を基準としたカメラを保存します。`target`・`alpha`・`beta`・画面の実寸高さ `height` を指定します。遠景を追加したため比較の構図を新しく固定し、旧地形／奥下がり／天井付きの3作例を別データにしています。既定の洞窟06は保持します。
+
+`terrain.baseHeights` は上面と同じ配列長の下面高さ場です。使用するセルの四隅は有限値で、上面より低く、`baseHeight` 以上である必要があります。`bottomCap:true` の下面と外周壁は同じ下面サンプルを使います。入力高さPNGには `*-lower.png` と復号情報も出力します。
+
+`cameraOccluder:true` の地形層だけが、`sceneView.cutaway.focus` と `radius` の手前で重なると一時非表示になります。レイヤーの手動非表示を優先し、カメラが動くと再判定します。全区画のメッシュは書き出しに残ります。`?cutaway=off` または `Cutaway` ボタンで比較できます。判定は区画の投影AABBを用いるため、実際の面より広く隠すことがあります。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-08/author-vista.mjs
+node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-08/cave-enclosed.agent.json hd-2d/dist/terrain-cavern.html
+```
+
+形状・カメラのみの研究で、質感・照明は変更していません。研究の採否と画像は [研究08](iterations/target-08/index.html) を参照してください。
+
+## 空洞・亀裂から生成する洞窟09
+
+研究08の独立した棚の反復を受け、AIが最初に設計する対象を「岩体から掘る空洞・亀裂」に変えた実験です。入力の `cave-volume` 層は、岩域 `domain`、部屋 `chambers`、接続する掘り込み `rifts` を持ちます。同じ岩／空気の連続場をボクセルでサンプルし、その境界から床・壁・天井をまとめて生成します。面の向きによる材質分類とカメラ用の区画分割は、形状の生成後に行います。既存のheightmap層は建築物などに併用できます。
+
+- 制作データ：`iterations/target-09/cave-volume.agent.json` の `cave-volume` 層。`cave-design.json` はその読みやすい抜粋です。
+- `center`・`halfSize`・`roundness`・`yaw` で空洞を定義し、`path`・`radii` で亀裂や川床を掘ります。空間的に重なった空洞を合成し、面ごとの配置はしません。
+- `voxelSize` は生成精度、`chunkSize` はカメラ用の区画サイズです。制作意図をボクセル単位で記述する必要はありません。
+- 天井・壁の一時非表示は区画ごとに判定します。新しい洞窟面だけ両面表示し、通常の地形の描画は維持しています。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-09/author-cavity.mjs
+node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-09/cave-volume.agent.json hd-2d/dist/terrain-cavity.html
+node hd-2d/terrain-pipeline/scripts/export-cave-columns.mjs hd-2d/terrain-pipeline/iterations/target-09/cave-volume.agent.json .local/artifacts/terrain-shape-target-09/projected
+```
+
+後段の `cave.columns.json` は平面セルごとに複数の空気区間（床高・天井高）を保持します。`cave.tmj` はそれらをTiledのobjectgroup層へ出力したものです。空洞は最初からTiledで設計せず、必要な出力形式へ変換します。この投影には平面のサンプリング損失があるため、元の空洞データを必ず保持します。TMJだけから完全な3D形状を戻す機能や、Tiled上の編集を空洞設計へ反映する機能はありません。TMJのエディタ実機読込は未確認です。
+
+[方式比較と採否](iterations/target-09/index.html)。巨大な岩体をくり抜く構造の試作で、自然な岩の美術品質への到達を保証するものではありません。
+
+## 固定視点と断面の比較10
+
+09の自由回転＋区画ごとの非表示が川岸まで消して分かりにくかったため、同じ岩体で表示方式を比較しました。10は `sceneView.locked:true` でカメラの回転・移動・ホイール操作を止め、`section:{normal:[nx,ny,nz],offset,cap:false}` で `dot(normal,worldPosition)+offset <= 0` を残します。洞窟の各面の向きや区画は消去判定に使いません。建築物と水面はこの断面では切りません。
+
+`Section` ボタンは断面／完全な物理形状を切り替えます。断面と固定視点は描画だけに作用し、OBJとCompileResultは完全な洞窟を保持します。`cap:true` は岩の切断面を近似表示する検証機能ですが、この作例では大きな板に見えるため既定にしません。
+
+川床の空洞は旧水面の矩形より広く、端に水面のない空気領域がありました。10では同じ場の水位断面から川につながる範囲を取り出し、不透明な岸の下へ1セル余分に伸ばします。洞窟本体のメッシュは09と同一です。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-10/author-section.mjs
+node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-10/cave-section.agent.json hd-2d/dist/terrain-section.html
+```
+
+[比較と採否](iterations/target-10/index.html)。`http://127.0.0.1:4310/terrain-section-study.html` と固定観察版 `http://127.0.0.1:4310/terrain-section.html`。固定表示と水面修正は採用しましたが、洞窟の美術形状の採用は引き続き保留です。
+
+## 洞窟の内部から撮影する実験11
+
+手前下に模型の外側が見える問題を受け、カメラを包む位置まで主空洞を拡大しました。11では断面と区画の自動非表示を使わず、内部の地面・壁・天井そのものが画面を埋めます。カメラの高さは約19.7から8、俯角は約28度から18度へ変更。透視投影なので前景と遠景の見え方も旧版とは異なります。
+
+`sceneView.perspective:{position:[x,y,z],fov,near?,far?}` で視点位置と縦画角（ラジアン）を指定します。注視点は既存の `target` を共有し、`fov` は0〜πの間、`0 < near < far <= 100000` が必要です。省略時の正投影、Top/Undersideは従来どおりです。この作例は `locked:true` の横画面構図で、縦画面は中央の切り取りになります。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-11/author-interior.mjs
+TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/textures.ts node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json hd-2d/dist/terrain-interior.html
+```
+
+試作：`http://127.0.0.1:4310/terrain-interior.html`、[比較・評価](iterations/target-11/index.html)。材質と照明は固定。内部カメラの成立と、自然な洞窟・遠景の造形が目標に近いかは分けて評価しています。

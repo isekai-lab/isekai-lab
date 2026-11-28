@@ -58,7 +58,7 @@ export interface RoundedRim {
  * Lowers only the top band. The quarter-ellipse is flat at the band interior
  * and steep at the exposed lip; X/Z and every lower wall ring stay fixed.
  */
-export function roundContourRim(surface: ContourSurface, profile: RimProfile, seed: number, baseHeight: number, firstWallAt: number): RoundedRim {
+export function roundContourRim(surface: ContourSurface, profile: RimProfile, seed: number, baseHeight: number | ((point: Pick<ContourPoint, "x" | "z">) => number), firstWallAt: number): RoundedRim {
   const sourceSegments = surface.boundary.map(segment => ({ a: { ...segment.a }, b: { ...segment.b } }));
   const original = new Map<string, number>();
   // fairEdges can reuse one ContourPoint object in multiple polygons. Snapshot
@@ -70,7 +70,8 @@ export function roundContourRim(surface: ContourSurface, profile: RimProfile, se
     const noise = smoothNoise(seed ^ 0x6d2b79f5, point.x / noiseScale, point.z / noiseScale) * 2 - 1;
     const requested = profile.drop * (1 + noise * variation * .25);
     // Keep a definite interval to the first legacy ring on low supports.
-    const safeDrop = Math.max(0, height - baseHeight) * firstWallAt * .8;
+    const lower = typeof baseHeight === "function" ? baseHeight(point) : baseHeight;
+    const safeDrop = Math.max(0, height - lower) * firstWallAt * .8;
     return Math.min(requested, safeDrop);
   };
   const index = new BoundaryIndex(sourceSegments, profile.width, point => point.y - requestedDrop(point, point.y)), rounded = new Map<string, number>();

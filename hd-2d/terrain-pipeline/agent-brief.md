@@ -53,3 +53,19 @@ For a soil-top/rock-wall boundary, a wider rounded top band can wrap the soil ov
 A terrain layer can opt into `bottomCap:true` to close its flat base with downward-facing faces. This intentionally supports unprofiled architectural terrain only; using a rock profile together with a cap is rejected. Every used corner must be strictly above `baseHeight`. Omit/false retains legacy output. Occupancy holes stay open in the base as well as the top.
 
 Stack separate layers with distinct `baseHeight`/height fields to create an air gap under an upper slab. Provide explicit support and stair data. Do not fill the room with a solid prism from ground to the upper floor. The [altar-side test](examples/cave-multilevel.agent.json) adds lower floor, posts, upper slab and side stair; [isolated fixture](examples/multilevel.fixture.json) makes the underside visible. `Underside` or `?view=under` changes the camera only. This test does not establish player navigation or collision support.
+
+## 天井・遠景・カメラ
+
+- 遠近はワールドZ軸と一致するとは限らない。カメラの向きに沿う奥行きで高さを設計する。全地形を自動で収める構図とは別に `sceneView:{target:[x,y,z],alpha,beta,height,cutaway?:{focus:[x,y,z],radius}}` を保存できる。
+- `baseHeights` は上面と同じ共有頂点サイズの下面高さ場。使用する全四隅を有限値にし、`baseHeight <= lower < top` を守る。未使用部のnullは上面と同じ最近傍充填・双線形補間になる。
+- 閉じた天井には `bottomCap:true`。無変形層、または明示的 `section` の両端offset0・baseInset0の岩を使う。汎用の変形輪郭の下面補完はサポートしない。
+- 視界から除外してよい意味的な天井区画だけに `cameraOccluder:true` を付ける。全体を1区画にすると全天井が消えやすい。手動visible=falseは優先され、エクスポートにcamera cutawayは焼き込まない。
+- 固定カメラで遠景の棚・歩行帯・天井の輪郭を評価する。能力のテスト合格を美術品質と同一視しない。
+
+## 洞窟の制作元は空洞構造にする
+
+洞窟の壁・床・天井を別々のタイル層で並べて不連続や反復が出る場合、`cave-volume` を使う。先に岩域、主空洞、接続空洞、縦穴／亀裂、残したい岩の支えを設計する。部屋・亀裂の重なりから空気を連結し、同じ場から全境界を生成する。材質やカメラの区画は生成後の分類であり、岩を別々のオブジェクトとして置く指定ではない。
+
+`chambers` は `{id,center:[x,y,z],halfSize:[x,y,z],roundness,yaw?}`、`rifts` は `{id,path:[[x,y,z],...],radii:[x,y,z]}`。`domain:{min,max}` と `voxelSize` を決め、200万サンプル以内にする。空洞32・亀裂16・各経路128点が上限。`blend` は接続の丸め、`warp:{amplitude,scale}` は共有場の穏やかなXZ歪みで、歩行面のYを直接揺らさない。配列・境界・寸法はランタイムが検証する。
+
+奥行きはカメラに沿って設計し、遠い部屋の床を下げる。単に同型の部屋を等間隔に並べない。壁・天井の支持と空隙を実画面で確認する。Tiled向けの列／TMJは後段の投影であり、元の空洞データを置き換えない。

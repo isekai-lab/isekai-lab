@@ -408,3 +408,55 @@ test("selective sections keep holed contour walls finite and non-collapsed", () 
     assert.ok(Number.isFinite(area) && area > 1e-9, `section triangle ${index / 3} is finite and non-collapsed`);
   }
 });
+
+test("variable lower fields join plain slab walls and downward caps exactly", () => {
+  const layer = { id: "gradient", type: "terrain" as const, baseHeight: 2, baseHeights: [4, 5, 6, 7], heights: [10, 10, 10, 10], tiles: [2], bottomCap: true };
+  const compiled = compileMap(map({ width: 1, depth: 1, layers: [layer] })), mesh = compiled.meshes["gradient-2"];
+  assert.equal(compiled.cliffs.length, 4); assert.ok(compiled.cliffs.every(edge => edge.baseA !== undefined && edge.baseB !== undefined));
+  const lower = (x: number, z: number) => 4 + x + 2 * z, baseVertices: number[] = [];
+  for (let index = 0; index < mesh.positions.length / 3; index++) {
+    const x = mesh.positions[index * 3], y = mesh.positions[index * 3 + 1], z = mesh.positions[index * 3 + 2];
+    if (Math.abs(y - lower(x, z)) < 1e-7 && mesh.normals[index * 3 + 1] < 0) baseVertices.push(index);
+  }
+  assert.equal(baseVertices.length, 4, "separate bottom seam owns the four sloping cap corners");
+  assert.ok(baseVertices.every(index => mesh.normals[index * 3 + 1] < 0), "sloping cap keeps a downward LH normal");
+  const points = new Set(baseVertices.map(index => mesh.positions.slice(index * 3, index * 3 + 3).map(value => value.toFixed(7)).join(":")));
+  for (const edge of compiled.cliffs) for (const [point, y] of [[edge.a, edge.baseA!], [edge.b, edge.baseB!]] as const) assert.ok(points.has([point[0], y, point[2]].map(value => value.toFixed(7)).join(":")), "wall and cap share exact lower positions");
+  const legacy = compileMap(map({ width: 1, depth: 1, layers: [{ ...layer, baseHeights: undefined }] }));
+  assert.ok(legacy.cliffs.every(edge => !("baseA" in edge) && !("baseB" in edge)), "constant-base cliff metadata remains byte-shape compatible");
+});
+
+test("authored contoured rock caps preserve holes, lower joins, and positive thickness", () => {
+  const width = 3, depth = 3, lower = Array.from({ length: 16 }, (_, index) => 4 + (index % 4) * .1 + Math.floor(index / 4) * .2);
+  const layer = {
+    id: "capped-contour", type: "terrain" as const, baseHeight: 3, baseHeights: lower, heights: Array(16).fill(8), tiles: [2, 2, 2, 2, 0, 2, 2, 2, 2], bottomCap: true,
+    profile: { kind: "rock" as const, contour: .85, roughness: 0, strata: 6, bevel: .2, wallMaterial: 1 as const, section: [{ at: 0, offset: 0 }, { at: .5, offset: .3 }, { at: 1, offset: 0 }] },
+  };
+  const compiled = compileMap(map({ width, depth, layers: [layer] })), cap = compiled.meshes["capped-contour-2"], wall = compiled.meshes["capped-contour-1"];
+  assert.ok(cap && wall && compiled.cliffs.length > 4);
+  const capPoints = new Set<string>(), baseTriangles: number[][] = [];
+  for (let index = 0; index < cap.positions.length / 3; index++) if (cap.normals[index * 3 + 1] < 0) capPoints.add(cap.positions.slice(index * 3, index * 3 + 3).map(value => value.toFixed(7)).join(":"));
+  for (let index = 0; index < cap.indices.length; index += 3) {
+    const ids = cap.indices.slice(index, index + 3); if (ids.every(id => cap.normals[id * 3 + 1] < 0)) baseTriangles.push(ids);
+  }
+  assert.ok(baseTriangles.length > 0 && baseTriangles.every(ids => ids.every(id => cap.normals[id * 3 + 1] < 0)), "contour cap uses a distinct downward normal seam");
+  for (const ids of baseTriangles) {
+    const cx = ids.reduce((sum, id) => sum + cap.positions[id * 3], 0) / 3, cz = ids.reduce((sum, id) => sum + cap.positions[id * 3 + 2], 0) / 3;
+    assert.ok(cx < 1.25 || cx > 1.75 || cz < 1.25 || cz > 1.75, "enclosed centre hole remains open in the projected cap");
+  }
+  for (const edge of compiled.cliffs) for (const [point, y] of [[edge.a, edge.baseA!], [edge.b, edge.baseB!]] as const) assert.ok(capPoints.has([point[0], y, point[2]].map(value => value.toFixed(7)).join(":")), "contour cap exactly meets every wall base endpoint");
+  for (const mesh of Object.values(compiled.meshes)) for (const value of [...mesh.positions, ...mesh.normals]) assert.ok(Number.isFinite(value));
+  assert.throws(() => validateMap(map({ width, depth, layers: [{ ...layer, profile: { ...layer.profile, section: undefined } }] })), /stable-footprint/);
+  assert.throws(() => validateMap(map({ width, depth, layers: [{ ...layer, profile: { ...layer.profile, selectiveSection: { span: 1, coverage: .2, baseInset: .1 } } }] })), /stable-footprint/);
+});
+
+test("variable lower fields validate used samples and bound rounded rims locally", () => {
+  const terrain = { id: "ground", type: "terrain" as const, baseHeight: -2, heights: [0, 0, 0, 0], tiles: [2] };
+  assert.throws(() => validateMap(map({ width: 1, depth: 1, layers: [{ ...terrain, baseHeights: [-1, -1, null, -1] }] })), /non-finite baseHeight/);
+  const sparse = Array<number | null>(4); sparse[0] = sparse[1] = sparse[3] = -1;
+  assert.throws(() => validateMap(map({ width: 1, depth: 1, layers: [{ ...terrain, baseHeights: sparse }] })), /non-finite baseHeight/);
+  assert.throws(() => validateMap(map({ width: 1, depth: 1, layers: [{ ...terrain, baseHeight: -2, baseHeights: [-3, -1, -1, -1] }] })), /below baseHeight/);
+  assert.throws(() => validateMap(map({ width: 1, depth: 1, layers: [{ ...terrain, baseHeights: [0, -1, -1, -1] }] })), /below its used height/);
+  const compiled = compileMap(map({ width: 1, depth: 1, layers: [{ id: "thin", type: "terrain", baseHeight: 0, baseHeights: [4.8, 4.8, 4.8, 4.8], heights: [5, 5, 5, 5], tiles: [2], profile: { kind: "rock", contour: .8, roughness: 0, strata: 5, bevel: .2, rim: { width: .3, drop: 2 } } }] }));
+  for (const edge of compiled.cliffs) { assert.ok(edge.baseA !== undefined && edge.baseB !== undefined); assert.ok(edge.a[1] > edge.baseA! && edge.b[1] > edge.baseB!, "rim safety preserves positive local thickness"); }
+});

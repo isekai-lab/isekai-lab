@@ -263,30 +263,24 @@
               "bottomCap": {
                 "type": "boolean",
                 "default": false,
-                "description": "Close a plain architectural slab at baseHeight with downward-facing faces. Only unprofiled terrain; positive thickness required."
-              }
-            },
-            "allOf": [
-              {
-                "if": {
-                  "properties": {
-                    "bottomCap": {
-                      "const": true
-                    }
-                  },
-                  "required": [
-                    "bottomCap"
+                "description": "Close lower footprint with downward faces. Plain terrain or contour with stable authored-section endpoints and no baseInset. Positive local thickness required."
+              },
+              "baseHeights": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
                   ]
                 },
-                "then": {
-                  "not": {
-                    "required": [
-                      "profile"
-                    ]
-                  }
-                }
+                "description": "Optional lower corner field; used corners finite, below top, at or above scalar baseHeight. Bilinear interpolation follows upper field policy."
+              },
+              "cameraOccluder": {
+                "type": "boolean",
+                "default": false,
+                "description": "Renderer-only opt-in camera cutaway. Full geometry remains in exports."
               }
-            ]
+            }
           },
           {
             "type": "object",
@@ -400,8 +394,322 @@
                 }
               }
             }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "domain",
+              "voxelSize",
+              "chunkSize",
+              "chambers",
+              "rifts"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "const": "cave-volume"
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "domain": {
+                "type": "object",
+                "required": [
+                  "min",
+                  "max"
+                ],
+                "properties": {
+                  "min": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "max": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "voxelSize": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 5
+              },
+              "chunkSize": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 100
+              },
+              "chambers": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 32,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "center",
+                    "halfSize",
+                    "roundness"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "center": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "halfSize": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    },
+                    "roundness": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "yaw": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "rifts": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "path",
+                    "radii"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "path": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 128,
+                      "items": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "radii": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    }
+                  }
+                }
+              },
+              "blend": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "warp": {
+                "type": "object",
+                "required": [
+                  "amplitude",
+                  "scale"
+                ],
+                "properties": {
+                  "amplitude": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "scale": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 100
+                  }
+                }
+              },
+              "materials": {
+                "type": "object",
+                "properties": {
+                  "floor": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "wall": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "ceiling": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  }
+                }
+              }
+            },
+            "description": "Upstream cave voids inside one rock domain; extract a common floor/wall/ceiling surface. Array bounds and sample budget additionally checked by compiler.",
+            "anyOf": [
+              {
+                "properties": {
+                  "chambers": {
+                    "minItems": 1
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "rifts": {
+                    "minItems": 1
+                  }
+                }
+              }
+            ]
           }
         ]
+      }
+    },
+    "sceneView": {
+      "type": "object",
+      "required": [
+        "target",
+        "alpha",
+        "beta",
+        "height"
+      ],
+      "properties": {
+        "target": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "alpha": {
+          "type": "number"
+        },
+        "beta": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 3.141592653589793
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "cutaway": {
+          "type": "object",
+          "required": [
+            "focus",
+            "radius"
+          ],
+          "properties": {
+            "focus": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "radius": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false,
+          "description": "Fixed authored view: no orbit, pan, wheel, or alternate view controls."
+        },
+        "section": {
+          "type": "object",
+          "required": [
+            "normal",
+            "offset"
+          ],
+          "properties": {
+            "normal": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            "offset": {
+              "type": "number"
+            },
+            "cap": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "description": "Cave-only render section. Keep dot(normal,worldPosition)+offset <=0. Physical export is unchanged. Optional approximate rock cap."
+        },
+        "perspective": {
+          "type": "object",
+          "required": [
+            "position",
+            "fov"
+          ],
+          "properties": {
+            "position": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "fov": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "exclusiveMaximum": 3.141592653589793
+            },
+            "near": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "far": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "description": "Authored normal view: camera eye and vertical FOV in radians. Far must exceed near; Top/Under remain orthographic."
+        }
       }
     }
   }

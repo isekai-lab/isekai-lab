@@ -1,12 +1,12 @@
 {
-  "objective": "Improve reusable geometry-making from cell connectivity, authored heights and semantic boundary types toward the fixed cave target.",
+  "objective": "Improve cave shape-making from semantic connected voids/fractures in rock, then derive continuous surfaces and optional tiled columns; preserve architectural heightfield support.",
   "scope": "Shape/topology only. Another session owns textures/materials/lighting. No arbitrary 3D-object scatter for geology.",
   "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
   "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
   "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
   "lastGapFreeCheckpoint": "target-01/candidate-02.html",
-  "activeStudy": "target-07",
-  "activeRule": "Functional multilayer slab test with explicit underside caps",
+  "activeStudy": "target-11",
+  "activeRule": "Interior perspective camera within enlarged closed cavity; no section/cutaway",
   "decisions": [
     {
       "candidate": "target-01/candidate-01.html",
@@ -52,15 +52,35 @@
       "candidate": "target-07",
       "decision": "adopt as functional multilayer test",
       "reason": "Actual full/isolated/underside views show two separated floors, supporting columns and a connected side stair."
+    },
+    {
+      "candidate": "target-08",
+      "decision": "defer default adoption; preserve experimental direction/capabilities",
+      "reason": "Independent actual-image review confirms3+ descending depth bands and visible route, but horizontal plate stacking/high sidewalls remain."
+    },
+    {
+      "candidate": "target-09",
+      "decision": "retain upstream capability; defer visual adoption",
+      "reason": "Single connected closed cavity verified, fewer independent slabs; smooth boxed masses and coarse cutaway still obscure intended far vista."
+    },
+    {
+      "candidate": "target-10",
+      "decision": "adopt fixed diagnostic view/water repair; defer cave art",
+      "reason": "Independent actual-image review confirms stable banks/water/bridge but unchanged boxy cave and comb/underside repetition. Optional rock section cap rejected visually."
+    },
+    {
+      "candidate": "target-11",
+      "decision": "adopt interior camera/enclosure narrowly; defer cave art",
+      "reason": "Independent actual-image review confirms no foreground underside/outside and lower interior view, but farwall remains broad and portrait crops stage."
     }
   ],
   "nextIfStillExtruded": "Design height/boundary-driven cliff cross-section/undercut families and medium-scale planes, rather than another round of edge smoothing alone.",
   "automation": "Manual isolated terrain-pipeline study. Main map controller is managed elsewhere and untouched; no background completion claim.",
-  "status": "multilevel functional test; accepted main cave6 retained",
+  "status": "interior camera/enclosure adopted narrowly; cave art deferred",
   "selectedMap": "hd-2d/terrain-pipeline/iterations/target-06/cave-rim.agent.json",
   "selectedViewer": ".local/artifacts/terrain-shape-target-06/candidate-rim.html",
-  "nextBoundedTask": "Continue user-directed geometry tests; displaced rock bottom caps and navigation remain unsupported.",
-  "userFeedback": "User confirmed that the multilayer test behaves as expected and requested committing it.",
+  "nextBoundedTask": "内部カメラを保ち、奥の大面壁を段階的な開口と岩棚に置き換える。遠方への投影上の隙間・重なりを先に設計する。",
+  "userFeedback": "External backstage below foreground river is unacceptable; enlarge cave around camera, lower the angle and shoot from inside.",
   "geometryHandoff": {
     "mesh": ".local/artifacts/terrain-shape-target-06/generated/scene.meshes.json",
     "manifest": ".local/artifacts/terrain-shape-target-06/generated/manifest.json",
@@ -69,5 +89,17 @@
   "selectedPathsRelativeTo": "repository root",
   "checkpointCommit": "de0e2f4",
   "testMap": "hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json",
-  "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html"
+  "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html",
+  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-09/cave-volume.agent.json",
+  "experimentalViewer": ".local/artifacts/terrain-shape-target-09/candidate.html",
+  "experimentalGeometryHandoff": {
+    "mesh": ".local/artifacts/terrain-shape-target-09/generated/scene.meshes.json",
+    "projection": ".local/artifacts/terrain-shape-target-09/projected/cave.tmj",
+    "adoption": "deferred; separate from selected06"
+  },
+  "diagnosticMap": "hd-2d/terrain-pipeline/iterations/target-10/cave-section.agent.json",
+  "diagnosticViewer": ".local/artifacts/terrain-shape-target-10/section-final.html",
+  "visualReferenceStudy": "target-08",
+  "interiorMap": "hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json",
+  "interiorViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html"
 }

@@ -1,4 +1,5 @@
 import type { MaterialId, TerrainLayer } from "./contracts.ts";
+import { fillCornerSamples } from "./heightfield.ts";
 
 export interface ContourPoint { x: number; y: number; z: number }
 export interface ContourSegment { a: ContourPoint; b: ContourPoint }
@@ -34,20 +35,6 @@ function occupancy(layer: TerrainLayer, width: number, depth: number, x: number,
 /** Samples the same continuous occupancy field used to build a connected rim. */
 export function sampleContourOccupancy(layer: TerrainLayer, width: number, depth: number, tileSize: number, worldX: number, worldZ: number): number {
   return occupancy(layer, width, depth, worldX / tileSize, worldZ / tileSize, layer.profile?.contour ?? 0);
-}
-
-function filledHeights(layer: TerrainLayer, width: number, depth: number): number[] {
-  const columns = width + 1, rows = depth + 1, values = layer.heights.map(value => value ?? NaN), queue: number[] = [];
-  for (let index = 0; index < values.length; index++) if (Number.isFinite(values[index])) queue.push(index);
-  // Used cells guarantee at least one finite source. Multi-source Manhattan fill only
-  // supplies authored-null corners reached by a rounded contour outside a used cell.
-  for (let cursor = 0; cursor < queue.length; cursor++) {
-    const index = queue[cursor], x = index % columns, z = Math.floor(index / columns);
-    for (const next of [x ? index - 1 : -1, x + 1 < columns ? index + 1 : -1, z ? index - columns : -1, z + 1 < rows ? index + columns : -1]) {
-      if (next >= 0 && !Number.isFinite(values[next])) { values[next] = values[index]; queue.push(next); }
-    }
-  }
-  return values;
 }
 
 function clipTriangle(points: FieldPoint[]): FieldPoint[] {
@@ -154,7 +141,7 @@ function fairEdges(polygons: ContourPolygon[], boundary: ContourSegment[], heigh
  * connected-region boundary, including map edges and enclosed holes.
  */
 export function buildContourSurface(layer: TerrainLayer, width: number, depth: number, tileSize: number): ContourSurface {
-  const strength = layer.profile?.contour ?? 0, heights = filledHeights(layer, width, depth), polygons: ContourPolygon[] = [];
+  const strength = layer.profile?.contour ?? 0, heights = fillCornerSamples(layer.heights, width, depth, layer.baseHeight), polygons: ContourPolygon[] = [];
   const boundary = new Map<string, ContourSegment>();
   const height = (worldX: number, worldZ: number) => {
     const x = Math.max(0, Math.min(width - 1e-9, worldX / tileSize)), z = Math.max(0, Math.min(depth - 1e-9, worldZ / tileSize));

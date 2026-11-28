@@ -32,12 +32,16 @@ export interface RockTerrainProfile {
 
 export interface TerrainLayer {
   id: string; type: "terrain"; visible?: boolean; baseHeight: number;
+  /** Optional lower corner field. `baseHeight` remains its fallback and lower bound. */
+  baseHeights?: Array<number | null>;
   /** Row-major corner samples: `(depth + 1) * (width + 1)`. */
   heights: Array<number | null>;
   /** Row-major cells. 0 is a hole; material ids are defined by MATERIALS. */
   tiles: number[];
   /** Close an unprofiled grid slab with flat, downward-facing cell bottoms. */
   bottomCap?: boolean;
+  /** May be hidden by the authored scene cutaway while still manually visible. */
+  cameraOccluder?: boolean;
   profile?: RockTerrainProfile;
 }
 export interface WaterLayer { id: string; type: "water"; visible?: boolean; level: number; tiles: number[]; }
@@ -46,17 +50,36 @@ export interface TerrainObject {
   width: number; depth: number; height: number; rotation?: number;
 }
 export interface ObjectsLayer { id: string; type: "objects"; visible?: boolean; objects: TerrainObject[]; }
-export type LayerSpec = TerrainLayer | WaterLayer | ObjectsLayer;
+export type CaveSurfaceRole = "floor" | "wall" | "ceiling";
+export interface CaveChamber { id: string; center: [number, number, number]; halfSize: [number, number, number]; roundness: number; yaw?: number; }
+export interface CaveRift { id: string; path: Array<[number, number, number]>; radii: [number, number, number]; }
+export interface CaveVolumeLayer {
+  id: string; type: "cave-volume"; visible?: boolean; domain: Bounds; voxelSize: number; chunkSize: number;
+  chambers: CaveChamber[]; rifts: CaveRift[]; blend?: number; warp?: { amplitude: number; scale: number };
+  materials?: Partial<Record<CaveSurfaceRole, MaterialId>>;
+}
+export type LayerSpec = TerrainLayer | WaterLayer | ObjectsLayer | CaveVolumeLayer;
+export interface SceneView {
+  target: [number, number, number]; alpha: number; beta: number;
+  /** Full orthographic viewport height in world units. */
+  height: number;
+  cutaway?: { focus: [number, number, number]; radius: number };
+  locked?: boolean;
+  perspective?: { position: [number, number, number]; fov: number; near?: number; far?: number };
+  /** Retain points where dot(normal, point) + offset <= 0. */
+  section?: { normal: [number, number, number]; offset: number; cap?: boolean };
+}
 export interface MapSpec {
-  version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[];
+  version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[]; sceneView?: SceneView;
 }
 
 export interface CompiledMesh {
   id: string; layerId: string; material: MaterialId | "water";
   positions: number[]; normals: number[]; uvs: number[]; colors: number[]; indices: number[];
+  surfaceRole?: CaveSurfaceRole; cameraOccluder?: boolean;
 }
 export interface Bounds { min: [number, number, number]; max: [number, number, number]; }
 export interface CompileStats { vertices: number; triangles: number; terrainCells: number; exposedCliffs: number; waterCells: number; objects: number; }
 /** Exposed-only cliff lines let renderers decorate geology without filling the map with props. */
-export interface CliffEdge { layerId: string; a: [number, number, number]; b: [number, number, number]; baseHeight: number; }
+export interface CliffEdge { layerId: string; a: [number, number, number]; b: [number, number, number]; baseHeight: number; baseA?: number; baseB?: number; }
 export interface CompileResult { meshes: Record<string, CompiledMesh>; objects: TerrainObject[]; cliffs: CliffEdge[]; bounds: Bounds; stats: CompileStats; warnings: string[]; }
