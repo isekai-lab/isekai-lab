@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "selectedFaceCandidate": "hero-004/hero-face.ply",
+  "selectedHeadModel": "assets-004/eye-head.ply",
+  "originalProfileComparison": "profile-comparison.png",
+  "viewer": "viewer-004/viewer.html",
+  "report": "report.md",
+  "verification": "verification.json",
+  "decision": "Carry the narrow, source-profile-derived face contour. It moves the nose and chin toward the reference around fixed eye anchors while retaining one near iris in each profile.",
+  "remaining": "Native A1 hair and ear appearance remain visibly softer than the source. This is a static candidate, with no production or rig selection."
+}

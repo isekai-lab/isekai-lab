@@ -1,0 +1,48 @@
+{
+  "track": "prerender-2d",
+  "status": "cycle-complete",
+  "owner": "prerender-2d-session",
+  "currentVersion": "prerender-2d-cycle-001",
+  "source": {
+    "id": "humanoid-seed-v1",
+    "version": "character-common-v1",
+    "sha256": "8d89f987c336eb8f47ebf649ccf9aa6faa36abf7d7fa0f1f35876ea44af9afb3"
+  },
+  "sharedInputVersion": "character-common-v1",
+  "sharedInputsManifest": "../../protocols/shared-inputs-v1.json",
+  "sharedProtocol": "../../protocols/technical-v1.json",
+  "implementationStatus": "implemented-and-verified-with-limitations",
+  "lastCompletedOperation": "final-evaluation-parent-review-and-handoff",
+  "lastResult": "One initial technical cycle completed; candidate adoption deferred; no global route selection.",
+  "candidateDecision": {
+    "value": "defer",
+    "reason": "The bounded technical contract works, but the behind-pillar diagnostic intersects the head, lighting stays baked, and resource/device budgets are unresolved. Retain the completed candidate as technical evidence; production adoption and global route selection are deferred."
+  },
+  "newEvidence": [
+    "cycle-001/report.md",
+    "cycle-001/evaluation.json",
+    "cycle-001/browser-qa.json",
+    "cycle-001/final-artifact-verification.json",
+    "cycle-001/parent-review.json",
+    "cycle-001/review/independent-visual-review.json",
+    "cycle-001/review/parent-visual-adjudication.json"
+  ],
+  "artifact": {
+    "path": "../../dist/character-prerender-2d.html",
+    "sha256": "74588514326619301e6013f29914bbcdfe102c162ce41a73df671c43fb25a698",
+    "bytes": 11525632
+  },
+  "unresolved": [
+    "Behind-pillar diagnostic cuts through sprite head; only a plane depth is available.",
+    "Character shading frozen to canonical light; no ground-shadow proxy or route shadow caster.",
+    "Only4 directions/12fps and2 palette variants; production art, geometry swaps, device performance and complete preparation/GPU memory unknown."
+  ],
+  "nextPlan": {
+    "owner": "prerender-2d-session, after integration publishes approved art/common basis",
+    "question": "Does the approved source retain readable poses in the same 12fps/four-heading prepared-frame path, and can the behind-pillar artifact be bounded before adding auxiliary depth?",
+    "scope": "New cycle/basis only: rebake the same bounded clip/heading/appearance set and repeat canonical/front/behind diagnostics; preserve cycle001 unchanged. Depth/normal expansion remains a separate decision."
+  },
+  "nextAction": "Stop after cycle001. Integration reviews adoption limitations and publishes next approved common basis; prerender owner then starts a separate bounded cycle. Preserve current artifacts; current bake helper writes cycle001 so change destination before any new bake.",
+  "routeSelection": null,
+  "reviewStatus": "Parent self-review completed; fresh AI visual-only review and targeted recheck preserved, with disputed occlusion findings adjudicated from raw image/pixel evidence. No human evaluation."
+}

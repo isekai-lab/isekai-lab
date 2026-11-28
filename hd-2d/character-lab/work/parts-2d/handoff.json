@@ -1,0 +1,43 @@
+{
+  "track": "parts-2d",
+  "status": "completed",
+  "owner": "parts-2d-session",
+  "sourceVersion": "humanoid-seed-v1",
+  "currentVersion": "parts-2d-tech-v1-cycle-001",
+  "implementationStatus": "initial-technical-candidate-completed",
+  "sharedInputVersion": "character-common-v1",
+  "sharedProtocol": "../../protocols/technical-v1.json",
+  "sharedInputsManifest": "../../protocols/shared-inputs-v1.json",
+  "lastCompletedOperation": "cycle-001-fixed-evaluation-independent-observation-and-parent-review",
+  "lastResult": "Operationally complete. Adopt technical API candidate only; production-art acceptance and global method selection deferred.",
+  "candidateDecision": {
+    "decision": "adopt",
+    "scope": "initial technical fixture/API candidate only",
+    "reason": "Build, final lab typecheck, focused tests and parent contract check pass; standalone renders all shared clips/headings with documented planar limitations, two live palette variants, lighting and depth diagnostics.",
+    "productionArtAcceptance": "defer",
+    "globalRouteSelection": "defer"
+  },
+  "newEvidence": [
+    "cycle-001/evaluation.json",
+    "cycle-001/report.md",
+    "cycle-001/raw/receipt.json",
+    "cycle-001/independent-review.json",
+    "cycle-001/final-verification.json"
+  ],
+  "unresolved": [
+    "No true side/back art or supported volumetric twist.",
+    "Joint closure, foot contact and body/weapon overlap remain unresolved.",
+    "No production art conversion, garment swap, avatar fitting, real-phone performance or total memory measurement.",
+    "Independent observation covers static sampled frames, not live playback smoothness."
+  ],
+  "nextAction": {
+    "owner": "parts-2d-session",
+    "question": "Can local joint overlap artwork reduce shoulder/elbow/knee separation without changing the fixed fixture, motion, camera, or appearance API?",
+    "boundedChange": "One proxy-only overlap-mask candidate at existing pivots; keep the current candidate and all cycle-001 evidence immutable.",
+    "evaluation": "Repeat the same canonical timestamps and headings and compare joint closure, torso/weapon overlap, and contact uncertainty; preserve edge-on and back-art limitations.",
+    "productionArtBoundary": "A later villager/hero split needs its own fixed art-preservation plan, selected immutable originals, hidden-area work, provenance, and image-editing rules. No such conversion was done here.",
+    "executeNow": false
+  },
+  "stopCondition": "One cycle completed; do not automatically start cycle-002.",
+  "updatedAtJst": "2026-11-27T12:02:11.313208+09:00"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "octopath-official-scene",
+    "localPath": "references/octopath-official-scene.jpg",
+    "imageUrl": "https://www.jp.square-enix.com/octopathtraveler/assets/images/about/01/movie_thumb.jpg",
+    "sourceUrl": "https://www.jp.square-enix.com/octopathtraveler/about/",
+    "sha256": "e5f10827586175815eeb9d8b98563ab5c7bdd7a21bd961ccd5c753289c809811",
+    "use": "Visual comparison reference only; excluded from game builds; no reuse as production asset.",
+    "copyright": "OCTOPATH TRAVELER / Square Enix; original rights retained."
+  },
+  {
+    "id": "octopath-press-dragon",
+    "localPath": "references/octopath-press-dragon.jpg",
+    "imageUrl": "https://www.famitsu.com/images/000/162/845/y_5b7ef9282f0a0.jpg",
+    "sourceUrl": "https://www.famitsu.com/news/201808/24162845.html",
+    "sha256": "ed46556fe8b40ea022736bf9138f3a8f48a972b8aa1f956362a6ec27483146df",
+    "use": "Visual comparison reference only; excluded from game builds; no reuse as production asset.",
+    "copyright": "OCTOPATH TRAVELER / Square Enix; original rights retained."
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "schema": "gs-avatar-material-handoff-v1",
+  "date": "2026-11-28",
+  "status": "materials_ready_for_rig_integration",
+  "materialScopeComplete": true,
+  "artAdoption": "candidate only; no production art adoption or replacement of A1",
+  "plan": "docs/character-gs-development-plan-2026-11-28.md",
+  "scope": "Independent parts/avatar materials, connection metadata, semantic bind sidecars, and offline exchange/occlusion preview. Shared runtime deformation/rendering remains the rig owner responsibility.",
+  "viewer": {
+    "path": "implementation/modular-v1/viewer.html",
+    "sha256": "22f68f29eaed904338d42670763154a57830d13db4a8505cac4ce22b05a06aed",
+    "offlineStandalone": true,
+    "default": "capeless body plus independent cape and Aurora v2 sword, static body and wrist diagnostic",
+    "controls": "Sword 2-way exchange, right hand/hip/none, cape toggle, direct wrist seek, T-pose reset, orbit/zoom"
+  },
+  "originalA1": {
+    "sha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+    "unchanged": true
+  },
+  "assets": [
+    {
+      "kind": "body",
+      "assetVersion": "avatar-001-body-v1",
+      "source": "candidates/body-v1.ply",
+      "sha256": "6ce6a2edaf0109d641b71fcb02b9274d6ccaf62c8ff717cb9d85d79b08026b35",
+      "points": 32542,
+      "metadata": "candidates/bind-v2/body.json",
+      "weights": "candidates/bind-v2/body-weights.bin"
+    },
+    {
+      "kind": "cape",
+      "assetVersion": "avatar-001-cape-v1",
+      "source": "candidates/cape-v1.ply",
+      "sha256": "e518a9da2c05d2f6c0149592be3159575bbd3d49eb60ecef146fa6ec433225f8",
+      "points": 20374,
+      "metadata": "candidates/bind-v2/cape.json",
+      "weights": "candidates/bind-v2/cape-weights.bin"
+    },
+    {
+      "id": "aurora",
+      "assetVersion": "sword-aurora-v2",
+      "bytes": 3072,
+      "splatCount": 96,
+      "source": "implementation/modular-v1/aurora.splat",
+      "sha256": "16868ebd29fb3f04d3403ea99a87a3e12b94ec2416cbecb6c663da20a80f3881",
+      "metadata": "implementation/modular-v1/aurora.json"
+    },
+    {
+      "id": "ember",
+      "assetVersion": "sword-ember-v2",
+      "bytes": 2912,
+      "splatCount": 91,
+      "source": "implementation/modular-v1/ember.splat",
+      "sha256": "7af7fbd25704022622427bf4f066686732fa81b7497bbcadb412af5efac66767",
+      "metadata": "implementation/modular-v1/ember.json"
+    }
+  ],
+  "coordinates": {
+    "sourceToRig": "identity for every asset; centered A1 native RHS/Y-up/+Z-front, no independent normalization",
+    "nativeA1Height": 1.06884765625,
+    "optionalSceneWideFootLift": [
+      0,
+      0.5185546875,
+      0
+    ],
+    "footLiftScope": "Apply once to ALL body, cape, bone and weapon transforms. Body candidate foot differs from A1 by about 0.00049 units; do not silently refit.",
+    "swordAuthoredDesignScale": 0.6,
+    "swordGrip": "origin, blade +Y; common authored scale recorded before export",
+    "hip": "pelvis with offset [.13,-.02,-.095], 180 degree +Z grip-to-bone rotation; metadata and preview share one helper"
+  },
+  "identity": {
+    "tuple": [
+      "assetVersion",
+      "instance",
+      "sourceIndex"
+    ],
+    "sourceIndex": "Original PLY row or deterministic generated sword row, NEVER sorted draw index",
+    "newBody": "New topology: no blind reuse of A1 features or per-row weights"
+  },
+  "cape": {
+    "innerOuter": "Independent red outer and burgundy inner surface, gold hem; source/review in inputs",
+    "bind": "Explicit cape-only semantics, shoulder cape.0 and cape.1..4 sway chain, at most 2 influences per point",
+    "swayProof": "candidates/cape-sway-v1.pose.json",
+    "fixedShoulderPoints": 4011,
+    "runtime": "Only offline shared-math material validation is performed here; wire the sidecar into the rig-owned deformation path, not a second skinning/render engine."
+  },
+  "generatedArt": {
+    "tool": "OpenAI built-in imagegen",
+    "bodyImage": "inputs/capeless-body-views-v1.png",
+    "bodyPrompt": "inputs/body-prompt.txt",
+    "capeImage": "inputs/cape-views-v1.png",
+    "capePrompt": "inputs/cape-prompt.txt",
+    "provenance": "provenance.json",
+    "reconstruction": "Same cached pinned LGM and input projection/framing; candidates are not calibrated ground truth."
+  },
+  "validation": "validation.json",
+  "review": {
+    "materialAndAssembly": "Parent review of Terra implementation, plus parent self-review of generated body/cape; not independent art adoption",
+    "body": "inspection/body-evaluation.json",
+    "cape": "inspection/cape-evaluation.json",
+    "finalAssembly": "inspection/assembly-captures-001/capture-receipt.json"
+  },
+  "knownLimits": [
+    "Preview body stays static; only the wrist diagnostic is evaluated. Full-body/cape runtime animation is a rig integration task.",
+    "Cape side profile has string-like GS fringes and thin-surface reconstruction artifacts; shoulder fit/collision needs motion review.",
+    "Swords are small original procedural GS prototypes, not final detailed weapon art.",
+    "Physical phone speed, cloth physics, free clothing/body fitting, NN appearance/feature integration are not established.",
+    "The lower sorting marker is explicit capture-audit state, not an application readiness progress bar; the top Ready message reports initialization."
+  ],
+  "preservedFailures": {
+    "candidates/bind-v1/rejection.json": "441 capeless-body points misclassified as cape by A1 palette heuristic; repaired in bind-v2 without changing source appearance",
+    "implementation/swords-v1": "Superseded draft of v1 weapon size/hip contract; final authority is modular-v1 with sword asset versions v2"
+  },
+  "nextOwner": {
+    "rig": "Verify source/weights SHA and frozen bone/rest-position snapshot; consume body+cape sidecars, attach weapon grip transforms, deform from immutable rest and keep all parts in the shared sort. Re-evaluate body/back/shoulder fit under actual motion.",
+    "art": "Refine thin cape surfaces and weapon silhouette if production adoption is pursued. Preserve the current evidence and issue a new asset version."
+  }
+}

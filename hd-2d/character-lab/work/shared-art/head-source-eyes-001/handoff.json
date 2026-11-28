@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "selectedFaceCandidate": "hero-002/hero-face.ply",
+  "selectedHeadModel": "assets-002/eye-head.ply",
+  "report": "report.md",
+  "viewer": "viewer-002/viewer.html",
+  "originalComparison": "source-comparison.png",
+  "cameraComparison": "metal-hero-002/comparison.png",
+  "validation": "verification.json",
+  "decision": "The static face quality and roll goal passes at the checked viewpoints. The directly sampled authored eyes restore the original iris and upper-lid design; direct front and low-front eye slope stay below 0.5 degrees and low diagonals mirror to within 0.25 degrees in two renderers.",
+  "remainingArtNotes": "Eyebrows are still partly hidden by A1 hair; slight cheek-to-hair transition remains. Rig transfer and production asset adoption were outside the face experiment."
+}

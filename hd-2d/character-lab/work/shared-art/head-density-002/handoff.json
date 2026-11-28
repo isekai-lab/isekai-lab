@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "report": "report.md",
+  "selectedExperimentalSampling": "assets-001/face.ply",
+  "uniformHighDensityControl": "assets-001/whole.ply",
+  "figure": "metal-001/comparison.png",
+  "viewer": "viewer-001/viewer.html",
+  "decision": "Carry face-wide sampling with a broad falloff into the next head study. It reduces the visible eye patch seam and uses 5670 splats versus 8988 across the whole head. Neither asset is approved as a character replacement.",
+  "limits": "Small contour points in Babylon and faint rear-angle leakage remain. Qualitative comparison is self-reviewed. Shape, actual eyeball geometry and attachment visibility are held fixed in this sampling experiment.",
+  "next": "Test an eyelid opening and an eyeball volume on the same sampling basis, verifying exact profile visibility of the near side."
+}

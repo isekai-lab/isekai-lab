@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "run_id": "loop-05",
+  "owner": "parent",
+  "question": "Can a fresh blinded evaluator describe the visible human contour differences while keeping an identical control tied?",
+  "baseline": {
+    "id": "loop-04-existing-pairs-evaluator-calibration",
+    "paths": [
+      "hd-2d/art-rsi/runs/loop-04/baseline/villager.png",
+      "hd-2d/art-rsi/runs/loop-04/baseline/hero.png",
+      "hd-2d/art-rsi/runs/loop-04/baseline/red-dragon.png",
+      "hd-2d/art-rsi/runs/loop-04/candidate/villager.png",
+      "hd-2d/art-rsi/runs/loop-04/candidate/hero.png",
+      "hd-2d/art-rsi/runs/loop-04/candidate/red-dragon.png",
+      "hd-2d/art-rsi/runs/loop-02/base/blank-human-base.png",
+      "hd-2d/art-rsi/references/crops.json",
+      "hd-2d/art-rsi/references/octopath-official-scene.jpg",
+      "hd-2d/art-rsi/references/octopath-press-dragon.jpg"
+    ]
+  },
+  "skills": {
+    "art": "hd-2d/art-rsi/skills/character-art/SKILL.md",
+    "judge": "hd-2d/art-rsi/iterations/plans/loop-05/judge-calibration.md"
+  },
+  "protocol": "hd-2d/art-rsi/iterations/plans/loop-05/protocol.json",
+  "evaluation": {
+    "basis_id": "character-art-contour-observation-calibration-v1",
+    "cases": [
+      "villager",
+      "hero",
+      "red-dragon"
+    ],
+    "criteria": [
+      "appeal",
+      "octopathReferenceCloseness",
+      "characterMonsterPersonality",
+      "smallScaleAppeal"
+    ]
+  },
+  "work": {
+    "bounded_action": "Reuse loop-04 original pairs without edits; capture the same 96px/256px packets under new basis and assign one fresh blinded judge. Require separate contour observation before scores. Keep all loop-04 evidence unchanged.",
+    "limit": "0 generation calls; 1 new blind calibration judgment; 1 parent review; no retries"
+  },
+  "decision_rule": "Evaluate evaluator sensitivity separately from art adoption. Calibration passes only when both human contour differences are localized and the identical pair is tied; otherwise record inconclusive or failed sensitivity and stop. Do not promote production art from this calibration or replace loop-04 raw judgment.",
+  "next": {
+    "owner": "parent",
+    "action": "Review calibration before deciding whether pixel-cluster production work is justified."
+  }
+}

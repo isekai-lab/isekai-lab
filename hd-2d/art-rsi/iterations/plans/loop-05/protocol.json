@@ -1,0 +1,131 @@
+{
+  "protocolVersion": "character-art-contour-observation-calibration-v1",
+  "status": "frozen-before-evaluation",
+  "purpose": "Calibrate whether a blind evaluator can localize visible contour differences in existing pairs and refrain from inventing differences. This is evaluator-sensitivity work, not a new art-production gain.",
+  "scope": {
+    "style": "pixel-art only",
+    "comparison": "Blind pairwise comparison. Hide candidate version, generation prompt, model, seed, provenance, and filename cues from the evaluator.",
+    "sampleCount": "One exploratory sample per displayed version and case; no repeated or held-out trials."
+  },
+  "referenceImages": {
+    "sourceUrls": [
+      "https://www.jp.square-enix.com/octopathtraveler/about/",
+      "https://www.famitsu.com/news/201808/24162845.html"
+    ],
+    "localPaths": [
+      "references/octopath-official-scene.jpg",
+      "references/octopath-press-dragon.jpg"
+    ],
+    "referenceCropSourceBoxJson": "../../references/crops.json",
+    "note": "Full scenes and documented approximate CSS source-box crops are provided together. The character detail is a party member, not a villager-specific costume reference. The dragon crop retains scene effects."
+  },
+  "referenceBase": {
+    "path": "../loop-02/base/blank-human-base.png",
+    "subject": "blank-human-base",
+    "requiredVisibleProperties": [
+      "face absent",
+      "hair absent",
+      "neutral clothing silhouette",
+      "common human body, pose, camera, and plain background"
+    ],
+    "intendedUse": "Body proportions and segment lengths, not fixed image-space joint locations for final poses."
+  },
+  "presentation": {
+    "sharedBackground": "plain-neutral",
+    "camera": "shared three-quarter full-body view",
+    "displaySizesPx": {
+      "person": 96,
+      "red-dragon": 256
+    },
+    "sourceImageHandling": "Original files are never modified. HTML/CSS may clip documented approximate subject bounds and reference boxes, and scale/arrange their display. No recoloring, filtering, sharpening or redrawing is performed on source assets.",
+    "smallScreenViewRequired": true
+  },
+  "cases": [
+    {
+      "id": "villager",
+      "subjectClass": "person",
+      "usesReferenceBase": true,
+      "presentationHeightTargetPx": 96,
+      "samplesPerVersion": 1
+    },
+    {
+      "id": "hero",
+      "subjectClass": "person",
+      "usesReferenceBase": true,
+      "presentationHeightTargetPx": 96,
+      "samplesPerVersion": 1
+    },
+    {
+      "id": "red-dragon",
+      "subjectClass": "large monster",
+      "usesReferenceBase": false,
+      "presentationHeightTargetPx": 256,
+      "samplesPerVersion": 1,
+      "artDirectionCheck": "Remain a stylized member of the same world; do not award realism, photographic texture, or materially denser surface detail by itself."
+    }
+  ],
+  "scoring": {
+    "scale": {
+      "minimum": 0,
+      "maximum": 4,
+      "anchors": {
+        "0": "absent, unusable, or severely broken",
+        "1": "recognizable prototype with conspicuous problems",
+        "2": "coherent and usable but sparse, repetitive, or weakly integrated",
+        "3": "convincing and intentionally composed with localized weaknesses",
+        "4": "unusually strong, cohesive finished art with visible evidence"
+      }
+    },
+    "criteria": [
+      "appeal",
+      "octopathReferenceCloseness",
+      "characterMonsterPersonality",
+      "smallScaleAppeal"
+    ],
+    "totalScoreIsNotAnAdoptionRule": true,
+    "prohibitedCredit": [
+      "image-generation model or method",
+      "attractive or detailed background",
+      "candidate version or provenance",
+      "greater texture information density alone, especially across person and monster classes"
+    ]
+  },
+  "separateObservations": {
+    "humanProportion": {
+      "appliesTo": [
+        "villager",
+        "hero"
+      ],
+      "method": "Report visual consistency with the blank construction base. Do not infer a precise standing heads-tall ratio from a bent or posed silhouette; native-coordinate assessment is separate.",
+      "target": "about 3 heads tall",
+      "notAScore": true
+    },
+    "worldCohesion": {
+      "appliesTo": [
+        "villager",
+        "hero",
+        "red-dragon"
+      ],
+      "method": "Observe shared silhouette language, shadow-color vocabulary, value hierarchy, and highlight vocabulary. Do not require equal texture density between humans and the monster.",
+      "notAScore": true
+    }
+  },
+  "requiredCaseReport": {
+    "fourScores": "Integer 0-4 plus visible image-specific evidence for appeal, octopathReferenceCloseness, characterMonsterPersonality, and smallScaleAppeal. Use notEvaluated for reference closeness when relevant reference detail is unavailable.",
+    "pairwiseImprovementDecision": "Compare A and B with criterion-specific evidence; overallPreferred A, B, or tie. Do not infer generalized skill improvement.",
+    "smallScreenView": "observed result or unavailable",
+    "humanProportion": "For people only, observe visual proportion consistency; no precise ratio from posed screenshots.",
+    "worldCohesion": "Dedicated observation with evidence from outline, shadow color, value hierarchy, and highlight vocabulary.",
+    "improvements": "one or two concrete image-specific improvements for a later pass",
+    "contourObservation": "Before scoring, describe A and B separately at upper-left silhouette, shadow-side silhouette, and overlap joints; state one concrete visible difference or explicitly none. Do not infer source identity. Keep equally scored but visibly different distinct from identical."
+  },
+  "uncertainty": {
+    "referenceCharacterDetailAvailable": true,
+    "referenceCharacterDetailReason": "Approximate documented CSS crop of a party member from the press battle screenshot; no matching villager-specific reference is available.",
+    "unseenPromptAvailable": false,
+    "repeatedTrialsAvailable": false,
+    "inference": "State unavailable evidence plainly. One candidate per case and no held-out prompt or repeated trials cannot demonstrate reproducibility, robust prompt generalization, or a skill-level gain."
+  },
+  "freezeRule": "Frozen before generation and evaluation; preserve this file and record later concerns separately.",
+  "identicalControls": "One or more pairs may be identical. Use tie when no visible difference exists; do not infer a change from candidate position."
+}

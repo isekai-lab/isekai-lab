@@ -1,0 +1,36 @@
+{
+  "id": "source-image-001",
+  "operationalStatus": "complete-one-bounded-cycle",
+  "scope": "Executed one bounded source-image improvement cycle from the development plan; generated two guided sheets and separately inferred A2 from v2.",
+  "deliverables": {
+    "fourViewArtwork": "inputs/guided-flat-views-v2.png",
+    "exactPrompt": "inputs/prompt-v2.txt",
+    "guide3dAndProjection": "guide/guide-plan-v2.json",
+    "sourceAudit": "inputs/audit-v1/result.md",
+    "a2Asset": "a2-asset.json",
+    "a2Ply": "a2-infer/a2-guided-flat-v2.ply",
+    "offlineViewer": "comparison-viewer/viewer.html",
+    "pairedGallery": "gallery/comparison.html",
+    "captureQualification": "capture-summary.json",
+    "independentArtReview": "review/evaluation.json",
+    "report": "report.md"
+  },
+  "decisions": {
+    "fixedA1": "retain byte-identical; existing rig/NN work continues from A1",
+    "a2": "reject as A1 replacement for this cycle; preserve as independent comparison candidate",
+    "sourceAlignment": "partial only; mean5.647/max12.258px residual at256 and occluded profile landmarks prevent exact same-guide calibration claim",
+    "faceDirection": "Final independent 30-frame review: no convincing forward-face gain; same soft/streaked detail and no compensating whole-body consistency improvement.",
+    "NNTeacherUse": "not pixel-aligned teacher ground truth; no NN adapter/training changes",
+    "rigTransfer": "not performed; A2 requires new correspondence/weights before reuse"
+  },
+  "identityAndCoordinates": "a2-asset.json records separate asset version, body instance and source-row point identity; no sort-order IDs; fixed guide transform is a proposal, not a changed shared contract.",
+  "verification": "validation.json",
+  "unchanged": [
+    "M013 A1 PLY and source artwork",
+    "existing rig and NN code/data",
+    "shared protocols, package scripts and background/art-rsi assets"
+  ],
+  "nextBoundedProposal": "next-plan.json",
+  "ownership": "All this cycle output is isolated under work/shared-art/source-image-001; integration owns shared adoption and coordinate-contract changes.",
+  "artAcceptance": false
+}

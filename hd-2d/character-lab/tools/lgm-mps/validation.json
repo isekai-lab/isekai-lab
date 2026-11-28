@@ -1,0 +1,7 @@
+{
+  "strict_state_dict": {"passed": true, "missing_keys": [], "unexpected_keys": [], "parameters": 415042848},
+  "attention_parity_cpu_float32": {"seed": 17, "shape": [2, 31, 64], "max_absolute_error": 8.940696716308594e-8, "mean_absolute_error": 1.384116909974864e-8, "allclose_atol_rtol_1e-6": true},
+  "hero_mps_inference": {"passed": true, "receipt_elapsed_seconds": 12.447386415995425, "process_wall_seconds": 17.6, "input_gaussians": 65536, "exported_gaussians": 31297},
+  "ply_validation": {"header_and_payload_size_match": true, "all_values_finite": true, "rotation_norm_min": 0.999222993850708, "rotation_norm_max": 1.0007236003875732},
+  "visual_review": "not performed; no quality claim"
+}

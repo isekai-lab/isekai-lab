@@ -1,0 +1,107 @@
+{
+  "protocolVersion": "character-art-rsi-v1",
+  "status": "frozen-for-first-evaluation-round",
+  "scope": {
+    "style": "pixel-art only",
+    "composition": "full body, 3/4 view, shared plain background",
+    "comparison": "blind A/B; hide candidate age, skill, generation prompt, model, seed, and provenance from the evaluator"
+  },
+  "referenceImages": {
+    "sourceUrls": [
+      "https://www.jp.square-enix.com/octopathtraveler/about/",
+      "https://www.famitsu.com/news/201808/24162845.html"
+    ],
+    "localPaths": [
+      "references/octopath-official-scene.jpg",
+      "references/octopath-press-dragon.jpg"
+    ],
+    "note": "Official snowy scene: person/style reference, not a villager-specific reference. Press battle screenshot: large dragon anatomy/pixel-cluster reference. Full scenes include lighting/VFX; judge only visible character art and state uncertainty."
+  },
+  "presentation": {
+    "sharedBackground": "plain-neutral",
+    "smallScreenViewRequired": true,
+    "fixedGameSizeView": "Evaluate when supplied by the viewing tool; otherwise report unavailable rather than inventing a result."
+  },
+  "scoring": {
+    "scale": {
+      "minimum": 0,
+      "maximum": 4,
+      "anchors": {
+        "0": "absent, unusable, or severely broken",
+        "1": "recognizable prototype with conspicuous problems",
+        "2": "coherent and usable but sparse, repetitive, or weakly integrated",
+        "3": "convincing and intentionally composed with localized weaknesses",
+        "4": "unusually strong, cohesive finished art with visible evidence"
+      }
+    },
+    "criteria": [
+      "appeal",
+      "octopathReferenceCloseness",
+      "characterMonsterPersonality",
+      "smallScaleAppeal"
+    ],
+    "evidenceRequiredPerCriterion": true,
+    "totalScoreIsNotAnAdoptionRule": true,
+    "prohibitedCredit": [
+      "image-generation model or method",
+      "attractive or detailed background",
+      "candidate label, age, skill, prompt, seed, or other provenance"
+    ]
+  },
+  "cases": [
+    {
+      "id": "villager",
+      "keywords": [
+        "villager"
+      ],
+      "subjectClass": "person",
+      "proportions": "about three heads tall",
+      "presentationHeightTargetPx": 96,
+      "actualMeasuredHeightPx": null,
+      "samplesPerVersion": 1,
+      "seed": null
+    },
+    {
+      "id": "hero",
+      "keywords": [
+        "hero"
+      ],
+      "subjectClass": "person",
+      "proportions": "about three heads tall",
+      "presentationHeightTargetPx": 96,
+      "actualMeasuredHeightPx": null,
+      "samplesPerVersion": 1,
+      "seed": null
+    },
+    {
+      "id": "red-dragon",
+      "keywords": [
+        "red dragon"
+      ],
+      "subjectClass": "large monster",
+      "proportions": "large monster",
+      "presentationHeightTargetPx": 256,
+      "actualMeasuredHeightPx": null,
+      "samplesPerVersion": 1,
+      "seed": null
+    }
+  ],
+  "v1v2Limitations": {
+    "seedControl": "not available",
+    "sampleCount": "one sample per case and version",
+    "inference": "Exploratory only: describe observed candidate preferences, without claiming repeatable skill-level gains or superiority over Octopath."
+  },
+  "requiredCaseReport": {
+    "scores": {
+      "appeal": "integer 0-4 with visible evidence",
+      "octopathReferenceCloseness": "integer 0-4 with visible evidence, or notEvaluated when no relevant reference is supplied",
+      "characterMonsterPersonality": "integer 0-4 with visible evidence",
+      "smallScaleAppeal": "integer 0-4 with visible evidence"
+    },
+    "actualMeasuredHeightPx": "record separately from presentation target",
+    "smallScreenView": "observed result or unavailable",
+    "improvements": "one or two concrete image-specific improvements",
+    "generalizedRevisionProposal": "a later-pass proposal; do not alter this skill mid-round"
+  },
+  "roundRule": "Keep this evaluation skill and criteria unchanged throughout one round. Parent records skill concerns separately after the round."
+}

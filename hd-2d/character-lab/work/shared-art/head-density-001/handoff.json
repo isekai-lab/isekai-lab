@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "question": "Controlled comparison of uniform vs local high-density GS sampling on a common original iris-free head",
+  "report": "report.md",
+  "figure": "metal-002/comparison.png",
+  "viewer": "viewer-001/viewer.html",
+  "assets": "assets-001/receipt.json",
+  "evidence": {
+    "primary": "metal-002/receipt.json",
+    "independentRendererUniform": "babylon-uniform-001/capture-receipt.json",
+    "independentRendererRefined": "babylon-refined-001/capture-receipt.json",
+    "partialAttempt": "metal-001/"
+  },
+  "decision": "Local subdivision helps preserve eyelid and nose detail on this surface. Asset adoption is deferred: density transitions are visible and the recessed center anchors are occluded even on the near side in exact profile.",
+  "nextExperiment": "A continuous density transition and authored lid opening with an eyeball volume, checking near/far visibility before painting an iris.",
+  "scopeLimit": "Authored isolated head sampled into GS. No LGM inference or fitting, no avatar or rig integration, no individual independent art reviewer."
+}

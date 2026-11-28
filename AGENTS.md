@@ -24,3 +24,12 @@
 - 継続作業は `npm run hd2d:iterate -- status` と [スコアカード](hd-2d/iterations/SCORECARD.md) から再開する。評価基準・証拠・採否・次の担当を引き継ぐ。
 - 現在は [絵作りの優先方針](hd-2d/visual-loop/art-priority.md) に従い、新しいマップ種別より既存背景の美術品質を優先する。スキル改善のアイデア出しでは毎回、日本の制作者・開発者の一次資料を中心に検索し、照会語・出典・採用／不採用理由を残す。キャラ美術の成果からの転用も調べ、元の画像・評価は変更しない。
 - 回数上限なしの反復は [継続ランナー](hd-2d/visual-loop/continuous-README.md) を使う。ランナーの運用状態と作品の評価を分け、動作中は別セッションから同じ背景ソースを並行編集しない。
+
+## キャラクター美術の継続
+
+- キャラクター静止画の制作・改善は [研究記録](docs/character-art-rsi-2026-11.md)、[スコアカード](hd-2d/art-rsi/iterations/SCORECARD.md)、対象runの `handoff.json` から再開する。
+- [継続CLIの手順](hd-2d/art-rsi/iterations/README.md) に従い、次の問いと評価基準を固定してから制作する。`npm run art:iterate -- status --run <ID>` で状態と証拠を確認し、生成・独立判定は担当者が行う。完了済みの評価は上書きせず、採用判断と運用上の完了を分ける。
+
+- キャラクターの動作・差し替え・三方式比較は [character-lab](hd-2d/character-lab/README.md) とその [所有権・並行作業規約](hd-2d/character-lab/AGENTS.md) に従う。共通基盤は統合担当、方式別の実装と記録は別セッションが所有し、背景の自律改善ソースを変更しない。
+
+- 現在のキャラクター優先方針は、方式別の追加開発より先に共通原型の造形・動作・描画の魅力を改善すること。仮素体による技術検証の合格を美術品質の合格とせず、[共通美術の記録](hd-2d/character-lab/work/shared-art/) で変更前後・評価・採否を残す。

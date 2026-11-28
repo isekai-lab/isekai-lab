@@ -1,0 +1,63 @@
+{
+  "version": "character-common-v1",
+  "sourceId": "humanoid-seed-v1",
+  "basisId": "character-methods-tech-v1",
+  "publishedAtJst": "2026-11-27T10:48:08.765185+09:00",
+  "pathsRelativeTo": "hd-2d/character-lab",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "LICENSES.md",
+      "sha256": "c7c6a561b259f5232b36038b975437272f049e8ef8f097591b86a4d1462643ec"
+    },
+    {
+      "path": "protocols/technical-v1.json",
+      "sha256": "ad2e487575c1b7fceaa7f3067333da6fc2538721fe83b7418e15ffbafcf98166"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "db861221de4ffcb16787175114f158e24feb9cb34c773ec3d6d82bce146f7be8"
+    },
+    {
+      "path": "scripts/serve.mjs",
+      "sha256": "27202d8ebd082906a1d27312e52e9fb25b940acbcc5ff7caa8076834cff56132"
+    },
+    {
+      "path": "src/assets.d.ts",
+      "sha256": "90fec2b184bf16840eb9100c9c5390d140da701eceb995cc7870f6addf33298a"
+    },
+    {
+      "path": "src/contracts.ts",
+      "sha256": "6c9c67203dff2f4a10ccffd6a71866ad9f4c0e6ff2dcd45427e2cb83c279e249"
+    },
+    {
+      "path": "src/entry-shared.ts",
+      "sha256": "13bd9709545b0f6d99d853f1b65e3c9e71c8e05ef2b48ea5addcdb46ff425c1f"
+    },
+    {
+      "path": "src/main.ts",
+      "sha256": "b703be53744359e654ec6d7833076be808d0b94549d137649f0f05e19b64de86"
+    },
+    {
+      "path": "src/presets.ts",
+      "sha256": "ee7266a1286b7ca7f4c61133cfe7176a34eb20e28d278fcca6ca2574900ba713"
+    },
+    {
+      "path": "src/seed.ts",
+      "sha256": "8d89f987c336eb8f47ebf649ccf9aa6faa36abf7d7fa0f1f35876ea44af9afb3"
+    },
+    {
+      "path": "src/shared-adapter.ts",
+      "sha256": "b577078ce3c99085a8734a4d7de6ffa3974a9ed9339fbf025ac51536ca350f42"
+    },
+    {
+      "path": "template.html",
+      "sha256": "472c3bf64eb1d6bb3b94bb70f944367bb1e0893037105bb655e6405e2eca3d72"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "f0995d87c7381b0a236f32a5bd8ac9f65772f8ba214e820eace44ffa0a2a2f07"
+    }
+  ],
+  "scope": "Frozen common code and fixture/presentation inputs for separate initial technical sessions. The source is a rigid-part proxy, not production art or a winning display method."
+}

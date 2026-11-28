@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import test from 'node:test';
+const root=process.cwd();
+const out=root+'/hd-2d/character-lab/work/material-nn-shader/hair-light-001';
+const html=fs.readFileSync(out+'/index.html','utf8');
+const provenance=JSON.parse(fs.readFileSync(out+'/provenance.json'));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('standalone page is offline and has 16 embedded frames',()=>{
+  assert.equal(/https?:\/\/|<script[^>]+src=|\bfetch\s*\(|XMLHttpRequest|WebSocket/.test(html),false);
+  const match=html.match(/const D=([\s\S]+?),q=x=>/);assert.ok(match);
+  const data=JSON.parse(match[1]);assert.equal(data.frames.length,16);
+  assert.equal(data.frames.filter(x=>x.trained&&x.teacher).length,4);
+  assert.equal(data.frames.filter(x=>!x.trained&&!x.teacher).length,12);
+  assert.ok(data.frames.every(x=>x.raw.startsWith('data:image/png;base64,')));
+  new Function(html.match(/<script>([\s\S]+)<\/script>/)[1]);
+});
+test('provenance hashes and frozen checks pass',()=>{
+  assert.equal(provenance.index_sha256,sha(out+'/index.html'));
+  assert.equal(provenance.delivery_report_sha256,sha(out+'/delivery-report.json'));
+  const report=JSON.parse(fs.readFileSync(out+'/candidate-003/report.json'));
+  assert.equal(report.checks.outside_hair_all_exact,true);
+  assert.equal(report.checks.all_16_line_recompose_within_1lsb,true);
+  assert.equal(report.checks.paired_initial_state_equal,true);
+  assert.equal(report.checks.parameter_reload_max_abs,0);
+  assert.ok(report.checks.camera_sensitivity_hold_normal_mean_abs_residual>0);
+  const clarification=JSON.parse(fs.readFileSync(out+'/audit-clarifications.json'));
+  assert.match(clarification.clarification,/by construction/);
+  assert.equal(Object.keys(report.metrics).length,4);
+  assert.match(html,/q\('angle'\)\.value=4/);
+  assert.match(html,/q\('mapMode'\)\.onchange=show/);
+  assert.match(html,/\(n\+1\)%D\.frames\.length/);
+  assert.match(html,/clearInterval\(timer\)/);
+});

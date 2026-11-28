@@ -1,0 +1,19 @@
+{
+  "frozenAt": "2026-11-26T17:46:28.403108+00:00",
+  "purpose": "Pre-generation fixed inputs; later runner start must use these exact bytes.",
+  "sha256": {
+    "hd-2d/art-rsi/runs/loop-03/candidate/villager.png": "d8a7ee3256deda6e3789ae63662b10c08245414d476dff6b3a46b064e29b96d4",
+    "hd-2d/art-rsi/runs/loop-03/candidate/hero.png": "3cf6495f6e8fcbb299f27845f33702bda4cd5e862b3142caf08add91aedb2075",
+    "hd-2d/art-rsi/runs/loop-03/candidate/red-dragon.png": "2966541de259065ebe18bd4abcfb4718d2990697a594f8ac5cbe616d579c9c24",
+    "hd-2d/art-rsi/runs/loop-02/base/blank-human-base.png": "6147c49bcf1bf5b8295f6ceecf83f256c90c85a52155bed40c322d339af3cd84",
+    "hd-2d/art-rsi/references/crops.json": "c0d8b9b8f4938d99ff581a3316f476862a65bcc576e812c57362cfc80aa482eb",
+    "hd-2d/art-rsi/references/octopath-official-scene.jpg": "e5f10827586175815eeb9d8b98563ab5c7bdd7a21bd961ccd5c753289c809811",
+    "hd-2d/art-rsi/references/octopath-press-dragon.jpg": "ed46556fe8b40ea022736bf9138f3a8f48a972b8aa1f956362a6ec27483146df",
+    "hd-2d/art-rsi/iterations/plans/loop-04/art-skill-v5-experiment.md": "76137e8b503f2a8513d6abce7eb6fcfb0cce5561be8b302df3f82f4ea9fb9291",
+    "hd-2d/art-rsi/iterations/plans/loop-04/judge-skill-v4.md": "43a12c1e0e1c04404cf198f92a038540fd0997d54eed0f7a35e6c8dbcd41800f",
+    "hd-2d/art-rsi/iterations/plans/loop-04/protocol.json": "69e95f8bfecc776bd38c7b5b76a422e2a6831a3add27cc9077c7f74d92c0b812",
+    "hd-2d/art-rsi/iterations/plans/loop-04/plan.json": "55a6f2251a00d84c60bca2bb450c1623ca0927b2fd48c5a28466c5f430b98f3b",
+    "hd-2d/art-rsi/iterations/plans/loop-04/villager.prompt.txt": "20ab88c59c5f0d86f9a5ea6824800824f1fee238c2bb20cc8af1784d3555ae63",
+    "hd-2d/art-rsi/iterations/plans/loop-04/hero.prompt.txt": "a03e4750d446f45ff9bacfbdcde5db9e0c7566653f90fba13c22ae92757fafad"
+  }
+}

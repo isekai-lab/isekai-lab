@@ -1,0 +1,23 @@
+[
+  {
+    "author": "evanliu",
+    "title": "デフォルメキャラの描き方 HowToChibi",
+    "url": "https://tips.clip-studio.com/ja-jp/articles/4916",
+    "observedMethod": "Set a drawing mannequin proportion, shorten its torso, set a pose, then draw face, hair and clothing over the guide. Use controlled shadows and restrained highlights.",
+    "adoption": "One blank shared base image fixes head/body proportions and pose; derivative characters add features and clothes over it. This adapts the method to our three-head target, not the source example’s exact proportion."
+  },
+  {
+    "author": "Akylha",
+    "title": "スケッチから着色まで、ちびキャラを描こう！",
+    "url": "https://tips.clip-studio.com/ja-jp/articles/4796",
+    "observedMethod": "Use a head construction shape as the proportion reference and adjust face/torso/limb simplification to the chosen degree of deformation.",
+    "adoption": "Define head-to-height ratio with the blank base; evaluate the body proportion separately from facial expression and clothing."
+  },
+  {
+    "author": "Bludes",
+    "title": "リアルなクリーチャー作成のためのステップバイステップガイド",
+    "url": "https://tips.clip-studio.com/ja-jp/articles/2081",
+    "observedMethod": "Develop skeleton variations, choose a silhouette, then add anatomy and values. Structural reference is a guide and can be modified.",
+    "adoption": "Use credible weight-bearing anatomy for monster threat while keeping our own shared contour and value language. This shared-world rule is our design inference, not a claim made by the article."
+  }
+]

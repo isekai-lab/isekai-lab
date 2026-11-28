@@ -1,0 +1,15 @@
+{
+  "experiment": "bare-body-001",
+  "scope": "One static check of a simplified four-view body using pinned LGM, with a mirrored-profile control.",
+  "source_art": "inputs/bare-body-views-v1.png",
+  "source_prompt": "inputs/prompt-v1.txt",
+  "art_generation": "Built-in image_gen edit of the existing capeless reference",
+  "source_audit": "inputs/input-audit.json",
+  "normal_inference": "inference-v1/bare-body.receipt.json",
+  "paired_inference": "inference-paired-001/bare-body.receipt.json",
+  "fixed_camera_comparison": "metal-v1/face-comparison.png",
+  "offline_viewer_from_repo": ".local/artifacts/bare-body-001/viewer/viewer.html",
+  "decision": "Preserve both as diagnostics. The rear-oblique and top/bottom whole-body checks retain a readable pose. The portrait still shows duplicate lid marks and elongated iris noise. Do not promote either asset as the shared base.",
+  "next_bounded_experiment": "Render four camera-calibrated images from one simplified closed 3D surface with an eye marking. Run pinned LGM and assess face and body in the same cameras plus unseen angles. This isolates the generated-input registration uncertainty.",
+  "report": "report.md"
+}

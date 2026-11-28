@@ -1,0 +1,40 @@
+{
+  "track": "realtime-3d",
+  "status": "complete",
+  "owner": "realtime-3d-session",
+  "updatedAtJst": "2026-11-27T11:57:28.589003+09:00",
+  "sourceVersion": "humanoid-seed-v1",
+  "currentVersion": "realtime-3d-seed-v1-cycle-001",
+  "implementationStatus": "implemented-and-verified",
+  "sharedInputVersion": "character-common-v1",
+  "sharedInputsManifest": "../../protocols/shared-inputs-v1.json",
+  "sharedProtocol": "../../protocols/technical-v1.json",
+  "lastCompletedOperation": "cycle-001 final parent review, independent rendered-evidence review, and evidence/handoff persistence",
+  "lastResult": {
+    "operational": "complete",
+    "candidateDecision": "adopt",
+    "candidateScope": "technical reference for frozen rigid-part fixture only",
+    "reason": "Deterministic host-driven adapter, preserved canonical source, lifecycle tests, isolated typecheck, standalone build, fixed desktop/portrait browser evidence and fresh visual review pass.",
+    "globalRouteChoice": "defer"
+  },
+  "newEvidence": [
+    "cycle-001/evaluation.json",
+    "cycle-001/report.md",
+    "cycle-001/browser-qa.json",
+    "cycle-001/independent-review.json",
+    "cycle-001/artifact-hashes.json",
+    "cycle-001/final-evidence-hashes.json"
+  ],
+  "unresolved": [
+    "Full-lab typecheck failed only in concurrent parts-2d/prerender-2d files; route-specific check passed. Integration must rerun the full check after stabilization.",
+    "Rigid cuboids/centre rotations do not establish production deformation, retargeting or planted contact; small-scale crossed-leg clarity limited.",
+    "Palette variations only; art faithfulness, geometry/garment swaps, fitting and real-phone performance remain unverified."
+  ],
+  "nextBoundedPlan": {
+    "owner": "integration-session",
+    "action": "Publish one approved art-faithful humanoid common source with a fixed pose set and SHA-256 basis for a subsequent runtime-3D deformation/ground-contact experiment.",
+    "acceptance": "One model/source version and representative poses approved and hashed before any cross-route use; do not edit or extend the current completed cycle."
+  },
+  "nextAction": "Stop after cycle-001. Integration consumes evidence and owns the next shared-source approval and full-lab rerun.",
+  "recovery": "Read cycle-001/evaluation.json and final-evidence-hashes.json; preserve failed capture attempt and existing evidence. Do not rerun captures or start cycle-002 automatically."
+}

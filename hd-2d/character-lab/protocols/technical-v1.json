@@ -1,0 +1,118 @@
+{
+  "protocolVersion": "character-methods-tech-v1",
+  "status": "fixed-for-initial-technical-cycles",
+  "purpose": "Compare three character production/display routes without preselecting a final 2D/3D representation. First establish interoperability; do not infer production art quality from a procedural fixture.",
+  "tracks": [
+    "parts-2d",
+    "realtime-3d",
+    "prerender-2d"
+  ],
+  "source": {
+    "kind": "original-procedural-humanoid-technical-fixture",
+    "version": "humanoid-seed-v1",
+    "path": "src/seed.ts",
+    "requiredOperation": "Verify protocols/shared-inputs-v1.json before starting; freeze shared input and per-track artifact SHA-256 in the cycle. A changed source id, hash or basis must be reconciled by integration before evaluation.",
+    "artReferenceOnly": "../art-rsi/index.html",
+    "artLimit": "The proxy is not a 3D reconstruction of the finished art. Do not attribute quality gains or losses to the final production route from proxy aesthetics."
+  },
+  "commonContract": {
+    "coordinates": "right-handed; Y up; +Z forward; feet-center origin; person height 1",
+    "timeUnit": "seconds",
+    "angleUnit": "radians",
+    "clips": [
+      "idle",
+      "walk",
+      "wave"
+    ],
+    "appearances": [
+      "variant-a",
+      "variant-b"
+    ],
+    "rootPlacement": "Host owns world placement and heading; adapters implement visual pose and appearance only.",
+    "changes": "Track sessions propose shared changes; only integration session edits shared files.",
+    "appearanceScope": "Two initial palette variants exercise the appearance API only. Shape-changing hair/equipment slots and production avatar fitting remain separate later experiments."
+  },
+  "presentation": {
+    "baseline": "Shared fixed orthographic three-quarter camera; source height 1; person target 96 CSS px. Record actual viewport and bounds rather than asserting exact anatomy.",
+    "diagnostics": [
+      "2x close view",
+      "4 shared headings",
+      "changed-light stress test",
+      "pillar front/back occlusion"
+    ],
+    "temporalBasis": "Use shared absolute clip time and the same sampled timestamps for still comparisons. Record clip sampling rate for live/baked motion; differing rates are separate comparison groups.",
+    "baselineVsStress": "Keep canonical-light fidelity separate from changed-light capability. Do not call a baked asset relit merely because the floor light changed.",
+    "performance": "Measure one route at a time after baking/preparation; record preparation cost separately. Headless desktop results do not establish real-phone performance."
+  },
+  "initialCycle": {
+    "limit": "One candidate implementation per route, one fixed evaluation, one parent review; preserve failed output. No indefinite retries.",
+    "steps": [
+      "Freeze plan/input hashes and baseline limitations",
+      "Implement a bounded adapter using the shared fixture",
+      "Capture baseline/diagnostic evidence with condition metadata",
+      "Evaluate observed capabilities and missing evidence",
+      "Record adopt/reject/defer/unknown for the candidate and next bounded plan separately from route selection"
+    ],
+    "requiredArtifacts": [
+      "plan.json",
+      "input-hashes.json",
+      "raw evidence and condition receipt",
+      "evaluation.json",
+      "report.md",
+      "handoff.json"
+    ],
+    "routeDecision": "No final route selection during the technical fixture round."
+  },
+  "evaluation": {
+    "mechanical": [
+      "Absolute-time seeking is independent of prior playback order",
+      "All requested clips and headings exposed or explicitly unsupported",
+      "Both appearances apply without rebuilding the common rig",
+      "Repeated mount/dispose does not leave route-owned nodes/materials/textures behind",
+      "Runtime standalone HTML has no external fetch dependency"
+    ],
+    "visualObservations": [
+      "96px silhouette and role readability",
+      "Joint gaps, tears, intersections and foot sliding",
+      "Motion readability and consistency across headings",
+      "Ground contact, pillar occlusion and lighting compatibility"
+    ],
+    "measuredMetrics": [
+      {
+        "name": "frameIntervalP95",
+        "unit": "ms",
+        "direction": "lower",
+        "missing": "null",
+        "condition": "same device, viewport, source, clip, settings; measured alone after readiness"
+      },
+      {
+        "name": "standaloneHtmlBytes",
+        "unit": "bytes",
+        "direction": "lower",
+        "missing": "null"
+      },
+      {
+        "name": "decodedTextureBytes",
+        "unit": "bytes",
+        "direction": "lower",
+        "missing": "null",
+        "condition": "document formula/format; compressed download bytes are separate"
+      },
+      {
+        "name": "preparationWallSeconds",
+        "unit": "seconds",
+        "direction": "context only",
+        "missing": "null",
+        "condition": "record hardware/tools and retries, not a universal route ranking"
+      }
+    ],
+    "evaluator": "A fresh observer should inspect rendered motion/frames, not infer quality from source code. If no independent observer is available, label self-review and defer cross-route art conclusions.",
+    "adoption": "Keep candidate acceptance, operational completion, and final route choice separate. No score totals or invented zero values for missing measurements."
+  },
+  "recovery": {
+    "owner": "logical track role",
+    "rule": "Read handoff, check input identities and last completed operation before resuming. Reuse saved bakes/captures; do not blindly repeat expensive work.",
+    "parallelRule": "Each track edits only its own source/work directories; integration session owns shared source, protocol, build and merged comparison."
+  },
+  "pathBase": "hd-2d/character-lab/ unless an explicit project-root path is supplied"
+}

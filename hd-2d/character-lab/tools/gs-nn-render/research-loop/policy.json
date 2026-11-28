@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "character-gs-nn-research-2026-11-28",
+  "reviewEvery": 3,
+  "frozenAsset": {
+    "path": "hd-2d/character-lab/work/shared-art/master-013/implementation/official-run-001/branch-a-infer/branch-a-flat-inferred.ply",
+    "sha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+    "rowCount": 33511
+  },
+  "baseline": "hd-2d/character-lab/work/nn-render/cycle-002/evaluation.json",
+  "floor": "hd-2d/character-lab/work/nn-render/cycle-001/s0-feature-inference-001/nn-000.png",
+  "initialCandidate": "hd-2d/character-lab/work/nn-render/cycle-002/r4-learned8-500-001",
+  "historySeeds": "hd-2d/character-lab/work/nn-render/research/seed-records.json",
+  "task": "hd-2d/character-lab/tools/gs-nn-render/research-loop/task.md",
+  "objective": "Reach at least the accepted S0 front detail and identity quality across other viewpoints of the same character. R4 memorization is a research baseline, not all-angle acceptance.",
+  "firstAction": "Run a bounded, matched-seed/budget R4 descriptor regularization experiment and inspect development-angle line fragmentation versus frozen R4. Preserve front detail; do not optimize train loss alone.",
+  "scope": "NN rendering only; immutable original GS geometry and original row IDs. Versioned new code/data/outputs in the NN research area; no background, rig, parts, integration, deployment or provider edits.",
+  "defaultBudget": {
+    "maxTrainingTrialsPerInterval": 2,
+    "maxUpdatesPerTrial": 500,
+    "maxNewTeacherImagesPerInterval": 4,
+    "note": "A bounded plan may justify a different budget using measured runtime and the scientific question. Run one GPU training process at a time. Prefer the existing environment. Any new dependency or model weights need a planned scientific reason, official/licensed source, hashes and an isolated NN-local environment; never mutate shared environments, package files or global settings. No paid cloud compute or new external accounts."
+  },
+  "stagnation": {
+    "window": 3,
+    "trigger": "Every third completed research interval: inspect actual current and prior-two candidate images plus initial R4/S0 floor. No admissible visual improvement across the three, repeated dominant defect, or qualitative stagnant verdict requires fresh research and a materially changed next direction.",
+    "allowedReplans": [
+      "Increase audited, projection-compatible training views; version the dataset and comparison basis.",
+      "Change learned feature regularization, visibility/correspondence consistency, architecture or objective based on evidence.",
+      "Replace an ineffective research assumption, rather than repeating small hyperparameter changes."
+    ],
+    "research": "Live search and opened primary papers/official repositories; record queries, URLs, access time, technique, adoption/rejection reason and the next changed experiment. An unavailable search is a visible waiting state."
+  },
+  "evaluation": {
+    "primary": "Actual-image review of detail, identity, speckles, silhouette damage and line stability away from training cameras; self-review explicitly labelled.",
+    "secondary": "Only genuine audited teacher/mask metrics; train loss is a fit diagnostic. Teacher-free views have null GT metrics.",
+    "exposure": "All cycle002 16 angles are now exposed development views. Never relabel them independent holdout. Freeze new validation/final-check views before use and record later exposure.",
+    "grouping": "Separate comparison bases when training set, masks, cameras, renderer or metric changes. Latest, best comparable candidate and art adoption are separate."
+  }
+}

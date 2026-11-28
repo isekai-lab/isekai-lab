@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "boxesAreApproximate": true,
+  "source": "octopath-press-dragon.jpg",
+  "boxes": [
+    {
+      "id": "party-member",
+      "x": 1050,
+      "y": 465,
+      "width": 105,
+      "height": 120,
+      "purpose": "Character-detail inspection; party member rather than a villager-specific reference.",
+      "targetHeightPx": 96
+    },
+    {
+      "id": "dragon",
+      "x": 10,
+      "y": 45,
+      "width": 580,
+      "height": 500,
+      "purpose": "Monster silhouette/value inspection; scene effects and damage text remain visible.",
+      "targetHeightPx": 256
+    }
+  ]
+}

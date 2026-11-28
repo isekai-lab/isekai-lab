@@ -17,3 +17,6 @@ infra/cloudflare/.env*
 .wrangler/
 .local/
 /tools/__pycache__/
+hd-2d/character-lab/dist/
+hd-2d/character-lab/.stage-*/
+hd-2d/character-lab/.build.lock/

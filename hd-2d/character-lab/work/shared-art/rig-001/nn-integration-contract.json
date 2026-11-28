@@ -1,0 +1,73 @@
+{
+  "version": "rig-001-nn-handoff-v1",
+  "state": "verified_rig_ready_for_small_pose_integration",
+  "asset": {
+    "id": "m013-a1",
+    "partInstance": "body-0",
+    "sourcePly": "../master-013/implementation/official-run-001/branch-a-infer/branch-a-flat-inferred.ply",
+    "sourceSha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+    "vertices": 33511,
+    "canonicalId": "assetId:partInstance:sourcePlyVertexRow",
+    "rowOrder": "Original binary PLY vertex order; never draw/depth-sort order.",
+    "coordinateSystem": "right-handed Y-up +Z-forward, source-native units",
+    "normalization": null
+  },
+  "deformation": {
+    "method": "normalized dual-quaternion blending from immutable bind data",
+    "boneHierarchy": "implementation/run-008/rig.json",
+    "weightSidecar": "implementation/run-008/weights.bin",
+    "weightStrideBytes": 20,
+    "weightLayout": "uint8 boneIndex[4], float32LE weight[4]",
+    "center": "Skin blended rigid transform applied to canonical center",
+    "orientation": "Physical xyzw quaternion: blended skin rotation * canonical rotation; packed output wxyz",
+    "invariantFields": [
+      "canonical row count/order",
+      "RGB",
+      "opacity",
+      "per-axis scales"
+    ],
+    "debugException": "Weight visualization is explicitly a debug view, never NN training albedo.",
+    "time": "Absolute clip time in seconds, re-evaluated from bind; no frame accumulation",
+    "weightsSha256": "ba391b5b0d4babb227007b697e80ab56852e6d136dda92db26ff958b5528ea4b",
+    "clipSource": "../../../tools/gs-rig/clips.ts",
+    "lateralNaming": "This fixture uses .L for negative source X and .R for positive source X. Retargeting must use the explicit bone positions and coordinate convention, not infer anatomical handedness from suffix alone."
+  },
+  "capture": {
+    "camera": "Explicit position, target, up, fov; same native frame as source",
+    "settlement": "Pause; drain latest pose; verify texture commitment; force a new current-camera sort; wait applied request ID, idle/clean flags, extra rendered frame, GPU finish",
+    "frameReceipt": "Source/weights/viewer hashes, clip/time/manual pose, camera, applied upload generation, point-position and rotation hashes, sort requested/applied IDs",
+    "provided": [
+      "interactive raw GS RGB viewer",
+      "bone poses",
+      "canonical weights",
+      "source geometry and orientations"
+    ],
+    "notYetProvided": [
+      "alpha map without background",
+      "linear depth",
+      "surface normals",
+      "material/part ID map",
+      "learnable feature map",
+      "motion vectors",
+      "differentiable feature projection"
+    ],
+    "invalidMaps": "Missing maps are unavailable, never silently substituted with valid-looking zeros."
+  },
+  "ownership": {
+    "rig": "This session owns canonical deformation and animation.",
+    "nn": "Separate session owns neural appearance, training targets and its renderer adapter.",
+    "sourceRevision": "A2 must be separately versioned; existing A1 weights/features cannot be silently reused after point reconstruction."
+  },
+  "nextJoin": "Use this frozen A1 plus a fixed camera and small arm/head pose. NN may begin static overfit independently; then compare raw and NN on identical pose/time/sort before increasing data.",
+  "verifiedAt": "2026-11-27T18:07:49.756111+00:00",
+  "viewer": {
+    "path": "implementation/run-008/viewer.html",
+    "sha256": "715e8b73b64a2f45f974e499f24bbb010ca0de79f5de605daeeefc3570afd76e"
+  },
+  "verification": {
+    "motionFrames": 44,
+    "actualUIChecks": 34,
+    "independentVisualVerdict": "accept_for_scoped_A1_experimental_rig_demo",
+    "report": "report.md"
+  }
+}

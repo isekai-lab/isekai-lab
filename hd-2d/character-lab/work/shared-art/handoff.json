@@ -1,0 +1,38 @@
+{
+  "currentVersion": "rig-002 modular cape/hand experiment complete; frozen A1/rig001 retained",
+  "state": "experiment_complete_scoped_accept",
+  "lastResult": "Capeless avatar body + independent cape integrated in GS rig; relaxed/open/fist hand GS slots replace distal original hand rows. Temporal per-side keys, outward palm wave,32 finalcases and58 realUI checks passed. Independent scoped review accepted.",
+  "unresolved": "Prototype hand artistry, shared proximal wrist roots, source cape fringes, physical phone speed, updated equipment grip offsets, expressions and NN integration remain future work.",
+  "next": {
+    "owner": "integration-parent + part assets/NN sessions",
+    "state": "ready_for_next_scoped_experiment",
+    "action": "Reuse exported hand GS and explicit derived wrist metadata. Align equipment grip offsets next; expressions need separate source/mask assets. Old A1 NN features remain pinned, no blind migration."
+  },
+  "evidence": [
+    "rig-002/report.md",
+    "rig-002/handoff.json",
+    "rig-002/validation.json",
+    "rig-002/parent-data-check.json",
+    "rig-002/parent-capture-check.json",
+    "rig-002/ui-qa-001/ui-receipt.json",
+    "rig-002/independent-review.json",
+    "avatar-001/handoff.json",
+    "rig-001/report.md"
+  ],
+  "updatedAt": "2026-11-28T01:46:28.551989+00:00",
+  "currentUserSteering": "Use capeless initial body plus independent cape and motion-driven fixed GS hand replacements; keep equipment/expression extension possible.",
+  "experimentalCandidate": {
+    "kind": "modular-gs-assembly-singleHTML",
+    "path": "rig-002/implementation/run-004/viewer.html",
+    "sha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+    "assetHandoff": "rig-002/handoff.json"
+  },
+  "productionArtAdopted": false,
+  "entrypoint": "tools/gs-rig-parts/build.mjs",
+  "scope": "Modular cape and hand GS experiment complete; no expression or NN implementation in this cycle.",
+  "viewer": "rig-002/implementation/run-004/viewer.html",
+  "frozenA1": {
+    "path": "master-013/implementation/official-run-001/branch-a-infer/branch-a-flat-inferred.ply",
+    "sha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a"
+  }
+}

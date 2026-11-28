@@ -1,0 +1,6 @@
+import { createHash } from "node:crypto";
+import { mkdir, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { encodeSplat, metadata, swordDefinitions } from "./src/export.ts";
+const values=Object.create(null);for(let i=2;i<process.argv.length;i+=2){if(!process.argv[i]?.startsWith("--")||!process.argv[i+1])throw Error("usage: node generate.mjs --out-dir <fresh-dir>");values[process.argv[i].slice(2)]=process.argv[i+1];}if(!values["out-dir"])throw Error("usage: node generate.mjs --out-dir <fresh-dir>");
+const out=resolve(values["out-dir"]);await mkdir(out);const write=(name,data)=>writeFile(resolve(out,name),data,{flag:"wx"});const receipt=[];for(const asset of swordDefinitions()){const bytes=encodeSplat(asset),name=`${asset.id}.splat`;await write(name,bytes);const meta=metadata(asset);meta.file={name,sha256:createHash("sha256").update(bytes).digest("hex"),bytes:bytes.byteLength};await write(`${asset.id}.json`,JSON.stringify(meta,null,2)+"\n");receipt.push({id:asset.id,...meta.file,splatCount:asset.splats.length});}await write("receipt.json",JSON.stringify({tool:"gs-avatar",deterministic:true,assets:receipt},null,2)+"\n");console.log(JSON.stringify(receipt));

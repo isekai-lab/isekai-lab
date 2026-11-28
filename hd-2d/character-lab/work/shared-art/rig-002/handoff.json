@@ -1,0 +1,287 @@
+{
+  "schema": "gs-modular-rig-handoff-v1",
+  "date": "2026-11-28",
+  "status": "experiment_complete_scoped_accept",
+  "viewer": {
+    "path": "implementation/run-004/viewer.html",
+    "sha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+    "bytes": 13470312,
+    "offlineSingleHtml": true,
+    "default": "wave autoplay, cape on, per-hand temporal state selection"
+  },
+  "inputAuthority": "../avatar-001/handoff.json",
+  "sourceAssets": {
+    "bodyPly": "6ce6a2edaf0109d641b71fcb02b9274d6ccaf62c8ff717cb9d85d79b08026b35",
+    "capePly": "e518a9da2c05d2f6c0149592be3159575bbd3d49eb60ecef146fa6ec433225f8",
+    "bodyWeights": "89d337534b420a741f97b6d4db23105a5464cc5ab39dede939003eb60e9f7f78",
+    "capeWeights": "43dabcc4055b91926363d2d0289275903a2d2339e9ddab4ca3f16fcf88476eed",
+    "handSplat": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653",
+    "handWeights": "cba328966adb8c57f5610151a4c430d414c744f75bb553564335bb72092ff9dd"
+  },
+  "parts": {
+    "body": {
+      "source": "../avatar-001/candidates/body-v1.ply",
+      "sourceRows": 32542,
+      "keptRows": 31118,
+      "removedDistalHandRows": 1424,
+      "sourceIndexMap": "assets/body-source-index-map.json",
+      "weights": "implementation/run-004/body-derived-weights.bin",
+      "bodyCapeBoneInfluences": 0,
+      "wristRoot": "Proximal source skin root remains as shared cuff/wrist connection, not a completely handless anatomical stump."
+    },
+    "cape": {
+      "source": "../avatar-001/candidates/cape-v1.ply",
+      "rows": 20374,
+      "weights": "../avatar-001/candidates/bind-v2/cape-weights.bin",
+      "limbBoneInfluences": 0,
+      "armOnlyMotion": "All20374 position/rotation output bytes unchanged at fixed chest/cape pose; see implementation checks"
+    },
+    "hands": {
+      "index": "assets/hands.json",
+      "assets": [
+        {
+          "assetVersion": "rig-002-hand-relaxed-v1",
+          "instance": "hand-l-primary",
+          "state": "relaxed",
+          "geometry": "hand-L-relaxed.splat",
+          "sha256": "3f7499cb741f9177ef50f97941e727504d185e161c3d83a44fce57332812a647",
+          "rows": 585,
+          "weights": "hand-L-relaxed-weights.bin",
+          "weightsSha256": "8e092acf552fb4e2e4099b5e6b483e5b63f87cd755eb52978a02fd4a201744ab",
+          "sourceIndexRange": [
+            0,
+            584
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.L",
+            "restPosition": [
+              -0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 0,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        },
+        {
+          "assetVersion": "rig-002-hand-relaxed-v1",
+          "instance": "hand-r-primary",
+          "state": "relaxed",
+          "geometry": "hand-R-relaxed.splat",
+          "sha256": "b54d000a0bc71ce0902f54ce15906d74429e8e33cbeac4c16d28f8069d6bdab9",
+          "rows": 585,
+          "weights": "hand-R-relaxed-weights.bin",
+          "weightsSha256": "bb3fb73850db1b19dda1777683d006b3e5db8d310c7d696307900147c0bf7829",
+          "sourceIndexRange": [
+            0,
+            584
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.R",
+            "restPosition": [
+              0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 585,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        },
+        {
+          "assetVersion": "rig-002-hand-open-v1",
+          "instance": "hand-l-primary",
+          "state": "open",
+          "geometry": "hand-L-open.splat",
+          "sha256": "50ca51148a294b3d33efc55e72dcb06699dcc62b0d5f91d820b6f7b2178fcc9e",
+          "rows": 780,
+          "weights": "hand-L-open-weights.bin",
+          "weightsSha256": "830e2a0ecf5e2a3dec78949ed2d09e346d76c20da87e09008e3f6aa99ba4f433",
+          "sourceIndexRange": [
+            0,
+            779
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.L",
+            "restPosition": [
+              -0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 1170,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        },
+        {
+          "assetVersion": "rig-002-hand-open-v1",
+          "instance": "hand-r-primary",
+          "state": "open",
+          "geometry": "hand-R-open.splat",
+          "sha256": "aa9711fda4f96de1d59afda8ee5d0d5a7ded4de3cbfa38678254d8dc8da96d91",
+          "rows": 780,
+          "weights": "hand-R-open-weights.bin",
+          "weightsSha256": "af9dd68bb3a73e35dd267dd280a43dfb91a8d1315ac009832333699e92ba8b69",
+          "sourceIndexRange": [
+            0,
+            779
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.R",
+            "restPosition": [
+              0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 1950,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        },
+        {
+          "assetVersion": "rig-002-hand-fist-v1",
+          "instance": "hand-l-primary",
+          "state": "fist",
+          "geometry": "hand-L-fist.splat",
+          "sha256": "f710af3819365949d896092ff228f1f203960aab9183a8a4e0ade62856266918",
+          "rows": 725,
+          "weights": "hand-L-fist-weights.bin",
+          "weightsSha256": "248b508821b6185636ede7d825bd289af4866d2cf785ed89cd49d673d6929562",
+          "sourceIndexRange": [
+            0,
+            724
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.L",
+            "restPosition": [
+              -0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 2730,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        },
+        {
+          "assetVersion": "rig-002-hand-fist-v1",
+          "instance": "hand-r-primary",
+          "state": "fist",
+          "geometry": "hand-R-fist.splat",
+          "sha256": "c00649ee7c190f34e72830a536549210bebb70b7b49453a048b0bce17e14e5c2",
+          "rows": 725,
+          "weights": "hand-R-fist-weights.bin",
+          "weightsSha256": "98fa1cecf5d5158d79fcaa66930200247a624bf1de6bcdae68b1aeed7bf72709",
+          "sourceIndexRange": [
+            0,
+            724
+          ],
+          "geometryFrame": "Source-native rig REST coordinates, not wrist-local",
+          "attachment": {
+            "bone": "hand.R",
+            "restPosition": [
+              0.375,
+              0.185,
+              0
+            ],
+            "method": "Use skin delta (posed bone * inverse rest bone) on these rest positions. Do not apply global wrist translation a second time."
+          },
+          "appearance": "Sampled source hand skin palette; original procedural Gaussian shape prototype, not final art",
+          "provenance": {
+            "testedViewerSha256": "adfd03621955c0e51ae90b108f8179f0b7ab2903006ecf4d31de0f4d6f7e0667",
+            "packedGroupOffset": 3455,
+            "packedHandsSha256": "3b9fdbffa0323a2e7cbb47fba3813c76d08f5864edfaa70f4cb5d5caf29b3653"
+          }
+        }
+      ],
+      "manualMode": "same selected state both sides",
+      "automaticMode": "wave L opens .12<=t<2.25; R relaxed; hold R fist .15<=t<1.6; L relaxed; walk/idle relaxed both",
+      "geometryStatus": "original procedural GS shape prototypes, not adopted final art"
+    }
+  },
+  "coordinates": {
+    "frame": "source-native right-handed Y-up +Z-front",
+    "sourceToRig": "identity for body/cape",
+    "derivedRig": "assets/derived-rig.json",
+    "wristChanges": {
+      "hand.L": [
+        -0.375,
+        0.185,
+        0
+      ],
+      "hand.R": [
+        0.375,
+        0.185,
+        0
+      ]
+    },
+    "skinMethod": "same shared GS DQ evaluator from rig001; transport centers and physical ellipsoid rotations",
+    "handGeometryFrame": "Rest/source-native coordinates, not wrist-local; apply skin delta only"
+  },
+  "identity": {
+    "tuple": [
+      "assetVersion",
+      "instance",
+      "sourceIndex"
+    ],
+    "assembledRows": 55672,
+    "unique": true,
+    "sourceIndex": "Original body kept indices; original cape rows; local index of fixed hand asset; never sorted draw order.",
+    "visibility": "Fixed buffer blocks; zero alpha for hidden groups, one visible state per hand.",
+    "pinning": "Pin source content hashes and tested viewer SHA as well as assetVersion. Earlier draft runs are not release identity authorities."
+  },
+  "verification": {
+    "finalCases": 32,
+    "independentRawAllAttempts": 36,
+    "technicalRaw": 4,
+    "liveUIChecks": 58,
+    "UIEmulation": [
+      "PC1280x900",
+      "touch390x844"
+    ],
+    "unitTests": 6,
+    "strictTypecheck": true,
+    "independentReview": "independent-review.json",
+    "validation": "validation.json"
+  },
+  "metadataAdvisory": "Embedded viewerVersion/old draft README title still says run001; actual final path run004 +SHA is authoritative. No renderer rebuild after final validation.",
+  "NN": "Old A1 features/teachers cannot be blindly reused on avatar body/new hands. Start a small same-pose integration only after choosing this separately versioned modular source. Gbuffers/features not implemented here.",
+  "next": [
+    "Validate weapon grip offsets against new wrist pivot and each hand shape before importing equipment into this animated runtime",
+    "For expressions, prepare separately versioned face assets and a nonduplicating base-face mask; not implemented in this cycle",
+    "Refine hand artistry/cape fringes in new asset versions without overwriting this evidence"
+  ],
+  "limits": [
+    "No cloth physics/collision",
+    "No production finger anatomy or skin shading",
+    "No physical phone speed measurement",
+    "No expression swaps or new equipment generation in this cycle"
+  ],
+  "report": "report.md"
+}

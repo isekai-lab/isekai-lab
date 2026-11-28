@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "baseline": "../head-density-002/assets-001/face.ply",
+  "selectedExperimentalHead": "assets-001/rear-coverage.ply",
+  "report": "report.md",
+  "comparison": "metal-001/comparison.png",
+  "viewer": "viewer-001/viewer.html",
+  "decision": "Use the same-count rear-coverage PLY as the working head. The tagged front-face contribution fell from 11.08% to 0.38% on average across four rear poses. The ghost is no longer legible in the ordinary checked rear views.",
+  "tradeoff": "Ten-view silhouette IoU dropped from 95.54% to 94.82%. Slightly wider edge. A small tagged contribution remains. The head geometry and profile eye attachment remain at the prior stage."
+}

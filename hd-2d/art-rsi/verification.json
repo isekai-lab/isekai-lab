@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "userDateJst": "2026-11-27",
+  "completedLoops": 3,
+  "generatedImageCalls": 13,
+  "checks": [
+    "All report/index local links resolve.",
+    "All JSON parses.",
+    "Loop02/03 frozen protocol and skill snapshots match their hashes.",
+    "Each blind evaluation contains all three cases.",
+    "Identical dragon control is tie with equal scores.",
+    "Corrected cohort packets are visually inspected and independently rechecked.",
+    "No personal absolute paths in research text artifacts.",
+    "Python script executions and missing-evaluation rejection verified."
+  ],
+  "projectChecksPreviouslyRun": {
+    "build": "passed",
+    "test": "42 passed after resolving sandbox local-listen restriction",
+    "typecheck": "passed",
+    "hd2dBuild": "passed",
+    "hd2dTypecheck": "passed",
+    "hd2dTest": "16 passed"
+  },
+  "scope": "Project checks are point-in-time; map development continued independently. No map changes were made by this art task."
+}

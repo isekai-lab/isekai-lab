@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bounded GS multiview reference manifest",
+  "type": "object",
+  "required": ["version", "baseline_ply", "eval_protocol", "references"],
+  "properties": {
+    "version": {"const": 1},
+    "baseline_ply": {
+      "type": "object",
+      "required": ["path", "sha256"],
+      "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+      "additionalProperties": false
+    },
+    "eval_protocol": {
+      "type":"object","required":["path","sha256"],
+      "properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}},
+      "additionalProperties":false
+    },
+    "references": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "role", "azimuth_degrees", "elevation_degrees", "radius", "fovy_degrees", "weight", "audit_decision", "background_rgb", "image"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "role": {"const": "train"},
+          "azimuth_degrees": {"type": "number"},
+          "elevation_degrees": {"type": "number", "minimum": -89, "maximum": 89},
+          "radius": {"type": "number", "exclusiveMinimum": 0},
+          "fovy_degrees": {"type": "number", "exclusiveMinimum": 1, "exclusiveMaximum": 179},
+          "weight": {"type": "number", "exclusiveMinimum": 0},
+          "audit_decision": {"type": "string"},
+          "background_rgb": {"type":"array","prefixItems":[{"type":"number","minimum":0,"maximum":1},{"type":"number","minimum":0,"maximum":1},{"type":"number","minimum":0,"maximum":1}],"minItems":3,"maxItems":3},
+          "image": {
+            "type": "object",
+            "required": ["path", "sha256", "width", "height"],
+            "properties": {
+              "path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "width": {"type": "integer", "minimum": 1}, "height": {"type": "integer", "minimum": 1},
+              "crop_xyxy": {"type": "array", "prefixItems": [{"type":"integer"},{"type":"integer"},{"type":"integer"},{"type":"integer"}], "minItems": 4, "maxItems": 4}
+            },
+            "additionalProperties": false
+          },
+          "roi_deweights": {
+            "type": "object",
+            "properties": {
+              "rgb": {"$ref": "#/$defs/weightedRects"},
+              "mask": {"$ref": "#/$defs/weightedRects"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "weightedRects": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["xyxy", "weight"],
+        "properties": {
+          "xyxy": {"type":"array","prefixItems":[{"type":"integer"},{"type":"integer"},{"type":"integer"},{"type":"integer"}],"minItems":4,"maxItems":4},
+          "weight": {"type":"number","minimum":0,"maximum":1},
+          "reason": {"type":"string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

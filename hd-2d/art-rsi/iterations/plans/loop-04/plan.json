@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "run_id": "loop-04",
+  "owner": "parent",
+  "question": "Does selective light-responsive contour treatment retain individual appeal and 96px readability while improving edge integration and preserving cohesion with the unchanged dragon?",
+  "baseline": {
+    "id": "loop-03-selected-humans-loop02-dragon",
+    "paths": [
+      "hd-2d/art-rsi/runs/loop-03/candidate/villager.png",
+      "hd-2d/art-rsi/runs/loop-03/candidate/hero.png",
+      "hd-2d/art-rsi/runs/loop-03/candidate/red-dragon.png",
+      "hd-2d/art-rsi/runs/loop-02/base/blank-human-base.png",
+      "hd-2d/art-rsi/references/crops.json",
+      "hd-2d/art-rsi/references/octopath-official-scene.jpg",
+      "hd-2d/art-rsi/references/octopath-press-dragon.jpg"
+    ]
+  },
+  "skills": {
+    "art": "hd-2d/art-rsi/iterations/plans/loop-04/art-skill-v5-experiment.md",
+    "judge": "hd-2d/art-rsi/iterations/plans/loop-04/judge-skill-v4.md"
+  },
+  "protocol": "hd-2d/art-rsi/iterations/plans/loop-04/protocol.json",
+  "evaluation": {
+    "basis_id": "character-art-rsi-loop04-outline-v1",
+    "cases": [
+      "villager",
+      "hero",
+      "red-dragon"
+    ],
+    "criteria": [
+      "appeal",
+      "octopathReferenceCloseness",
+      "characterMonsterPersonality",
+      "smallScaleAppeal"
+    ]
+  },
+  "work": {
+    "bounded_action": "Generate exactly two human edits, one per subject; retain the existing human images as baseline; copy unchanged dragon into both sets. Freeze face, hair, outfit, gesture, color roles, proportion and background as generation inputs. Only contour instruction changes.",
+    "limit": "2 image-generation calls; one independent blind A/B evaluation; one parent review; no retries"
+  },
+  "decision_rule": "Candidate-specific adopt only when appeal and smallScaleAppeal do not worsen, concrete contour improvement is visible, world cohesion is not worse, and identity/pose/outfit invariants remain credible. Tie -> defer. Regressed appeal/readability -> reject and retain prior selection. Drift -> defer and preserve sample. No aggregate rank or causal skill improvement claim. Unmeasured -> unknown.",
+  "next": {
+    "owner": "parent",
+    "action": "Inspect generated originals, capture fixed A/B and cohesion packets, assign fresh independent judge, review and record next bounded question."
+  }
+}

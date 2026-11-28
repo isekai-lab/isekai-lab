@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "baseline_ply": {
+    "path": "hd-2d/character-lab/work/shared-art/master-003/outline-input/hero-no-exterior-ink.ply",
+    "sha256": "26af02350c0185938940de2dc01511e6fbbcfd5a807fac39ecb2b261a069cff7"
+  },
+  "eval_protocol": {
+    "path": "hd-2d/character-lab/work/shared-art/master-003/orbit/protocol.json",
+    "sha256": "194e17da9ea4bb92f1dcddf81419ec8dc795465bc9de8c9c27fde1f567a4ee9b"
+  },
+  "references": [
+    {"id":"source-front","role":"train","azimuth_degrees":0,"elevation_degrees":0,"radius":1.5,"fovy_degrees":49.1,"weight":1.0,"audit_decision":"gate_B","background_rgb":[1,1,1],
+      "image":{"path":"hd-2d/character-lab/work/shared-art/master-003/outline-input/views-no-exterior-ink.png","sha256":"cf677773fbe08b428894e79e146a144341b604ba986daa0c2be8a4b433356c37","width":1254,"height":1254,"crop_xyxy":[0,0,627,627]},
+      "roi_deweights":{"rgb":[{"xyxy":[82,0,174,90],"weight":0.25,"reason":"head detail"},{"xyxy":[30,76,70,112],"weight":0.1,"reason":"hand"},{"xyxy":[192,76,226,112],"weight":0.1,"reason":"hand"}],"mask":[{"xyxy":[30,76,70,112],"weight":0.1,"reason":"hand"},{"xyxy":[192,76,226,112],"weight":0.1,"reason":"hand"}]}}
+    ,{"id":"source-right","role":"train","azimuth_degrees":90,"elevation_degrees":0,"radius":1.5,"fovy_degrees":49.1,"weight":1.0,"audit_decision":"gate_B","background_rgb":[1,1,1],
+      "image":{"path":"hd-2d/character-lab/work/shared-art/master-003/outline-input/views-no-exterior-ink.png","sha256":"cf677773fbe08b428894e79e146a144341b604ba986daa0c2be8a4b433356c37","width":1254,"height":1254,"crop_xyxy":[627,0,1254,627]},
+      "roi_deweights":{"rgb":[{"xyxy":[82,0,174,90],"weight":0.25,"reason":"head detail"},{"xyxy":[108,80,150,115],"weight":0.1,"reason":"profile hand"}],"mask":[{"xyxy":[108,80,150,115],"weight":0.1,"reason":"profile hand"}]}}
+    ,{"id":"source-back","role":"train","azimuth_degrees":180,"elevation_degrees":0,"radius":1.5,"fovy_degrees":49.1,"weight":1.0,"audit_decision":"gate_B","background_rgb":[1,1,1],
+      "image":{"path":"hd-2d/character-lab/work/shared-art/master-003/outline-input/views-no-exterior-ink.png","sha256":"cf677773fbe08b428894e79e146a144341b604ba986daa0c2be8a4b433356c37","width":1254,"height":1254,"crop_xyxy":[0,627,627,1254]},
+      "roi_deweights":{"rgb":[{"xyxy":[80,0,176,90],"weight":0.25,"reason":"head detail"},{"xyxy":[30,76,70,112],"weight":0.1,"reason":"hand"},{"xyxy":[192,76,226,112],"weight":0.1,"reason":"hand"}],"mask":[{"xyxy":[30,76,70,112],"weight":0.1,"reason":"hand"},{"xyxy":[192,76,226,112],"weight":0.1,"reason":"hand"}]}}
+    ,{"id":"source-left","role":"train","azimuth_degrees":270,"elevation_degrees":0,"radius":1.5,"fovy_degrees":49.1,"weight":1.0,"audit_decision":"gate_B","background_rgb":[1,1,1],
+      "image":{"path":"hd-2d/character-lab/work/shared-art/master-003/outline-input/views-no-exterior-ink.png","sha256":"cf677773fbe08b428894e79e146a144341b604ba986daa0c2be8a4b433356c37","width":1254,"height":1254,"crop_xyxy":[627,627,1254,1254]},
+      "roi_deweights":{"rgb":[{"xyxy":[82,0,176,90],"weight":0.25,"reason":"head detail"},{"xyxy":[108,80,150,115],"weight":0.1,"reason":"profile hand"}],"mask":[{"xyxy":[108,80,150,115],"weight":0.1,"reason":"profile hand"}]}}
+    ,{"id":"added-az000-el-30","role":"train","azimuth_degrees":0,"elevation_degrees":-30,"radius":2.6,"fovy_degrees":49.1,"weight":0.35,"audit_decision":"REPLACE_AFTER_PARENT_AUDIT","background_rgb":[1,1,1],
+      "image":{"path":"REPLACE_WITH_AUDITED_REFERENCE.png","sha256":"0000000000000000000000000000000000000000000000000000000000000000","width":512,"height":512}}
+  ]
+}
