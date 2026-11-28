@@ -53,9 +53,11 @@ export interface ObjectsLayer { id: string; type: "objects"; visible?: boolean; 
 export type CaveSurfaceRole = "floor" | "wall" | "ceiling";
 export interface CaveChamber { id: string; center: [number, number, number]; halfSize: [number, number, number]; roundness: number; yaw?: number; }
 export interface CaveRift { id: string; path: Array<[number, number, number]>; radii: [number, number, number]; }
+export interface CaveRockMass { id: string; footprint: Array<[number, number]>; bottom: number; top: number; bevel?: number; baseExpand?: number; }
 export interface CaveVolumeLayer {
   id: string; type: "cave-volume"; visible?: boolean; domain: Bounds; voxelSize: number; chunkSize: number;
   chambers: CaveChamber[]; rifts: CaveRift[]; blend?: number; warp?: { amplitude: number; scale: number };
+  rockMasses?: CaveRockMass[];
   materials?: Partial<Record<CaveSurfaceRole, MaterialId>>;
 }
 export type LayerSpec = TerrainLayer | WaterLayer | ObjectsLayer | CaveVolumeLayer;

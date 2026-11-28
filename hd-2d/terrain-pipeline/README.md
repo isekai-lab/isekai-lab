@@ -173,3 +173,18 @@ TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/te
 ```
 
 試作：`http://127.0.0.1:4310/terrain-interior.html`、[比較・評価](iterations/target-11/index.html)。材質と照明は固定。内部カメラの成立と、自然な洞窟・遠景の造形が目標に近いかは分けて評価しています。
+
+## 開発用の自由カメラと岩棚の実験12
+
+`sceneView.locked:false` のビューは回転・パン・ズームを使えます。左ドラッグで回転、右ドラッグで移動、ホイールでズーム。右下の「視点を戻す」は、初期の注視点・位置・投影・画角へ戻し、回転・パン・ズームの慣性と補間も止めます。`?clean=1` で確認パネルを隠しても、このボタンは残ります。自由な透視カメラは画面サイズ変更時も移動した視点を保ちます。11の固定観察版と従来の正投影ビューは残しています。
+
+`cave-volume.rockMasses` は、空洞の中に残す岩体の設計データです。`{id,footprint:[[x,z],...],bottom,top,bevel?,baseExpand?}` で単純多角形の輪郭と高さを指定し、共通の岩／空気の場に合成します。別々のオブジェクトは置きません。`baseExpand` は底へ向かって岩体を広げ、`bevel` は上端・下端の角を丸めます。省略時の既存の形状は変わりません。
+
+12では側壁と底につながる5つの岩棚を奥へ低くし、中央の空洞を延ばしました。川の奥へ水面が広がりすぎないよう、右岸の岩体を残しています。構造の連続性と、遠方の棚が絵として読めることは別です。遠景の大きな壁・開口は引き続き造形課題です。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-12/author-ledges.mjs
+TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/textures.ts node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-12/cave-ledges.agent.json hd-2d/dist/terrain-ledges.html
+```
+
+自由カメラの試作：`http://127.0.0.1:4310/terrain-ledges.html?clean=1`、[比較・評価](iterations/target-12/index.html)。初期構図で外側の露出を確認しています。開発用カメラを洞窟の外まで移動した場合の表示を制限する機能はありません。縦画面は中央の切り取りで、横に広い経路全体を収める構図ではありません。

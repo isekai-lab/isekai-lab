@@ -1,11 +1,13 @@
-import type { CaveSurfaceRole, CaveVolumeLayer, CompiledMesh, MaterialId } from "./contracts.ts";
+import type { CaveRockMass, CaveSurfaceRole, CaveVolumeLayer, CompiledMesh, MaterialId } from "./contracts.ts";
 
 const MAX_SAMPLES = 2_000_000;
 const MAX_CHAMBERS = 32, MAX_RIFTS = 16, MAX_RIFT_POINTS = 128;
+const MAX_ROCK_MASSES = 16, MAX_ROCK_POINTS = 32;
 const UV_DENSITY = 1.25;
 const finite = (value: unknown): value is number => typeof value === "number" && Number.isFinite(value);
 const fail = (message: string): never => { throw new Error(`CaveVolume: ${message}`); };
 type Vec3 = [number, number, number];
+type Vec2 = [number, number];
 type SurfacePoint = { position: Vec3; normal: Vec3 };
 
 const hash = (seed: number, x: number, y: number, z: number) => { let h = (seed | 0) ^ Math.imul(x, 374761393) ^ Math.imul(y, 1103515245) ^ Math.imul(z, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
@@ -17,6 +19,25 @@ function noise3(seed: number, x: number, y: number, z: number): number {
   return mix(mix(mix(at(0,0,0), at(1,0,0), tx), mix(at(0,1,0), at(1,1,0), tx), ty), mix(mix(at(0,0,1), at(1,0,1), tx), mix(at(0,1,1), at(1,1,1), tx), ty), tz);
 }
 const vector = (value: unknown): value is Vec3 => Array.isArray(value) && value.length === 3 && value.every(finite);
+const vector2 = (value: unknown): value is Vec2 => Array.isArray(value) && value.length === 2 && value.every(finite);
+
+function orient(a: Vec2, b: Vec2, c: Vec2): number { return (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); }
+function onSegment(a: Vec2, b: Vec2, point: Vec2): boolean { return Math.abs(orient(a, b, point)) < 1e-10 && point[0] >= Math.min(a[0], b[0]) - 1e-10 && point[0] <= Math.max(a[0], b[0]) + 1e-10 && point[1] >= Math.min(a[1], b[1]) - 1e-10 && point[1] <= Math.max(a[1], b[1]) + 1e-10; }
+function segmentsIntersect(a: Vec2, b: Vec2, c: Vec2, d: Vec2): boolean {
+  const abC = orient(a,b,c), abD = orient(a,b,d), cdA = orient(c,d,a), cdB = orient(c,d,b);
+  if (((abC > 0 && abD < 0) || (abC < 0 && abD > 0)) && ((cdA > 0 && cdB < 0) || (cdA < 0 && cdB > 0))) return true;
+  return (Math.abs(abC) < 1e-10 && onSegment(a,b,c)) || (Math.abs(abD) < 1e-10 && onSegment(a,b,d)) || (Math.abs(cdA) < 1e-10 && onSegment(c,d,a)) || (Math.abs(cdB) < 1e-10 && onSegment(c,d,b));
+}
+function validSimplePolygon(points: Vec2[]): boolean {
+  if (points.length < 3 || points.length > MAX_ROCK_POINTS || !points.every(vector2)) return false;
+  let area = 0; for (let index = 0; index < points.length; index++) { const a = points[index], b = points[(index + 1) % points.length]; if (Math.hypot(b[0]-a[0],b[1]-a[1]) < 1e-8) return false; area += a[0]*b[1]-a[1]*b[0]; }
+  if (Math.abs(area) < 1e-8) return false;
+  for (let a = 0; a < points.length; a++) for (let b = a + 1; b < points.length; b++) {
+    if (b === a + 1 || (a === 0 && b === points.length - 1)) continue;
+    if (segmentsIntersect(points[a], points[(a+1)%points.length], points[b], points[(b+1)%points.length])) return false;
+  }
+  return true;
+}
 
 export function validateCaveVolume(layer: CaveVolumeLayer): void {
   if (!layer || layer.type !== "cave-volume") fail("type must be cave-volume");
@@ -27,6 +48,7 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
   if (counts.reduce((product, value) => product * value, 1) > MAX_SAMPLES) fail(`sample count must not exceed ${MAX_SAMPLES}`);
   if (!Array.isArray(layer.chambers) || !Array.isArray(layer.rifts) || (!layer.chambers.length && !layer.rifts.length)) fail("at least one chamber or rift is required");
   if (layer.chambers.length > MAX_CHAMBERS || layer.rifts.length > MAX_RIFTS) fail(`features must not exceed ${MAX_CHAMBERS} chambers or ${MAX_RIFTS} rifts`);
+  if (layer.rockMasses !== undefined && (!Array.isArray(layer.rockMasses) || layer.rockMasses.length > MAX_ROCK_MASSES)) fail(`rockMasses must be an array with at most ${MAX_ROCK_MASSES} masses`);
   const ids = new Set<string>();
   for (const chamber of layer.chambers) {
     if (!chamber || typeof chamber.id !== "string" || !chamber.id || ids.has(chamber.id)) fail("feature ids must be unique non-empty strings"); ids.add(chamber.id);
@@ -35,6 +57,14 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
   for (const rift of layer.rifts) {
     if (!rift || typeof rift.id !== "string" || !rift.id || ids.has(rift.id)) fail("feature ids must be unique non-empty strings"); ids.add(rift.id);
     if (!Array.isArray(rift.path) || rift.path.length < 2 || rift.path.length > MAX_RIFT_POINTS || !rift.path.every(vector) || !vector(rift.radii) || rift.radii.some(value => value <= 0)) fail(`rift ${rift.id} is invalid`);
+  }
+  for (const mass of layer.rockMasses ?? []) {
+    if (!mass || typeof mass.id !== "string" || !mass.id || ids.has(mass.id)) fail("feature ids must be unique non-empty strings"); ids.add(mass.id);
+    const halfThickness = (mass.top - mass.bottom) / 2, bevel = mass.bevel ?? 0, expand = mass.baseExpand ?? 0;
+    if (!Array.isArray(mass.footprint) || !validSimplePolygon(mass.footprint)) fail(`rockMass ${mass.id} footprint must be a nondegenerate simple polygon with 3..${MAX_ROCK_POINTS} points`);
+    if (!finite(mass.bottom) || !finite(mass.top) || mass.top <= mass.bottom) fail(`rockMass ${mass.id} requires finite top > bottom`);
+    if (!finite(bevel) || bevel < 0 || bevel > Math.min(5, halfThickness)) fail(`rockMass ${mass.id} bevel is invalid`);
+    if (!finite(expand) || expand < 0 || expand > 6) fail(`rockMass ${mass.id} baseExpand must be 0..6`);
   }
   if (layer.blend !== undefined && (!finite(layer.blend) || layer.blend < 0 || layer.blend > 10)) fail("blend must be 0..10");
   if (layer.warp !== undefined && (!finite(layer.warp.amplitude) || layer.warp.amplitude < 0 || layer.warp.amplitude > layer.voxelSize * 2 || !finite(layer.warp.scale) || layer.warp.scale <= 0 || layer.warp.scale > 100)) fail("warp amplitude/scale is invalid");
@@ -55,6 +85,20 @@ function riftDistance(point: Vec3, path: Vec3[], radii: Vec3): number {
   }
   return best * Math.min(...radii);
 }
+function polygonDistance(point: Vec2, polygon: Vec2[]): number {
+  let distanceSquared = Infinity, inside = false;
+  for (let index = 0, prior = polygon.length - 1; index < polygon.length; prior = index++) {
+    const a = polygon[prior], b = polygon[index], dx = b[0] - a[0], dz = b[1] - a[1], length = dx*dx + dz*dz, t = length ? Math.max(0, Math.min(1, ((point[0]-a[0])*dx + (point[1]-a[1])*dz) / length)) : 0, qx = point[0]-a[0]-dx*t, qz = point[1]-a[1]-dz*t;
+    distanceSquared = Math.min(distanceSquared, qx*qx + qz*qz);
+    if ((a[1] > point[1]) !== (b[1] > point[1]) && point[0] < (b[0]-a[0]) * (point[1]-a[1]) / (b[1]-a[1]) + a[0]) inside = !inside;
+  }
+  return Math.sqrt(distanceSquared) * (inside ? -1 : 1);
+}
+function rockMassDistance(point: Vec3, mass: CaveRockMass): number {
+  const height = mass.top - mass.bottom, halfHeight = height / 2, centreY = (mass.top + mass.bottom) / 2, down = Math.max(0, Math.min(1, (mass.top - point[1]) / height)), expansion = (mass.baseExpand ?? 0) * down, bevel = mass.bevel ?? 0;
+  const horizontal = polygonDistance([point[0], point[2]], mass.footprint) - expansion + bevel, vertical = Math.abs(point[1] - centreY) - (halfHeight - bevel), ox = Math.max(horizontal, 0), oy = Math.max(vertical, 0);
+  return Math.hypot(ox, oy) + Math.min(Math.max(horizontal, vertical), 0) - bevel;
+}
 const smoothMin = (a: number, b: number, radius: number) => { if (!Number.isFinite(a)) return b; if (!Number.isFinite(b)) return a; if (!radius) return Math.min(a, b); const h = Math.max(0, Math.min(1, .5 + .5 * (b - a) / radius)); return b + (a - b) * h - radius * h * (1 - h); };
 
 /** Negative is authored air; positive is solid rock. */
@@ -64,6 +108,7 @@ export function sampleCaveAir(layer: CaveVolumeLayer, x: number, y: number, z: n
   const point: Vec3 = [px, y, pz], blend = layer.blend ?? 0; let field = Infinity;
   for (const chamber of layer.chambers) field = smoothMin(field, roundedBox(point, chamber.center, chamber.halfSize, chamber.roundness, chamber.yaw), blend);
   for (const rift of layer.rifts) field = smoothMin(field, riftDistance(point, rift.path, rift.radii), blend);
+  if (layer.rockMasses?.length) for (const mass of layer.rockMasses) field = Math.max(field, -rockMassDistance(point, mass));
   return field;
 }
 

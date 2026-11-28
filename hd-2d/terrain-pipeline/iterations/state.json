@@ -5,8 +5,8 @@
   "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
   "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
   "lastGapFreeCheckpoint": "target-01/candidate-02.html",
-  "activeStudy": "target-11",
-  "activeRule": "Interior perspective camera within enlarged closed cavity; no section/cutaway",
+  "activeStudy": "target-12",
+  "activeRule": "Free camera with authored reset; rock masses restored inside shared airfield",
   "decisions": [
     {
       "candidate": "target-01/candidate-01.html",
@@ -72,34 +72,40 @@
       "candidate": "target-11",
       "decision": "adopt interior camera/enclosure narrowly; defer cave art",
       "reason": "Independent actual-image review confirms no foreground underside/outside and lower interior view, but farwall remains broad and portrait crops stage."
+    },
+    {
+      "candidate": "target-12",
+      "decision": "adopt free camera/reset and shared rock-mass capability; defer natural cave art",
+      "reason": "Independent images show more central/middle voids with stage retained; far shelves still do not separate clearly from broad backwall."
     }
   ],
   "nextIfStillExtruded": "Design height/boundary-driven cliff cross-section/undercut families and medium-scale planes, rather than another round of edge smoothing alone.",
   "automation": "Manual isolated terrain-pipeline study. Main map controller is managed elsewhere and untouched; no background completion claim.",
-  "status": "interior camera/enclosure adopted narrowly; cave art deferred",
-  "selectedMap": "hd-2d/terrain-pipeline/iterations/target-06/cave-rim.agent.json",
-  "selectedViewer": ".local/artifacts/terrain-shape-target-06/candidate-rim.html",
-  "nextBoundedTask": "内部カメラを保ち、奥の大面壁を段階的な開口と岩棚に置き換える。遠方への投影上の隙間・重なりを先に設計する。",
-  "userFeedback": "External backstage below foreground river is unacceptable; enlarge cave around camera, lower the angle and shoot from inside.",
+  "status": "free camera/reset and unified rock-mass capability adopted; distant cave art deferred",
+  "selectedMap": "hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json",
+  "selectedViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html",
+  "nextBoundedTask": "後壁の大面を減らし、主経路から見て大きな棚・開口・支持岩の輪郭と空隙が深さ順に分離する構成を設計する。",
+  "userFeedback": "11interior shot approved. Checkpoint first; free developer camera and reset; form descending ledges and openings.",
   "geometryHandoff": {
-    "mesh": ".local/artifacts/terrain-shape-target-06/generated/scene.meshes.json",
-    "manifest": ".local/artifacts/terrain-shape-target-06/generated/manifest.json",
-    "owner": "shape only; appearance is owned by another session"
+    "mesh": ".local/artifacts/terrain-shape-target-11/generated/scene.meshes.json",
+    "manifest": ".local/artifacts/terrain-shape-target-11/generated/manifest.json",
+    "owner": "shape only; appearance owned by another session"
   },
   "selectedPathsRelativeTo": "repository root",
-  "checkpointCommit": "de0e2f4",
+  "checkpointCommit": "d7efb1d",
   "testMap": "hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json",
   "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html",
-  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-09/cave-volume.agent.json",
-  "experimentalViewer": ".local/artifacts/terrain-shape-target-09/candidate.html",
+  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-12/cave-ledges.agent.json",
+  "experimentalViewer": ".local/artifacts/terrain-shape-target-12/terrain-ledges.html",
   "experimentalGeometryHandoff": {
-    "mesh": ".local/artifacts/terrain-shape-target-09/generated/scene.meshes.json",
-    "projection": ".local/artifacts/terrain-shape-target-09/projected/cave.tmj",
-    "adoption": "deferred; separate from selected06"
+    "mesh": ".local/artifacts/terrain-shape-target-12/generated/scene.meshes.json",
+    "projection": ".local/artifacts/terrain-shape-target-12/projected/cave.tmj",
+    "adoption": "rock-mass capability only; visual composition deferred"
   },
   "diagnosticMap": "hd-2d/terrain-pipeline/iterations/target-10/cave-section.agent.json",
   "diagnosticViewer": ".local/artifacts/terrain-shape-target-10/section-final.html",
   "visualReferenceStudy": "target-08",
   "interiorMap": "hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json",
-  "interiorViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html"
+  "interiorViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html",
+  "approvedViewStudy": "target-11"
 }

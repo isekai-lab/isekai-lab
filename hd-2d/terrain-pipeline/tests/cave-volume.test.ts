@@ -65,3 +65,37 @@ test("validation rejects unsafe domains, resolution, features, and sample counts
   assert.throws(() => validateCaveVolume(fixture({ chambers: Array.from({ length: 33 }, (_, index) => ({ id: `c${index}`, center: [0,0,0], halfSize: [1,1,1], roundness: 0 })) })), /features/);
   assert.throws(() => validateCaveVolume(fixture({ rifts: [{ id: "long", path: Array.from({ length: 129 }, (_, index) => [index,0,0]), radii: [1,1,1] }] })), /rift long/);
 });
+
+test("rock masses subtract concave prisms from air with downward footprint expansion", () => {
+  const mass = { id: "ledge", footprint: [[-2,-2],[2,-2],[2,-.4],[-.4,-.4],[-.4,2],[-2,2]] as Array<[number,number]>, bottom: -2, top: 2, bevel: .2, baseExpand: 1 };
+  const layer = fixture({ chambers: [{ id: "room", center: [0,0,0], halfSize: [3.5,3,3.5], roundness: .4 }], rifts: [], blend: 0, rockMasses: [mass] });
+  assert.ok(sampleCaveAir(layer, -1, 0, 1, 3) > 0, "concave arm is restored to rock");
+  assert.ok(sampleCaveAir(layer, 1, 0, 1, 3) < 0, "concave notch remains air");
+  assert.ok(sampleCaveAir(layer, 2.6, 1.8, -1, 3) < 0, "near-top footprint stays narrow");
+  assert.ok(sampleCaveAir(layer, 2.6, -1.8, -1, 3) > 0, "baseExpand grows the footprint toward bottom");
+  assert.ok(sampleCaveAir(layer, 0, 2.01, -1, 3) < 0 && sampleCaveAir(layer, 0, -2.01, -1, 3) < 0, "bevel remains inside authored vertical bounds");
+});
+
+test("omitted and empty rockMasses preserve exact baseline sampling and meshes", () => {
+  const baseline = fixture(), empty = fixture({ rockMasses: [] });
+  for (const point of [[0,0,0],[2,.5,-1],[-3,1,2]] as Array<[number,number,number]>) assert.equal(sampleCaveAir(empty, ...point, 29), sampleCaveAir(baseline, ...point, 29));
+  assert.deepEqual(compileCaveVolume(empty, 29), compileCaveVolume(baseline, 29));
+});
+
+test("side-anchored rock mass stays in the unified manifold surface", () => {
+  const layer = fixture({ rifts: [], rockMasses: [{ id: "bank", footprint: [[1,-1.8],[3.5,-1.8],[3.5,1.8],[1,1.8]], bottom: -1.8, top: 1.2, bevel: .25, baseExpand: .5 }] }), meshes = compileCaveVolume(layer, 37), edges = new Map<string, number>();
+  for (const triangle of triangles(meshes)) for (let edge = 0; edge < 3; edge++) { const a = pointKey(triangle[edge]), b = pointKey(triangle[(edge+1)%3]), key = a < b ? `${a}|${b}` : `${b}|${a}`; edges.set(key,(edges.get(key)??0)+1); }
+  assert.ok(edges.size > 0); for (const count of edges.values()) assert.equal(count, 2, "rock subtraction remains in the same conforming manifold");
+});
+
+test("rock mass validation accepts concavity and rejects invalid bounds, crossings, and budgets", () => {
+  const concave = { id: "concave", footprint: [[0,0],[2,0],[2,1],[1,1],[1,2],[0,2]] as Array<[number,number]>, bottom: -1, top: 1 };
+  assert.doesNotThrow(() => validateCaveVolume(fixture({ rockMasses: [concave] })));
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, id: "room" }] })), /feature ids/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, footprint: [[0,0],[2,2],[0,2],[2,0]] }] })), /simple polygon/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, top: -1 }] })), /top > bottom/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, bevel: 1.1 }] })), /bevel/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, baseExpand: 6.1 }] })), /baseExpand/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: Array.from({ length: 17 }, (_, index) => ({ ...concave, id: `mass-${index}` })) })), /at most 16/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, footprint: Array.from({ length: 33 }, (_, index) => [Math.cos(index),Math.sin(index)] as [number,number]) }] })), /3..32/);
+});

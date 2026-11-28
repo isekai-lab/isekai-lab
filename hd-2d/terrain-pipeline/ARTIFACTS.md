@@ -12,6 +12,7 @@ Git keeps the compiler/viewer source, schema, authored map JSON, tests, research
 | target07 multilayer functional test (after commit de0e2f4) | `.local/artifacts/terrain-shape-target-07` |
 | target10 fixed section / river repair | `.local/artifacts/terrain-shape-target-10` |
 | target11 enclosing cavern / interior perspective | `.local/artifacts/terrain-shape-target-11` |
+| target12 free camera / unified rock ledges | `.local/artifacts/terrain-shape-target-12` |
 | target09 rock-minus-voids prototype (art deferred) | `.local/artifacts/terrain-shape-target-09` |
 | target08 descending vista / ceiling experiment (deferred) | `.local/artifacts/terrain-shape-target-08` |
 | target06 accepted checkpoint | `.local/artifacts/terrain-shape-target-06` |
