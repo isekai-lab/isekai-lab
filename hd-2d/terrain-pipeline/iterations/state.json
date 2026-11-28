@@ -5,8 +5,8 @@
   "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
   "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
   "lastGapFreeCheckpoint": "target-01/candidate-02.html",
-  "activeStudy": "target-06",
-  "activeRule": "Local exposed rim rounding and soil-to-rock lip geometry",
+  "activeStudy": "target-07",
+  "activeRule": "Functional multilayer slab test with explicit underside caps",
   "decisions": [
     {
       "candidate": "target-01/candidate-01.html",
@@ -47,19 +47,27 @@
       "candidate": "target-06/cave-rim.agent.json",
       "decision": "adopt locally; target art and material-blend completion deferred",
       "reason": "Actual round lip visible with broad faces/supports retained; independent terra review of normals/material/portrait/hole fixture."
+    },
+    {
+      "candidate": "target-07",
+      "decision": "adopt as functional multilayer test",
+      "reason": "Actual full/isolated/underside views show two separated floors, supporting columns and a connected side stair."
     }
   ],
   "nextIfStillExtruded": "Design height/boundary-driven cliff cross-section/undercut families and medium-scale planes, rather than another round of edge smoothing alone.",
   "automation": "Manual isolated terrain-pipeline study. Main map controller is managed elsewhere and untouched; no background completion claim.",
-  "status": "working local geometry checkpoint; target art deferred",
+  "status": "multilevel functional test; accepted main cave6 retained",
   "selectedMap": "hd-2d/terrain-pipeline/iterations/target-06/cave-rim.agent.json",
   "selectedViewer": ".local/artifacts/terrain-shape-target-06/candidate-rim.html",
-  "nextBoundedTask": "Retain broad rock mass hierarchy and local rim gain; vary uniform edge belt intentionally, address vertical scallops and coordinate internal material transitions with appearance owner.",
-  "userFeedback": "User recognized natural surface distortion in target05 and liked it; next concerns are sharp cliff corners and material boundaries.",
+  "nextBoundedTask": "Continue user-directed geometry tests; displaced rock bottom caps and navigation remain unsupported.",
+  "userFeedback": "User confirmed that the multilayer test behaves as expected and requested committing it.",
   "geometryHandoff": {
     "mesh": ".local/artifacts/terrain-shape-target-06/generated/scene.meshes.json",
     "manifest": ".local/artifacts/terrain-shape-target-06/generated/manifest.json",
     "owner": "shape only; appearance is owned by another session"
   },
-  "selectedPathsRelativeTo": "repository root"
+  "selectedPathsRelativeTo": "repository root",
+  "checkpointCommit": "de0e2f4",
+  "testMap": "hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json",
+  "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html"
 }

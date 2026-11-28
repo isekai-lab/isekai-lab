@@ -33,6 +33,7 @@ function validateTiles(spec: MapSpec, tiles: number[], id: string): void {
 }
 function validateTerrain(spec: MapSpec, layer: TerrainLayer): void {
   if (!finite(layer.baseHeight) || Math.abs(layer.baseHeight) > 10_000) fail(`layer ${layer.id} baseHeight is invalid`);
+  if (layer.bottomCap !== undefined && typeof layer.bottomCap !== "boolean") fail(`layer ${layer.id} bottomCap must be boolean`);
   validateTiles(spec, layer.tiles, layer.id);
   if (!Array.isArray(layer.heights) || layer.heights.length !== (spec.width + 1) * (spec.depth + 1)) fail(`layer ${layer.id} heights has wrong length`);
   layer.heights.forEach((height, i) => { if (height !== null && (!finite(height) || Math.abs(height) > 10_000)) fail(`layer ${layer.id} height ${i} is invalid`); });
@@ -41,6 +42,10 @@ function validateTerrain(spec: MapSpec, layer: TerrainLayer): void {
     for (const offset of [z * (spec.width + 1) + x, z * (spec.width + 1) + x + 1, (z + 1) * (spec.width + 1) + x, (z + 1) * (spec.width + 1) + x + 1]) lowest = Math.min(lowest, layer.heights[offset] as number);
   }
   if (layer.baseHeight > lowest) fail(`layer ${layer.id} baseHeight must not exceed used heights`);
+  if (layer.bottomCap) {
+    if (layer.profile !== undefined) fail(`layer ${layer.id} bottomCap requires an unprofiled terrain layer`);
+    if (layer.baseHeight >= lowest) fail(`layer ${layer.id} bottomCap requires baseHeight below every used height`);
+  }
   if (layer.profile !== undefined) {
     const profile = layer.profile;
     if (!profile || profile.kind !== "rock") fail(`layer ${layer.id} profile kind must be rock`);
@@ -308,6 +313,12 @@ export function compileMap(spec: MapSpec): CompileResult {
   for (const layer of spec.layers) { if (layer.visible === false) continue; if (layer.type === "terrain") { const groups = new Map<number, Builder>(), w = spec.width, t = spec.tileSize, h = (x: number, z: number) => layer.heights[z * (w + 1) + x] as number; const get = (material: number) => groups.get(material) ?? (groups.set(material, builder(`${layer.id}-${material}`, layer.id, material as MaterialId)), groups.get(material)!);
     if (layer.profile) { terrainCells += layer.tiles.filter(Boolean).length; cliffs += layer.profile.contour ? compileContouredRockTerrain(spec, layer, groups, cliffEdges) : compileRockTerrain(spec, layer, groups, cliffEdges); groups.forEach((out) => include(finish(out))); continue; }
     for (let z = 0; z < spec.depth; z++) for (let x = 0; x < w; x++) { const material = layer.tiles[z * w + x]; if (!material) continue; terrainCells++; const out = get(material), x0 = x * t, x1 = (x + 1) * t, z0 = z * t, z1 = (z + 1) * t; const a = vertex(out, x0, h(x, z), z0, spec.seed, surfaceUV(x0, z0)), b = vertex(out, x1, h(x + 1, z), z0, spec.seed, surfaceUV(x1, z0)), c = vertex(out, x1, h(x + 1, z + 1), z1, spec.seed, surfaceUV(x1, z1)), d = vertex(out, x0, h(x, z + 1), z1, spec.seed, surfaceUV(x0, z1)); face(out, a, b, c); face(out, a, c, d);
+      if (layer.bottomCap) {
+        // Keep underside normals distinct from the coincident top and wall seams.
+        const seam = `bottom-${material}`, ba = vertex(out, x0, layer.baseHeight, z0, spec.seed, surfaceUV(x0, z0), seam), bb = vertex(out, x1, layer.baseHeight, z0, spec.seed, surfaceUV(x1, z0), seam), bc = vertex(out, x1, layer.baseHeight, z1, spec.seed, surfaceUV(x1, z1), seam), bd = vertex(out, x0, layer.baseHeight, z1, spec.seed, surfaceUV(x0, z1), seam);
+        // Reverse the LH top winding so the cap faces down.
+        face(out, ba, bd, bc); face(out, ba, bc, bb);
+      }
       const edge = (neighbor: number, p: number, q: number, distance: number, seam: string) => { if (neighbor) return; cliffs++; const pp = out.mesh.positions, px = pp[p * 3], py = pp[p * 3 + 1], pz = pp[p * 3 + 2], qx = pp[q * 3], qy = pp[q * 3 + 1], qz = pp[q * 3 + 2], length = Math.hypot(qx - px, qz - pz), topP = vertex(out, px, py, pz, spec.seed, cliffUV(distance, py), seam), topQ = vertex(out, qx, qy, qz, spec.seed, cliffUV(distance + length, qy), seam), lowP = vertex(out, px, layer.baseHeight, pz, spec.seed, cliffUV(distance, layer.baseHeight), seam), lowQ = vertex(out, qx, layer.baseHeight, qz, spec.seed, cliffUV(distance + length, layer.baseHeight), seam); cliffEdges.push({ layerId: layer.id, a: [px, py, pz], b: [qx, qy, qz], baseHeight: layer.baseHeight }); face(out, topP, topQ, lowQ); face(out, topP, lowQ, lowP); };
       edge(z ? layer.tiles[(z - 1) * w + x] : 0, b, a, x0, `north-${x}-${z}`); edge(x + 1 < w ? layer.tiles[z * w + x + 1] : 0, c, b, z0, `east-${x}-${z}`); edge(z + 1 < spec.depth ? layer.tiles[(z + 1) * w + x] : 0, d, c, x0, `south-${x}-${z}`); edge(x ? layer.tiles[z * w + x - 1] : 0, a, d, z0, `west-${x}-${z}`);
     } groups.forEach((out) => include(finish(out)));

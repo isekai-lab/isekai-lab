@@ -95,3 +95,17 @@ PLAYWRIGHT_MODULE=/path/to/playwright-core node hd-2d/terrain-pipeline/scripts/v
 
 
 `profile.rim` は露出した上端の実寸の丸めです。`width` が内側へ影響する幅、`drop` が縁を下げる量、`variation` が連続した強弱です。岩の大きな切断面や石造物の角を保ちつつ、土の上面が岩壁へ接する縁を丸くできます。元の高さ場とマスクは保持し、実際の丸め後の高さは生成メッシュに入ります。同じ上面内の異材質を色で混ぜる機能ではありません。詳細は [agent仕様](agent-brief.md) と [06の引継ぎ](iterations/target-06/geometry-handoff.json) を参照してください。
+
+## 祭壇横の二層テスト
+
+チェックポイント `de0e2f4` の洞窟を保ち、別作例として下の床・四本柱・上の床・横階段を追加しました。上下で35セルの範囲が重なり、床間の最小空間は約2.21、上階の厚みは0.25です。[記録](iterations/target-07/index.html)。これは多層形状の機能試験で、歩行・衝突判定の実装ではありません。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-07/author-multilevel.mjs
+node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json hd-2d/dist/terrain-multilevel.html
+node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/examples/multilevel.fixture.json hd-2d/dist/terrain-multilevel-isolated.html
+```
+
+プレビュー起動後のURL：`http://127.0.0.1:4310/terrain-multilevel.html`。単体の下面は `http://127.0.0.1:4310/terrain-multilevel-isolated.html?view=under`。`Underside` ボタンでも下から確認でき、`test-upper-floor` のチェックを外すと下層を見られます。
+
+床の下面は `terrain.bottomCap:true` で生成します。対象は `profile` のない石造などの地形層で、岩の変形済み下面を閉じる機能ではありません。フラグ省略時の形は変わりません。

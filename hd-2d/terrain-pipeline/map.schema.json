@@ -259,8 +259,34 @@
                     }
                   }
                 ]
+              },
+              "bottomCap": {
+                "type": "boolean",
+                "default": false,
+                "description": "Close a plain architectural slab at baseHeight with downward-facing faces. Only unprofiled terrain; positive thickness required."
               }
-            }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "bottomCap": {
+                      "const": true
+                    }
+                  },
+                  "required": [
+                    "bottomCap"
+                  ]
+                },
+                "then": {
+                  "not": {
+                    "required": [
+                      "profile"
+                    ]
+                  }
+                }
+              }
+            ]
           },
           {
             "type": "object",

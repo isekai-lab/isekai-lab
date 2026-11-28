@@ -36,6 +36,8 @@ export interface TerrainLayer {
   heights: Array<number | null>;
   /** Row-major cells. 0 is a hole; material ids are defined by MATERIALS. */
   tiles: number[];
+  /** Close an unprofiled grid slab with flat, downward-facing cell bottoms. */
+  bottomCap?: boolean;
   profile?: RockTerrainProfile;
 }
 export interface WaterLayer { id: string; type: "water"; visible?: boolean; level: number; tiles: number[]; }

@@ -9,6 +9,7 @@ Git keeps the compiler/viewer source, schema, authored map JSON, tests, research
 | target03 | `.local/artifacts/terrain-shape-target-03-preserved` |
 | target04 | `.local/artifacts/terrain-shape-target-04` |
 | target05 | `.local/artifacts/terrain-shape-target-05` |
+| target07 multilayer functional test (after commit de0e2f4) | `.local/artifacts/terrain-shape-target-07` |
 | target06 accepted checkpoint | `.local/artifacts/terrain-shape-target-06` |
 
 Each later archive contains an executable standalone viewer, input JSON, source snapshot, source/input hashes, commands, validation and decisions. The early archive keeps the original directories. Legacy study reports may link to ignored derived files: restore their study directory from these archives to follow those links. The current target06 report uses committed representative PNGs.

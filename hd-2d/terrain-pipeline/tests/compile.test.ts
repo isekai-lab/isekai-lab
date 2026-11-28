@@ -59,6 +59,35 @@ test("overlapping surfaces preserve both heights and underside limits", () => {
   assert.throws(()=>validateMap({...spec,layers:[{...lower,baseHeight:1}]}), /baseHeight/);
 });
 
+test("optional bottom caps bound unprofiled slabs with downward normals", () => {
+  const lower = { id: "lower", type: "terrain" as const, baseHeight: 0, heights: [1, 1, 1, 1, 1, 1], tiles: [2, 2] };
+  const upper = { id: "upper", type: "terrain" as const, baseHeight: 3, heights: [4, 4, 4, 4, 4, 4], tiles: [2, 2], bottomCap: true };
+  const spec = map({ layers: [lower, upper] }), compiled = compileMap(spec), mesh = compiled.meshes["upper-2"];
+  assert.ok(compiled.meshes["lower-2"].positions.every((value, index) => index % 3 !== 1 || value <= 1), "overlapping slabs retain a vertical air gap");
+  const capTriangles: number[][] = [];
+  for (let i = 0; i < mesh.indices.length; i += 3) {
+    const ids = mesh.indices.slice(i, i + 3);
+    if (ids.every(id => mesh.positions[id * 3 + 1] === 3)) capTriangles.push(ids);
+  }
+  assert.equal(capTriangles.length, 4, "adds one flat cap quad per occupied cell");
+  for (const id of new Set(capTriangles.flat())) assert.ok(mesh.normals[id * 3 + 1] < -.999999, "bottom seam remains downward-facing");
+  const points = new Set(Array.from({ length: mesh.positions.length / 3 }, (_, index) => mesh.positions.slice(index * 3, index * 3 + 3).map(value => value.toFixed(6)).join(":")));
+  for (const edge of compiled.cliffs.filter(edge => edge.layerId === "upper")) for (const endpoint of [edge.a, edge.b]) assert.ok(points.has([endpoint[0], 3, endpoint[2]].map(value => value.toFixed(6)).join(":")), "cap shares exact lower-wall positions");
+  const disabled = compileMap({ ...spec, layers: [lower, { ...upper, bottomCap: false }] });
+  assert.deepEqual(compileMap({ ...spec, layers: [lower, { ...upper, bottomCap: undefined }] }), disabled, "omitted and false retain exact legacy geometry");
+});
+
+test("bottom caps preserve holes and reject invalid terrain combinations", () => {
+  const holed = compileMap(map({ width: 3, depth: 2, layers: [{ id: "slab", type: "terrain", baseHeight: 0, heights: Array(12).fill(1), tiles: [2, 2, 2, 2, 0, 2], bottomCap: true }] })).meshes["slab-2"];
+  let bottomTriangles = 0;
+  for (let i = 0; i < holed.indices.length; i += 3) if (holed.indices.slice(i, i + 3).every(id => holed.positions[id * 3 + 1] === 0)) bottomTriangles++;
+  assert.equal(bottomTriangles, 10, "hole mask leaves the bottom cap open");
+  const terrain = map().layers[0]; assert.equal(terrain.type, "terrain");
+  assert.throws(() => validateMap({ ...map(), layers: [{ ...terrain, bottomCap: 1 as unknown as boolean }] }), /bottomCap must be boolean/);
+  assert.throws(() => validateMap({ ...map(), layers: [{ ...terrain, bottomCap: true, profile: { kind: "rock", roughness: .2, strata: 7, bevel: .2 } }] }), /requires an unprofiled/);
+  assert.throws(() => validateMap({ ...map(), layers: [{ ...terrain, baseHeight: 0, bottomCap: true }] }), /below every used height/);
+});
+
 test("rock profile cuts convex tile corners into a welded, stratified cliff skin", () => {
   const ledgeTiles = [2, 2, 2, 0];
   const profiled = map({ width: 2, depth: 2, tileSize: 2, seed: 19, layers: [{
