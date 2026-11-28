@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "round": "round-004",
+  "baselineCommit": "e517210",
+  "baseline": "round-003/viewer.html",
+  "focus": "material-feel-and-authored-timing",
+  "feedback": "全般的に平坦で幾何的。火の熱さ、氷の冷たさ、それぞれに適した速度・演出・色を高める。",
+  "direction": [
+    {"family":"fire","feeling":"熱・膨張・上昇","shape":"不規則な舌、細い白黄核、赤茶の縁、厚みのある煙","timing":"収縮する溜め→加速する飛翔→短い膨張→遅い煙と残り火","worldCue":"床と人物への暖色の光"},
+    {"family":"ice","feeling":"冷気・硬さ・脆さ","shape":"深青緑の影、冷白の鋭い縁、地表の霜と薄い冷気","timing":"静かな予兆→急成長→短い破断→減速する破片","worldCue":"地表の冷たい広がりと面の明暗"},
+    {"family":"lightning","feeling":"電圧・瞬間性","shape":"細い枝と強い主閃光、接点の火花","timing":"小さい予兆→短い複数閃光と暗い間→残光","worldCue":"短い照明変化"},
+    {"family":"sigil","feeling":"儀式・秩序","shape":"好評の図像と配置を尊重","timing":"外周→内周→記号の点火、回転の緩急","worldCue":"模様が読める発光の階層"},
+    {"family":"heal","feeling":"安堵・生命","shape":"丸く柔らかい光と花弁のまとまり","timing":"呼吸する予備動作→上昇・収束→穏やかな余韻","worldCue":"攻撃と異なる柔らかい緑金の光"},
+    {"family":"portal","feeling":"吸引・異界","shape":"中心の開口、奥へ続く流れと周辺の記号","timing":"吸い込み→開口→維持→閉鎖","worldCue":"人物と区別できる入口の抜け"},
+    {"family":"shield","feeling":"張力・防御","shape":"薄い膜と局所の波紋","timing":"張る→被弾点から反応→弾性的に収束","worldCue":"対象を隠しすぎない透過"},
+    {"family":"slash","feeling":"切断・鋭さ","shape":"先細りする掃引面と薄い残像","timing":"短い溜め→速い掃引→減衰する残像","worldCue":"軌道と衝突の方向"}
+  ],
+  "evidence": {"legacyPhases":[0.65,1.25,2.25],"additional":"entry peak, side at peak, 6–8 nonuniform motion samples", "seed":31415},
+  "acceptance": ["技術テストの前後に実画面を観察する","短い閃光・斬撃を空白時刻の一致だけで合格にしない","色だけでなく形・明暗・速度・余韻で属性を区別する","任意シークと再構築、1→8→16→1の資源復元を維持する","0/3秒で完全終了、外部通信不要、出典と採否を記録する"],
+  "limits": "ゲームの固有アセットは取り込まず、参考の演出原理からオリジナルを制作。物理現象の完全再現や実機性能は別の検証。"
+}

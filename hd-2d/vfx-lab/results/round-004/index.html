@@ -1,0 +1,790 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>質感と緩急 — 魔法VFX研究 第4版</title><style>
+:root{color-scheme:dark;--bg:#0b0f16;--panel:#141c27;--line:#304050;--text:#e8edf3;--muted:#a3b6c7;--accent:#efcaa0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:46px 24px}a{color:#a9d5ed}h1{font-size:clamp(28px,4vw,48px);line-height:1.35;margin:12px 0 20px}h2{font-size:26px;line-height:1.4;margin:6px 0}h3{font-size:18px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.12em}header{padding-bottom:30px;border-bottom:1px solid var(--line)}p{max-width:90ch}.notice,.observation{background:var(--panel);border-left:3px solid var(--accent);padding:14px 20px}.small,figcaption,.status{font-size:14px;color:var(--muted)}.hero-comparison{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}.directions{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.directions>div{background:var(--panel);padding:15px}.directions h3{margin:0}.directions p{margin:8px 0}nav{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0}nav a,.button,button{border:1px solid #536d83;border-radius:6px;padding:8px 14px;text-decoration:none;background:#182331;color:var(--text);font:inherit}article{padding:32px 0;border-top:1px solid var(--line);scroll-margin-top:20px}.article-title{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.article-title .button{margin-left:auto}.comparison,.legacy{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.motion-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}figure{margin:0}img{display:block;width:100%;background:#05080d;border-radius:8px}figcaption{margin-top:6px}.film{max-width:850px;margin:25px auto;background:var(--panel);padding:12px;border-radius:10px}.film img{aspect-ratio:1.6;object-fit:contain}.film-controls{display:flex;gap:12px;align-items:center;margin-top:12px}.film-controls input{flex:1;min-width:60px}.film-controls output{min-width:100px;font-variant-numeric:tabular-nums}details{margin:20px 0}summary{cursor:pointer;color:#bcd3e2}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);padding:16px;font-size:13px}footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted)}@media(max-width:800px){.directions{grid-template-columns:repeat(2,1fr)}.comparison,.legacy{grid-template-columns:1fr}.motion-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:500px){main{padding:25px 14px}.hero-comparison{grid-template-columns:1fr}.directions{grid-template-columns:1fr}.article-title .button{margin-left:0}.film-controls{flex-wrap:wrap}.film-controls input{min-width:130px}.film-controls output{font-size:13px}}
+</style><main><header><span class="eyebrow">TENSEI MAGIC LAB / ROUND 004</span><h1>熱、冷気、緊張。<br>形と動きに、魔法の感触を。</h1><p>全16案の時間設計を見直し、特に火と氷を材質・形・周囲への光から作り直しました。炎の温度色層、煙の密度、氷の面とひび、地表の冷気を追加。短い魔法の見せ場と、0秒から3秒までの記録列も残しています。途中の3候補を実画面で修正し、最終版は全16案で見せ場の再現・資源数復元・消失後の画像一致を確認しました。門・花弁などの造形は引き続き改善対象です。</p><p><a href="../../index.html">動く魔法カタログ</a> · <a href="../round-003/index.html">前回の研究</a> · <a href="../round-004-plan.json">今回の計画</a></p><div class="hero-comparison"><figure><a href="fire-orb-motion-2.png"><img src="fire-orb-motion-2.png" alt="炎の温度色と飛翔 / 0.72秒" loading="lazy"></a><figcaption>炎の温度色と飛翔 / 0.72秒</figcaption></figure><figure><a href="ice-burst.png"><img src="ice-burst.png" alt="結晶の面と地表の冷気 / 1.18秒" loading="lazy"></a><figcaption>結晶の面と地表の冷気 / 1.18秒</figcaption></figure></div></header><p class="notice">観察は同じSeed・Game視点・暗背景・Bloomで行います。固定3時刻を保ち、短い閃光や斬撃の見せ場と記録列を追加しました。技術検査と、美術上の採否を分けています。</p><details><summary>属性ごとの演出設計</summary><div class="directions"><div><h3>熱・膨張・上昇</h3><p>不規則な舌、細い白黄核、赤茶の縁、厚みのある煙</p><p class="small">収縮する溜め→加速する飛翔→短い膨張→遅い煙と残り火</p></div><div><h3>冷気・硬さ・脆さ</h3><p>深青緑の影、冷白の鋭い縁、地表の霜と薄い冷気</p><p class="small">静かな予兆→急成長→短い破断→減速する破片</p></div><div><h3>電圧・瞬間性</h3><p>細い枝と強い主閃光、接点の火花</p><p class="small">小さい予兆→短い複数閃光と暗い間→残光</p></div><div><h3>儀式・秩序</h3><p>好評の図像と配置を尊重</p><p class="small">外周→内周→記号の点火、回転の緩急</p></div><div><h3>安堵・生命</h3><p>丸く柔らかい光と花弁のまとまり</p><p class="small">呼吸する予備動作→上昇・収束→穏やかな余韻</p></div><div><h3>吸引・異界</h3><p>中心の開口、奥へ続く流れと周辺の記号</p><p class="small">吸い込み→開口→維持→閉鎖</p></div><div><h3>張力・防御</h3><p>薄い膜と局所の波紋</p><p class="small">張る→被弾点から反応→弾性的に収束</p></div><div><h3>切断・鋭さ</h3><p>先細りする掃引面と薄い残像</p><p class="small">短い溜め→速い掃引→減衰する残像</p></div></div></details><nav><a href="#fire-orb">火球コア</a><a href="#fire-flipbook">火炎フリップブック</a><a href="#lightning-branch">分岐稲妻</a><a href="#lightning-cage">雷檻</a><a href="#ice-burst">氷晶バースト</a><a href="#ice-shatter">砕氷の尾</a><a href="#sigil-vector">ベクター刻印</a><a href="#sigil-ink">墨のルーン</a><a href="#heal-helix">回復螺旋</a><a href="#heal-petals">花弁の祈り</a><a href="#portal-vortex">深度渦</a><a href="#portal-runes">軌道ルーン</a><a href="#shield-fresnel">フレネル盾</a><a href="#shield-impact">衝撃波シールド</a><a href="#slash-ribbon">軌跡リボン</a><a href="#slash-ink">墨裂き</a></nav><details><summary>最初の候補を採用しなかった理由</summary><p>見せ場の撮影とタイミングの基盤は進みましたが、火と氷の材質・形は前回からほぼ変わらず、熱や冷気を感じる改善としては不十分でした。照明を足すだけで終えず、炎と煙の密度・輪郭、氷の面と表面の構成へ戻りました。</p><div class="comparison"><figure><a href="rejected-first/fire-orb.png"><img src="rejected-first/fire-orb.png" alt="棄却した第1候補 / 火球" loading="lazy"></a><figcaption>棄却した第1候補 / 火球</figcaption></figure><figure><a href="rejected-first/ice-burst.png"><img src="rejected-first/ice-burst.png" alt="棄却した第1候補 / 氷晶" loading="lazy"></a><figcaption>棄却した第1候補 / 氷晶</figcaption></figure></div><p><a href="rejected-first/decision.json">観察と技術的な不備の記録</a></p><h3>次の候補で残った問題</h3><p>暖色・寒色の環境反応と、手前で砕ける氷は改善しました。一方、煙の縁が硬く多角形に見え、火の尾は赤い帯の印象が強く、氷晶の中心は人物に隠れていました。これらを追加修正しています。</p><div class="comparison"><figure><a href="rejected-second/fire-orb.png"><img src="rejected-second/fire-orb.png" alt="第2候補 / 火の尾" loading="lazy"></a><figcaption>第2候補 / 火の尾</figcaption></figure><figure><a href="rejected-second/smoke.png"><img src="rejected-second/smoke.png" alt="第2候補 / 煙・2.08秒" loading="lazy"></a><figcaption>第2候補 / 煙・2.08秒</figcaption></figure><figure><a href="rejected-second/ice-burst.png"><img src="rejected-second/ice-burst.png" alt="第2候補 / 隠れた主結晶" loading="lazy"></a><figcaption>第2候補 / 隠れた主結晶</figcaption></figure></div><p><a href="rejected-second/decision.json">第2候補の観察と採否</a></p><h3>冷気の輪郭を最後に修正</h3><p>主結晶と炎の濃淡は改善しましたが、冷気が中の抜けた青い輪として現れました。低い球面の透明表現をやめ、端が消えるノイズ状の密度へ変更しました。</p><figure><a href="rejected-third/ice-burst.png"><img src="rejected-third/ice-burst.png" alt="第3候補 / 冷気が輪に見えた状態" loading="lazy"></a><figcaption>第3候補 / 冷気が輪に見えた状態</figcaption></figure><p><a href="rejected-third/decision.json">第3候補の観察と採否</a></p></details><article id="fire-orb"><div class="article-title"><div><span class="eyebrow">炎 / Fire · fire-orb</span><h2>火球コア</h2></div><a class="button" href="viewer.html#fire-orb">この版を3Dで再生</a><a href="../round-003/viewer.html#fire-orb">前回を再生</a></div><p>溜めから飛翔し、熱を失って煙と残り火へ。</p><p class="observation"><b>観察：</b>0.72秒に黄白の高温部と暗赤の流れが読め、均一な橙の帯から濃淡のある炎になった。人物と床へ暖色が映り、2.08秒には煙の塊が残る。</p><p><b>次：</b>着弾の輪はまだ幾何的。噴き上がる火と、煙の細かな巻き上がりを次に磨く。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;fire-orb-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;fire-orb-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;fire-orb-motion-2.png&quot;,&quot;time&quot;:0.72,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;fire-orb-motion-3.png&quot;,&quot;time&quot;:1.04,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;fire-orb-motion-4.png&quot;,&quot;time&quot;:1.28,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;fire-orb-motion-5.png&quot;,&quot;time&quot;:1.56,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;fire-orb-motion-6.png&quot;,&quot;time&quot;:2.08,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;fire-orb-motion-7.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="fire-orb.png" alt="火球コアの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="火球コアの記録時刻" type="range" min="0" max="3" step=".01" value="1.28"><output>1.28秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/fire-orb-phase-1.png"><img src="../round-003/fire-orb-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="fire-orb-phase-1.png"><img src="fire-orb-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="fire-orb.png"><img src="fire-orb.png" alt="今回の見せ場 / 1.28秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.28秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="fire-orb-motion-0.png"><img src="fire-orb-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="fire-orb-motion-1.png"><img src="fire-orb-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="fire-orb-motion-2.png"><img src="fire-orb-motion-2.png" alt="0.72秒 / commit" loading="lazy"></a><figcaption>0.72秒 / commit</figcaption></figure><figure><a href="fire-orb-motion-3.png"><img src="fire-orb-motion-3.png" alt="1.04秒 / release" loading="lazy"></a><figcaption>1.04秒 / release</figcaption></figure><figure><a href="fire-orb-motion-4.png"><img src="fire-orb-motion-4.png" alt="1.28秒 / peak" loading="lazy"></a><figcaption>1.28秒 / peak</figcaption></figure><figure><a href="fire-orb-motion-5.png"><img src="fire-orb-motion-5.png" alt="1.56秒 / falloff" loading="lazy"></a><figcaption>1.56秒 / falloff</figcaption></figure><figure><a href="fire-orb-motion-6.png"><img src="fire-orb-motion-6.png" alt="2.08秒 / afterglow" loading="lazy"></a><figcaption>2.08秒 / afterglow</figcaption></figure><figure><a href="fire-orb-motion-7.png"><img src="fire-orb-motion-7.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="fire-orb-side.png"><img src="fire-orb-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="fire-orb-peak-side.png"><img src="fire-orb-peak-side.png" alt="側面 / 見せ場1.28秒" loading="lazy"></a><figcaption>側面 / 見せ場1.28秒</figcaption></figure></div><div class="legacy"><figure><a href="fire-orb-phase-0.png"><img src="fire-orb-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="fire-orb-phase-1.png"><img src="fire-orb-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="fire-orb-phase-2.png"><img src="fire-orb-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.28,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.72,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.04,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.28,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.56,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.08,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.28,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">質感を改修・継続原型 · 再現性 一致 · 資源復元 一致</p></article><article id="fire-flipbook"><div class="article-title"><div><span class="eyebrow">炎 / Fire · fire-flipbook</span><h2>火炎フリップブック</h2></div><a class="button" href="viewer.html#fire-flipbook">この版を3Dで再生</a><a href="../round-003/viewer.html#fire-flipbook">前回を再生</a></div><p>下から燃え上がり、煙と火の粉が遅れて上がる。</p><p class="observation"><b>観察：</b>正立した連番と矩形のない輪郭を維持し、燃焼強度の立ち上がり、上昇する煙、足元の暖色反応を加えた。</p><p><b>次：</b>主火炎は小さな面の重なり。大きな炎で使う際は素材解像度と立体的な構成を追加検証する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;fire-flipbook-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-2.png&quot;,&quot;time&quot;:0.72,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-3.png&quot;,&quot;time&quot;:1.04,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-4.png&quot;,&quot;time&quot;:1.05,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-5.png&quot;,&quot;time&quot;:1.28,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-6.png&quot;,&quot;time&quot;:1.56,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-7.png&quot;,&quot;time&quot;:2.08,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;fire-flipbook-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="fire-flipbook.png" alt="火炎フリップブックの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="火炎フリップブックの記録時刻" type="range" min="0" max="3" step=".01" value="1.05"><output>1.05秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/fire-flipbook-phase-1.png"><img src="../round-003/fire-flipbook-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="fire-flipbook-phase-1.png"><img src="fire-flipbook-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="fire-flipbook.png"><img src="fire-flipbook.png" alt="今回の見せ場 / 1.05秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.05秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="fire-flipbook-motion-0.png"><img src="fire-flipbook-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="fire-flipbook-motion-1.png"><img src="fire-flipbook-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="fire-flipbook-motion-2.png"><img src="fire-flipbook-motion-2.png" alt="0.72秒 / commit" loading="lazy"></a><figcaption>0.72秒 / commit</figcaption></figure><figure><a href="fire-flipbook-motion-3.png"><img src="fire-flipbook-motion-3.png" alt="1.04秒 / release" loading="lazy"></a><figcaption>1.04秒 / release</figcaption></figure><figure><a href="fire-flipbook-motion-4.png"><img src="fire-flipbook-motion-4.png" alt="1.05秒 / peak" loading="lazy"></a><figcaption>1.05秒 / peak</figcaption></figure><figure><a href="fire-flipbook-motion-5.png"><img src="fire-flipbook-motion-5.png" alt="1.28秒 / peak" loading="lazy"></a><figcaption>1.28秒 / peak</figcaption></figure><figure><a href="fire-flipbook-motion-6.png"><img src="fire-flipbook-motion-6.png" alt="1.56秒 / falloff" loading="lazy"></a><figcaption>1.56秒 / falloff</figcaption></figure><figure><a href="fire-flipbook-motion-7.png"><img src="fire-flipbook-motion-7.png" alt="2.08秒 / afterglow" loading="lazy"></a><figcaption>2.08秒 / afterglow</figcaption></figure><figure><a href="fire-flipbook-motion-8.png"><img src="fire-flipbook-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="fire-flipbook-side.png"><img src="fire-flipbook-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="fire-flipbook-peak-side.png"><img src="fire-flipbook-peak-side.png" alt="側面 / 見せ場1.05秒" loading="lazy"></a><figcaption>側面 / 見せ場1.05秒</figcaption></figure></div><div class="legacy"><figure><a href="fire-flipbook-phase-0.png"><img src="fire-flipbook-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="fire-flipbook-phase-1.png"><img src="fire-flipbook-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="fire-flipbook-phase-2.png"><img src="fire-flipbook-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.05,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.72,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.04,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.05,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.28,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.56,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.08,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.05,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">燃焼と照明を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="lightning-branch"><div class="article-title"><div><span class="eyebrow">雷 / Lightning · lightning-branch</span><h2>分岐稲妻</h2></div><a class="button" href="viewer.html#lightning-branch">この版を3Dで再生</a><a href="../round-003/viewer.html#lightning-branch">前回を再生</a></div><p>主幹が先に光り、細い枝と接点の残光が追う。</p><p class="observation"><b>観察：</b>主閃光を短くし、長時間同じ線が残る状態を抑えた。0.92秒の見せ場と、1.25秒以降の残光に差がある。</p><p><b>次：</b>暗い間隔を挟む再放電や、対象に沿った接点の反応を加える。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;lightning-branch-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-1.png&quot;,&quot;time&quot;:0.42,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-2.png&quot;,&quot;time&quot;:0.76,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-3.png&quot;,&quot;time&quot;:0.92,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-4.png&quot;,&quot;time&quot;:0.94,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-5.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-6.png&quot;,&quot;time&quot;:1.34,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-7.png&quot;,&quot;time&quot;:1.82,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;lightning-branch-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="lightning-branch.png" alt="分岐稲妻の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="分岐稲妻の記録時刻" type="range" min="0" max="3" step=".01" value="0.92"><output>0.92秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/lightning-branch-phase-1.png"><img src="../round-003/lightning-branch-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="lightning-branch-phase-1.png"><img src="lightning-branch-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="lightning-branch.png"><img src="lightning-branch.png" alt="今回の見せ場 / 0.92秒" loading="lazy"></a><figcaption>今回の見せ場 / 0.92秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="lightning-branch-motion-0.png"><img src="lightning-branch-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="lightning-branch-motion-1.png"><img src="lightning-branch-motion-1.png" alt="0.42秒 / gather" loading="lazy"></a><figcaption>0.42秒 / gather</figcaption></figure><figure><a href="lightning-branch-motion-2.png"><img src="lightning-branch-motion-2.png" alt="0.76秒 / commit" loading="lazy"></a><figcaption>0.76秒 / commit</figcaption></figure><figure><a href="lightning-branch-motion-3.png"><img src="lightning-branch-motion-3.png" alt="0.92秒 / peak" loading="lazy"></a><figcaption>0.92秒 / peak</figcaption></figure><figure><a href="lightning-branch-motion-4.png"><img src="lightning-branch-motion-4.png" alt="0.94秒 / release" loading="lazy"></a><figcaption>0.94秒 / release</figcaption></figure><figure><a href="lightning-branch-motion-5.png"><img src="lightning-branch-motion-5.png" alt="1.08秒 / peak" loading="lazy"></a><figcaption>1.08秒 / peak</figcaption></figure><figure><a href="lightning-branch-motion-6.png"><img src="lightning-branch-motion-6.png" alt="1.34秒 / falloff" loading="lazy"></a><figcaption>1.34秒 / falloff</figcaption></figure><figure><a href="lightning-branch-motion-7.png"><img src="lightning-branch-motion-7.png" alt="1.82秒 / afterglow" loading="lazy"></a><figcaption>1.82秒 / afterglow</figcaption></figure><figure><a href="lightning-branch-motion-8.png"><img src="lightning-branch-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="lightning-branch-side.png"><img src="lightning-branch-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="lightning-branch-peak-side.png"><img src="lightning-branch-peak-side.png" alt="側面 / 見せ場0.92秒" loading="lazy"></a><figcaption>側面 / 見せ場0.92秒</figcaption></figure></div><div class="legacy"><figure><a href="lightning-branch-phase-0.png"><img src="lightning-branch-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="lightning-branch-phase-1.png"><img src="lightning-branch-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="lightning-branch-phase-2.png"><img src="lightning-branch-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 0.92,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.42,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.76,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 0.92,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 0.94,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.34,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 1.82,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 0.92,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">短い閃光へ改善 · 再現性 一致 · 資源復元 一致</p></article><article id="lightning-cage"><div class="article-title"><div><span class="eyebrow">雷 / Lightning · lightning-cage</span><h2>雷檻</h2></div><a class="button" href="viewer.html#lightning-cage">この版を3Dで再生</a><a href="../round-003/viewer.html#lightning-cage">前回を再生</a></div><p>対象を囲んで点火し、残光へほどける。</p><p class="observation"><b>観察：</b>囲む形の形成から強い放電、薄い残光へ強度を分けた。GameとSideで囲む範囲が読める。</p><p><b>次：</b>整った柱と輪の幾何性は残る。柱ごとの途切れや再接続を比較する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;lightning-cage-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-1.png&quot;,&quot;time&quot;:0.42,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-2.png&quot;,&quot;time&quot;:0.76,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-3.png&quot;,&quot;time&quot;:0.94,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-4.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-5.png&quot;,&quot;time&quot;:1.34,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-6.png&quot;,&quot;time&quot;:1.82,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;lightning-cage-motion-7.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="lightning-cage.png" alt="雷檻の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="雷檻の記録時刻" type="range" min="0" max="3" step=".01" value="1.08"><output>1.08秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/lightning-cage-phase-1.png"><img src="../round-003/lightning-cage-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="lightning-cage-phase-1.png"><img src="lightning-cage-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="lightning-cage.png"><img src="lightning-cage.png" alt="今回の見せ場 / 1.08秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.08秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="lightning-cage-motion-0.png"><img src="lightning-cage-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="lightning-cage-motion-1.png"><img src="lightning-cage-motion-1.png" alt="0.42秒 / gather" loading="lazy"></a><figcaption>0.42秒 / gather</figcaption></figure><figure><a href="lightning-cage-motion-2.png"><img src="lightning-cage-motion-2.png" alt="0.76秒 / commit" loading="lazy"></a><figcaption>0.76秒 / commit</figcaption></figure><figure><a href="lightning-cage-motion-3.png"><img src="lightning-cage-motion-3.png" alt="0.94秒 / release" loading="lazy"></a><figcaption>0.94秒 / release</figcaption></figure><figure><a href="lightning-cage-motion-4.png"><img src="lightning-cage-motion-4.png" alt="1.08秒 / peak" loading="lazy"></a><figcaption>1.08秒 / peak</figcaption></figure><figure><a href="lightning-cage-motion-5.png"><img src="lightning-cage-motion-5.png" alt="1.34秒 / falloff" loading="lazy"></a><figcaption>1.34秒 / falloff</figcaption></figure><figure><a href="lightning-cage-motion-6.png"><img src="lightning-cage-motion-6.png" alt="1.82秒 / afterglow" loading="lazy"></a><figcaption>1.82秒 / afterglow</figcaption></figure><figure><a href="lightning-cage-motion-7.png"><img src="lightning-cage-motion-7.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="lightning-cage-side.png"><img src="lightning-cage-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="lightning-cage-peak-side.png"><img src="lightning-cage-peak-side.png" alt="側面 / 見せ場1.08秒" loading="lazy"></a><figcaption>側面 / 見せ場1.08秒</figcaption></figure></div><div class="legacy"><figure><a href="lightning-cage-phase-0.png"><img src="lightning-cage-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="lightning-cage-phase-1.png"><img src="lightning-cage-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="lightning-cage-phase-2.png"><img src="lightning-cage-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.08,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.42,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.76,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 0.94,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.34,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 1.82,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.08,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">放電の緩急を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="ice-burst"><div class="article-title"><div><span class="eyebrow">氷 / Ice · ice-burst</span><h2>氷晶バースト</h2></div><a class="button" href="viewer.html#ice-burst">この版を3Dで再生</a><a href="../round-003/viewer.html#ice-burst">前回を再生</a></div><p>冷たい予兆から急成長し、地表に冷気を残す。</p><p class="observation"><b>観察：</b>大きな主結晶を前景へ出し、不均等な塊にした。深い青緑の内部、白い縁、面のひびが読め、足元を薄い霧が漂う。青い輪になった中間候補は修正した。</p><p><b>次：</b>形の種類、根元の霜、角度で変化する反射をさらに磨く。物理的な屈折は未実装。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;ice-burst-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;ice-burst-motion-1.png&quot;,&quot;time&quot;:0.46,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;ice-burst-motion-2.png&quot;,&quot;time&quot;:0.82,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;ice-burst-motion-3.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;ice-burst-motion-4.png&quot;,&quot;time&quot;:1.18,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;ice-burst-motion-5.png&quot;,&quot;time&quot;:1.22,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;ice-burst-motion-6.png&quot;,&quot;time&quot;:1.52,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;ice-burst-motion-7.png&quot;,&quot;time&quot;:2.06,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;ice-burst-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="ice-burst.png" alt="氷晶バーストの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="氷晶バーストの記録時刻" type="range" min="0" max="3" step=".01" value="1.18"><output>1.18秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/ice-burst-phase-1.png"><img src="../round-003/ice-burst-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="ice-burst-phase-1.png"><img src="ice-burst-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="ice-burst.png"><img src="ice-burst.png" alt="今回の見せ場 / 1.18秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.18秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="ice-burst-motion-0.png"><img src="ice-burst-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="ice-burst-motion-1.png"><img src="ice-burst-motion-1.png" alt="0.46秒 / gather" loading="lazy"></a><figcaption>0.46秒 / gather</figcaption></figure><figure><a href="ice-burst-motion-2.png"><img src="ice-burst-motion-2.png" alt="0.82秒 / commit" loading="lazy"></a><figcaption>0.82秒 / commit</figcaption></figure><figure><a href="ice-burst-motion-3.png"><img src="ice-burst-motion-3.png" alt="1.08秒 / release" loading="lazy"></a><figcaption>1.08秒 / release</figcaption></figure><figure><a href="ice-burst-motion-4.png"><img src="ice-burst-motion-4.png" alt="1.18秒 / peak" loading="lazy"></a><figcaption>1.18秒 / peak</figcaption></figure><figure><a href="ice-burst-motion-5.png"><img src="ice-burst-motion-5.png" alt="1.22秒 / peak" loading="lazy"></a><figcaption>1.22秒 / peak</figcaption></figure><figure><a href="ice-burst-motion-6.png"><img src="ice-burst-motion-6.png" alt="1.52秒 / falloff" loading="lazy"></a><figcaption>1.52秒 / falloff</figcaption></figure><figure><a href="ice-burst-motion-7.png"><img src="ice-burst-motion-7.png" alt="2.06秒 / afterglow" loading="lazy"></a><figcaption>2.06秒 / afterglow</figcaption></figure><figure><a href="ice-burst-motion-8.png"><img src="ice-burst-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="ice-burst-side.png"><img src="ice-burst-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="ice-burst-peak-side.png"><img src="ice-burst-peak-side.png" alt="側面 / 見せ場1.18秒" loading="lazy"></a><figcaption>側面 / 見せ場1.18秒</figcaption></figure></div><div class="legacy"><figure><a href="ice-burst-phase-0.png"><img src="ice-burst-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="ice-burst-phase-1.png"><img src="ice-burst-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="ice-burst-phase-2.png"><img src="ice-burst-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.18,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.46,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.82,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.18,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.22,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.52,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.06,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.18,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">質感と冷気を改修・継続原型 · 再現性 一致 · 資源復元 一致</p></article><article id="ice-shatter"><div class="article-title"><div><span class="eyebrow">氷 / Ice · ice-shatter</span><h2>砕氷の尾</h2></div><a class="button" href="viewer.html#ice-shatter">この版を3Dで再生</a><a href="../round-003/viewer.html#ice-shatter">前回を再生</a></div><p>固く立ち上がり、一瞬で破断して重力で落ちる。</p><p class="observation"><b>観察：</b>人物の裏へ隠れた初期結晶を前景へ移した。鋭い面とひびが見え、成長から飛散へ移る段階が読める。</p><p><b>次：</b>破片の初期密集、衝突と二次破砕、冷気の広がりを追加検証する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;ice-shatter-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-1.png&quot;,&quot;time&quot;:0.46,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-2.png&quot;,&quot;time&quot;:0.82,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-3.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-4.png&quot;,&quot;time&quot;:1.12,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-5.png&quot;,&quot;time&quot;:1.22,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-6.png&quot;,&quot;time&quot;:1.52,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-7.png&quot;,&quot;time&quot;:2.06,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;ice-shatter-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="ice-shatter.png" alt="砕氷の尾の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="砕氷の尾の記録時刻" type="range" min="0" max="3" step=".01" value="1.12"><output>1.12秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/ice-shatter-phase-1.png"><img src="../round-003/ice-shatter-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="ice-shatter-phase-1.png"><img src="ice-shatter-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="ice-shatter.png"><img src="ice-shatter.png" alt="今回の見せ場 / 1.12秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.12秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="ice-shatter-motion-0.png"><img src="ice-shatter-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="ice-shatter-motion-1.png"><img src="ice-shatter-motion-1.png" alt="0.46秒 / gather" loading="lazy"></a><figcaption>0.46秒 / gather</figcaption></figure><figure><a href="ice-shatter-motion-2.png"><img src="ice-shatter-motion-2.png" alt="0.82秒 / commit" loading="lazy"></a><figcaption>0.82秒 / commit</figcaption></figure><figure><a href="ice-shatter-motion-3.png"><img src="ice-shatter-motion-3.png" alt="1.08秒 / release" loading="lazy"></a><figcaption>1.08秒 / release</figcaption></figure><figure><a href="ice-shatter-motion-4.png"><img src="ice-shatter-motion-4.png" alt="1.12秒 / peak" loading="lazy"></a><figcaption>1.12秒 / peak</figcaption></figure><figure><a href="ice-shatter-motion-5.png"><img src="ice-shatter-motion-5.png" alt="1.22秒 / peak" loading="lazy"></a><figcaption>1.22秒 / peak</figcaption></figure><figure><a href="ice-shatter-motion-6.png"><img src="ice-shatter-motion-6.png" alt="1.52秒 / falloff" loading="lazy"></a><figcaption>1.52秒 / falloff</figcaption></figure><figure><a href="ice-shatter-motion-7.png"><img src="ice-shatter-motion-7.png" alt="2.06秒 / afterglow" loading="lazy"></a><figcaption>2.06秒 / afterglow</figcaption></figure><figure><a href="ice-shatter-motion-8.png"><img src="ice-shatter-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="ice-shatter-side.png"><img src="ice-shatter-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="ice-shatter-peak-side.png"><img src="ice-shatter-peak-side.png" alt="側面 / 見せ場1.12秒" loading="lazy"></a><figcaption>側面 / 見せ場1.12秒</figcaption></figure></div><div class="legacy"><figure><a href="ice-shatter-phase-0.png"><img src="ice-shatter-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="ice-shatter-phase-1.png"><img src="ice-shatter-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="ice-shatter-phase-2.png"><img src="ice-shatter-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.12,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.46,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.82,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.12,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.22,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.52,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.06,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.12,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">前景の破砕と表面を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="sigil-vector"><div class="article-title"><div><span class="eyebrow">結界 / Sigil · sigil-vector</span><h2>ベクター刻印</h2></div><a class="button" href="viewer.html#sigil-vector">この版を3Dで再生</a><a href="../round-003/viewer.html#sigil-vector">前回を再生</a></div><p>外側から順に点灯して落ち着く儀式。</p><p class="observation"><b>観察：</b>円・星・方位の印を保ち、順番に出現して回転が落ち着く時間へ変更した。</p><p><b>次：</b>縮小時の線の読みやすさと、詠唱中断時の消え方を検証する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;sigil-vector-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-4.png&quot;,&quot;time&quot;:1.2,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-5.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;sigil-vector-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="sigil-vector.png" alt="ベクター刻印の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="ベクター刻印の記録時刻" type="range" min="0" max="3" step=".01" value="1.2"><output>1.2秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/sigil-vector-phase-1.png"><img src="../round-003/sigil-vector-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="sigil-vector-phase-1.png"><img src="sigil-vector-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="sigil-vector.png"><img src="sigil-vector.png" alt="今回の見せ場 / 1.2秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.2秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="sigil-vector-motion-0.png"><img src="sigil-vector-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="sigil-vector-motion-1.png"><img src="sigil-vector-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="sigil-vector-motion-2.png"><img src="sigil-vector-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="sigil-vector-motion-3.png"><img src="sigil-vector-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="sigil-vector-motion-4.png"><img src="sigil-vector-motion-4.png" alt="1.2秒 / peak" loading="lazy"></a><figcaption>1.2秒 / peak</figcaption></figure><figure><a href="sigil-vector-motion-5.png"><img src="sigil-vector-motion-5.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="sigil-vector-motion-6.png"><img src="sigil-vector-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="sigil-vector-motion-7.png"><img src="sigil-vector-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="sigil-vector-motion-8.png"><img src="sigil-vector-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="sigil-vector-side.png"><img src="sigil-vector-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="sigil-vector-peak-side.png"><img src="sigil-vector-peak-side.png" alt="側面 / 見せ場1.2秒" loading="lazy"></a><figcaption>側面 / 見せ場1.2秒</figcaption></figure></div><div class="legacy"><figure><a href="sigil-vector-phase-0.png"><img src="sigil-vector-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="sigil-vector-phase-1.png"><img src="sigil-vector-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="sigil-vector-phase-2.png"><img src="sigil-vector-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.2,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.2,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.2,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">図像を継承・緩急を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="sigil-ink"><div class="article-title"><div><span class="eyebrow">結界 / Sigil · sigil-ink</span><h2>墨のルーン</h2></div><a class="button" href="viewer.html#sigil-ink">この版を3Dで再生</a><a href="../round-003/viewer.html#sigil-ink">前回を再生</a></div><p>細密な図像を、ゆっくり立ち上げる。</p><p class="observation"><b>観察：</b>好評だった画像と床配置を保ち、立ち上がりと回転の速度を整理した。強い発光は従来の意匠として残している。</p><p><b>次：</b>発光を調整する場合も、好評だった意匠と見比べながら行う。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;sigil-ink-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-4.png&quot;,&quot;time&quot;:1.28,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-5.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;sigil-ink-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="sigil-ink.png" alt="墨のルーンの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="墨のルーンの記録時刻" type="range" min="0" max="3" step=".01" value="1.28"><output>1.28秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/sigil-ink-phase-1.png"><img src="../round-003/sigil-ink-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="sigil-ink-phase-1.png"><img src="sigil-ink-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="sigil-ink.png"><img src="sigil-ink.png" alt="今回の見せ場 / 1.28秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.28秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="sigil-ink-motion-0.png"><img src="sigil-ink-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="sigil-ink-motion-1.png"><img src="sigil-ink-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="sigil-ink-motion-2.png"><img src="sigil-ink-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="sigil-ink-motion-3.png"><img src="sigil-ink-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="sigil-ink-motion-4.png"><img src="sigil-ink-motion-4.png" alt="1.28秒 / peak" loading="lazy"></a><figcaption>1.28秒 / peak</figcaption></figure><figure><a href="sigil-ink-motion-5.png"><img src="sigil-ink-motion-5.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="sigil-ink-motion-6.png"><img src="sigil-ink-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="sigil-ink-motion-7.png"><img src="sigil-ink-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="sigil-ink-motion-8.png"><img src="sigil-ink-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="sigil-ink-side.png"><img src="sigil-ink-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="sigil-ink-peak-side.png"><img src="sigil-ink-peak-side.png" alt="側面 / 見せ場1.28秒" loading="lazy"></a><figcaption>側面 / 見せ場1.28秒</figcaption></figure></div><div class="legacy"><figure><a href="sigil-ink-phase-0.png"><img src="sigil-ink-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="sigil-ink-phase-1.png"><img src="sigil-ink-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="sigil-ink-phase-2.png"><img src="sigil-ink-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.28,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.28,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.28,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">好評の図像を継承 · 再現性 一致 · 資源復元 一致</p></article><article id="heal-helix"><div class="article-title"><div><span class="eyebrow">回復 / Heal · heal-helix</span><h2>回復螺旋</h2></div><a class="button" href="viewer.html#heal-helix">この版を3Dで再生</a><a href="../round-003/viewer.html#heal-helix">前回を再生</a></div><p>攻撃と違う、穏やかな生命の流れ。</p><p class="observation"><b>観察：</b>緑の光が対象付近へ集まり、上昇して穏やかに消える時間へ変更した。球粒と人物との重なりには改善余地がある。</p><p><b>次：</b>粒だけでなく、柔らかな流線と包む光の面を主役にする。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;heal-helix-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;heal-helix-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;heal-helix-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;heal-helix-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;heal-helix-motion-4.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;heal-helix-motion-5.png&quot;,&quot;time&quot;:1.62,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;heal-helix-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;heal-helix-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;heal-helix-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="heal-helix.png" alt="回復螺旋の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="回復螺旋の記録時刻" type="range" min="0" max="3" step=".01" value="1.62"><output>1.62秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/heal-helix-phase-1.png"><img src="../round-003/heal-helix-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="heal-helix-phase-1.png"><img src="heal-helix-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="heal-helix.png"><img src="heal-helix.png" alt="今回の見せ場 / 1.62秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.62秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="heal-helix-motion-0.png"><img src="heal-helix-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="heal-helix-motion-1.png"><img src="heal-helix-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="heal-helix-motion-2.png"><img src="heal-helix-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="heal-helix-motion-3.png"><img src="heal-helix-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="heal-helix-motion-4.png"><img src="heal-helix-motion-4.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="heal-helix-motion-5.png"><img src="heal-helix-motion-5.png" alt="1.62秒 / peak" loading="lazy"></a><figcaption>1.62秒 / peak</figcaption></figure><figure><a href="heal-helix-motion-6.png"><img src="heal-helix-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="heal-helix-motion-7.png"><img src="heal-helix-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="heal-helix-motion-8.png"><img src="heal-helix-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="heal-helix-side.png"><img src="heal-helix-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="heal-helix-peak-side.png"><img src="heal-helix-peak-side.png" alt="側面 / 見せ場1.62秒" loading="lazy"></a><figcaption>側面 / 見せ場1.62秒</figcaption></figure></div><div class="legacy"><figure><a href="heal-helix-phase-0.png"><img src="heal-helix-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="heal-helix-phase-1.png"><img src="heal-helix-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="heal-helix-phase-2.png"><img src="heal-helix-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.62,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.62,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.62,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">呼吸と収束を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="heal-petals"><div class="article-title"><div><span class="eyebrow">回復 / Heal · heal-petals</span><h2>花弁の祈り</h2></div><a class="button" href="viewer.html#heal-petals">この版を3Dで再生</a><a href="../round-003/viewer.html#heal-petals">前回を再生</a></div><p>花弁が開いて上昇し、対象へ収束する。</p><p class="observation"><b>観察：</b>上昇から収束する段階を分け、足元の光に呼吸を付けた。花弁の輪郭はまだ菱形に見え、平面感が強い。</p><p><b>次：</b>曲がった花弁、柔らかな縁、裏表の色差を作り込む。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;heal-petals-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;heal-petals-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;heal-petals-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;heal-petals-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;heal-petals-motion-4.png&quot;,&quot;time&quot;:1.48,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;heal-petals-motion-5.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;heal-petals-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;heal-petals-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;heal-petals-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="heal-petals.png" alt="花弁の祈りの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="花弁の祈りの記録時刻" type="range" min="0" max="3" step=".01" value="1.48"><output>1.48秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/heal-petals-phase-1.png"><img src="../round-003/heal-petals-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="heal-petals-phase-1.png"><img src="heal-petals-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="heal-petals.png"><img src="heal-petals.png" alt="今回の見せ場 / 1.48秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.48秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="heal-petals-motion-0.png"><img src="heal-petals-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="heal-petals-motion-1.png"><img src="heal-petals-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="heal-petals-motion-2.png"><img src="heal-petals-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="heal-petals-motion-3.png"><img src="heal-petals-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="heal-petals-motion-4.png"><img src="heal-petals-motion-4.png" alt="1.48秒 / peak" loading="lazy"></a><figcaption>1.48秒 / peak</figcaption></figure><figure><a href="heal-petals-motion-5.png"><img src="heal-petals-motion-5.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="heal-petals-motion-6.png"><img src="heal-petals-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="heal-petals-motion-7.png"><img src="heal-petals-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="heal-petals-motion-8.png"><img src="heal-petals-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="heal-petals-side.png"><img src="heal-petals-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="heal-petals-peak-side.png"><img src="heal-petals-peak-side.png" alt="側面 / 見せ場1.48秒" loading="lazy"></a><figcaption>側面 / 見せ場1.48秒</figcaption></figure></div><div class="legacy"><figure><a href="heal-petals-phase-0.png"><img src="heal-petals-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="heal-petals-phase-1.png"><img src="heal-petals-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="heal-petals-phase-2.png"><img src="heal-petals-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.48,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.48,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.48,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">収束の緩急を改善・造形は継続 · 再現性 一致 · 資源復元 一致</p></article><article id="portal-vortex"><div class="article-title"><div><span class="eyebrow">門 / Portal · portal-vortex</span><h2>深度渦</h2></div><a class="button" href="viewer.html#portal-vortex">この版を3Dで再生</a><a href="../round-003/viewer.html#portal-vortex">前回を再生</a></div><p>吸い込みから開口し、奥へ流れる。</p><p class="observation"><b>観察：</b>層が開いて閉じる時間を整理した。中心を跨ぐ楕円や球殻の印象は残っており、異界への開口の見せ方は次の課題。</p><p><b>次：</b>入口の抜けと奥の流れを、内面の材質から作り直す。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;portal-vortex-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-4.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-5.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-6.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;portal-vortex-motion-7.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="portal-vortex.png" alt="深度渦の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="深度渦の記録時刻" type="range" min="0" max="3" step=".01" value="1.5"><output>1.5秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/portal-vortex-phase-1.png"><img src="../round-003/portal-vortex-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="portal-vortex-phase-1.png"><img src="portal-vortex-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="portal-vortex.png"><img src="portal-vortex.png" alt="今回の見せ場 / 1.5秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.5秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="portal-vortex-motion-0.png"><img src="portal-vortex-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="portal-vortex-motion-1.png"><img src="portal-vortex-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="portal-vortex-motion-2.png"><img src="portal-vortex-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="portal-vortex-motion-3.png"><img src="portal-vortex-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="portal-vortex-motion-4.png"><img src="portal-vortex-motion-4.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="portal-vortex-motion-5.png"><img src="portal-vortex-motion-5.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="portal-vortex-motion-6.png"><img src="portal-vortex-motion-6.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="portal-vortex-motion-7.png"><img src="portal-vortex-motion-7.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="portal-vortex-side.png"><img src="portal-vortex-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="portal-vortex-peak-side.png"><img src="portal-vortex-peak-side.png" alt="側面 / 見せ場1.5秒" loading="lazy"></a><figcaption>側面 / 見せ場1.5秒</figcaption></figure></div><div class="legacy"><figure><a href="portal-vortex-phase-0.png"><img src="portal-vortex-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="portal-vortex-phase-1.png"><img src="portal-vortex-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="portal-vortex-phase-2.png"><img src="portal-vortex-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.5,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.5,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">開閉の緩急を改善・造形は継続 · 再現性 一致 · 資源復元 一致</p></article><article id="portal-runes"><div class="article-title"><div><span class="eyebrow">門 / Portal · portal-runes</span><h2>軌道ルーン</h2></div><a class="button" href="viewer.html#portal-runes">この版を3Dで再生</a><a href="../round-003/viewer.html#portal-runes">前回を再生</a></div><p>記号が予兆となり、門が開く。</p><p class="observation"><b>観察：</b>門の出現、周回、消滅の段階を分けた。記号の形は短冊のままで、完成したルーンではない。</p><p><b>次：</b>独自の図像を組み込み、記号の点火と吸引を合わせる。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;portal-runes-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;portal-runes-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;portal-runes-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;portal-runes-motion-3.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;portal-runes-motion-4.png&quot;,&quot;time&quot;:1.42,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;portal-runes-motion-5.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;portal-runes-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;portal-runes-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;portal-runes-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="portal-runes.png" alt="軌道ルーンの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="軌道ルーンの記録時刻" type="range" min="0" max="3" step=".01" value="1.42"><output>1.42秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/portal-runes-phase-1.png"><img src="../round-003/portal-runes-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="portal-runes-phase-1.png"><img src="portal-runes-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="portal-runes.png"><img src="portal-runes.png" alt="今回の見せ場 / 1.42秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.42秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="portal-runes-motion-0.png"><img src="portal-runes-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="portal-runes-motion-1.png"><img src="portal-runes-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="portal-runes-motion-2.png"><img src="portal-runes-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="portal-runes-motion-3.png"><img src="portal-runes-motion-3.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="portal-runes-motion-4.png"><img src="portal-runes-motion-4.png" alt="1.42秒 / peak" loading="lazy"></a><figcaption>1.42秒 / peak</figcaption></figure><figure><a href="portal-runes-motion-5.png"><img src="portal-runes-motion-5.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="portal-runes-motion-6.png"><img src="portal-runes-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="portal-runes-motion-7.png"><img src="portal-runes-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="portal-runes-motion-8.png"><img src="portal-runes-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="portal-runes-side.png"><img src="portal-runes-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="portal-runes-peak-side.png"><img src="portal-runes-peak-side.png" alt="側面 / 見せ場1.42秒" loading="lazy"></a><figcaption>側面 / 見せ場1.42秒</figcaption></figure></div><div class="legacy"><figure><a href="portal-runes-phase-0.png"><img src="portal-runes-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="portal-runes-phase-1.png"><img src="portal-runes-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="portal-runes-phase-2.png"><img src="portal-runes-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.42,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.42,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.42,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">開門の時間を改善・記号は継続 · 再現性 一致 · 資源復元 一致</p></article><article id="shield-fresnel"><div class="article-title"><div><span class="eyebrow">盾 / Shield · shield-fresnel</span><h2>フレネル盾</h2></div><a class="button" href="viewer.html#shield-fresnel">この版を3Dで再生</a><a href="../round-003/viewer.html#shield-fresnel">前回を再生</a></div><p>薄い膜が張り、対象を守る。</p><p class="observation"><b>観察：</b>透けて対象が見える縁を保ち、膜が張る立ち上がりと減衰を整理した。</p><p><b>次：</b>局所の被弾と弾性変形を球面に沿って接続する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;shield-fresnel-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-1.png&quot;,&quot;time&quot;:0.38,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-2.png&quot;,&quot;time&quot;:0.78,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-3.png&quot;,&quot;time&quot;:1.1,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-4.png&quot;,&quot;time&quot;:1.16,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-5.png&quot;,&quot;time&quot;:1.5,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-6.png&quot;,&quot;time&quot;:1.92,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-7.png&quot;,&quot;time&quot;:2.36,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;shield-fresnel-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="shield-fresnel.png" alt="フレネル盾の時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="フレネル盾の記録時刻" type="range" min="0" max="3" step=".01" value="1.1"><output>1.1秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/shield-fresnel-phase-1.png"><img src="../round-003/shield-fresnel-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="shield-fresnel-phase-1.png"><img src="shield-fresnel-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="shield-fresnel.png"><img src="shield-fresnel.png" alt="今回の見せ場 / 1.1秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.1秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="shield-fresnel-motion-0.png"><img src="shield-fresnel-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="shield-fresnel-motion-1.png"><img src="shield-fresnel-motion-1.png" alt="0.38秒 / gather" loading="lazy"></a><figcaption>0.38秒 / gather</figcaption></figure><figure><a href="shield-fresnel-motion-2.png"><img src="shield-fresnel-motion-2.png" alt="0.78秒 / commit" loading="lazy"></a><figcaption>0.78秒 / commit</figcaption></figure><figure><a href="shield-fresnel-motion-3.png"><img src="shield-fresnel-motion-3.png" alt="1.1秒 / peak" loading="lazy"></a><figcaption>1.1秒 / peak</figcaption></figure><figure><a href="shield-fresnel-motion-4.png"><img src="shield-fresnel-motion-4.png" alt="1.16秒 / release" loading="lazy"></a><figcaption>1.16秒 / release</figcaption></figure><figure><a href="shield-fresnel-motion-5.png"><img src="shield-fresnel-motion-5.png" alt="1.5秒 / peak" loading="lazy"></a><figcaption>1.5秒 / peak</figcaption></figure><figure><a href="shield-fresnel-motion-6.png"><img src="shield-fresnel-motion-6.png" alt="1.92秒 / falloff" loading="lazy"></a><figcaption>1.92秒 / falloff</figcaption></figure><figure><a href="shield-fresnel-motion-7.png"><img src="shield-fresnel-motion-7.png" alt="2.36秒 / afterglow" loading="lazy"></a><figcaption>2.36秒 / afterglow</figcaption></figure><figure><a href="shield-fresnel-motion-8.png"><img src="shield-fresnel-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="shield-fresnel-side.png"><img src="shield-fresnel-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="shield-fresnel-peak-side.png"><img src="shield-fresnel-peak-side.png" alt="側面 / 見せ場1.1秒" loading="lazy"></a><figcaption>側面 / 見せ場1.1秒</figcaption></figure></div><div class="legacy"><figure><a href="shield-fresnel-phase-0.png"><img src="shield-fresnel-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="shield-fresnel-phase-1.png"><img src="shield-fresnel-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="shield-fresnel-phase-2.png"><img src="shield-fresnel-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.1,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.38,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.78,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 1.1,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.16,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.5,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.92,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 2.36,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.1,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">膜が張る緩急を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="shield-impact"><div class="article-title"><div><span class="eyebrow">盾 / Shield · shield-impact</span><h2>衝撃波シールド</h2></div><a class="button" href="viewer.html#shield-impact">この版を3Dで再生</a><a href="../round-003/viewer.html#shield-impact">前回を再生</a></div><p>局所の力を受け、波として返す。</p><p class="observation"><b>観察：</b>命中点から輪が時間差で広がり、収束する形へ変更した。輪自体は平面の重なりである。</p><p><b>次：</b>防壁の面に沿う波と、連続した命中への応答を作る。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;shield-impact-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;shield-impact-motion-1.png&quot;,&quot;time&quot;:0.42,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;shield-impact-motion-2.png&quot;,&quot;time&quot;:0.76,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;shield-impact-motion-3.png&quot;,&quot;time&quot;:0.94,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;shield-impact-motion-4.png&quot;,&quot;time&quot;:1,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;shield-impact-motion-5.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;shield-impact-motion-6.png&quot;,&quot;time&quot;:1.34,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;shield-impact-motion-7.png&quot;,&quot;time&quot;:1.82,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;shield-impact-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="shield-impact.png" alt="衝撃波シールドの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="衝撃波シールドの記録時刻" type="range" min="0" max="3" step=".01" value="1"><output>1秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/shield-impact-phase-1.png"><img src="../round-003/shield-impact-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="shield-impact-phase-1.png"><img src="shield-impact-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="shield-impact.png"><img src="shield-impact.png" alt="今回の見せ場 / 1秒" loading="lazy"></a><figcaption>今回の見せ場 / 1秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="shield-impact-motion-0.png"><img src="shield-impact-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="shield-impact-motion-1.png"><img src="shield-impact-motion-1.png" alt="0.42秒 / gather" loading="lazy"></a><figcaption>0.42秒 / gather</figcaption></figure><figure><a href="shield-impact-motion-2.png"><img src="shield-impact-motion-2.png" alt="0.76秒 / commit" loading="lazy"></a><figcaption>0.76秒 / commit</figcaption></figure><figure><a href="shield-impact-motion-3.png"><img src="shield-impact-motion-3.png" alt="0.94秒 / release" loading="lazy"></a><figcaption>0.94秒 / release</figcaption></figure><figure><a href="shield-impact-motion-4.png"><img src="shield-impact-motion-4.png" alt="1秒 / peak" loading="lazy"></a><figcaption>1秒 / peak</figcaption></figure><figure><a href="shield-impact-motion-5.png"><img src="shield-impact-motion-5.png" alt="1.08秒 / peak" loading="lazy"></a><figcaption>1.08秒 / peak</figcaption></figure><figure><a href="shield-impact-motion-6.png"><img src="shield-impact-motion-6.png" alt="1.34秒 / falloff" loading="lazy"></a><figcaption>1.34秒 / falloff</figcaption></figure><figure><a href="shield-impact-motion-7.png"><img src="shield-impact-motion-7.png" alt="1.82秒 / afterglow" loading="lazy"></a><figcaption>1.82秒 / afterglow</figcaption></figure><figure><a href="shield-impact-motion-8.png"><img src="shield-impact-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="shield-impact-side.png"><img src="shield-impact-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="shield-impact-peak-side.png"><img src="shield-impact-peak-side.png" alt="側面 / 見せ場1秒" loading="lazy"></a><figcaption>側面 / 見せ場1秒</figcaption></figure></div><div class="legacy"><figure><a href="shield-impact-phase-0.png"><img src="shield-impact-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="shield-impact-phase-1.png"><img src="shield-impact-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="shield-impact-phase-2.png"><img src="shield-impact-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.42,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.76,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 0.94,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.34,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 1.82,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">反応の遅れと収束を改善 · 再現性 一致 · 資源復元 一致</p></article><article id="slash-ribbon"><div class="article-title"><div><span class="eyebrow">斬撃 / Slash · slash-ribbon</span><h2>軌跡リボン</h2></div><a class="button" href="viewer.html#slash-ribbon">この版を3Dで再生</a><a href="../round-003/viewer.html#slash-ribbon">前回を再生</a></div><p>溜めを短くし、一気に振り抜く。</p><p class="observation"><b>観察：</b>短時間で帯を掃引し、その後を薄い残像として落とした。長く同じ帯が浮く印象を抑えた。</p><p><b>次：</b>白い芯と縁の色差、武器の実軌道に沿う変形で面の厚みを磨く。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;slash-ribbon-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-1.png&quot;,&quot;time&quot;:0.42,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-2.png&quot;,&quot;time&quot;:0.76,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-3.png&quot;,&quot;time&quot;:0.94,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-4.png&quot;,&quot;time&quot;:0.96,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-5.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-6.png&quot;,&quot;time&quot;:1.34,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-7.png&quot;,&quot;time&quot;:1.82,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;slash-ribbon-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="slash-ribbon.png" alt="軌跡リボンの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="軌跡リボンの記録時刻" type="range" min="0" max="3" step=".01" value="0.96"><output>0.96秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/slash-ribbon-phase-1.png"><img src="../round-003/slash-ribbon-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="slash-ribbon-phase-1.png"><img src="slash-ribbon-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="slash-ribbon.png"><img src="slash-ribbon.png" alt="今回の見せ場 / 0.96秒" loading="lazy"></a><figcaption>今回の見せ場 / 0.96秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="slash-ribbon-motion-0.png"><img src="slash-ribbon-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="slash-ribbon-motion-1.png"><img src="slash-ribbon-motion-1.png" alt="0.42秒 / gather" loading="lazy"></a><figcaption>0.42秒 / gather</figcaption></figure><figure><a href="slash-ribbon-motion-2.png"><img src="slash-ribbon-motion-2.png" alt="0.76秒 / commit" loading="lazy"></a><figcaption>0.76秒 / commit</figcaption></figure><figure><a href="slash-ribbon-motion-3.png"><img src="slash-ribbon-motion-3.png" alt="0.94秒 / release" loading="lazy"></a><figcaption>0.94秒 / release</figcaption></figure><figure><a href="slash-ribbon-motion-4.png"><img src="slash-ribbon-motion-4.png" alt="0.96秒 / peak" loading="lazy"></a><figcaption>0.96秒 / peak</figcaption></figure><figure><a href="slash-ribbon-motion-5.png"><img src="slash-ribbon-motion-5.png" alt="1.08秒 / peak" loading="lazy"></a><figcaption>1.08秒 / peak</figcaption></figure><figure><a href="slash-ribbon-motion-6.png"><img src="slash-ribbon-motion-6.png" alt="1.34秒 / falloff" loading="lazy"></a><figcaption>1.34秒 / falloff</figcaption></figure><figure><a href="slash-ribbon-motion-7.png"><img src="slash-ribbon-motion-7.png" alt="1.82秒 / afterglow" loading="lazy"></a><figcaption>1.82秒 / afterglow</figcaption></figure><figure><a href="slash-ribbon-motion-8.png"><img src="slash-ribbon-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="slash-ribbon-side.png"><img src="slash-ribbon-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="slash-ribbon-peak-side.png"><img src="slash-ribbon-peak-side.png" alt="側面 / 見せ場0.96秒" loading="lazy"></a><figcaption>側面 / 見せ場0.96秒</figcaption></figure></div><div class="legacy"><figure><a href="slash-ribbon-phase-0.png"><img src="slash-ribbon-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="slash-ribbon-phase-1.png"><img src="slash-ribbon-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="slash-ribbon-phase-2.png"><img src="slash-ribbon-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 0.96,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.42,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.76,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 0.94,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 0.96,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.34,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 1.82,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 0.96,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">速い掃引と残像へ改善 · 再現性 一致 · 資源復元 一致</p></article><article id="slash-ink"><div class="article-title"><div><span class="eyebrow">斬撃 / Slash · slash-ink</span><h2>墨裂き</h2></div><a class="button" href="viewer.html#slash-ink">この版を3Dで再生</a><a href="../round-003/viewer.html#slash-ink">前回を再生</a></div><p>筆の勢いで切り抜け、素早く散る。</p><p class="observation"><b>観察：</b>画像の強いシルエットを保ち、出現から振り抜け、消失までの速度を整理した。</p><p><b>次：</b>面の端の硬い切れ方と、明るい背景での筆先を検証する。</p><div class="film" data-frames="[{&quot;file&quot;:&quot;slash-ink-motion-0.png&quot;,&quot;time&quot;:0,&quot;label&quot;:&quot;anticipation&quot;},{&quot;file&quot;:&quot;slash-ink-motion-1.png&quot;,&quot;time&quot;:0.42,&quot;label&quot;:&quot;gather&quot;},{&quot;file&quot;:&quot;slash-ink-motion-2.png&quot;,&quot;time&quot;:0.76,&quot;label&quot;:&quot;commit&quot;},{&quot;file&quot;:&quot;slash-ink-motion-3.png&quot;,&quot;time&quot;:0.94,&quot;label&quot;:&quot;release&quot;},{&quot;file&quot;:&quot;slash-ink-motion-4.png&quot;,&quot;time&quot;:1.02,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;slash-ink-motion-5.png&quot;,&quot;time&quot;:1.08,&quot;label&quot;:&quot;peak&quot;},{&quot;file&quot;:&quot;slash-ink-motion-6.png&quot;,&quot;time&quot;:1.34,&quot;label&quot;:&quot;falloff&quot;},{&quot;file&quot;:&quot;slash-ink-motion-7.png&quot;,&quot;time&quot;:1.82,&quot;label&quot;:&quot;afterglow&quot;},{&quot;file&quot;:&quot;slash-ink-motion-8.png&quot;,&quot;time&quot;:3,&quot;label&quot;:&quot;clear&quot;}]"><img class="film-image" src="slash-ink.png" alt="墨裂きの時刻別記録"><div class="film-controls"><button type="button">記録列を再生</button><input aria-label="墨裂きの記録時刻" type="range" min="0" max="3" step=".01" value="1.02"><output>1.02秒</output></div><p class="small">記録した静止画を時刻に沿って切り替えます。連続描画の動きは「3Dで再生」から確認できます。</p></div><h3>同じ時刻と、それぞれの見せ場</h3><p class="small">閃光や斬撃は短時間で終わります。1.25秒に余韻だけになった場合も、見せ場の時刻と記録列を併せて比較します。</p><div class="comparison"><figure><a href="../round-003/slash-ink-phase-1.png"><img src="../round-003/slash-ink-phase-1.png" alt="前回 / 1.25秒" loading="lazy"></a><figcaption>前回 / 1.25秒</figcaption></figure><figure><a href="slash-ink-phase-1.png"><img src="slash-ink-phase-1.png" alt="今回 / 同じ1.25秒" loading="lazy"></a><figcaption>今回 / 同じ1.25秒</figcaption></figure><figure><a href="slash-ink.png"><img src="slash-ink.png" alt="今回の見せ場 / 1.02秒" loading="lazy"></a><figcaption>今回の見せ場 / 1.02秒</figcaption></figure></div><details><summary>時刻別画像・側面・検査</summary><div class="motion-grid"><figure><a href="slash-ink-motion-0.png"><img src="slash-ink-motion-0.png" alt="0秒 / anticipation" loading="lazy"></a><figcaption>0秒 / anticipation</figcaption></figure><figure><a href="slash-ink-motion-1.png"><img src="slash-ink-motion-1.png" alt="0.42秒 / gather" loading="lazy"></a><figcaption>0.42秒 / gather</figcaption></figure><figure><a href="slash-ink-motion-2.png"><img src="slash-ink-motion-2.png" alt="0.76秒 / commit" loading="lazy"></a><figcaption>0.76秒 / commit</figcaption></figure><figure><a href="slash-ink-motion-3.png"><img src="slash-ink-motion-3.png" alt="0.94秒 / release" loading="lazy"></a><figcaption>0.94秒 / release</figcaption></figure><figure><a href="slash-ink-motion-4.png"><img src="slash-ink-motion-4.png" alt="1.02秒 / peak" loading="lazy"></a><figcaption>1.02秒 / peak</figcaption></figure><figure><a href="slash-ink-motion-5.png"><img src="slash-ink-motion-5.png" alt="1.08秒 / peak" loading="lazy"></a><figcaption>1.08秒 / peak</figcaption></figure><figure><a href="slash-ink-motion-6.png"><img src="slash-ink-motion-6.png" alt="1.34秒 / falloff" loading="lazy"></a><figcaption>1.34秒 / falloff</figcaption></figure><figure><a href="slash-ink-motion-7.png"><img src="slash-ink-motion-7.png" alt="1.82秒 / afterglow" loading="lazy"></a><figcaption>1.82秒 / afterglow</figcaption></figure><figure><a href="slash-ink-motion-8.png"><img src="slash-ink-motion-8.png" alt="3秒 / clear" loading="lazy"></a><figcaption>3秒 / clear</figcaption></figure></div><div class="comparison"><figure><a href="slash-ink-side.png"><img src="slash-ink-side.png" alt="側面 / 1.25秒" loading="lazy"></a><figcaption>側面 / 1.25秒</figcaption></figure><figure><a href="slash-ink-peak-side.png"><img src="slash-ink-peak-side.png" alt="側面 / 見せ場1.02秒" loading="lazy"></a><figcaption>側面 / 見せ場1.02秒</figcaption></figure></div><div class="legacy"><figure><a href="slash-ink-phase-0.png"><img src="slash-ink-phase-0.png" alt="0.65秒 / 固定比較" loading="lazy"></a><figcaption>0.65秒 / 固定比較</figcaption></figure><figure><a href="slash-ink-phase-1.png"><img src="slash-ink-phase-1.png" alt="1.25秒 / 固定比較" loading="lazy"></a><figcaption>1.25秒 / 固定比較</figcaption></figure><figure><a href="slash-ink-phase-2.png"><img src="slash-ink-phase-2.png" alt="2.25秒 / 固定比較" loading="lazy"></a><figcaption>2.25秒 / 固定比較</figcaption></figure></div><pre>{
+  &quot;timing&quot;: {
+    &quot;peakTime&quot;: 1.02,
+    &quot;samples&quot;: [
+      {
+        &quot;time&quot;: 0,
+        &quot;label&quot;: &quot;anticipation&quot;
+      },
+      {
+        &quot;time&quot;: 0.42,
+        &quot;label&quot;: &quot;gather&quot;
+      },
+      {
+        &quot;time&quot;: 0.76,
+        &quot;label&quot;: &quot;commit&quot;
+      },
+      {
+        &quot;time&quot;: 0.94,
+        &quot;label&quot;: &quot;release&quot;
+      },
+      {
+        &quot;time&quot;: 1.02,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.08,
+        &quot;label&quot;: &quot;peak&quot;
+      },
+      {
+        &quot;time&quot;: 1.34,
+        &quot;label&quot;: &quot;falloff&quot;
+      },
+      {
+        &quot;time&quot;: 1.82,
+        &quot;label&quot;: &quot;afterglow&quot;
+      },
+      {
+        &quot;time&quot;: 3,
+        &quot;label&quot;: &quot;clear&quot;
+      }
+    ]
+  },
+  &quot;determinism&quot;: {
+    &quot;time&quot;: 1.02,
+    &quot;afterArbitrarySeek&quot;: true,
+    &quot;afterRebuild&quot;: true
+  },
+  &quot;resourceRestored&quot;: true
+}</pre></details><p class="status">筆の意匠を継承・残像を改善 · 再現性 一致 · 資源復元 一致</p></article><section><h2>参考にした制作原理</h2><p>ゲーム固有の素材や紋章を取り込まず、光・主役と脇役・時間設計の考え方を参考にしています。</p><ul><li><a href="https://news.blizzard.com/en-gb/article/23746639/diablo-iv-quarterly-updatedecember-2021">Diablo IV Quarterly Update — December 2021</a><p>周囲の光を受ける質感と、周囲へ落とす発光を分ける。強度変更は全要素の一律拡大ではなく、速度・放出・輝度・色へ分ける。</p></li><li><a href="https://www.riotgames.com/en/artedu/visual-effects">Riot Games — Visual Effects / Art Education</a><p>派手さと読みやすさを両立し、同じ画風の中でも属性と発生源を区別する。</p></li><li><a href="https://www.youtube.com/watch?v=W8A7KgGQjrg">Riot Games — Crafting Visual Effects in Teamfight Tactics</a><p>形・色・時間、主役と脇役の序列をbriefに明記する。 確認範囲：公式の説明と章立て。長編動画の全尺視聴は未実施。</p></li><li><a href="https://www.riotgames.com/en/news/vfx-contest-league-valorant-2023">Riot Games — VFX Creative Contest 2023</a><p>cast/projectile/explosion/outroを一つの体験として構成。色相・明暗・タイミング・形の語彙を評価する。</p></li></ul><p><a href="../round-004-references.json">検索語・確認範囲・採否</a></p></section><details><summary>原記録と検証範囲</summary><p><a href="evidence.json">証拠JSON</a> · <a href="decision.json">採否と限界</a> · <a href="source/README.md">描画ソースの記録</a></p><pre>{
+  &quot;capturedBuild&quot;: &quot;4973459e3783&quot;,
+  &quot;renderSourceHash&quot;: &quot;5e593e3376d8d3a748e0d747c29e1dac5ae18ffc43ad3b790814caa3b5eba5b0&quot;,
+  &quot;experiments&quot;: 16,
+  &quot;legacyPhaseImages&quot;: 48,
+  &quot;motionImages&quot;: 141,
+  &quot;peakImages&quot;: 16,
+  &quot;sideImages&quot;: 32,
+  &quot;peakDeterminism&quot;: &quot;16/16&quot;,
+  &quot;resourceRestoration&quot;: &quot;16/16&quot;,
+  &quot;emptyStageRestoredAt3Seconds&quot;: &quot;16/16&quot;,
+  &quot;sideCaptures&quot;: &quot;16/16 distinct from Game&quot;,
+  &quot;rootBuild&quot;: &quot;passed&quot;,
+  &quot;rootTypecheck&quot;: &quot;passed&quot;,
+  &quot;rootTests&quot;: &quot;42/42 passed&quot;,
+  &quot;vfxTypecheck&quot;: &quot;passed&quot;,
+  &quot;vfxTests&quot;: &quot;6/6 passed&quot;,
+  &quot;physicalPhone&quot;: &quot;not tested&quot;,
+  &quot;GPUTime&quot;: &quot;not measured&quot;
+}</pre></details><footer>2026-11-28 · round-004 · 実機スマホ性能、実ゲームとの透明順序、外部VFXエディター比較は別の検証です。</footer></main><script>
+let running=null;
+for(const host of document.querySelectorAll('.film')){
+ const frames=JSON.parse(host.dataset.frames),img=host.querySelector('img'),button=host.querySelector('button'),range=host.querySelector('input'),out=host.querySelector('output');
+ let playing=false,origin=0,frameId=0;
+ const draw=t=>{let f=frames[0];for(const sample of frames){if(sample.time<=t)f=sample;else break;}if(!img.src.endsWith('/'+f.file))img.src=f.file;range.value=String(t);out.textContent='記録 '+f.time.toFixed(2)+'秒';};
+ const stop=()=>{playing=false;cancelAnimationFrame(frameId);button.textContent='記録列を再生';if(running===stop)running=null;};
+ const tick=now=>{if(!playing)return;draw(((now-origin)/1000)%3);frameId=requestAnimationFrame(tick);};
+ button.onclick=()=>{if(playing){stop();return;}if(running)running();for(const f of frames){const preload=new Image();preload.src=f.file;}playing=true;running=stop;origin=performance.now()-Number(range.value)*1000;button.textContent='記録列を停止';frameId=requestAnimationFrame(tick);};
+ range.oninput=()=>{stop();draw(Number(range.value));};
+}
+addEventListener('visibilitychange',()=>{if(document.hidden&&running)running();});
+</script></html>

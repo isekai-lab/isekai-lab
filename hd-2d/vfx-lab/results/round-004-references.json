@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "round": "round-004",
+  "queries": ["site:news.blizzard.com Diablo IV quarterly update visual effects fire cold skills", "Riot visual effects style guide shape value color timing pdf", "site:leagueoflegends.com VFX timing shape", "site:jp.square-enix.com エフェクト 氷 炎 制作 VFX"],
+  "sources": [
+    {"title":"Diablo IV Quarterly Update — December 2021","url":"https://news.blizzard.com/en-gb/article/23746639/diablo-iv-quarterly-updatedecember-2021","kind":"developer-primary","adopt":"周囲の光を受ける質感と、周囲へ落とす発光を分ける。強度変更は全要素の一律拡大ではなく、速度・放出・輝度・色へ分ける。","inference":"火には温かい環境反応、氷には冷気→固化→破断の段階を設ける。公式実装の再現ではない。","exclude":"暴力表現、元ゲームの素材・コード、ゲームの技術水準を実証したという主張"},
+    {"title":"Riot Games — Visual Effects / Art Education","url":"https://www.riotgames.com/en/artedu/visual-effects","kind":"developer-primary","adopt":"派手さと読みやすさを両立し、同じ画風の中でも属性と発生源を区別する。","exclude":"粒子数や光量を増やすだけの改修"},
+    {"title":"Riot Games — Crafting Visual Effects in Teamfight Tactics","url":"https://www.youtube.com/watch?v=W8A7KgGQjrg","kind":"developer-primary-video-index","checked":"公式の説明と章立て。長編動画の全尺視聴は未実施。","adopt":"形・色・時間、主役と脇役の序列をbriefに明記する。","sections":["2:59 gameplay clarity","10:47 color composition","17:11 visual hierarchy","21:26 building energy"]},
+    {"title":"Riot Games — VFX Creative Contest 2023","url":"https://www.riotgames.com/en/news/vfx-contest-league-valorant-2023","kind":"developer-primary","adopt":"cast/projectile/explosion/outroを一つの体験として構成。色相・明暗・タイミング・形の語彙を評価する。"}
+  ],
+  "notUsed": [
+    {"url":"https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf","reason":"公式旧URLは現在のゲームトップへ転送された。PDFを読めた資料として扱わない。"},
+    {"url":"https://www.jp.square-enix.com/ffvii_remake/system/index.html","reason":"公式の炎・氷召喚獣の説明は確認したが、制作技法の一次解説ではないため技術仕様の根拠には使わない。"}
+  ]
+}

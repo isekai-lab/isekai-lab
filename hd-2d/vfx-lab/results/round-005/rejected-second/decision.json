@@ -1,0 +1,24 @@
+{
+  "round": "round-005",
+  "candidate": 2,
+  "build": "a4401bde90ab",
+  "renderSourceHash": "0255dcf5fe7a26efec914b6070879c97c0bcc7536f29009a36b0306337eeb547",
+  "decision": "revise-flame-detail",
+  "technical": {
+    "errors": 0,
+    "deterministic": "16/16",
+    "resourcesRestored": "16/16"
+  },
+  "gains": [
+    "Visible chest impact and recoil",
+    "Full-body ignition",
+    "Soft expanding smoke without faceted shell",
+    "Flame wall exceeds head height",
+    "Shader flames now participate in Bloom"
+  ],
+  "remaining": [
+    "Large white/yellow flame areas flatten internal detail",
+    "Straight bright flame tips need irregular density and warm cavities"
+  ],
+  "regenerate": "Archived viewer.html plus explicit research-export button; raw base64 export kept in ignored local artifacts."
+}

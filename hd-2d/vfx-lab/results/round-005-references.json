@@ -1,0 +1,11 @@
+{
+  "round": "round-005",
+  "queries": ["幻想水滸伝 STAR LEAP 公式 炎の壁 魔法 戦闘 動画", "site.konami.com suikoden star leap battle magic", "幻想水滸伝 STAR LEAP バトルトレーラー youtube"],
+  "sources": [
+    {"title":"利用者提供：炎の壁の戦闘画像","kind":"user-provided-image","checked":"静止画像全体を観察。動画速度や実装方法はこの画像から断定しない。","adopt":"敵の全身を覆う縦の火、裂けた輪郭、足元の明るさ、上へ散る火の粉。原作の図像・UI・画像は素材として取り込まない。"},
+    {"title":"KONAMI公式：幻想水滸伝 STAR LEAP バトルトレーラー","url":"https://www.youtube.com/watch?v=Vqr4JrVAg6I","kind":"official-video","checked":"ネイティブブラウザで部分再生。0:48〜1:02付近の通常攻撃・奥義、1:12〜1:15付近の被弾、1:36〜1:39付近の連続攻撃を観察。全編視聴でも炎の壁の連続動作確認でもない。","adopt":"攻撃軌道と被弾位置を一致させる。短い主撃と残像を分け、対象の反応までつなぐ。"},
+    {"title":"ファミ通：プロデューサー・ディレクターへのSTAR LEAPインタビュー","url":"https://www.famitsu.com/article/202508/49470","kind":"developer-interview","checked":"2025-08-09の記事本文。バトルの演出・連携の説明を確認。","adopt":"テンポと複数の攻撃が連なる爽快感という方針を参照。具体的なシェーダーや煙の実装を説明する資料ではない。"}
+  ],
+  "unavailable": ["推測したKONAMI公式サイトURLは検索ツールで本文取得不可。そこから機能や実装を推定しない。"],
+  "inference": "圧縮した火球が直撃・延焼・煙へ移る物語、退路を塞ぐ炎の壁、拘束から刺突する氷は、本研究用に考案した設定。原作の仕様の再現ではない。"
+}

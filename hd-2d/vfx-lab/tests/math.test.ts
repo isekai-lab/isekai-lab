@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { effectLife, hash, particleSample, pulse } from '../src/math.ts';
+import { effectLife, FIRE_ORB_IMPACT_TIME, FIRE_ORB_TARGET, fireOrbTrajectory, hash, particleSample, pulse } from '../src/math.ts';
 import { topLeftFrameBounds } from '../src/sprite-sheet.ts';
 test('seeded sample is reproducible and stateless', () => assert.deepEqual(particleSample(1.2, 44, 7), particleSample(1.2, 44, 7)));
 test('seed changes deterministic stream', () => assert.notEqual(hash(1, 3), hash(2, 3)));
@@ -26,4 +26,18 @@ test('8x8 sprite bounds use top-left row-major cells with an inset', () => {
 test('sprite frame indices wrap deterministically', () => {
   assert.equal(topLeftFrameBounds(64,8,8,512,512).index,0);
   assert.equal(topLeftFrameBounds(-1,8,8,512,512).index,63);
+});
+test('fire orb reaches the actual dummy front at impact', () => {
+  const atImpact=fireOrbTrajectory(FIRE_ORB_IMPACT_TIME);
+  assert.deepEqual({x:atImpact.x,y:atImpact.y,z:atImpact.z},FIRE_ORB_TARGET);
+  assert.equal(atImpact.impacted,true);
+  assert.equal(atImpact.inFlight,false);
+});
+test('fire orb speed never decreases through the final 0.15 seconds', () => {
+  const dt=.01,speeds:number[]=[];
+  for(let t=FIRE_ORB_IMPACT_TIME-.15;t<FIRE_ORB_IMPACT_TIME-.0001;t+=dt){
+    const a=fireOrbTrajectory(t),b=fireOrbTrajectory(Math.min(FIRE_ORB_IMPACT_TIME,t+dt));
+    speeds.push(Math.hypot(b.x-a.x,b.y-a.y,b.z-a.z)/dt);
+  }
+  for(let i=1;i<speeds.length;i++) assert.ok(speeds[i]>=speeds[i-1]-1e-9,`${speeds[i]} fell below ${speeds[i-1]}`);
 });

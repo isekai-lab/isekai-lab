@@ -1,0 +1,26 @@
+{
+  "round": "round-005",
+  "candidate": 1,
+  "build": "500f0d5ba64c",
+  "renderSourceHash": "d4d7d6c5e798a6f949b382fb5ee2e99cbdd4600c414dc135ebd8c275bbc1997d",
+  "decision": "rejected",
+  "technical": {
+    "exportErrors": 0,
+    "deterministic": "16/16",
+    "resourcesRestored": "16/16"
+  },
+  "observations": [
+    "Flight trajectory connects to chest, but .96/.98 impact barely visible",
+    "Body ignition resembles small isolated fires rather than engulfing spread",
+    "Smoke grows but appears as a hard faceted rock shell",
+    "Flame wall reaches waist instead of rising above head"
+  ],
+  "next": [
+    "Large irregular short collision burst in front of target",
+    "Overlapping torso/shoulder/head flames with bright roots",
+    "UV noise billboard smoke with soft irregular edges and delayed opacity",
+    "Tall layered flame wall"
+  ],
+  "rawExport": "browser-export.json",
+  "regenerate": "Open archived viewer.html and use the research export button; the raw export is intentionally kept in ignored local artifacts."
+}

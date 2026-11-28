@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "round": "round-004",
+  "baselineCommit": "e517210",
+  "executionStatus": "rendered-and-reviewed",
+  "artDecision": "adopt-as-current-research-prototype",
+  "capturedBuild": "4973459e3783",
+  "capturedRenderSourceHash": "5e593e3376d8d3a748e0d747c29e1dac5ae18ffc43ad3b790814caa3b5eba5b0",
+  "recordedViewer": "viewer.html",
+  "packagedCatalogBuild": "83d140e07ecb",
+  "afterCaptureChanges": [
+    "Current thumbnails, review and research links only"
+  ],
+  "technicalChecks": {
+    "peakDeterminism": "16/16",
+    "resourceRestoration": "16/16",
+    "lifecycleEndpointImages": "16/16 empty stages restored",
+    "sideCaptureValid": "16/16",
+    "rootBuild": "passed",
+    "rootTypecheck": "passed",
+    "rootTests": "42/42",
+    "vfxTypecheck": "passed",
+    "vfxTests": "6/6",
+    "finalPackage": "passed",
+    "archive": "archive-checks.json"
+  },
+  "remainingArtWork": [
+    "Finer rolling smoke and less spherical puff silhouettes",
+    "Fire impact still relies on geometric rings",
+    "Portal apertures, rune shapes and petals require further authored shape work",
+    "Material depth in slash ribbons and surface-conforming shield waves"
+  ],
+  "verificationLimits": [
+    "No physical-phone performance measurement",
+    "No GPU-time measurement",
+    "No physical fluid simulation or true ice refraction",
+    "No shard collision or character GS/NN integration"
+  ],
+  "intermediateCandidates": [
+    "rejected-first/decision.json",
+    "rejected-second/decision.json",
+    "rejected-third/decision.json"
+  ],
+  "finalIsolationCheck": "Final mist-only change preserved the other 15 peak PNGs exactly",
+  "backup": {
+    "source": "local experiment backup queue",
+    "externalCopy": "not claimed",
+    "registrationCommand": "npm run backup:experiments -- enqueue hd-2d/vfx-lab/results/round-004"
+  },
+  "finalBrowserReview": {
+    "nativeBrowser": "Brave / Chromium WebGL2",
+    "desktop": "Current catalog and report loaded; recorded sequence play/stop verified",
+    "emulatedViewport": {
+      "width": 400,
+      "height": 800,
+      "observed": "Report text and stacked comparison images, catalog canvas and control layout",
+      "scope": "Layout inspection on Mac GPU; not physical-phone performance"
+    },
+    "restored": "Device emulation and DevTools closed; desktop catalog and comparison left open"
+  }
+}

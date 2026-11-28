@@ -18,3 +18,27 @@ export function particleSample(time: number, seed: number, index: number, durati
   const p = clamp01(time / duration), a = hash(seed, index) * Math.PI * 2;
   return { p, angle: a, radius: hash(seed + 17, index) * easeOut(p), height: (hash(seed + 31, index) - .5) * 2 * easeOut(p), life: pulse(time, duration) };
 }
+
+export const FIRE_ORB_LAUNCH_TIME = .5;
+export const FIRE_ORB_IMPACT_TIME = .92;
+export const FIRE_ORB_START = { x: -2.4, y: .42, z: -.2 } as const;
+/** Front-left face of the training dummy, shared by projectile, impact and light. */
+export const FIRE_ORB_TARGET = { x: -.35, y: .2, z: -.2 } as const;
+
+/**
+ * Absolute-time fire-orb path. The quadratic distance curve deliberately keeps
+ * accelerating until contact; no ease-out is allowed before the hit.
+ */
+export function fireOrbTrajectory(time: number) {
+  const u = clamp01((time - FIRE_ORB_LAUNCH_TIME) / (FIRE_ORB_IMPACT_TIME - FIRE_ORB_LAUNCH_TIME));
+  const distance = u * u;
+  if (u === 1) return { ...FIRE_ORB_TARGET, progress: u, inFlight: false, impacted: true };
+  return {
+    x: FIRE_ORB_START.x + (FIRE_ORB_TARGET.x - FIRE_ORB_START.x) * distance,
+    y: FIRE_ORB_START.y + (FIRE_ORB_TARGET.y - FIRE_ORB_START.y) * distance + Math.sin(Math.PI * u) * .075,
+    z: FIRE_ORB_START.z + (FIRE_ORB_TARGET.z - FIRE_ORB_START.z) * distance,
+    progress: u,
+    inFlight: time >= FIRE_ORB_LAUNCH_TIME && time < FIRE_ORB_IMPACT_TIME,
+    impacted: time >= FIRE_ORB_IMPACT_TIME,
+  };
+}

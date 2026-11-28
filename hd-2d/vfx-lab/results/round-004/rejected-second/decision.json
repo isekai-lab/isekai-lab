@@ -1,0 +1,27 @@
+{
+  "build": "845fadd15472",
+  "renderSourceHash": "1c71cc3e8c80879c08ff46a5cfbec8baee257b736bcf771157bab08b6edc6206",
+  "artDecision": "retain-light-and-shatter-gains-revise-smoke-fire-and-burst",
+  "technical": {
+    "entries": 16,
+    "deterministic": 16,
+    "resourcesRestored": 16,
+    "sideCaptureValid": true,
+    "errors": []
+  },
+  "gains": [
+    "Warm/cool light visibly affects the target and floor",
+    "Foreground ice shatter has faceted depth and crack detail",
+    "Side captures repaired"
+  ],
+  "observations": [
+    "At 2.08s smoke is a dark hard faceted cluster; facing mask is inverted and normals/mesh reveal polygons",
+    "Fire density still reads as a red solid ribbon rather than hot layered flame",
+    "Ice burst main mass is occluded and appears smaller; ground mist is barely visible"
+  ],
+  "next": "Soft centred smoke density, visible mist, stronger flame temperature pockets or animated painted detail, foreground main crystals",
+  "rawExport": {
+    "storage": "local artifact only",
+    "regeneration": "Open archived viewer.html and run evidence exporter"
+  }
+}

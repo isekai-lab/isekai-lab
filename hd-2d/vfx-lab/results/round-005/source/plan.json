@@ -1,0 +1,11 @@
+{
+  "round": "round-005",
+  "baseline": "round-004",
+  "question": "Can a short combat scenario turn a decorative spell into a threatening action with a readable consequence?",
+  "userFeedback": ["Primitive round shapes dominate", "Fireball slows before hitting", "Impact does not spread fire onto the target", "Smoke is too small and does not billow", "Attack spells feel gentle"],
+  "priority": ["Write an original combat scenario for every spell", "Fireball accelerates into the actual target", "Sharp collision becomes body ignition", "Smoke expands beyond the body silhouette", "Flame wall blocks an area with irregular tall flames", "Ice and lightning have distinct violent events"],
+  "acceptance": ["Projectile speed does not decrease before collision", "Projectile and light share one trajectory", "No dominant torus shockwave for fireball", "Flames progress from chest to shoulders and head", "Smoke grows in area and has overlapping irregular density", "A fixed-seed seek and rebuild produces identical output", "0 and 3 seconds restore the same empty stage", "All sixteen scenarios are visible and reusable in Recipe JSON"],
+  "artReview": "Judge flight, collision, ignition and smoke separately in the actual browser. Technical determinism is not evidence of convincing art.",
+  "scope": "Implement fireball and flame-wall reconstruction first, then offensive ice/lightning timing and target reactions. Other spell scenarios guide later shape work; writing them does not mean their visual redesign is finished.",
+  "referencePolicy": "Study the supplied screenshot and selected official trailer moments; create original geometry, shaders and composition. Do not distribute game art."
+}

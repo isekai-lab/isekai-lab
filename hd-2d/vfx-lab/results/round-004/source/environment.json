@@ -1,0 +1,17 @@
+{
+  "node": "v25.6.1",
+  "lockSha256": "e9763ba1499b22810d6ef591fdc62c1ad6a49080cb31f550e29628c23e0d3765",
+  "dependencies": {
+    "@babylonjs/core": "9.37.2",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  },
+  "commands": [
+    "npm run vfx:build",
+    "npm run vfx:typecheck",
+    "npm run vfx:test",
+    "npm run vfx:check",
+    "node hd-2d/vfx-lab/scripts/build-art-research.mjs round-004",
+    "node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-004"
+  ]
+}

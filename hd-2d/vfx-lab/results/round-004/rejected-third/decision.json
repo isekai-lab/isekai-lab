@@ -1,0 +1,22 @@
+{
+  "build": "1914de97e0f1",
+  "renderSourceHash": "834030d4e01eafbb73982281a51fde8c99224851dbf307352cf792709595b231",
+  "artDecision": "retain-flame-and-crystal-gains-repair-cold-mist",
+  "technical": {
+    "entries": 16,
+    "deterministic": 16,
+    "resourcesRestored": 16,
+    "endpointImageMatches": 16,
+    "errors": []
+  },
+  "gains": [
+    "At 0.72s flame has white/yellow hot pockets and porous dark-red flow",
+    "Crystals moved to foreground with visible scale, white edges and surface cracks",
+    "Smoke is visible and lifecycle endpoints restore the empty stage"
+  ],
+  "remainingIssue": "Cold mist forms hollow blue toroidal shells around the roots; replace sphere/normal-based alpha with UV density masks",
+  "rawExport": {
+    "storage": "local artifact only",
+    "regeneration": "Open archived viewer.html and run evidence exporter"
+  }
+}

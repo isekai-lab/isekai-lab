@@ -1,0 +1,24 @@
+{
+  "build": "e28aae2774e5",
+  "renderSourceHash": "409adfd8826824b407c0aae7dcd8f0b28dcbb509ee620196f2716b669a83f379",
+  "artDecision": "rejected-insufficient-material-feel",
+  "technical": {
+    "entries": 16,
+    "deterministic": 16,
+    "resourcesRestored": 16,
+    "errors": [],
+    "sideCaptureValid": false
+  },
+  "observations": [
+    "Fire silhouette/material remains nearly identical to round-003; light only tints a small part of the dummy",
+    "Ice facets still read as uniform blue cones; ground mist is not perceptible",
+    "Timing and peak capture foundation are useful",
+    "All legacy side PNGs accidentally duplicate Game at 1.25 seconds; repair required"
+  ],
+  "next": "Rebuild fire/smoke/ice surface shaders and authored shape hierarchy; repair side captures",
+  "rawExport": {
+    "bytes": 10910867,
+    "storage": "local artifact only; not staged in Git",
+    "regeneration": "Open archived viewer.html and run the explicit evidence exporter; known invalid side capture is preserved as failure evidence"
+  }
+}

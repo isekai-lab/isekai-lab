@@ -57,3 +57,33 @@ npm run vfx:build
 [第3版の比較](results/round-003/index.html)は、利用者から好評だった魔法陣を保ち、炎・雷・氷の6案を改善した記録です。途中の2候補を実画面で棄却し、火球の輪郭・尾・3Dでの方向、連番の炎の上下・UV・透明境界、雷の主幹と枝、氷の面と成長を修正しました。
 
 火球は固定した交差面と小さいメッシュ核、地面の炎は大小3面の連番、雷はtube、氷は陰影のある多面体です。自然現象を物理的にシミュレーションしてはいません。煙の厚み、側面での交差面感、氷破砕の予備動作には追加改善が必要です。全16案の再現性・資源復元と、未変更10案の40枚の画像一致を記録しています。
+
+## 質感と緩急の改善
+
+[第4版](results/round-004/index.html)は、全16案の時間設計と、火・氷の質感を作り込んだ記録です。炎は流れる密度と温度色、曲面の頭部、連番の舌、遅れて上がる煙へ分け、床・人物にも暖色を当てます。氷は深い内部と明るい縁・ひび、不均等な結晶、前景での破砕、地表の冷気を組み合わせます。魔法陣の図像は保ち、回復・門・盾・斬撃にもそれぞれの時間の緩急を設けています。
+
+固定3時刻に加え、各レシピに `timingProfile` と見せ場の時刻を持ち、8〜9枚の記録列、見せ場の正面・側面、0秒と3秒の画像を保存します。比較ページの記録列は静止画の切り替えで、連続描画は保存した3Dビューアから確認できます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-004
+node hd-2d/vfx-lab/scripts/build-art-research.mjs round-004
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-004
+npm run vfx:build
+npm run vfx:check
+```
+
+`verify-art-evidence` は見せ場での再現性、資源数の復元、側面の誤撮影、0秒・3秒の背景一致、画像ハッシュと研究ページの参照先を確認します。煙の細かな渦、物理的な屈折・衝突、門や花弁の造形、実機スマホ性能は継続課題です。
+
+## 戦闘シナリオからの改善
+
+[第5版](results/round-005/index.html)では「何が起きて相手へどう作用するか」を全16種に設定しました。`src/scenarios.ts` の目的・形・速度・時刻別の出来事をカタログとRecipe JSONで読めます。造形の重点は火球の加速・直撃・延焼・大きく膨らむ煙、炎の壁、氷と雷の攻撃と被弾です。回復・門・盾・斬撃の全面的な造形改修が完了したという意味ではありません。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-005
+node hd-2d/vfx-lab/scripts/build-combat-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-005
+npm run vfx:build
+npm run vfx:check
+```
+
+火球と照明は同じ軌道関数を使います。命中直前の減速を防ぐ検査と、実際の時刻別画像による観察を併用します。物理的な流体や可燃物をシミュレーションしたものではありません。

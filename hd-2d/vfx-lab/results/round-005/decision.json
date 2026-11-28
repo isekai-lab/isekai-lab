@@ -1,0 +1,56 @@
+{
+  "round": "round-005",
+  "baseline": "round-004",
+  "executionStatus": "rendered-and-reviewed",
+  "artDecision": "adopt-as-current-research-prototype; user art review pending",
+  "capturedBuild": "8521dfe50c9d",
+  "renderSourceHash": "b2ce320974c3140172038a97bcc64d89c5fe39e85020bc7de1833ef008488b41",
+  "technicalChecks": {
+    "capturedBuild": "8521dfe50c9d",
+    "renderSourceHash": "b2ce320974c3140172038a97bcc64d89c5fe39e85020bc7de1833ef008488b41",
+    "experiments": 16,
+    "motionImages": 143,
+    "exportErrors": 0,
+    "peakDeterminism": "16/16",
+    "resourcesRestored": "16/16",
+    "emptyStageEndpoints": "16/16",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "vfxTypecheck": "passed",
+    "vfxTests": "9/9",
+    "browser": "Native Brave; actual file URL; Game and Side captures",
+    "gpuPerformance": "not measured",
+    "scenarioCoverage": "16/16 unique settings",
+    "metadataOnlyRecapture": "239 images unchanged",
+    "responsive": "400x800 report layout; 400x558 catalog layout and numeric seek; desktop restored",
+    "vfxPackage": "passed",
+    "archive": "239 images, 143 motion samples, 493 relative links passed"
+  },
+  "gains": [
+    "All sixteen scenarios and exportable intent",
+    "Accelerating trajectory shared with the light",
+    "Visible impact, recoil, sag, char and full-body ignition",
+    "Soft smoke expands above and across the target",
+    "Tall layered flame wall",
+    "Fire shader material now contributes its alpha-masked color to Bloom",
+    "Reduced whiteout with advected red cavities and sparse hot slits"
+  ],
+  "limits": [
+    "Training dummy is a procedural stand-in, not a finished enemy character",
+    "Billboard flames/smoke, not physical fluid or combustion",
+    "Existing flipbook cell resolution and repeated tips remain visible",
+    "Other ten recipes have scenario additions rather than a complete shape redesign",
+    "No physical smartphone or GPU benchmark"
+  ],
+  "browserReview": {
+    "desktop": "Actual flight/impact/ignition/smoke and wall checked through numeric seek and rendered evidence",
+    "responsive": "400x800 report; 400x558 catalog, direct time1.35 input confirmed; device mode and DevTools closed"
+  },
+  "backup": "Raw exports and discarded source snapshots kept in ignored local artifacts; queued separately.",
+  "afterArtCapture": "Added two missing sigil scenarios and a sixteen-key coverage test; recaptured all spells and verified all239images unchanged.",
+  "packagedCatalogBuild": "e6259d3cc0fa",
+  "afterCaptureChanges": [
+    "Current thumbnails, review and research links only"
+  ]
+}
