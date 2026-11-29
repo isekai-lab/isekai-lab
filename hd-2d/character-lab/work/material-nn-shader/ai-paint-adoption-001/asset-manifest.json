@@ -1,0 +1,23 @@
+{
+  "adoption.json": "e6b2f2fd0818569904d35498317d94914e90729387397da910f9a8acfa7fb452",
+  "material/cape-atlas.png": "35a1a9f241eb0468ac63f605c13efaf75557382b0562fea220613e9b7d4d48e6",
+  "material/cape-conflict.png": "0f0856898c86a5584e0e58d287d3e6b5b88571caf2d685cfa39055be4e9b2876",
+  "material/cape-coverage.png": "c66b4b369e72806022219fe7b546a220b0c940adab6be26ab26f9b6ed6e69798",
+  "material/hair-atlas.png": "784df27d32ad543126b10eafdc6b06c95b4140f0b218854643ee28ee2416ba94",
+  "material/hair-conflict.png": "f0db690510c7bef1060460f298378c38fe97f83ba678fdf1f51c93f351a46ddd",
+  "material/hair-coverage.png": "74c0090b68675d50e87aea854b5fd5d5d482a0a72ccf98199c3d59c8bf3e3c92",
+  "material/material.json": "a603be6c79c38058a4a7708edb91b74cb7e0182a133474156b572a680143058c",
+  "material/point-attributes.npz": "474eb570651c94ad0039025655f75bf425238cf6af4bf8cc3d942bad2dba7a71",
+  "material/projection-source-native.png": "db57bbe993c1e4a20b56a24dc2bbede29a742454b6ac8dfd69e1c2a616464e7e",
+  "material/projection-source-original.png": "d4b3929b33543b4ba98b91476406ec746c7a798cd3549837ad20c9094e3333b7",
+  "material/projection-source.prompt.txt": "d68b753e418ed5a79cd347e3dfab5a331872bdaa058bdc665f148e42cea849dd",
+  "material/source-geometry.ply": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+  "provenance.json": "8873bb0d5376fb95b4488bdcb3f3420c9d9fb7fc5cda7dd1a181a40f3d65b503",
+  "references/raw-045.png": "9b017f94339fcd52de73f4a63ea7369af231d6e3e9c72838e74ec59785a14392",
+  "references/teacher-000.png": "bcdd7f731bb0f9aa0c0e75aac443e95bcc0ffdd89ab9146312790171c118ad5f",
+  "references/teacher-090.png": "72cf3865c2d13d927182be6b6dda82b43b396805a4f02fa8b8e8a14446dd23aa",
+  "reproduction.json": "3325687f943ff69b15e2b6a5685e7b9b4804e6e77e75f0ffdce6518245236f3d",
+  "review/anchor-comparison.png": "3b625e17d16a77b25a7663002c1136f198ffa8d03c9a10eadef7990eaa6043bd",
+  "review/orbit-comparison-1.png": "029fc4075e3aecd417cbeac17cb9c1dd68db786acec7d09702b1333a61dc073c",
+  "review/orbit-comparison-2.png": "39346f8834ab02d596a687e035ee3b4b0532fdb4adace5018df780bab8427223"
+}

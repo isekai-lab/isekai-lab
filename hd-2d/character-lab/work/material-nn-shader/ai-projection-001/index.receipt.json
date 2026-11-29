@@ -1,0 +1,2547 @@
+{
+  "source_sha256": "94c321fa88b41e8a3512e5af0afe1bd482e858c8d83a06d5f87096288f92bddf",
+  "report_sha256": "bfed833af69ba2116763c29e2880bb0de1374c0ce4507d97fadb4be550f81110",
+  "output_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10",
+  "bytes": 6282838,
+  "frames": 80,
+  "orbit_frames": 72,
+  "embedding": "lossless WebP; atlas/source previews explicitly resized",
+  "bindings": [
+    {
+      "role": "frames.0.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-000.png",
+      "sha256": "c8459984dcc95e4b2644d7027a39cabda5db9b0ea36e931bed063750e71c172f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.0.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-000.png",
+      "sha256": "8a2b6354ad44979943c1122ce7b60d45f0eaf18e69920849c4ea427e41f99856",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.0.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-000.png",
+      "sha256": "86cc8486db5cd730d7fed561bbe7da32e5dbe73b8639d721c8da56b6c8e9781e",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-000.npz",
+        "sha256": "9865860b9e3925b93537ef09afb5f092172f68bbbfa1d5b0616e9f71dc65066b"
+      }
+    },
+    {
+      "role": "frames.0.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-000.png",
+      "sha256": "2067098cc97bf1eeb41be08c24ee45539e116bbe8f3b1944fce0a6cae185f2ce",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-005.png",
+      "sha256": "e4cb27c5a9274d517bceababe5904f5949ea509a5208a04891c9da9afc66c334",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-005.png",
+      "sha256": "7c5b421f718d4a2419bd0a0795d1e512cb80b8cd090054f450825283e0339be8",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-005.png",
+      "sha256": "458242c1c53be3419bec55cbf69aab84d8315ed996fca4bb3b49b1c9f011f644",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-005.npz",
+        "sha256": "b4df8e4c9bed0a75dd27e68fe0e8fe088d71eec22dbd3e983d26aca872b00ef9"
+      }
+    },
+    {
+      "role": "frames.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-005.png",
+      "sha256": "2d48cbc477bdd3c967dc36041f9977e4bcec62b613a988a5d71c0b134506f9bc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.10.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-010.png",
+      "sha256": "1101e07fd66718f9102a7846addc9e8270fcb7b28bb6323f0e3c02876fefbc27",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.10.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-010.png",
+      "sha256": "594bdc648218951acaee23476f60c62d418e5f49ae90e95640be759f8ca4d5de",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.10.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-010.png",
+      "sha256": "c22031b47914f8c81eaa8be9643847aac0baa25dafec21d850e19b9ecdb914f1",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-010.npz",
+        "sha256": "62622d7ca05b00e0b6881b203cef86689739cf44a2917bfd55b40b280f1d8603"
+      }
+    },
+    {
+      "role": "frames.10.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-010.png",
+      "sha256": "4f96fe52470680e979c1ddc23b04fb6a2d02a1b95a549aaaf11a5404aaade41f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.15.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-015.png",
+      "sha256": "9b807b9ae54a2154a3ab8b7a9881ae39858a8757b23ffc173fafb0098971477d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.15.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-015.png",
+      "sha256": "fbb11dc6ae343127d7218270ce28286a2a41afe766c39f213003666d690db528",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.15.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-015.png",
+      "sha256": "7027f0a152d6e92c5d1af96ac5338f0ecf09a15366152dc5430bfc858d597302",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-015.npz",
+        "sha256": "009da30f0545577074d11ad07e853fb12d41cdad3a948e97659d9e1a3cb0cdb3"
+      }
+    },
+    {
+      "role": "frames.15.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-015.png",
+      "sha256": "a9cf79323fb2a16e35f97dd05a888958f02fd3a9b8312669de6fd7fe315e1f41",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.20.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-020.png",
+      "sha256": "e052eb75db117f3661422c5940b6687f95ac572af5f7c9978cc8d4225a3f6b1e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.20.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-020.png",
+      "sha256": "68e9910975bdac1dd9b38738dee4843d628f60551c8b262f485520b60598659e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.20.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-020.png",
+      "sha256": "6062d2f611cc04c8a8936bb3c101563b4133e835648a469423f96ffbf62a8e8d",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-020.npz",
+        "sha256": "bf1962bb7cb057f534174d6bb97ef21669bfdf5f08b8fea8766e55f0c0bbc1b5"
+      }
+    },
+    {
+      "role": "frames.20.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-020.png",
+      "sha256": "67f2ba69ae8c15bf3c327797304508e4bb9077f408aafd0dbb9aee3e2134e3e7",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.22.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-022p5.png",
+      "sha256": "4492afee2d2e2790ccb26c5b90f9e98a23f017cebfed9bef7af66a9e5fadc5f4",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.22.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-022p5.png",
+      "sha256": "5d5221154435b5bf1de9ab286147a28535dd38612a8a1065e92fd89bf9e312b5",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.22.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-022p5.png",
+      "sha256": "8c875774209e75be1a29e97e9aaded5cf7d9c3c145a40a2569d10afb21ed1d80",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-022p5.npz",
+        "sha256": "c3e8c41e04ba731e9210a6caf00ec373440200a2f1a200b6b2c58301a09384c6"
+      }
+    },
+    {
+      "role": "frames.22.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-022p5.png",
+      "sha256": "4211e0cd0b0808374a95dafe927dfc87bb68c993e767aa75290d87c1c83516c9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.25.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-025.png",
+      "sha256": "be07706d26bd8018d99113f42af32c68aeaaced22e49325a1d0ae638af5f9b14",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.25.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-025.png",
+      "sha256": "97f64565dc1167e6491de6d953531f174893ea4fbd567b25737fdda61969baef",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.25.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-025.png",
+      "sha256": "636a460f613359559e6232552e158f72d37c33a8839d91161927f6e418135b44",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-025.npz",
+        "sha256": "11b185285e5588a89ac099fb70892a2287d114aabb93c8bfc89cd7184c51842c"
+      }
+    },
+    {
+      "role": "frames.25.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-025.png",
+      "sha256": "5f9fec18eeb4176053ee23de300ef40c04f236540bae09b494a35238913ece58",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.30.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-030.png",
+      "sha256": "590014caf5a62c0742a5684e5f52727a30c709ea8e92b15507822449b5cffb54",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.30.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-030.png",
+      "sha256": "f5111c50b38bdf707adabc501899354b059cbef29ca57b5abf677a8ca697f1c9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.30.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-030.png",
+      "sha256": "352e540182acaf86a7a95ba5b267c367b8cc8e0cc1c5120e2f35f344c424eea4",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-030.npz",
+        "sha256": "c6242656d69f95de6ac6899df7f2e8436a12b497e71d6fb508dddc0302bc10fd"
+      }
+    },
+    {
+      "role": "frames.30.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-030.png",
+      "sha256": "d28f4cfb69de81db5888bf7b4dc3d38ba187fbf563566009861ea803bd3a57eb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.35.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-035.png",
+      "sha256": "2a2145db4f3f7df21fed346819689d61eb7d764d53fc84651bc5afa77962e8dc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.35.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-035.png",
+      "sha256": "71f68b2ca79c8fe4b39a8772368c74ff43e0fce854b71037697bf7c1cabdca34",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.35.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-035.png",
+      "sha256": "85225e7b96b31e3151d323f8e6a9be88fb969d94b069506de95721eff1f245c7",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-035.npz",
+        "sha256": "8bde4e2c8cd41eed5b4836c5896c09cc32a6cbfca4921d774e1468f1d3cdb6b7"
+      }
+    },
+    {
+      "role": "frames.35.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-035.png",
+      "sha256": "df4247a314d95e51c00853b653ba9a2a9502dd4fe24de9ecd236a297e813c718",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.40.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-040.png",
+      "sha256": "787247a34dc4aae0854c3ca0be1e334178e38ec34486a56a84ce5af74b11602e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.40.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-040.png",
+      "sha256": "4120c9fa3b1da556ddcf5272584493751beb9ccaaaaa4cfb60e6bb1877c0deea",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.40.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-040.png",
+      "sha256": "d1b8ad2426c7cb87da837e7b420b6fb5a7a163eca008811ce7c3ab16e85dc5ca",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-040.npz",
+        "sha256": "615c78d7863fb4dfc521a26ec605ce19a0b66aec0f71f18e41330ffccee7c701"
+      }
+    },
+    {
+      "role": "frames.40.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-040.png",
+      "sha256": "446d63744c1176fe3b732f69df3b6edae738fcaebaee1e20c6f3f3294dcd137f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.45.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-045.png",
+      "sha256": "74810e6a9c49b6ba2336423d3f9c86f612acf30995e2c2272fbbd6b18794fa7a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.45.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-045.png",
+      "sha256": "05f7f433b51da925d142bb9d7023ed1645b7331f8acefe63170a1327fc261d1b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.45.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-045.png",
+      "sha256": "df9dc3ee87a0eef43e365737fc84f509c1e47ef8976bce519b7091360f1d7330",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-045.npz",
+        "sha256": "1a69901bb65dd3ec9b1c3a25cb9c20829b364c516f69eb488f9c14355b37b896"
+      }
+    },
+    {
+      "role": "frames.45.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-045.png",
+      "sha256": "fbaeb54855e504d20f989049d94295d51dc2bea2348a7c9cca6a31d7420e5a93",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.50.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-050.png",
+      "sha256": "a4737916858c26043bb6550462f9761c576946ff091c45c745280ae37759d867",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.50.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-050.png",
+      "sha256": "a3918f245b28f17f3498b4df2613f16bc400246cc0108038f6af205d7e9d9123",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.50.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-050.png",
+      "sha256": "3c6fb11d16785061e9860d88a8f1e1a8fded24e4c7f83d989fbc5e252828cc2a",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-050.npz",
+        "sha256": "63b705803b5ba75a0cd54b56425b7a3818bd7ced2d2a54ecd30ac7b78d79e31f"
+      }
+    },
+    {
+      "role": "frames.50.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-050.png",
+      "sha256": "ff8be8e2d4f519250a12a5d163b6c37d63568ba732077fbc5244ed008f0005ea",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.55.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-055.png",
+      "sha256": "f044fa7e8981010765b1cda4a9188eb17d96f177945a7d4d5663de0eba5d012d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.55.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-055.png",
+      "sha256": "23280b5babd44097e4b4f13bd95b82d4dd4ebd0205447485d984cbb7b1ccd215",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.55.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-055.png",
+      "sha256": "b7fd2c06d30dbff1a9389b37654efb5e6513d0aee427199ea0d57dda8e6fee4e",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-055.npz",
+        "sha256": "1b0a8831dc24f85f97f498b22d2bfdb476715704073513b3c3ef6cd6f2eda245"
+      }
+    },
+    {
+      "role": "frames.55.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-055.png",
+      "sha256": "9e57618fa04fd2619b8ee6177d79d59acadad777b65fa1a12c10a80397649429",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.60.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-060.png",
+      "sha256": "239b842244142418a73d86dabd3f097abacb1cee8495f08430c1b592b0646044",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.60.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-060.png",
+      "sha256": "49c7d75307f3ed4fd161aef9e016f3c2bf195df2cc3f73e6f37f8c5e64285f74",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.60.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-060.png",
+      "sha256": "50444e2c7702e04dbf44560cd9a001093c2fa3d16b54501cf571bbec3cecb7db",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-060.npz",
+        "sha256": "1acc616f0ad7ab3a0f2035786add13bf2cfae53dcfd3bd65a2c36ecf2011a5b6"
+      }
+    },
+    {
+      "role": "frames.60.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-060.png",
+      "sha256": "e39e73dc3b15a8a8f75c2437fb0ffb08edc6b2eb062df4bf369053fd65e53df1",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.65.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-065.png",
+      "sha256": "cbf9908401dd65ac4f929bbb347030e8f38bddc797f94041c1d50f8e6a7c0b9b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.65.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-065.png",
+      "sha256": "fdb6e85ce9953ca2653fe9d99daa892a8cf075832ea8f83408bf427f8c77458e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.65.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-065.png",
+      "sha256": "0065715a0896e0bf508f932c381767d7bb256636b6633a4e1757e115476d6d28",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-065.npz",
+        "sha256": "d2314200188f30fa5909846ecdb79052a556f61c0873e36f73e7216a9b3fcd08"
+      }
+    },
+    {
+      "role": "frames.65.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-065.png",
+      "sha256": "d386289cb4a0d7ee844fdbd50a79d1e595288766b2c4f3966dbda8dec051e41f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.67.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-067p5.png",
+      "sha256": "a0b442b1cce9804fc0924656bc7618871b7ca9ed942c5199ee5e9ca20639eb1e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.67.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-067p5.png",
+      "sha256": "37db3ffc9ac8e7b16f38b23ac3f6e7845ffca331d1764a7b29558e97c0409c2f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.67.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-067p5.png",
+      "sha256": "f01ef048b53cca50f4e2c8c42088cef240d4472115dd6a966812f68ca305ad6c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-067p5.npz",
+        "sha256": "ad711aad7f9eec1965b52859cd1011049bd4af7efcef67d8360489fa1b61c862"
+      }
+    },
+    {
+      "role": "frames.67.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-067p5.png",
+      "sha256": "3e715e101e0136ba6024801034dec57fb12f7c94b0aaa89538153e1e407202c2",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.70.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-070.png",
+      "sha256": "3550a9f3dd310660f510711b555feed9bdc91006ea40503df04c67fe053bb9c1",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.70.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-070.png",
+      "sha256": "26760434bf6e6f413976ffd2f6c0bca59433fc2af531355853197fd803d0a2d3",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.70.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-070.png",
+      "sha256": "a19a5d6a838693a09cf8a88569e2409bf16e311e2e7135cc32af0a1954125764",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-070.npz",
+        "sha256": "cfeb74baaacc2e3f82c6db9c5d33d34d89f780285be3f6e7273f559d2baaaafd"
+      }
+    },
+    {
+      "role": "frames.70.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-070.png",
+      "sha256": "f9142ffd8b3cb97a22a967a3c65503a424dde6e87c18aee7acef738fb4c484bc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.75.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-075.png",
+      "sha256": "62f8b5fc9f9027e6d5bf2f4219f553bd976a42b78b2652f0e23bef4fbec219ac",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.75.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-075.png",
+      "sha256": "66915290bf331cfd31734607ae60c95ee8b9c09f9d5f129f5e51bea2ef2c490b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.75.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-075.png",
+      "sha256": "1a89890fabb3fb524a039d54499b62b4f73bad3f2adb3e2b9ae35592c4c70931",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-075.npz",
+        "sha256": "1281884daccaa422eb31e78e0e240a895c0e3408d18d6231e1ddf3b0feb91b63"
+      }
+    },
+    {
+      "role": "frames.75.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-075.png",
+      "sha256": "d52b9f658d01750b09fd4a8296a9bca94e95e1371eaca0b167acbf13b6bd028d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.80.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-080.png",
+      "sha256": "41fc11ed9d4532c66ab4b1bae372f2c59937780b2388426657a86c32cb553545",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.80.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-080.png",
+      "sha256": "f504b198dc1bd0bf772ef6e0f0864c101778e7df9dcb813a4c471f4b57326c0e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.80.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-080.png",
+      "sha256": "b3df330e185e31b36f6d72c9046b52da56384d73699c198c4ce0b97aef4bc1a0",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-080.npz",
+        "sha256": "9dca370935421a8d22e98cb6282034d6ed11f7378224f3b1fff2de5235544c04"
+      }
+    },
+    {
+      "role": "frames.80.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-080.png",
+      "sha256": "9052a9954b4a9767d24e5926fb0362186d3b378532287413e6316d6b4e8c037b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.85.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-085.png",
+      "sha256": "c5a303f634cc7ec2c3b3dbfda8d2be85a8530c03d4609fe1000585b73312e68e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.85.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-085.png",
+      "sha256": "68554125f16bcfe15ae2b32b5e25c1226b9c7e0bcf70e1c0117ac93162357d5a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.85.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-085.png",
+      "sha256": "963f5ca6023222876ce31749077d4a968933458e7532613e6ca44b9c0e7f83e6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-085.npz",
+        "sha256": "4b6d763a1f86abab3d4debfc11de62e9cc36d057398666bc40600c3acf439693"
+      }
+    },
+    {
+      "role": "frames.85.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-085.png",
+      "sha256": "b98a8c9207310c19f8058fbdf84f6cdcfcb1ab3ce0b55baa02961147b56ca800",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.90.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-090.png",
+      "sha256": "e23d97c303f34f17d1514547bdf6ea4e9cd7ac0ea314daeb2b048e4bed36f111",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.90.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-090.png",
+      "sha256": "24ba90e2c38a17252e051b64e7dcfd63a791b1703ecda574f7989fe28297bb36",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.90.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-090.png",
+      "sha256": "62dd4b43082a7a7fce0a55d745ec3597ec56acd3e4bb97e198a1ad29b9a027f1",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-090.npz",
+        "sha256": "356a3d772e048b337691f68e1396ecf33fcdc14c65f531e36657a777da21c866"
+      }
+    },
+    {
+      "role": "frames.90.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-090.png",
+      "sha256": "d8f7e0ae50deada73d2c6b738ad88b8b25ad27207a71fca9561c696f338e7c03",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.95.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-095.png",
+      "sha256": "3790c72aab70cc23c6f583de0d193af0b5117f749f173b9f2bbed7d0908441c6",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.95.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-095.png",
+      "sha256": "a63295ca56efe0e13b28dad51afc038c9e86c4a03db50a7d89d700ca21219de5",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.95.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-095.png",
+      "sha256": "1c36389b8b9e70b28d71f3d2b6a00ca699c1b30e6e27ae54cdf7abaa368a9aa7",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-095.npz",
+        "sha256": "46c23c5433940251f182f3e20bb95bb643c1dbfcc85b155c582c2b86e9b161e4"
+      }
+    },
+    {
+      "role": "frames.95.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-095.png",
+      "sha256": "e68ca803ab781a4b15c91026967387faa3e4a739e85d808ab30baca6de8c004c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.100.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-100.png",
+      "sha256": "d653698b60f178ad5362ad1d1063f001711c1cfc41ff9a6b3b3c91bb8603679b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.100.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-100.png",
+      "sha256": "194f341df7a2480cbf1ecca04d5c5b7f05dc2c379abd60e488f39b28f41f27a0",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.100.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-100.png",
+      "sha256": "61159c0937a5a802a54259b57339fc54d66e5b797ed69d4f77d7c6e488b28947",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-100.npz",
+        "sha256": "e6b3a33338f9ec4edb818c15d12805fe4ae69aceab90a9d584d750fe3f99ed2d"
+      }
+    },
+    {
+      "role": "frames.100.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-100.png",
+      "sha256": "851ed4e1a0a22977e233f624b8578229f2c8be9b6d53dcb9991d57e71db5abb9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.105.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-105.png",
+      "sha256": "ac1852ac4e612b7d14447581f643b12b59a3a20f870d085b41afcc9398c539ed",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.105.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-105.png",
+      "sha256": "fbbfc2e8629390d7fe753e1aba81d68f673f06982d89da82e9812e63bdc2dcf9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.105.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-105.png",
+      "sha256": "6c60e4382fca429933eb5cf108d5684b94069940417def709d90bfd5fe18fdc6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-105.npz",
+        "sha256": "fa9f7ac43f065ddcd7bd4a8f472489c9595a1ee4441a5128825e047fd19e7b09"
+      }
+    },
+    {
+      "role": "frames.105.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-105.png",
+      "sha256": "7cde591bc4831905fe0141ee33f73eec21651aa6b02e7b10f5573a590c4b6a75",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.110.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-110.png",
+      "sha256": "6cdd1b8374b162d10057c4e51f539a62f2d1dd473f0a2b3f5748db755d07ac68",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.110.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-110.png",
+      "sha256": "2fb008d4ac57055b94fad0420823ac3824abeb76ffd1da07a72ab412d5636ecb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.110.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-110.png",
+      "sha256": "6fffeb81384e233b4ada1593ea43f90c12e88213906ea85601ac6dc52458d1fc",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-110.npz",
+        "sha256": "e1d28c006827890209850a60ed4c2393b8fb796fc803fdd144da93c05afab185"
+      }
+    },
+    {
+      "role": "frames.110.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-110.png",
+      "sha256": "fdfb14573c8f6aca61b7d9ea51bfd722d746e106da4dddec2df0c00c2419ed1c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.112.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-112p5.png",
+      "sha256": "156cb3b8ce70b1994a8262e2a51e96c437896b501d6cffa5068ccc9fd2345985",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.112.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-112p5.png",
+      "sha256": "8635a52fa83b79a539675fa60fb76a8e80f3cdd5e869dae5c0e6872b42b93c22",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.112.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-112p5.png",
+      "sha256": "d090783a92d03898a3c154c8a0f289ad4381582816dea7307f9cd44002481daa",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-112p5.npz",
+        "sha256": "415ca2638eb4f8c35c93780fede4b8707c2649bab9f7a77238ce6c10c2ad9cb4"
+      }
+    },
+    {
+      "role": "frames.112.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-112p5.png",
+      "sha256": "9328a985e0d7ecebbb6b33b5b977d7ab85590294a013dbe1750d54f498e2a4bb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.115.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-115.png",
+      "sha256": "764b1f21f7fb618a185183f3af5daaba3f5b68eeb2e7ef8a4420efca2971fa2e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.115.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-115.png",
+      "sha256": "2f65d7770ae8998f5c219ef64673932f80c6ce95c8cba553fcab6848b9402723",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.115.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-115.png",
+      "sha256": "caba05bb44da2c034c8bdbe4aa643eac3696615997f79cb628c9f9d62fe0c89c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-115.npz",
+        "sha256": "3c0866718dc798b3ae1e858cf74d57bfba88597ff99dfe600c0e79f6d86b0756"
+      }
+    },
+    {
+      "role": "frames.115.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-115.png",
+      "sha256": "f2e13272b22357905dd43d7ec670ad7dcfa43a6562566dc7fb6bc00b8b14596e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.120.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-120.png",
+      "sha256": "d2a8c8ed21d60d91eed72b5eead4e2b382ef23cb82470ceb49c3a2a186d8ba8f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.120.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-120.png",
+      "sha256": "5cbaa401cc0bc00035ecbfa1518069799ee8b9986c516107c465fe432c67c739",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.120.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-120.png",
+      "sha256": "738947fba7435b3385a231531b6bf8e796e6f4c7ea70f3d2b2df060a2f8c4c0a",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-120.npz",
+        "sha256": "c35dd0fdf70b3d890c7aad33f40fd415772170277dbe5bc02e8b084b149115de"
+      }
+    },
+    {
+      "role": "frames.120.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-120.png",
+      "sha256": "61b8d8577ec386624554d9306143b033f07ec36209682bd9acd90f825412db3b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.125.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-125.png",
+      "sha256": "031c4bcbcb5a7d281448f1df0a1895434b84a8967effd3451b3c5a9b109e47ce",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.125.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-125.png",
+      "sha256": "f44f9ffdc20fab8cc9333c007638d8be92d8ab62c9ada196d1193b79ebecc1e5",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.125.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-125.png",
+      "sha256": "7cc8ac0bbb909daf182c64db0a7633eaf4723acb4f55add8bad272a9c222b00e",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-125.npz",
+        "sha256": "c81feac9a4f85337381b7a47d19579e14555ea6879c7cdbf9939117c2665b36e"
+      }
+    },
+    {
+      "role": "frames.125.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-125.png",
+      "sha256": "751e66c4d34737b6863aca83f1eaa3a124a29d9aa03c465c2f53cd44dba8a2df",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.130.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-130.png",
+      "sha256": "88fc7d785551a7302745da5ceb1d39772d92ff8e48a5922e23a560399ead849e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.130.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-130.png",
+      "sha256": "c22eb8387f493d97331ffab0ba0e454c15be19a83d95eac320a56389531af5cf",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.130.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-130.png",
+      "sha256": "e22c44aad9f80c95e5e638790e2bea8dcf1ac3c640492289d66caa70ae4bef85",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-130.npz",
+        "sha256": "99bef67530a08f4b55fab245e8949207c8ffb024a32549548a629e0fdcdbcf02"
+      }
+    },
+    {
+      "role": "frames.130.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-130.png",
+      "sha256": "938778f8e6ca4782cc222bca70d1ec886b84cdb3ed05edd1db9b8853a75d169c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.135.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-135.png",
+      "sha256": "bcd8dcb453f80d1c120aead60b853cc87398738f10a38bdc48ef55483eae666e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.135.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-135.png",
+      "sha256": "c6ee118e8856f86ca93948e6a9602018a254f8195911b5bd8edc4f7afef6f48e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.135.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-135.png",
+      "sha256": "bd62a9930205d23c448f3cce7af58e9d1a5147a3141743526394ebf15a0a8cef",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-135.npz",
+        "sha256": "f8c892551231e9aa4f732de0070a7ee38118a54529a8b7f55abdc34da1ebb7dc"
+      }
+    },
+    {
+      "role": "frames.135.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-135.png",
+      "sha256": "4b8f0d1a27b2590124f263b72346f523f70d8a73c6384e7fff1c7915fcd26c15",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.140.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-140.png",
+      "sha256": "1c017bf1ee50dee637ed4582d4f01a2617b37903ace2fd80cb2b78c46d79b8ab",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.140.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-140.png",
+      "sha256": "ee8ebc7e71e16c014510f6330585236c1aac37887ecfd9e051da180d71b5aed6",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.140.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-140.png",
+      "sha256": "abca80ab717e885725d78d85673cc54dea14a442b973ae43c38061d0e1116b7e",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-140.npz",
+        "sha256": "8349ae3edc601b44e90c1e4404a8a15cbb37dfa2aca6eb9f710bc7515ad19d32"
+      }
+    },
+    {
+      "role": "frames.140.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-140.png",
+      "sha256": "94973f5bdb22104c31f0ebff9eb264782a27de7bfe46857cc64230bced2c423c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.145.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-145.png",
+      "sha256": "6762c7bf7de23566470e7cc98f855c832243b77e2fa7c92a968c93bacc7852dc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.145.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-145.png",
+      "sha256": "bac218357c2ffa5db82a9d3b38e306ac0c75e10a404d60b45eb34329529a021d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.145.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-145.png",
+      "sha256": "b3000b5a64ed40e34a07bea38d50992f6c5339ffc0d5ddf847f4dc744c44de09",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-145.npz",
+        "sha256": "670c05799ab6bbce15159e9bb48be7e65c62a6efe338a519855410fb3c819325"
+      }
+    },
+    {
+      "role": "frames.145.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-145.png",
+      "sha256": "8f784b729d093eaa8f7c000f3a8f0e53ee26180cde69760399a4241e9ed2f12d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.150.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-150.png",
+      "sha256": "405faa50c1c4e55d114c8944c29ba43321119aa08cee495fdc4cd64d9f8dbc3d",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.150.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-150.png",
+      "sha256": "1b515b180e9bb30789f0600a915bd1f29c285201ba2e6eeede00e5e999d99d45",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.150.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-150.png",
+      "sha256": "69d5bdaeeb7580b967e5658878f5304c7dd81f85924a6f8c3d65d804dec13df4",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-150.npz",
+        "sha256": "c3faff740544332c84baf17470a2e29fd18882b64b40a5835202f4cfb8f8bb6b"
+      }
+    },
+    {
+      "role": "frames.150.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-150.png",
+      "sha256": "f5c89f9ff16ac709c591af7463554e6222f9be8d2270cb581a00a39d276e20e1",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.155.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-155.png",
+      "sha256": "ff5fda2b97ae4b8e4f60fa2c4ef747fcffb96c23e2d63da063c7e50fa949fea7",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.155.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-155.png",
+      "sha256": "24b66d21513959a40c59804a38b32132a368a8d87f196fa8826191bf62b328b3",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.155.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-155.png",
+      "sha256": "aad4fb2581debf3ff2a496115950a95c4bf985f1d991739f0ee7143ba202b772",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-155.npz",
+        "sha256": "2dbff61f727da99e1dcd423c5bc90b42904776f719a9615f0db93799e306d418"
+      }
+    },
+    {
+      "role": "frames.155.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-155.png",
+      "sha256": "272dd82544a25be3f0bae55005b456bf5434c77f62847ba800950551670eae0f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.157.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-157p5.png",
+      "sha256": "02b24da7d3697a634136d51efec59ebeb6009773f81375b09b0ccd9e62814b42",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.157.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-157p5.png",
+      "sha256": "40f2babcf7951c5ff39b5aa57595b3ae545f9ce7b285f717948bc9edb0382ca9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.157.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-157p5.png",
+      "sha256": "ed82669b710552684124fd88cc857f965ac103aeaeee3a7a8642ac0078b40eec",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-157p5.npz",
+        "sha256": "7f10e270f685c1e21cc2795e1fa224b06e28ef8303a05600655cff36e695df5f"
+      }
+    },
+    {
+      "role": "frames.157.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-157p5.png",
+      "sha256": "58ddeafaa5507cb418d867da6611dc69d66aa7dc093416e6993551968dba333e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.160.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-160.png",
+      "sha256": "9c0ab3355e6987883383f092e9a4cd17c11ad9f7c8e9ba78a812008670c3d153",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.160.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-160.png",
+      "sha256": "b011733c1a817a9c18ba9cde086aeeca0a99d3f76563cdab54bb6578b837b125",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.160.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-160.png",
+      "sha256": "1b106ff8c58c87c6e3db6a98bc91eff357f6bddd52e8454780be5ef79b7f23c8",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-160.npz",
+        "sha256": "a38a985cb177b0e9342a56f77a3405e03fb3b80e18b9e8d3abf6c73a831643a7"
+      }
+    },
+    {
+      "role": "frames.160.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-160.png",
+      "sha256": "b6bc65e4d40ae2e181dbcfd50da9455e558e1f75d8d070578890302d4d5b8197",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.165.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-165.png",
+      "sha256": "c2fa041f7e22f5b45a67e1669ad5f146cbd6f4a5a2dfba1c6560998239425061",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.165.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-165.png",
+      "sha256": "c784173abcaa89ca7471fc952f0427d98647902f4d2f1a8aabd68ca3a5a895cc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.165.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-165.png",
+      "sha256": "54d933b7685120df04a8004197c830c897d66809846422a48e3e338431e3775c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-165.npz",
+        "sha256": "1a6da55b810445c52e5f50a7d91eaf99670d3631b6132c3e3365897f9c28de0b"
+      }
+    },
+    {
+      "role": "frames.165.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-165.png",
+      "sha256": "138be0a49bd4b0b8f25c50c2cda5769e5bedc62a269301130a43326e2ae8b7f9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.170.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-170.png",
+      "sha256": "d20c6858f99cc9a6d2d3d32cbc6c38c8e7d1031af55330ce67733ad210ec380e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.170.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-170.png",
+      "sha256": "1ce841701abe5c74b96048f972b5f2398da5b42aae992c04b0eb9a48f55be1f9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.170.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-170.png",
+      "sha256": "c732b91c3e12e3d9d9f8df2344e273d114d0d1f174d42b88ba54677ced881812",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-170.npz",
+        "sha256": "56936ad6e8a965f31dc9df112c029b083133cba6bfe6c32fbe0c06221a54c3ad"
+      }
+    },
+    {
+      "role": "frames.170.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-170.png",
+      "sha256": "10e7937806bcd8fa5921710a65d0524e18eb396ae7e50a236cadb7362dd67aab",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.175.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-175.png",
+      "sha256": "50197ba1676b682592761c524bbaef14c1e607b28b3415d481137aea4c1dc68f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.175.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-175.png",
+      "sha256": "db51b615eab9b5dc56f26d3db401649251281a70f4366ea9acdbcef1c3244c69",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.175.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-175.png",
+      "sha256": "0e51a7cdab64231d2b023a65a092aa2869a4aa1198ca593a4506ed4d63866a78",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-175.npz",
+        "sha256": "a0d87a051ac4f10989dd81919366789f877e3c2be7b549df775f5621f8784abd"
+      }
+    },
+    {
+      "role": "frames.175.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-175.png",
+      "sha256": "b1c382483864ed54e78f969ac14dc7a1471df8bf450c25636beb9f785f8e4f39",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.180.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-180.png",
+      "sha256": "c0c0457bb57bca5775b054ddde560db34251228ffd505ded8691cef1f674c402",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.180.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-180.png",
+      "sha256": "cf4091cc34ecca1ac7f4d1e084380b661c919037ce689fa26812a9045c150b67",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.180.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-180.png",
+      "sha256": "94055a28d36993a6410809031863665bf8aecfd80910a7ff5b0f40023e63b2b9",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-180.npz",
+        "sha256": "236db2f5fbae0e302fcfcf5d0d138ec5d6210cf008f466f1b6f41017a106f078"
+      }
+    },
+    {
+      "role": "frames.180.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-180.png",
+      "sha256": "fa5487846324c92f5891c1c3f61db35cf89b375d2a20b95b0464cb0f70e4b897",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.185.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-185.png",
+      "sha256": "f5af0736d2ae2e6bcb9f5d8df84023dab356fdc3a5e8e809af606d44569fc950",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.185.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-185.png",
+      "sha256": "099533c4b55fc03f4667f6cb17e89ca4c5d706dc01c749e89e872764f6807a95",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.185.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-185.png",
+      "sha256": "1cea158c5a18463ef97c47c20963fa892e9abdda563b814d34f07d3237bb383c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-185.npz",
+        "sha256": "7e878ff2594b461ca704945d11a6b9f1565eed17379781678c92d61679f4ba59"
+      }
+    },
+    {
+      "role": "frames.185.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-185.png",
+      "sha256": "a73d8c21d463a05a37928d57c102a692f08190cbecd17ef3c7656e631dd22714",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.190.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-190.png",
+      "sha256": "8499f40432979b70715c5d78a14a7c34ec68749e8483fd999bd2cfac195bd291",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.190.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-190.png",
+      "sha256": "fd353efebbaaa4b3bf338597908378668dde29e8c32b69a9e0c17ad3a5555eef",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.190.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-190.png",
+      "sha256": "03c6fe84ee9b554396e6b2057275800465f1b664b2e23eefc13ff1cac4b6362a",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-190.npz",
+        "sha256": "89def6096e0e88d7502be28df9418d93dc58da87c6d8c944150799851d0f52d2"
+      }
+    },
+    {
+      "role": "frames.190.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-190.png",
+      "sha256": "c7097bc162b7823bf5ff15ae0c3dff52de96ea9d82b2eb220a1144a4544f9c2f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.195.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-195.png",
+      "sha256": "32f37c4bda6a94cc5ebdab9415520ad757d384dd0120d490b9fdba85005951cf",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.195.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-195.png",
+      "sha256": "23c9e58a2d5a626b2e60eedabbc40d46c8bbd76b337dcbee218106f7025bbaf8",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.195.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-195.png",
+      "sha256": "730a4860d56b4ab6700b540dfebbf8dec6de488226e557c144a988d5962ef8ec",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-195.npz",
+        "sha256": "15e5651fd6aa181d2dd1f530ec29f0e503ed0ca1383725a7b5b02eea351d8502"
+      }
+    },
+    {
+      "role": "frames.195.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-195.png",
+      "sha256": "d854311b3e1bc8563cab591a40bca797508f73b81269b5a4663d2a2121625e16",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.200.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-200.png",
+      "sha256": "2086e18ef7c6961c89a40d5b037880af9b8820043ac3ab0a1c146e09226e5307",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.200.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-200.png",
+      "sha256": "e814da2f883b4a6ef0320357c1370529617bd12efd7533de554ac9e78488b18f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.200.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-200.png",
+      "sha256": "7ae8c4e8e62a4605999b6235e1f00b1fd1283c367c0bcd688cfeef7adeaa37dc",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-200.npz",
+        "sha256": "2527e4cfa6725a7a091df1db0c80d81d7addb004ea107a05ac0753518f46916c"
+      }
+    },
+    {
+      "role": "frames.200.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-200.png",
+      "sha256": "a8d9bb84bf8ada5edaf91502c21d19d203705da998c8751239070f0a7117e8ed",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.202.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-202p5.png",
+      "sha256": "d2ccc8e10d4b0ca50af6224215e2859bad91a2b0cd02313a94d97592e2447717",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.202.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-202p5.png",
+      "sha256": "e7b613a48fb72affb9350be7bd40d81e93109243c82c75b483d7666e132c2faf",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.202.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-202p5.png",
+      "sha256": "4554a69dddf1687616a0cdcaae2d999a080d208908a94c6b6a5e68fd5264ebf6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-202p5.npz",
+        "sha256": "6372a243a768a581dc1671a12f595eb6ce2e94499f8d56cef6f676bd26f49642"
+      }
+    },
+    {
+      "role": "frames.202.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-202p5.png",
+      "sha256": "b641ecf68260074a7c4b6236fdf0f8aacd0489ead4ccd858907b2690beefc998",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.205.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-205.png",
+      "sha256": "4933847b6aac34c021381d7845aacf148b8cfb876b34b6ec788940c1c4291ee7",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.205.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-205.png",
+      "sha256": "c673b6bcd746e7062b9a3c850f0e89582ffce633c6e4815bc1627a799575eb35",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.205.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-205.png",
+      "sha256": "d1513d1870e931ec3c98a1567843cf94710b8d5f0d2b5a92ea0ebd5a49aa5c51",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-205.npz",
+        "sha256": "34553783eb4af0fef6aa114dac32097b556042d5bd739133ad4dd99dc6ac238c"
+      }
+    },
+    {
+      "role": "frames.205.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-205.png",
+      "sha256": "7e61aae146b1dd46b31d7662f0aa22df06a0e9bd25bcfa8d8229948d4a65a739",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.210.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-210.png",
+      "sha256": "32110f0ddf41308e39775a8f17ad9426180f860660e49f8dbfd25d2471ee509a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.210.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-210.png",
+      "sha256": "db8e2ed46b32fce14130adf0d962ccaf8ee28b136c0213666d836a70f03b6349",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.210.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-210.png",
+      "sha256": "04a30f4ad48ab2b601506b3402e597e2fd12498c9b3eaa7a59d34779ef51ccf2",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-210.npz",
+        "sha256": "3880daea454bc61770f3250900269a147f8f940f5d1700b1a3e7c7e5186329fb"
+      }
+    },
+    {
+      "role": "frames.210.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-210.png",
+      "sha256": "01c46bab7e59e0ccf46d563c5da745385d37264186f888ffa55c6243f868574b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.215.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-215.png",
+      "sha256": "09d6f5eab41b55e72af2efa8195f052a4df6e65457f98065d91615b2af34f39f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.215.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-215.png",
+      "sha256": "fb19a3571d5e5f0c3ffac333772eeddfa41608f604ce4b3176cd8cf829d19d91",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.215.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-215.png",
+      "sha256": "097af79b5bb72fad270a54b9d41c48c604d4bbcc97806441ee91e8f63ae1c91b",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-215.npz",
+        "sha256": "0d52295cd5f82a22895f977750d96483860fb10d82b6aef518025796f6d67ee4"
+      }
+    },
+    {
+      "role": "frames.215.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-215.png",
+      "sha256": "ef898a244915b5cb40bdf2ed2ea3bd5be3679891361ff885e7e7bcd21311d942",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.220.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-220.png",
+      "sha256": "4ac79b2338f0559b4748a16fe3066442869e2aefaca72bc806e30acab9d4df03",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.220.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-220.png",
+      "sha256": "386f61152a3a6d849ee23c4943f6ce96718fc4a0c8e57840757dd2cbf0c59897",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.220.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-220.png",
+      "sha256": "79501dbc51d94e2d0d42b22a2344dc5a4bfc35bc849a498ba615f9cab8f666bb",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-220.npz",
+        "sha256": "622455a92f81c86109f623ac7703786f619b24600d34a823f54d21e3c4f32568"
+      }
+    },
+    {
+      "role": "frames.220.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-220.png",
+      "sha256": "1918af8a505c0db5c2c11c53c82230b7864562a841aa8594ce71827c8cc7a350",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.225.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-225.png",
+      "sha256": "7a683a92ba83f287373bd7f861b0dff477b82f444e1fa8970e0e0103c4eab1ff",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.225.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-225.png",
+      "sha256": "9f3fbd2ffbd2a39ea981d1c89a8159c6a9ff33140f79095f377bfe832c95a099",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.225.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-225.png",
+      "sha256": "e24aa3a0358f581285a98ffb9a2f5acf6f799bec3627b3284c3647437d4ad800",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-225.npz",
+        "sha256": "fbf9b6f6de2525bc1272067ee6e2937d526ea696aa872b3400e99084b28c5ab7"
+      }
+    },
+    {
+      "role": "frames.225.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-225.png",
+      "sha256": "eaa161c750ab9fe18e78f3c53dcaef0aa31b43e8da2d5a78f7bb31a7c13a62ad",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.230.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-230.png",
+      "sha256": "d58d86f601c14c0faea310ef4ecbbfb7dfcb0e9252cb275b519c1c12844f3bb7",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.230.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-230.png",
+      "sha256": "1bf6800888cc4fa5e119c5a065716a6a93bc864ceabf979a859b634bef91ac45",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.230.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-230.png",
+      "sha256": "36af5b9f0919dd987732f8ad1c89c9da61ef5d3a5d36556bb1c81eb1aecc72f7",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-230.npz",
+        "sha256": "0f2f18337dac7dddabde15e5554ff69a2ee3df474fe220cb72ae11d1477a39f3"
+      }
+    },
+    {
+      "role": "frames.230.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-230.png",
+      "sha256": "6085baee3ed04ef7788fd79af25c02eb461ac56920112d3d1ede447a7b45f5ae",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.235.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-235.png",
+      "sha256": "65dcf37e0ae600efc42b8fc593a05dc2cdf01c46cfac3518d3ed9fbb8b360496",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.235.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-235.png",
+      "sha256": "15485aa9747455e7b8785ec0879a0179b7d5196d265f0537871d24ddaf3cbd6e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.235.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-235.png",
+      "sha256": "159ceb62ba9746b75b31dee9c6e9a656252dd0282e4202563c7233f1b815cad6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-235.npz",
+        "sha256": "fdd53cd63e085382c94e75f9e2c63b756bf120011bc13b0e488f8588a75514f2"
+      }
+    },
+    {
+      "role": "frames.235.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-235.png",
+      "sha256": "938d9dee9ce8cb02d4de0ea82511fb5296554797b2d395824bc07024a39b6925",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.240.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-240.png",
+      "sha256": "ea5f45238b0e351396d57524ae1907bebcce92a54afe4ebd4dde5415955c0abf",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.240.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-240.png",
+      "sha256": "a1a16a3c5ad54142b4b624ccaae0597028cdd814373923100b44ee9d7f16663b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.240.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-240.png",
+      "sha256": "d0392f1d5537a162fafb27ca650341ee063cf54b0ba40a6cff2fd158897d3337",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-240.npz",
+        "sha256": "dedafeeeb1277a641145fbbfef636a15f24880f46b29812630e44a69c687d229"
+      }
+    },
+    {
+      "role": "frames.240.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-240.png",
+      "sha256": "5ebfab0a5e8b1fd0b860ea751e7ffe9117bab75580a24a82915b62442ec8b4cb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.245.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-245.png",
+      "sha256": "10a6569a69a3ebf0f28272f0be8112983abd72354908bcaa8838b93bffa4990b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.245.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-245.png",
+      "sha256": "a12968107e64f3757ddaeb277b019a12e30314612ce445c4faa9f54898306b37",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.245.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-245.png",
+      "sha256": "b3798549829a7fec82496ef53e62bae39bc555d04668b1a349d38240ff78ad49",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-245.npz",
+        "sha256": "af50105aa935860afd1f29de99432806054f466ca72750bac10f09ecf8a6f7bc"
+      }
+    },
+    {
+      "role": "frames.245.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-245.png",
+      "sha256": "96b6aae729179d3b6babea2118addc48bca2ba98444a3df1b42382acc8d67e52",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.247.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-247p5.png",
+      "sha256": "c7af170535a9b5ccf0bd366c6bcfc0d991841b66f16ed148eb590f0e9c95d7a2",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.247.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-247p5.png",
+      "sha256": "e54ab37116273d2015d4b25771e69797d2333d8de72c9d01d2eb29257289fcf1",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.247.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-247p5.png",
+      "sha256": "76895604370e409fe577486e9b10a93827c8eb90aa82f16a952fd081a8d9542c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-247p5.npz",
+        "sha256": "e6730b920ffbad1201667e97730d8d7655c6cf709ae0e1edc7694a470926b738"
+      }
+    },
+    {
+      "role": "frames.247.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-247p5.png",
+      "sha256": "28f40a6f80f6c0edb069fc473bfb500ef59c57d5fdf0e755ddc066dec771ae65",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.250.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-250.png",
+      "sha256": "f219fc755b572d64f5784293f4a5633db6ce133f9b3a376e7fb6c2891df72342",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.250.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-250.png",
+      "sha256": "aee051c7e2027dd33a560fce25070d5ab6f47797f8c80244b096fc6f562a4e52",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.250.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-250.png",
+      "sha256": "310fd49ce39f989b23cbfa8d36553bb3c5300b841513e889765be77f58fd6668",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-250.npz",
+        "sha256": "8a5ba51249178fe898b8af7ebcb8b85026c710353a58d61ec04de3f64f6382bf"
+      }
+    },
+    {
+      "role": "frames.250.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-250.png",
+      "sha256": "2cfbc3d850c4c65c03b62608ee512391478e080d879c6063d2b98b3f7b3a97f2",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.255.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-255.png",
+      "sha256": "980edbc7e0f337c8d471ff2d68f9106ad186108a2caf8bcbf915f42b3a9527fa",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.255.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-255.png",
+      "sha256": "5839d09c8bdbfea390f8d88bb2c62cc57cd364eb5e262290bf29f068a7b7bbdb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.255.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-255.png",
+      "sha256": "6ee75ab4d379f5ca38f8e394c3536ba6e4b3355e0fecea3a566ffe780fd4b6a6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-255.npz",
+        "sha256": "dfeaadd57a666288b0bf2edaaaffefe377c9674e6dfd4b6460008bc3ebde9246"
+      }
+    },
+    {
+      "role": "frames.255.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-255.png",
+      "sha256": "12094156543ec0a9977dba77fb62d6adc39b84dff0bea4fb30bedd3f51e82b32",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.260.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-260.png",
+      "sha256": "cc4aaba23d696671f9f0fb34f9404494b1780de57a2d7615addbea752309d21a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.260.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-260.png",
+      "sha256": "46e56c86c53944f8e59630da095c11f3b904f554cfe4840e959b385a887b15b9",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.260.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-260.png",
+      "sha256": "ece9d9ce9e6f0b54d92704110e1b73e33932c3e41b951775afb3c5d8dc16902c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-260.npz",
+        "sha256": "8dddf9b06a08bf60f63fe59da64b5e720cfd81f956fe1088e7c36b52aab23eaf"
+      }
+    },
+    {
+      "role": "frames.260.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-260.png",
+      "sha256": "528ef73481b512d78de9368271c596f06658dc1d10c5b9e449c716ca6b555c5f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.265.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-265.png",
+      "sha256": "72d7b6a27fa7b2124e0c5c63c3c22b117d86fce54ab6e1b8f23eef26f9594fff",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.265.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-265.png",
+      "sha256": "81bfd08b16446e48d3f61c8f87be2d0c32b62ab3ea13d623028468b2191aa021",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.265.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-265.png",
+      "sha256": "8a7a9735f3c09601bbdf55904e460859a9be96693457a741fe9cc736e7f5718e",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-265.npz",
+        "sha256": "11f09267e84308241e5050cc0c2c3fede61f62b14dad3900369b873fc0e7bd41"
+      }
+    },
+    {
+      "role": "frames.265.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-265.png",
+      "sha256": "0e018783d723979f2529aed6c241f94c68eb1284dbbe856b9ea5557710209d81",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.270.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-270.png",
+      "sha256": "0e01c775c170e755a551d85e9cc787ec13cb6da5714e43de4d833e02232bb67f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.270.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-270.png",
+      "sha256": "042c44693a0b874a318aeb706e9ebe1b013b6ab6b911e1b975a6d211048d5fec",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.270.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-270.png",
+      "sha256": "458e8960d252542004690b30cfd54c9985db6db3929546015191a9b3b51fdb9f",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-270.npz",
+        "sha256": "b8de218b649636ef45601e805ad9f836a83eff13b69c61a19a589093e7a8be39"
+      }
+    },
+    {
+      "role": "frames.270.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-270.png",
+      "sha256": "d9f5b5cd7359f2c26cde66bb25baf2f1a84c92cdc8ab09a42041f935bc58bf01",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.275.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-275.png",
+      "sha256": "44b1eba88fb4cfc889783db853188a684b55beb5d367dfa55e4a7f448b99c562",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.275.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-275.png",
+      "sha256": "d57baa11b1b0a441453ae447524873d089f867957b131bfb6351fa1f1e057103",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.275.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-275.png",
+      "sha256": "746b969f7ec0375795783df4b93679fe76024eeaf189f18597a35c1061a68076",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-275.npz",
+        "sha256": "ac35660ac386f4c1d02b548e1bbfdbbe2b6578a849860bfd3892cc5f8d18a807"
+      }
+    },
+    {
+      "role": "frames.275.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-275.png",
+      "sha256": "aef0a7194b0b7394c7f75e4506dc47c760af80c5d922a46d1d6ed9aed97a86ae",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.280.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-280.png",
+      "sha256": "d6fccdee4b9ce833f528f1c083c95eca2c53f27f35f12b8937099ee8f7717945",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.280.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-280.png",
+      "sha256": "c992daf478b127ed002bb18fe324fd41272d19311f1ea4ae94e36e916ce50455",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.280.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-280.png",
+      "sha256": "f84a6d6042430ded74a93ca1d6f0b94d06c932a6a4c87e2e6bef0fc021c58158",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-280.npz",
+        "sha256": "7fdbec88cd9b68081607bc242ccd428dd4de3054c0acc1ae12a23c5db9f790ed"
+      }
+    },
+    {
+      "role": "frames.280.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-280.png",
+      "sha256": "426637cb19c7a56ce5c40f7f9fae50447c1857fa59d1af89c20453fc0c27738f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.285.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-285.png",
+      "sha256": "f94199e67711f4e669930ffdec1e20ed2ffd9748b75f57b6fba6c4a3585801dc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.285.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-285.png",
+      "sha256": "6edd458178d41ee327ea8fc9510d75da7acee4b1c76eb1029e7f0020ad07666f",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.285.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-285.png",
+      "sha256": "1b0d4bc0f846cfc582d562db8f1dacc74e99e5781db1f39a4a01b47550e8f5cf",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-285.npz",
+        "sha256": "c9590fc838d77460c7cc47429225c312425d6714ea951eaf7c2b26e73f07d893"
+      }
+    },
+    {
+      "role": "frames.285.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-285.png",
+      "sha256": "236ac1b24ac7e3c180aba1e4740e62055ed9ff43a202adaa5408bf972825c39b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.290.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-290.png",
+      "sha256": "2d0a40523216d31edc2bb6ba08957db76d63b7ab9af643c59e9caa5f8fe8559c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.290.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-290.png",
+      "sha256": "740911bb0d70dcb84566905b34c011a433d967090ab8fd534e918a07fa9e88cc",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.290.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-290.png",
+      "sha256": "65244fe4c9ccd2e97beb6ae8dd7be9437f17d32791c21422838323adc795f661",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-290.npz",
+        "sha256": "06b4dcd6955885e19fc321118de63aa7e4073eb85b8815051f2464adda4c0c07"
+      }
+    },
+    {
+      "role": "frames.290.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-290.png",
+      "sha256": "154aa39bc74fe9df7fa8d8f8d61bbbaf89f45008d2b7e92fa2852261bddc75c6",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.292.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-292p5.png",
+      "sha256": "7b5c0d73e37fcaa70913c9535a249173b3199a24871bdcb6f8a36565309a7725",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.292.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-292p5.png",
+      "sha256": "1ad291d3865ab34ffc75074c9e25e5ea542bfefb3602d3778cb8d320e05f871e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.292.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-292p5.png",
+      "sha256": "66ea97339f15ba9746175c85b64e29e65f97236c4ad4c556ab1d29d819b5c441",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-292p5.npz",
+        "sha256": "1d0b91996dc7b19ea14479bbc3c61e982e46ce2b3562b9757958c210e7154597"
+      }
+    },
+    {
+      "role": "frames.292.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-292p5.png",
+      "sha256": "8558d133413569c2071f22f93afad2e871c8a586869f6818e1879096b3c0e9d2",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.295.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-295.png",
+      "sha256": "7ba60bc2b85c890759f27f74db05bb79e825eebebfc5c0833c8433126667a500",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.295.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-295.png",
+      "sha256": "5e9987b68142b12ad7d4b3e676a5256ecc4d833bee7a05080f8bb0b61c00cb81",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.295.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-295.png",
+      "sha256": "c20cbfecaf74b44c0abed567cd60bf9c6f111b80022eda6ba62ea56cb4e14a5c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-295.npz",
+        "sha256": "875a83a021d1bb84f2780eed283ddf60f76ceef8a04670e5bbb9553a3ef2016f"
+      }
+    },
+    {
+      "role": "frames.295.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-295.png",
+      "sha256": "c1f4c6ba18e630f21f86c7d6fcef9f138a58690e7d3428036d4f50ba412f0e70",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.300.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-300.png",
+      "sha256": "411799d693488fbcfe048eb726df80e91271dc336e0c0641d04c7f7f1ceb248e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.300.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-300.png",
+      "sha256": "0b1c4cf8837d053e21bf05dacb6810161ffda82f7815499e98e0ce2b9cff2184",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.300.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-300.png",
+      "sha256": "4f7f2c1084d1342bd2038f6f7feb49e54ab59585f775836d98a1a3b984eb703c",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-300.npz",
+        "sha256": "417e323286311809152de14f282c40ee2dc6a3ba6a265e602f76511f75590d80"
+      }
+    },
+    {
+      "role": "frames.300.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-300.png",
+      "sha256": "eca8b9862700ce25de4b4cfbde357dd090bbfd3a4d4baadd0147a563633dab82",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.305.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-305.png",
+      "sha256": "162dc624ca10a4ed440982a9ea1a6701a966c69ad9fa8ba3cb391e62b6c68f17",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.305.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-305.png",
+      "sha256": "39dfa8b82e1515354541abd19c52bfa4390b8dd8fff933c4e23d4985de5d0ac3",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.305.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-305.png",
+      "sha256": "756a46decacc93aca979fbc04648909337ef0676eccb72727bd1527e427489ab",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-305.npz",
+        "sha256": "7be01b27b7c86469ebcdabd27f9f0bb553b6a9a2b04d2c97baa22ed5f0233ad5"
+      }
+    },
+    {
+      "role": "frames.305.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-305.png",
+      "sha256": "accb3f014f2aa524bc25ddaac70507c2be4842cec4a8597232cae585a3096fb0",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.310.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-310.png",
+      "sha256": "dc81599783fc77d834bc8b9d079df98898eef1b29084225840fe2325765ed006",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.310.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-310.png",
+      "sha256": "78440ec0290e39e771fcb0bde28d090178c6a16f9c0399bb1f3aaea823bdfd7e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.310.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-310.png",
+      "sha256": "122fb721dbf32ac0f9237f4d4d7e40b475b63bd7d7505a2cd6f87a0d6055bd53",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-310.npz",
+        "sha256": "b959e656e3b382fadbc8a17e1958927de4ed57e989fc67ce77a62693cebf9fbc"
+      }
+    },
+    {
+      "role": "frames.310.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-310.png",
+      "sha256": "d9774d21e8656f8047f18f1acf4c8758ba78dd8918c3a77f8ff9b24dd617023a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.315.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-315.png",
+      "sha256": "6c8fd3940c59667fbc5fb59bc468290b08f9b47bbcfe17d6a40470dbb5bef60a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.315.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-315.png",
+      "sha256": "94adfef33f7a9720995602351126c11c5c256c0f185a6dbb255951df77c04974",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.315.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-315.png",
+      "sha256": "8a60c65d1ceaeee4b40168d7bd40adb3046f2de820ae32088f58874d3244b026",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-315.npz",
+        "sha256": "e339c9b85e703e3b2bd387ee632783552c5de93b8e886cf635cf1afe71c1d06c"
+      }
+    },
+    {
+      "role": "frames.315.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-315.png",
+      "sha256": "ff244aecc8520df0bb90493e13c1eba45318804aeb842c769ee5bece583863d5",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.320.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-320.png",
+      "sha256": "f5ef8475978d18b8b9fcf44cdef8d0164b631ea0aa09ba6d351499fc6ea306f4",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.320.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-320.png",
+      "sha256": "ed301b1e7e961445eeb35d6b60e2a746587ddfd33da272ccd25a06a4230e3eda",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.320.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-320.png",
+      "sha256": "5a23bb13e5a9b20238146939329db751f0bec92b58bdf4114f24cccb6c979499",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-320.npz",
+        "sha256": "0c6b5e303c6207f6aec482eb2595bb2f9abba11139bb1f871dee976d5541383f"
+      }
+    },
+    {
+      "role": "frames.320.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-320.png",
+      "sha256": "248a4a8bdfe68058c2461424b94fecb825f2853f3b21c46d1c3ec655cb5d53cf",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.325.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-325.png",
+      "sha256": "38b3db9304c11ad93cdd2111e32dec4871a6dc6c1e74d99fa0bb49d689b3dbeb",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.325.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-325.png",
+      "sha256": "8581412b5516aad629c89142a887290376fac5f4c38bf8659f20db124b5d3b93",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.325.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-325.png",
+      "sha256": "65ce118e93e5517ee83de0372028a14508f20ac683305a99166dc290f03e11bc",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-325.npz",
+        "sha256": "c087e1225e634341ce684d2e166fa3c797730ce50128d28547c71d1957c31eb9"
+      }
+    },
+    {
+      "role": "frames.325.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-325.png",
+      "sha256": "a1ada870c7f5260a8706ebc377ef7074c1d99f5f9483dcf7c4917759087eae76",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.330.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-330.png",
+      "sha256": "26f1232815061f05ca94f64d652deb1db0f0b726fd5dfd1c9756439d31e04a57",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.330.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-330.png",
+      "sha256": "c7afa2ff825193ce91e1bdbccadfe185e2c13f971155edf1f40ae3be84e714f4",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.330.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-330.png",
+      "sha256": "3c53654c784a1c8f7d1e32ec5ed185ff4fd442c30498983eea5fc5d60c6ee8e6",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-330.npz",
+        "sha256": "11a31156e5816927fbfaf198dec00fe86560527acb15ddece12af2c2c080f612"
+      }
+    },
+    {
+      "role": "frames.330.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-330.png",
+      "sha256": "d7ed46d010f50e1738e16b70d8c1b89ceaf3edefa79868e7f164c7dd39b0f66e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.335.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-335.png",
+      "sha256": "cc5149ddff30c1015387e1393ab6914962e8db2456d3b59ca44759b2cbc8069a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.335.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-335.png",
+      "sha256": "089a65ff27052137972dabefc49ceb1eaf78d1fe40a935387c9e91e7db427099",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.335.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-335.png",
+      "sha256": "e3e0f8d5214481c504c755d40ec2800897fec30e28623a6f9b53c0ea6a8dde45",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-335.npz",
+        "sha256": "738f8d3f6d22671cf7e7067c4a06245cc1eda97a40a1d0048fc49bec2a8b5529"
+      }
+    },
+    {
+      "role": "frames.335.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-335.png",
+      "sha256": "08f77f0cbaae2c2d614baa903633c15d3deb49344026da5c210420fdf2ac20ba",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.337.5.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-337p5.png",
+      "sha256": "646522c3ce30a3d657a36c6482c0a7db63cbef69c7cabeb400e4dd185fc7af7e",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.337.5.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-337p5.png",
+      "sha256": "82fbd99087233a6baa6dabdfaf64751b22650cffb9372c1ae61a80cacc147e94",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.337.5.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-337p5.png",
+      "sha256": "577d51429b009a53ce5d4753f38ff509fd67a19ec824c81edc9ffa522a92ac97",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-337p5.npz",
+        "sha256": "252e1b078bb0b46c112cc2eb504501d160a05975d09557054078c1b6650d0c7a"
+      }
+    },
+    {
+      "role": "frames.337.5.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-337p5.png",
+      "sha256": "aa137465a142221272c781209ba237e13ffc90aea5a69a5f4c31972f6e7bb80c",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.340.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-340.png",
+      "sha256": "27e9b5d163baa1d1be5a761bc55ffa073472e0463d0effffe39ad21b5ea268ac",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.340.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-340.png",
+      "sha256": "2dc2ec1701d188e72a08362f46bf8d6bcf2a0288c4b0d8e57e7e42ca4c067f84",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.340.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-340.png",
+      "sha256": "cec1bf5e1a3d8c485a5356c63542fc0e46ffb89745d44123161f08efd388bc8f",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-340.npz",
+        "sha256": "70f57c4cec40ee56ff1400e6e8a87ee5e9f085343b7720370b147027bf1b9262"
+      }
+    },
+    {
+      "role": "frames.340.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-340.png",
+      "sha256": "638f149db9cb36bc5fe7e382e92451a269084aa30c69dc77f761156e4eb60033",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.345.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-345.png",
+      "sha256": "bcae3d9995e224c8c042526ae37f63b128bed78a3fc242a3624053cb6d485a37",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.345.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-345.png",
+      "sha256": "4100d6eb1d557e7b6e6ebe22c40cf1a235d8beedfe765996465b003a190297a5",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.345.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-345.png",
+      "sha256": "576d94fa56b4f5c1bdc86b99fd23d242fe62a0577682c54308d48ba577b44243",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-345.npz",
+        "sha256": "092e0163daa7b0db98423406ce60136a67aae2b8f1c09584e4a6a67eef256fd8"
+      }
+    },
+    {
+      "role": "frames.345.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-345.png",
+      "sha256": "86f4f2ec613c2436bce8fb2f16ca0d45fe95d48c754b5aaaead0881443d19802",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.350.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-350.png",
+      "sha256": "8fbeb82e2bc0b48d20fd3bedcb5dfd5c5c7aab2ed30ff2ee2862abb09f845bec",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.350.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-350.png",
+      "sha256": "a3e4d9ef845fb68597ea7531c63cd3ccf96e7f9706c2a4d639162709ed753b68",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.350.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-350.png",
+      "sha256": "d2a316054d128834662e207c946b241d0e350c21d0c85e097d44f6ab39bbef94",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-350.npz",
+        "sha256": "51187c0288c510a4353a2729b7fcc863f8d5ee2c985abe45df6e88b6d16c547f"
+      }
+    },
+    {
+      "role": "frames.350.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-350.png",
+      "sha256": "e781dd736ccef9d24739cfc6354def399fd3e61974f30af41db3235ff1ce6518",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.355.naive",
+      "path": "hd-2d/character-lab/work/material-nn-shader/projection-paint-001/run-001/baked-355.png",
+      "sha256": "3756327f05bee7bbbe55b3a6b43c07440a23375c03fc984c1403519414b8aac6",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.355.baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-355.png",
+      "sha256": "3443babe2bd01768b2b7a1639da266a785f469f57c9cbc6797f2e8197578e7db",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "frames.355.white",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/white-355.png",
+      "sha256": "f88a8c6cdc3e0a0c402b85d7efc8562abea920484ffb7a796ac8704dd8991770",
+      "thumbnail_limit": null,
+      "matte_features": {
+        "path": ".local/artifacts/material-object-paint-001/field-projection-orbit-001/features-355.npz",
+        "sha256": "e4c9b26a1acfd31a1e158dda5f22a461adc8d4e99507bb0a185a06d8c5f17fe6"
+      }
+    },
+    {
+      "role": "frames.355.coverage",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/coverage-355.png",
+      "sha256": "5f7740c9919a4377f7d6ae1b63504fa3c202c078e2196d22ecb1954914595d20",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "static.anchor-raw",
+      "path": "hd-2d/character-lab/work/material-nn-shader/object-paint-001/field-orbit-001/raw-045.png",
+      "sha256": "9b017f94339fcd52de73f4a63ea7369af231d6e3e9c72838e74ec59785a14392",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "static.ai-source",
+      "path": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1-native.png",
+      "sha256": "db57bbe993c1e4a20b56a24dc2bbede29a742454b6ac8dfd69e1c2a616464e7e",
+      "thumbnail_limit": 384,
+      "matte_features": null
+    },
+    {
+      "role": "static.anchor-goal",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/anchor-goal-045.png",
+      "sha256": "25eab2fbc77dc59a1aa175d8b2c854e3dce4d5c16e495c1824e6e13d613a220a",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "static.anchor-baked",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/baked-045.png",
+      "sha256": "05f7f433b51da925d142bb9d7023ed1645b7331f8acefe63170a1327fc261d1b",
+      "thumbnail_limit": null,
+      "matte_features": null
+    },
+    {
+      "role": "static.source-hair",
+      "path": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1.png",
+      "sha256": "d4b3929b33543b4ba98b91476406ec746c7a798cd3549837ad20c9094e3333b7",
+      "thumbnail_limit": 320,
+      "matte_features": null
+    },
+    {
+      "role": "static.atlas-hair",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/atlas-hair.png",
+      "sha256": "784df27d32ad543126b10eafdc6b06c95b4140f0b218854643ee28ee2416ba94",
+      "thumbnail_limit": 512,
+      "matte_features": null
+    },
+    {
+      "role": "static.source-cape",
+      "path": "hd-2d/character-lab/work/nn-render/cycle-002/teacher/teacher-090.png",
+      "sha256": "72cf3865c2d13d927182be6b6dda82b43b396805a4f02fa8b8e8a14446dd23aa",
+      "thumbnail_limit": 320,
+      "matte_features": null
+    },
+    {
+      "role": "static.atlas-cape",
+      "path": "hd-2d/character-lab/work/material-nn-shader/ai-projection-001/orbit-001/atlas-cape.png",
+      "sha256": "35a1a9f241eb0468ac63f605c13efaf75557382b0562fea220613e9b7d4d48e6",
+      "thumbnail_limit": 512,
+      "matte_features": null
+    }
+  ]
+}

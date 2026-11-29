@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "project": "material-nn-shader",
+  "latest_demo": "ai-projection-001/index.html",
+  "art_decision": "User approved current AI projection appearance and adopted this route; approval recorded separately from immutable technical/art reviews.",
+  "technical_delivery": "One generated source painting;2048 inverse-baked atlases;80cached-coordinate views; offline previous/current comparison and portable material data.",
+  "user_feedback": [
+    "No character contour/outline",
+    "Material-dependent shading does not seem to help this hero",
+    "Unwanted glow around waist",
+    "Output is not approaching target artwork"
+  ],
+  "review": "review-001/index.html",
+  "training_active": false,
+  "old_automatic_loop": "stopped; do not resume automatically",
+  "verified_findings": [
+    {
+      "file": "hd-2d/character-lab/tools/material-nn-shader/train.py",
+      "issue": "Broad material luminance standard deviation target, including a fixed lower bound, rewards value variation without requiring correct highlight/shadow placement. Unnatural waist glow can satisfy it."
+    },
+    {
+      "file": "hd-2d/character-lab/tools/material-nn-shader/train.py",
+      "issue": "Reference supervision is primarily interior material crops and feature/statistical comparisons; no whole-character target contour/ink objective is established. Renderer retains the source alpha."
+    },
+    {
+      "issue": "Material classification accuracy and degradation-detector accuracy are not evidence of closer painting style."
+    }
+  ],
+  "direction": {
+    "primary": "AI-authored form-aware projection paint from exact model views + original art references, baked to fixed surface textures; dynamic illustrated lighting/highlights and exterior outlines separate.",
+    "materials": "Object-fixed base colour, material labels, tuft/fold direction and fine normal variation; runtime illustrated light/view response kept separate.",
+    "teacher_construction": "Current run uses four existing admitted cardinal teacher/mask pairs; front is S0-v2. These are bounded style supervision, not calibrated 3D ground truth.",
+    "benchmark": "Compare against the previously accepted minimum R4 frontal fit and actual target side by side; do not treat arbitrary extra contrast as progress.",
+    "later_goal": "Generalize the target painting language to unseen GS views after the full-character transformation is demonstrated.",
+    "latest_user_steering": "styleblit-001/next-direction-pattern-lighting.json",
+    "current_experiment_limit": "Shape-aware AI-authored source paint for45, static tone baked on approximate/overlapping canonicalUV. Edge gaps and unknown backs remain; lighting/GPU integration deferred.",
+    "user_approved_run": "ai-projection-001",
+    "adoption_record": "ai-paint-adoption-001/adoption.json",
+    "next_priority": "Remove isolated noise/white holes/seam defects while preserving accepted strokes; then complete other views and verify temporal stability/runtime performance."
+  },
+  "acceptance": [
+    "Preserve user-approved form-aware hair/cape painting in ai-projection-001.",
+    "Keep silhouette and non-target materials tied to original geometry/material fields.",
+    "Remove noise/holes without smearing accepted strokes.",
+    "Validate incremental full-view painting and animated temporal stability.",
+    "Measure runtime GPU implementation before claiming shipping readiness."
+  ],
+  "preservation": "demo-001 and historical experiment receipts remain unchanged; record human rejection separately.",
+  "active_work": {
+    "run": "ai-paint-adoption-001",
+    "phase": "complete_user_approved_snapshot",
+    "old_autonomous_loop": "stopped"
+  },
+  "operation_active": false,
+  "previous_demo": {
+    "path": "demo-001/index.html",
+    "art_decision": "rejected_by_user",
+    "review": "review-001/index.html"
+  },
+  "previous_target_fit": {
+    "run": "target-fit-001",
+    "requested_by_user": "R4やS0教師に近づけて",
+    "phase": "complete: limited R4/S0 recovery demo, native art review and offline artifact/control checks passed",
+    "baseline": "R4 learned8-500, exact saved checkpoint",
+    "targets": "Four existing admitted paired cardinal teachers; front is S0-v2",
+    "gates": [
+      "Exact or <=1LSB R4 replay before fitting",
+      "Candidate compared visually next to S0 and R4",
+      "Same masks/regions for candidate and baseline numerical comparison",
+      "No contrast-only success or material-classification proxy for art quality"
+    ],
+    "method": "Freeze 3D geometry/descriptors, cache projected features once, CPU fine-tune shared image CNN against actual target RGB/edges",
+    "old_automatic_loop": "remains stopped",
+    "replay": {
+      "front_max_difference_8bit": 0,
+      "front_sha256": "b368e8551b9fa2a494ca35ce49e3c0dd6dc7df9bb29fb510644023cc4fdc2606",
+      "cache_angles": 8,
+      "geometry_unchanged": true
+    },
+    "evaluation": "Native256 teacher/R4/new comparison; training resize alone is not evidence of improvement.",
+    "native_tiles": {
+      "center": 80,
+      "halo": 7,
+      "resolution": "native256; no image resizing",
+      "equivalence": "initial R4 center output matches full frame within 1e-6",
+      "limitation": "training support-mask dilation uses tile width (5px); whole-frame evaluation uses unchanged admitted masks"
+    },
+    "selected": "attempt-005-native-tile/run/checkpoint.pt",
+    "completed_steps": 300,
+    "report": "target-fit-001/report.json",
+    "comparison": "target-fit-001/index.html",
+    "metrics": {
+      "baseline_r4": {
+        "0": {
+          "valid_foreground_l1": 0.013817055150866508,
+          "full_valid_l1": 0.007061086595058441,
+          "target_edge_l1": 0.03530910611152649
+        },
+        "90": {
+          "valid_foreground_l1": 0.012477010488510132,
+          "full_valid_l1": 0.005416988395154476,
+          "target_edge_l1": 0.030621720477938652
+        },
+        "180": {
+          "valid_foreground_l1": 0.008306117728352547,
+          "full_valid_l1": 0.005259654950350523,
+          "target_edge_l1": 0.018780816346406937
+        },
+        "270": {
+          "valid_foreground_l1": 0.012215073220431805,
+          "full_valid_l1": 0.005360409151762724,
+          "target_edge_l1": 0.03025844320654869
+        }
+      },
+      "candidate": {
+        "0": {
+          "valid_foreground_l1": 0.013211721554398537,
+          "full_valid_l1": 0.006907025817781687,
+          "target_edge_l1": 0.03426770120859146
+        },
+        "90": {
+          "valid_foreground_l1": 0.012309595011174679,
+          "full_valid_l1": 0.005433504469692707,
+          "target_edge_l1": 0.030252419412136078
+        },
+        "180": {
+          "valid_foreground_l1": 0.008114646188914776,
+          "full_valid_l1": 0.005247640423476696,
+          "target_edge_l1": 0.018627217039465904
+        },
+        "270": {
+          "valid_foreground_l1": 0.01211334578692913,
+          "full_valid_l1": 0.005389489699155092,
+          "target_edge_l1": 0.02995269186794758
+        }
+      }
+    },
+    "parent_visual_review": {
+      "scope": "Native front face/hair and waist crops plus all eight view contact images; self-review",
+      "front": "R4 hair, clothing planes and contours preserved, slight movement toward S0, no old artificial waist glow observed",
+      "diagonals": "Serious inherited R4 break-up remains at 45/135/225/315; not accepted as general unseen-view rendering",
+      "decision": "Use this as the new limited R4/S0 recovery demo; not an all-view shader completion claim"
+    },
+    "verification": {
+      "cache_front_r4_replay": "byte-identical saved R4",
+      "cpu_initial_r4_replay": "within 1/255 at native256",
+      "checkpoint_reload_equal": true,
+      "input_perturbation": {
+        "channel": "learned_descriptor_0/input_channel_7",
+        "delta": 0.02,
+        "mean_abs_output": 0.0005378908826969564,
+        "max_abs_output": 0.015262961387634277
+      },
+      "independent_read_only_backend_audit": "passed artifact hashes/dimensions/bindings; did not execute model",
+      "browser_visual_qa": "CUA browser availability check timed out; rendered NN PNGs reviewed directly",
+      "offline_page_checks": {
+        "package_hashes_matched": 9,
+        "view_switches_verified": 8,
+        "teacher_views": 4,
+        "zoom_cards": 8,
+        "external_network_urls": 0,
+        "scope": "Node controller execution with DOM stubs plus source/artifact audit; actual browser layout unverified"
+      }
+    },
+    "limits": [
+      "Four admitted teacher views only; no diagonal teacher metrics.",
+      "Foreground and edge L1 improve in all four cardinal views; full-valid L1 slightly worsens at 90/270 degrees.",
+      "Tile-training support dilation used a 5px kernel, rather than full-frame intended 13px.",
+      "Precomputed real checkpoint outputs; no live browser inference claim."
+    ],
+    "backup": "registered successfully; backup status pending; historical loop remains stopped"
+  },
+  "user_feedback_context": "The user_feedback above describes rejected demo-001, not this new prototype.",
+  "best_frontal_detail_reference": "target-fit-001/index.html",
+  "previous_two_pass": {
+    "run": "two-pass-001",
+    "demo": "two-pass-001/index.html",
+    "result": "Separate contour works; user finds painting barely effective; coarse paint lacks teacher hair highlights"
+  },
+  "previous_hair_light": {
+    "run": "hair-light-001",
+    "demo": "hair-light-001/index.html",
+    "result": "N+V paired orientation head improved meanR4hairfit .024617→.023439; finehairstrands/highlights stillfarbelowR4. Approxnormal/proxy limitations and negativeSH/band controls retained.",
+    "scope": "Newseparatedshader, not originalR4+NV causaltest",
+    "backup": "complete; verified by backup:experiments status"
+  },
+  "historical_findings_context": "verified_findings refers to rejected demo-001 and its original train.py, not the completed context-nv run.",
+  "previous_context_nv": {
+    "run": "context-nv-001",
+    "phase": "complete; files frozen; backup registered",
+    "spec": ".local/repos/docs/material-context-nv-001/spec.json",
+    "user_steering": "Painting may use neighboring context; combineCNN detail with explicitnormal/view directions",
+    "baseline": "OriginalR4 RenderCNN and original frozenlearned8 sidecar",
+    "method": "Zero-initgeometryadapter intoR4 firstfeaturelayer; actualN/V/NdotV/Ncamera availability andsharedhairflag; matchedcontinuationcontrol",
+    "training_views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "inference_views": 16,
+    "old_automatic_loop": "remains stopped",
+    "acceptance": "Recover R4known-view detail floor before evaluating untrained-angle behaviour; no teacherGT at12untrainedangles",
+    "ownership": "Sol onlycontext_nv source/newrun; oldhair_light isfrozen; parentSTATUS/spec/backup",
+    "replay_gate": {
+      "all16_within_1lsb": true,
+      "both_zero_init_arms_float_equal_original": true,
+      "geometry_unchanged": true
+    },
+    "input_revision": {
+      "from": "preflight-002",
+      "finding": "Parent native contact inspection found strong high-frequency checker/moire in body normal and NdotV maps, even when availability=1",
+      "action": "preflight-003 reuses exact16 cachedR4 inputs; smooth alpha-normalized world positions before normal differencing, preserve hair proxy, reject unreliable edge neighborhoods. Teacher RGB and original49 inputs unchanged. No training had started."
+    },
+    "approved_preflight": "context-nv-001/preflight-003",
+    "input_quality": "Body normal-adjacency roughness reduced~79%; hairproxy and originalR4 caches unchanged; teachers notblurred",
+    "sampling_correction": "Ensure every cardinal sees both head and body; same initialized models, input maps, objective, optimizer rates and300updates. No tuning search.",
+    "schedule": "Each cardinal75updates, head38/body37 acrossallorigins at300plannedsteps",
+    "completed_steps": 300,
+    "means": {
+      "original_r4": {
+        "valid_foreground_l1": 0.01170381368137896,
+        "full_valid_l1": 0.005774534656666219,
+        "target_edge_l1": 0.02874252200126648
+      },
+      "matched_control": {
+        "valid_foreground_l1": 0.012341134250164032,
+        "full_valid_l1": 0.005914535257034004,
+        "target_edge_l1": 0.028567928820848465
+      },
+      "conditioned_nv": {
+        "valid_foreground_l1": 0.013607440749183297,
+        "full_valid_l1": 0.006207934929989278,
+        "target_edge_l1": 0.029141527600586414
+      }
+    },
+    "decision": "NV conditioned CNN did not improve over matched continuation; severe inherited off-angle fragmentation remains",
+    "latest_demo": "context-nv-001/index.html",
+    "verification": {
+      "backend_tests": 14,
+      "viewer_checks": 198,
+      "scope": "ActualinlineDOM/timer withstubs and132assetbindings; browserlayout unverified",
+      "parent_visual": "all16actualviews andnativehaircardinal",
+      "independent_audit": "Separate read-only artifact/sourcehash/schedule/metricreaggregation passed; noindependentNNexecution"
+    },
+    "limitations": [
+      "Onlyfourgeneratedcardinalteachers; noGTat12untrainedangles",
+      "Approximatecamera-facingbodynormals/ellipsoidhairnormal, notphysicalnormalGT",
+      "Combined11orientation/availabilityfields test; samehairflag; notisolatedN/Vcausaltest",
+      "Original15pxCNNcontextunchanged; doesnotrejectwidercontextmodels"
+    ],
+    "backup": "Complete; verified by backup:experiments status"
+  },
+  "latest_user_feedback": {
+    "date": "2026-11-29",
+    "run": "projection-paint-001",
+    "feedback": "Generic projected pattern ignores real hair form; AI should generate a camera-specific source painting using silhouette/model/original art."
+  },
+  "research_review": {
+    "state": "research_only_no_training",
+    "record": ".local/repos/docs/material-shader-rethink-2026-11-29/research.json",
+    "proposed_direction": "Separate high-quality exemplar/feature-guided style transfer from later shader deployment or distillation. Prove one visibly successful untrained-angle image first.",
+    "not_implemented": true
+  },
+  "previous_context_sweep": {
+    "run": "context-sweep-001",
+    "phase": "complete; files frozen; backup registered",
+    "spec": ".local/repos/docs/material-context-sweep-001/spec.json",
+    "arms": [
+      "local-noNV",
+      "local-NV",
+      "wide-noNV",
+      "wide-NV"
+    ],
+    "method": "FrozenR4 plus zero-initializednativeRGBcorrection; optionallyfullheadcoarsecontext andgeometryspatialaffinefeatures",
+    "training_views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "inference_views": 16,
+    "budget": "max400completedfour-armsteps/max600strainingwallafterpairedcompletion",
+    "old_automatic_loop": "remainsstopped",
+    "art_acceptance": "PreserveoriginalR4knownviewdetail; checkactualuntrainedangles independently; noclaimfromlossalone",
+    "limits": "Widearchitectureaddsparameters; practicalcomparison,notpurecausalRFablation",
+    "four_arm_means": {
+      "r4": {
+        "fg_l1": 0.01170381368137896,
+        "hair_l1": 0.009666624013334513,
+        "edge_l1": 0.02874252200126648
+      },
+      "local-noNV": {
+        "fg_l1": 0.011563445907086134,
+        "hair_l1": 0.009525912813842297,
+        "edge_l1": 0.02873208560049534
+      },
+      "local-NV": {
+        "fg_l1": 0.011545672547072172,
+        "hair_l1": 0.009519488550722599,
+        "edge_l1": 0.028729002457112074
+      },
+      "wide-noNV": {
+        "fg_l1": 0.011555112432688475,
+        "hair_l1": 0.00952586205676198,
+        "edge_l1": 0.028731404803693295
+      },
+      "wide-NV": {
+        "fg_l1": 0.011551598785445094,
+        "hair_l1": 0.009522604988887906,
+        "edge_l1": 0.0287296986207366
+      }
+    },
+    "four_arm_decision": "Keep original2x2 bounded result; one direct Raw+geometry follow-up to test removing inherited R4 output.",
+    "direct_result": {
+      "type": "Parent self-review of actual native PNGs",
+      "viewed": [
+        "direct-002/contact-hair-cardinal.png",
+        "direct-002/contact-8views.png"
+      ],
+      "decision": "Not adopted. Direct painter does not meet R4 detail floor despite smoother untrained views.",
+      "known_views": "Broad soft illumination appears, but individual hair tufts/highlights and cape folds remain absent or soft; original R4 face/clothing detail superior.",
+      "untrained_diagonals": "No inherited severe R4 particle breakup observed, but output remains coarse; not a complete warm illustrated renderer.",
+      "metric_means": {
+        "raw": {
+          "fg_l1": 0.05701557919383049,
+          "hair_l1": 0.039170313626527786,
+          "edge_l1": 0.059419001918286085
+        },
+        "r4": {
+          "fg_l1": 0.011587158543989062,
+          "hair_l1": 0.009543500142171979,
+          "edge_l1": 0.028714039362967014
+        },
+        "direct": {
+          "fg_l1": 0.03625681856647134,
+          "hair_l1": 0.025135607458651066,
+          "edge_l1": 0.054075706750154495
+        }
+      },
+      "training": {
+        "updates": 5274,
+        "wall_seconds": 300.0160921670031,
+        "stopped_by": "300s wall cap, not convergence criterion"
+      },
+      "limits": [
+        "Model/data/initialization differ from 4-arm matched sweep; no single-factor causal claim",
+        "Direct report R4 metric uses rounded saved PNG; 4-arm baseline uses model float RGB",
+        "Only4 teacher views;12 untrained angles no GT",
+        "Learning trajectory still improving; bounded result is not proof of architectural impossibility"
+      ],
+      "further_training": "Stopped; no more training in this task",
+      "all16review": "pending parent contact1/2 inspection"
+    },
+    "latest_demo": "context-sweep-001/index.html",
+    "direct_training": {
+      "short_updates": 1200,
+      "extended_updates": 5274,
+      "extended_seconds": 300.0160921670031,
+      "limit": "300s wall cap; convergence not established",
+      "trajectory_first1200": "all26tensors exact"
+    },
+    "decision": "None of five candidates adopted: R4 corrections retain novel-angle fragmentation; direct wider painter has coarse soft shading below R4 detail floor.",
+    "verification": {
+      "status": "complete_not_art_adopted",
+      "models": "4 matched R4 residual candidates plus1 direct architecture, with short1200 and extended5274 learning trajectories preserved",
+      "backend_tests": {
+        "four_arm": 6,
+        "direct": 5,
+        "result": "pass"
+      },
+      "trajectory": "All26modeltensors exact at1200 between short and extended direct run",
+      "viewer_tests": "Actual inline JS under DOM/timer stubs:16angles×5choices, teacher visibility, manual7→play8→stop; passed",
+      "asset_audit": "148embeddedPNG bytes equal their correctly named source files and hashes; all256x256; viewer/source snapshots match",
+      "parent_art_review": "All16×5actualoutputs plus nativecardinalhair inspected; no art adoption",
+      "browser_visual_qa": "Not verified; CUA was unavailable in this session",
+      "viewer_sha256": "69bd8ce0409e16ada9bba93ccaae225d3eb76118e471f8d40aaeb2c6f2b4383e",
+      "viewer_bytes": 6107110,
+      "large_files_ge10MiB": [],
+      "loop": "Historical autonomous loop remains stopped; no further training in this task"
+    },
+    "backup": "Registered and verified pending by backup:experiments status"
+  },
+  "completed_styleblit": {
+    "demo": "styleblit-001/index.html",
+    "handoff": "styleblit-001/handoff.json",
+    "art_review": "styleblit-001/parent-all16-review.json",
+    "page_sha256": "67b81f6fcd23e6a1f6374542d10aa8efc7345330f9a141ec53d327a0d119c4bd",
+    "result": "Hair highlights and curved paint visible across16views; cape especiallyback mottled/fragmented; chunk superiority over nearestnormal notestablished. No completeartadoption.",
+    "verification": {
+      "core_tests": "pass; main runs synthetic gates beforeeveryactualangle",
+      "saved_assignments": "41 outputs pass exactsourceRGB/material/outside-mask/PNG gates",
+      "actual_inline_js": "node package_viewer_v2.test.mjs pass;16angles, current-angle zooms, play/stop, RGBA outline, R4 unchanged, sphere sourceinspector/XY, coordinateclamp, initial/pending/stale asyncrender+inspector races",
+      "asset_bindings": "145 embeddedPNG bytes match correctly named original files",
+      "45_replay": "exactsamePNG hash in followup andall16",
+      "build": "pass",
+      "typecheck": "pass",
+      "npm_test": "41/42 sandbox; localhost EPERM only; native serve2/2 pass",
+      "browser": "NativeChrome: offline45 images loaded and corrected-v2 zoom/control AX observed. Full final-layout/mobile visual QA not completed because shared browser focus/content changed during final check; no browser-wide settings changed. Actual inline behavior and asset binding validated separately.",
+      "large_files_ge10MiB": []
+    },
+    "backup": {
+      "state": "registered_pending",
+      "verified_by": "npm run backup:experiments -- status",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/styleblit-001",
+        ".local/artifacts/material-styleblit-001"
+      ],
+      "note": "Both registry entries pending; no claim of completed external copy. Enqueue CLI printed queued then exit1 (known existing CLI behavior); status verified registration."
+    }
+  },
+  "previous_styleblit_work": {
+    "run": "styleblit-001",
+    "phase": "complete_bounded_styleblit_experiment",
+    "spec": ".local/repos/docs/material-styleblit-001/spec.json",
+    "source_views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "initial_target": 45,
+    "method": "StyleBlit Algorithm1 guided coherent chunk transfer; no neural training",
+    "scope": "Hair and redcloth interiors; fixed existing outline pass",
+    "budget": "Four preregistered frame/threshold variants plus per-pixel controls; one actualimage review before all16",
+    "acceptance": "Human-visible faithful paint/highlights/detail transfer, valid source-pixel provenance; diagnostics not artadoption",
+    "old_automatic_loop": "remains stopped",
+    "first_art_review": "styleblit-001/parent-first45-review.json",
+    "selected": "sphere-t16 + sphere pixel-camera control",
+    "status": "complete",
+    "training_active": false,
+    "next_architecture": "Design recorded only in styleblit-001/next-direction-pattern-lighting.json",
+    "handoff": "styleblit-001/handoff.json"
+  },
+  "completed_object_paint": {
+    "demo": "object-paint-001/index.html",
+    "handoff": "object-paint-001/handoff.json",
+    "art_review": "object-paint-001/parent-dense-orbit-review.json",
+    "page_sha256": "884baf7d1a4f02aa64554f34e5ed510ea318eca20deb0ed3f512337365769b88",
+    "views": 80,
+    "orbit_frames": 72,
+    "material_package": ".local/artifacts/material-object-paint-001/material-package-001/material.json",
+    "lighting": "deferred",
+    "backup": {
+      "state": "registered_pending",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/object-paint-001",
+        ".local/artifacts/material-object-paint-001"
+      ],
+      "verified_by": "npm run backup:experiments -- status",
+      "observed": "complete=147 pending=2; both object-paint entries pending",
+      "note": "Enqueue printed queued then exit1; actual registry status verified. External copy completion not claimed."
+    }
+  },
+  "completed_projection_paint": {
+    "demo": "projection-paint-001/index.html",
+    "handoff": "projection-paint-001/handoff.json",
+    "selected": "projection-paint-001/run-001/report.json",
+    "page_sha256": "0dd64ad3cc1a3efe4c5b2225e15018421f06ae10fb8be2de4b024e4d1db4793c",
+    "art_review": "projection-paint-001/parent-art-review.json",
+    "coverage_pixels": "4285/4514 source interior pixels",
+    "covered_mae": {
+      "naive": 0.02700040489435196,
+      "baked": 0.010442652739584446
+    },
+    "all_interior_mae": {
+      "naive": 0.02676885947585106,
+      "baked": 0.02762402407824993
+    },
+    "material_package": ".local/artifacts/material-projection-paint-001/material-package-001/material.json",
+    "backup": {
+      "state": "registered_pending",
+      "verified_by": "npm run backup:experiments -- status",
+      "observed": "complete=150 pending=2; both projection-paint directories pending",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/projection-paint-001",
+        ".local/artifacts/material-projection-paint-001"
+      ],
+      "note": "Enqueue reports queued then exit1; actual registry status confirmed. No claim of completed external backup."
+    },
+    "user_feedback": "Rejected generic-pattern art direction: marks ignore hair shape. Historical artifacts unchanged."
+  },
+  "completed_ai_projection": {
+    "demo": "ai-projection-001/index.html",
+    "handoff": "ai-projection-001/handoff.json",
+    "art_review": "ai-projection-001/parent-art-review.json",
+    "page_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10",
+    "source_image": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1.png",
+    "source_prompt": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1.prompt.txt",
+    "material_package": ".local/artifacts/material-ai-projection-001/material-package-001/material.json",
+    "views": 80,
+    "status": "partial_one_view_art_candidate_parent_self_review",
+    "backup": {
+      "state": "registered_pending",
+      "verified_by": "npm run backup:experiments -- status",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/ai-projection-001",
+        ".local/artifacts/material-ai-projection-001"
+      ],
+      "observed": "complete=150 pending=4; both ai-projection entries present as pending",
+      "note": "Known enqueue CLI prints queued then exit1; actual registry status verified. External-copy completion not claimed."
+    },
+    "user_approval": {
+      "date": "2026-11-29",
+      "status": "approved_visual_result_and_direction",
+      "record": "ai-paint-adoption-001/adoption.json",
+      "approved_page_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10"
+    },
+    "committed_material_package": "ai-paint-adoption-001/material/material.json"
+  },
+  "previous_nn_acceptance": [
+    "Actual target artwork visible next to input and prediction",
+    "Contours and internal value placement approach the target, not merely greater variance",
+    "No unexplained waist/skin/cloth bright spots",
+    "A new model must meet the accepted R4 frontal art floor before being called progress",
+    "No unsupervised RGB/edge metric masquerades as dense cross-view ground truth"
+  ]
+}

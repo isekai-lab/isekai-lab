@@ -1,0 +1,96 @@
+{
+  "stage": "single-view shape-aware AI-authored fixed surface paint; partial art candidate",
+  "source_geometry": {
+    "path": "source-geometry.ply",
+    "sha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a"
+  },
+  "point_attributes": {
+    "path": "point-attributes.npz",
+    "sha256": "474eb570651c94ad0039025655f75bf425238cf6af4bf8cc3d942bad2dba7a71"
+  },
+  "materials": {
+    "hair": {
+      "material_id": 1,
+      "atlas": {
+        "path": "hair-atlas.png",
+        "sha256": "784df27d32ad543126b10eafdc6b06c95b4140f0b218854643ee28ee2416ba94"
+      },
+      "coverage": {
+        "path": "hair-coverage.png",
+        "sha256": "74c0090b68675d50e87aea854b5fd5d5d482a0a72ccf98199c3d59c8bf3e3c92"
+      },
+      "conflict": {
+        "path": "hair-conflict.png",
+        "sha256": "f0db690510c7bef1060460f298378c38fe97f83ba678fdf1f51c93f351a46ddd"
+      }
+    },
+    "cape": {
+      "material_id": 2,
+      "atlas": {
+        "path": "cape-atlas.png",
+        "sha256": "35a1a9f241eb0468ac63f605c13efaf75557382b0562fea220613e9b7d4d48e6"
+      },
+      "coverage": {
+        "path": "cape-coverage.png",
+        "sha256": "c66b4b369e72806022219fe7b546a220b0c940adab6be26ab26f9b6ed6e69798"
+      },
+      "conflict": {
+        "path": "cape-conflict.png",
+        "sha256": "0f0856898c86a5584e0e58d287d3e6b5b88571caf2d685cfa39055be4e9b2876"
+      }
+    }
+  },
+  "charts": {
+    "hair": {
+      "equation": "u=(atan2((x-cx)/rx,(z-cz)/rz)/(2pi)+.5)%1; v=(ymax-y)/(ymax-ymin)",
+      "y_min": 0.294921875,
+      "y_max": 0.55029296875,
+      "u_periodic": true,
+      "v_clamped": true,
+      "center_xz": [
+        -0.019300103,
+        -0.024864674
+      ],
+      "radii_xz": [
+        0.221954972,
+        0.241728961
+      ]
+    },
+    "cape": {
+      "equation": "u=atan2(x,z)/(2pi)%1; v=(ymax-y)/(ymax-ymin)",
+      "y_min": -0.333740234375,
+      "y_max": 0.29150390625,
+      "u_periodic": true,
+      "v_clamped": true
+    }
+  },
+  "canonical_position": "Same frozen source object coordinates; per-material visibility-weighted projected mean. This is an approximate surface field, not mesh ray intersections.",
+  "sampling": "u modulo1, x=u*(width-1); v clipped0..1, y=v*(height-1); bilinear. Saved PNGs are exactly runtime colour inputs.",
+  "composition": "clip(Raw - sum(render(baseRGB*materialIndicator)) + sum(render(materialIndicator)*sample(atlas,UV(canonicalPosition))),0,1)",
+  "paint_source": {
+    "camera": 45,
+    "native_target": {
+      "path": "projection-source-native.png",
+      "sha256": "db57bbe993c1e4a20b56a24dc2bbede29a742454b6ac8dfd69e1c2a616464e7e"
+    },
+    "original_ai_image": {
+      "path": "projection-source-original.png",
+      "sha256": "d4b3929b33543b4ba98b91476406ec746c7a798cd3549837ad20c9094e3333b7"
+    },
+    "prompt": {
+      "path": "projection-source.prompt.txt",
+      "sha256": "d68b753e418ed5a79cd347e3dfab5a331872bdaa058bdc665f148e42cea849dd"
+    },
+    "generation_tool": "built-in image_gen.imagegen",
+    "screen_mapping": "Whole-frame1254-to256 LANCZOS only. Same screenXY, no bbox-affine or local warp.",
+    "admitted_goal": "Raw - sum(baseContribution) + sum(materialWeight * nativeGeneratedRGB); source face/body redraws not applied."
+  },
+  "coverage": "Unpainted atlas texels are white. Coverage files diagnostic only, not multiplied into colour a second time.",
+  "source_report_sha256": "bfed833af69ba2116763c29e2880bb0de1374c0ce4507d97fadb4be550f81110",
+  "limits": [
+    "AI authored plausible 2D locks/folds for one camera, not recovered measured 3D tuft geometry.",
+    "Static painted colour/tone variation, not physically separated pure albedo or a relightable model.",
+    "Approximate overlapping canonical UVs, white edge holes and unknown backs remain.",
+    "CPU prototype, no NN training/new lighting or game shader integration."
+  ]
+}

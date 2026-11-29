@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29",
+  "status": "user_approved_direction_and_current_visual_result",
+  "user_feedback": "あはは、完璧じゃん。コミットして。この路線でいこう。",
+  "accepted_experiment": "../ai-projection-001/index.html",
+  "accepted_page_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10",
+  "source_orbit_report_sha256": "bfed833af69ba2116763c29e2880bb0de1374c0ce4507d97fadb4be550f81110",
+  "approach": [
+    "Render the actual model from a fixed source camera.",
+    "Use AI with original art style references to author form-aware hair/cape projection paint for that exact silhouette.",
+    "Admit paint only through existing material fields; inverse-bake to fixed object-space textures.",
+    "Add further views incrementally while preserving already painted regions; keep dynamic lighting/highlights and exterior outlines separate."
+  ],
+  "scope": "User approved the visible style and production direction. This record does not invent completed backside paint, animation tests, or a live game shader.",
+  "anchor_metrics": {
+    "material_interior_pixels": 4514,
+    "coverage_mean_on_material": 0.9033541679382324,
+    "mae_naive_to_anchor_goal": 0.06538738310337067,
+    "mae_baked_to_anchor_goal": 0.031635306775569916,
+    "mae_naive_covered_interior": 0.05281694233417511,
+    "mae_baked_covered_interior": 0.016520453616976738,
+    "covered_interior_pixels": 4285,
+    "baked_closer_than_naive": true,
+    "baked_closer_on_same_covered_mask": true
+  },
+  "next_priorities": [
+    {
+      "step": 1,
+      "work": "Remove floating GS edge debris, white paint holes and UV seam noise without blurring approved tuft/fold strokes. Diagnose source geometry/material mask/UV sampling separately."
+    },
+    {
+      "step": 2,
+      "work": "Complete other views by showing existing fixed paint to AI and painting only missing regions; review overlaps/seams."
+    },
+    {
+      "step": 3,
+      "work": "Verify small camera increments and animated poses for texture swimming, popping and flicker."
+    },
+    {
+      "step": 4,
+      "work": "Implement runtime GPU material lookup and separate illustrated lighting; measure frame time on target hardware."
+    }
+  ],
+  "commercial_readiness": "Promising authored appearance; shipping readiness still requires full coverage, temporal stability and a measured runtime implementation.",
+  "historical_records": "Original experiment and pre-approval parent reviews remain unchanged; this separate record adds user approval."
+}

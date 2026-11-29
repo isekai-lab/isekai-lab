@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-29",
+  "phase": "complete_shape_aware_single_view_projection_candidate",
+  "demo": "index.html",
+  "page_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10",
+  "page_bytes": 6282838,
+  "source_art": "Built-in image_gen edited exact Raw45 with original cardinal teacher images as style references. Actual output1254square; full-frame LANCZOS resize256 only, no crop/pose warp.",
+  "source_image": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1.png",
+  "source_prompt": ".local/artifacts/material-ai-projection-001/generated/projection-source-045-v1.prompt.txt",
+  "generation_mode": "built-in image_gen.imagegen",
+  "source_target": "Only hair/cape RGB admitted using frozen GS material weights; generated face/body redraws not directly used.",
+  "selected": "orbit-001/report.json",
+  "anchor": "run-001/report.json",
+  "views": 80,
+  "orbit_frames": 72,
+  "atlas_size": 2048,
+  "control": "Previous generic-pattern projection outputs at sameangle, same geometry/camera/material field/colourcompositor/bake algorithm. Only source paint differs.",
+  "art_decision": "Parent self-review: clear form-aware tuft/fold improvement at45 and nearby views; partial candidate, not full all-view art adoption.",
+  "art_review": "parent-art-review.json",
+  "anchor_metrics": {
+    "material_interior_pixels": 4514,
+    "coverage_mean_on_material": 0.9033541679382324,
+    "mae_naive_to_anchor_goal": 0.06538738310337067,
+    "mae_baked_to_anchor_goal": 0.031635306775569916,
+    "mae_naive_covered_interior": 0.05281694233417511,
+    "mae_baked_covered_interior": 0.016520453616976738,
+    "covered_interior_pixels": 4285,
+    "baked_closer_than_naive": true,
+    "baked_closer_on_same_covered_mask": true
+  },
+  "materials": ".local/artifacts/material-ai-projection-001/material-package-001/material.json",
+  "limits": [
+    "White edge holes, UV overlaps and viewpoint interpolation drift remain.",
+    "One painting camera; distant/back regions remain unpainted.",
+    "AI shapes/tones are authored interpretation, not measured hair geometry or physically pure albedo.",
+    "Painted tone variations are static; runtime lighting/highlights remain separate future work.",
+    "No NN shader training, new Metal renders, or game GPU integration."
+  ],
+  "verification": {
+    "backend_self_test": "pass; coloured barycentric vertices/interior/outside and no-spill",
+    "pilot_replay": "Anchor goal/bake and both atlas hashes match full80 exactly",
+    "independent_outputs": "orbit-001/parent-output-audit.json;80views/400PNG bindings, saved-atlas recomposition, source45parent-goal equality, generated full-frame resize and frozen old inputs pass",
+    "viewer_behavior": "Actual inline JS pass80angles/72playback/zoom/diagnostics/stale guards",
+    "viewer_assets": "328 embedded named images/graymatte and thumbnails independently match",
+    "root_checks": {
+      "npm run build": "pass",
+      "npm run typecheck": "pass",
+      "npm test": "42/42 pass",
+      "image_generation": "built-in image_gen.imagegen; no API key/CLI fallback",
+      "native_execution": "No new Metal run; CPU bake/readback of saved canonical field"
+    },
+    "native_browser": "browser-qa.json; isolated browser unavailable, final desktop/mobile layout unverified"
+  },
+  "source_snapshots": "Restore tool snapshots to their original project-relative paths for execution; this is not a standalone game engine package.",
+  "next": "Render current fixed paint from anothercamera, AI-paint only missing white regions while preserving known texture/strand boundaries, then visibility-gated incremental bake and seam review. No automatic loop started.",
+  "operation_active": false,
+  "training_active": false,
+  "backup": "Register frozen work/artifact directories; actual registration state recorded in parent STATUS.json."
+}

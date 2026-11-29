@@ -1,0 +1,40 @@
+{
+  "reviewer": "parent self-review",
+  "decision": "Accept limited form-aware source painting and one-view bake as improved candidate; not complete all-view art adoption",
+  "anchor": "AI-generated crown-originating broad locks and shoulder-to-hem cape marks visibly survive inverse baking. Source target and baked enlarged crops inspected.",
+  "novel_angles_reviewed": [
+    0,
+    25,
+    65,
+    90,
+    135,
+    225,
+    315
+  ],
+  "near_views": "0/25/65 retain broader natural lock groups rather than previous generic stripe pattern.",
+  "far_views": "At90+ coordinate distortion/paint gaps are apparent;135/225 largely unknown white areas;315 partial return. No claim of complete surface correspondence.",
+  "comparison": "Previous generic projection outputs used directly with same geometry, cameras, material field and inverse bake; source paint is changed.",
+  "metrics_scope": "Anchor RGB replay fidelity to authored admitted goal only; no score against real novel-view illustration ground truth.",
+  "anchor_metrics": {
+    "material_interior_pixels": 4514,
+    "coverage_mean_on_material": 0.9033541679382324,
+    "mae_naive_to_anchor_goal": 0.06538738310337067,
+    "mae_baked_to_anchor_goal": 0.031635306775569916,
+    "mae_naive_covered_interior": 0.05281694233417511,
+    "mae_baked_covered_interior": 0.016520453616976738,
+    "covered_interior_pixels": 4285,
+    "baked_closer_than_naive": true,
+    "baked_closer_on_same_covered_mask": true
+  },
+  "limits": [
+    "AI authored plausible 2D locks/folds for one camera, not recovered measured 3D tuft geometry.",
+    "Static painted colour/tone variation, not physically separated pure albedo or a relightable model.",
+    "Approximate overlapping canonical UVs, white edge holes and unknown backs remain.",
+    "CPU prototype, no NN training/new lighting or game shader integration."
+  ],
+  "artifacts": [
+    ".local/artifacts/material-ai-projection-001/review/anchor-comparison.png",
+    ".local/artifacts/material-ai-projection-001/review/orbit-comparison-1.png",
+    ".local/artifacts/material-ai-projection-001/review/orbit-comparison-2.png"
+  ]
+}

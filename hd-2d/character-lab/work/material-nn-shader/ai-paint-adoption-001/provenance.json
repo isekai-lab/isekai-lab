@@ -1,0 +1,48 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "Built-in generated_images/exec-6596ba1c-ace5-4e72-b1bf-461a2c9c1502.png (original retained in local generation library)",
+  "saved_original": "material/projection-source-original.png",
+  "sha256": "d4b3929b33543b4ba98b91476406ec746c7a798cd3549837ad20c9094e3333b7",
+  "actual_size": [
+    1254,
+    1254
+  ],
+  "requested_size_text": [
+    1024,
+    1024
+  ],
+  "note": "Built-in tool has no resolution argument; actual image dimensions recorded.",
+  "native_resize": {
+    "path": "material/projection-source-native.png",
+    "size": [
+      256,
+      256
+    ],
+    "filter": "PIL LANCZOS, full square frame; no crop/pose warp",
+    "sha256": "db57bbe993c1e4a20b56a24dc2bbede29a742454b6ac8dfd69e1c2a616464e7e"
+  },
+  "prompt": "material/projection-source.prompt.txt",
+  "references": [
+    {
+      "role": "exact camera/pose/silhouette authority",
+      "path": "references/raw-045.png",
+      "sha256": "9b017f94339fcd52de73f4a63ea7369af231d6e3e9c72838e74ec59785a14392",
+      "original_project_path": "hd-2d/character-lab/work/material-nn-shader/object-paint-001/field-orbit-001/raw-045.png"
+    },
+    {
+      "role": "painting style only; differentcamera not pixel-groundtruth",
+      "path": "references/teacher-090.png",
+      "sha256": "72cf3865c2d13d927182be6b6dda82b43b396805a4f02fa8b8e8a14446dd23aa",
+      "original_project_path": "hd-2d/character-lab/work/nn-render/cycle-002/teacher/teacher-090.png"
+    },
+    {
+      "role": "painting style only; differentcamera not pixel-groundtruth",
+      "path": "references/teacher-000.png",
+      "sha256": "bcdd7f731bb0f9aa0c0e75aac443e95bcc0ffdd89ab9146312790171c118ad5f",
+      "original_project_path": "hd-2d/character-lab/work/nn-render/cycle-002/teacher/teacher-000.png"
+    }
+  ],
+  "parent_admission": "Hair/cape only through frozen GS material weights; no generated face, pose or silhouette replacement. Not a calibrated whole-image ground truth.",
+  "prompt_sha256": "d68b753e418ed5a79cd347e3dfab5a331872bdaa058bdc665f148e42cea849dd",
+  "original_generation_receipt_sha256": "ee3b41f061cda881551ecf4397a6f11eeff39a00a7c25d5f3dd980db6a228c3e"
+}

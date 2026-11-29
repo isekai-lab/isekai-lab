@@ -1,0 +1,32 @@
+{
+  "view": {
+    "path": "../ai-projection-001/index.html",
+    "offline": true,
+    "dependencies": "None: all80 frames,72-frame playback and references embedded in HTML."
+  },
+  "committed_material_data": "material/material.json: PLY, point-order/material attributes, fixed texture/coverage/conflict PNGs, source paint and prompt. Data package, not a complete game renderer.",
+  "checks": [
+    "node hd-2d/character-lab/tools/material-nn-shader/ai_projection/package_viewer.test.mjs hd-2d/character-lab/work/material-nn-shader/ai-projection-001/index.html",
+    ".local/character-master/gs-refine/venv/bin/python hd-2d/character-lab/tools/material-nn-shader/ai_projection/ai_projection.py --self-test"
+  ],
+  "full_rebake": {
+    "requires": [
+      "Python with numpy/Pillow",
+      "Restore original cached coordinate and previous-control experiments at their original project-relative paths."
+    ],
+    "backed_up_experiment_paths": [
+      "hd-2d/character-lab/work/material-nn-shader/object-paint-001",
+      ".local/artifacts/material-object-paint-001",
+      "hd-2d/character-lab/work/material-nn-shader/projection-paint-001",
+      "hd-2d/character-lab/work/material-nn-shader/ai-projection-001",
+      ".local/artifacts/material-ai-projection-001"
+    ],
+    "command": "python hd-2d/character-lab/tools/material-nn-shader/ai_projection/ai_projection.py --target-image hd-2d/character-lab/work/material-nn-shader/ai-paint-adoption-001/material/projection-source-native.png --atlas 2048 --output .local/artifacts/ai-paint-replay-002",
+    "note": "Full caches, unselected intermediate frames and launcher failures remain in the original experiment backups; they are not required to view the committed demo. Exact regenerated AI pixels are not guaranteed: reuse the committed source PNG for numerical replay."
+  },
+  "historical_provenance": [
+    "../ai-projection-001/handoff.json",
+    "../ai-projection-001/index.receipt.json"
+  ],
+  "current_validation_limits": "Native final desktop/mobile layout was not verified because the isolated browser host was unavailable; actual inline behavior and image binding passed."
+}

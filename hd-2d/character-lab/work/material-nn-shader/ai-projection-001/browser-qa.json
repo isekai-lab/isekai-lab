@@ -1,0 +1,15 @@
+{
+  "status": "native_final_layout_not_verified",
+  "attempt": "CUA isolated iab browser access attempted; browser access host unavailable. No native user browser interactions in this task.",
+  "verified_alternatives": [
+    "Actual generated inline JS under DOM/Image/timer test passed80angles,72orbitframes,zoom,stop,diagnostics and stale-result suppression",
+    "328 named embedded lossless image bindings and recorded display transforms independently checked",
+    "Exact generated prompt and previous/current comparison labels checked",
+    "Actual anchor and eight-angle native output contacts visually reviewed"
+  ],
+  "not_claimed": [
+    "Real desktop/mobile layout verification",
+    "Hardware touch QA"
+  ],
+  "page_sha256": "177b353bb9d0eccffb58828b0602a3e2627f707d090375b97d81a2681ac0cf10"
+}
