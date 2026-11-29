@@ -4,7 +4,7 @@ import {
 } from "@babylonjs/core";
 import { makeCaveAgedWoodMember, makeCaveCoursedStone, makeCaveWornStairBlocks } from "../../src/maps/cave-crafted-parts.ts";
 import type { MapSpec, TerrainObject } from "./contracts.ts";
-import { createCaveTriplanarMaterial, createSlopeBlendTriplanarMaterial, createWorldTriplanarMaterial } from "./appearance-materials.ts";
+import { createBondedStoneMaterial, createCaveTriplanarMaterial, createSlopeBlendTriplanarMaterial, createWorldTriplanarMaterial } from "./appearance-materials.ts";
 
 export type AppearanceLook = "baseline" | "surface" | "crafted";
 export interface AppearanceDiagnostics {
@@ -178,6 +178,7 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   };
   configureProofLights(options.directionalLight, options.hemisphericLight);
   const caveScope = options.spec.appearance?.scope === "cave", proofFloor = options.terrainMeshes.find((mesh) => mesh.name === PROOF_FLOOR_ID);
+  const bondedStone = caveScope && options.spec.appearance?.stoneStyle === "bonded";
   const bridge = objectById(options.spec, PROOF_BRIDGE_ID), stairs = caveScope ? objectById(options.spec, CAVE_STAIRS_ID) : undefined, pillars = caveScope ? [objectById(options.spec,"left-ruin-pier"),objectById(options.spec,"right-ruin-pier")].filter((object): object is TerrainObject => object?.kind === "pillar") : [];
   const objectMetadata = (mesh: Mesh) => mesh.metadata as { terrainObjectId?: string; terrainObjectKind?: string } | undefined;
   const sourceBridge = bridge?.kind === "bridge" ? options.objectMeshes.filter((mesh) => objectMetadata(mesh)?.terrainObjectId === bridge.id) : [];
@@ -207,7 +208,7 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   if (masonryTexture) { masonryTexture.wrapU = Texture.WRAP_ADDRESSMODE; masonryTexture.wrapV = Texture.WRAP_ADDRESSMODE; masonryTexture.uScale = masonryTexture.vScale = .44921875; masonryTexture.gammaSpace = true; terrainMasonryMaterial.diffuseTexture = masonryTexture; }
   const craftedMasonryAsset = loadTexture(caveScope ? (options.masonryTextureUrl ?? null) : null, "masonry-crafted-v1", options.scene, diagnostics.errors), craftedMasonryTexture = craftedMasonryAsset.texture;
   if (craftedMasonryTexture) { craftedMasonryTexture.wrapU = Texture.WRAP_ADDRESSMODE; craftedMasonryTexture.wrapV = Texture.WRAP_ADDRESSMODE; craftedMasonryTexture.uScale = craftedMasonryTexture.vScale = 1.35; craftedMasonryTexture.gammaSpace = true; }
-  const sourceMasonryMaterial = caveScope && craftedMasonryTexture ? createWorldTriplanarMaterial("appearance-cave-source-masonry", options.scene, craftedMasonryTexture, .359375) : new StandardMaterial("appearance-cave-source-masonry-audit", options.scene), craftedMasonryMaterial = new StandardMaterial("appearance-cave-crafted-masonry", options.scene);
+  const sourceMasonryMaterial = caveScope && bondedStone && masonryTexture ? createBondedStoneMaterial("appearance-cave-bonded-masonry",options.scene,masonryTexture) : caveScope && craftedMasonryTexture ? createWorldTriplanarMaterial("appearance-cave-source-masonry", options.scene, craftedMasonryTexture, .359375) : new StandardMaterial("appearance-cave-source-masonry-audit", options.scene), craftedMasonryMaterial = new StandardMaterial("appearance-cave-crafted-masonry", options.scene);
   sourceMasonryMaterial.specularColor = Color3.Black(); sourceMasonryMaterial.emissiveColor = Color3.Black(); craftedMasonryMaterial.specularColor = Color3.Black(); craftedMasonryMaterial.emissiveColor = Color3.Black(); craftedMasonryMaterial.diffuseTexture = craftedMasonryTexture;
   const mixedStoneMaterial = caveScope && masonryTexture && floorTexture ? createSlopeBlendTriplanarMaterial("appearance-cave-landing-slope-blend",options.scene,masonryTexture,floorTexture,.359375) : new StandardMaterial("appearance-cave-landing-slope-blend-audit",options.scene); mixedStoneMaterial.specularColor=Color3.Black(); mixedStoneMaterial.emissiveColor=Color3.Black();
 
@@ -234,7 +235,7 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   };
   const bind = () => {
     const effective: AppearanceLook = diagnosticMode ? "baseline" : look;
-    for (const mesh of boundTargets) { const original = originals.get(mesh)!; mesh.material = effective === "baseline" ? original.material : naturalTargets.includes(mesh) ? naturalMaterial : floorTargets.includes(mesh) ? (caveScope ? mixedStoneMaterial : floorMaterial) : terrainMasonryTargets.includes(mesh) ? terrainMasonryMaterial : sourceMasonryMaterial; mesh.useVertexColors = effective === "baseline" ? original.useVertexColors : false; mesh.hasVertexAlpha = original.hasVertexAlpha; }
+    for (const mesh of boundTargets) { const original = originals.get(mesh)!; mesh.material = effective === "baseline" ? original.material : naturalTargets.includes(mesh) ? naturalMaterial : floorTargets.includes(mesh) ? (bondedStone ? sourceMasonryMaterial : caveScope ? mixedStoneMaterial : floorMaterial) : terrainMasonryTargets.includes(mesh) ? (bondedStone ? sourceMasonryMaterial : terrainMasonryMaterial) : sourceMasonryMaterial; mesh.useVertexColors = effective === "baseline" ? original.useVertexColors : false; mesh.hasVertexAlpha = original.hasVertexAlpha; }
     sourceMeshes.forEach((mesh, index) => mesh.setEnabled(effective !== "crafted" && originalSourceEnabled[index]));
     craftedMeshes.forEach((mesh) => mesh.setEnabled(effective === "crafted"));
     diagnostics.look = look; verify();

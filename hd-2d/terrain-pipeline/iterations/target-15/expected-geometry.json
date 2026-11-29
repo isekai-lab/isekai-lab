@@ -1,0 +1,16 @@
+{
+  "geometrySha256": "10b12abbc143199702775bbc066c8cacf1789053d6c5b2a9c27472639ac52ada",
+  "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+  "stats": {
+    "vertices": 510436,
+    "triangles": 826486,
+    "terrainCells": 72,
+    "exposedCliffs": 36,
+    "waterCells": 295,
+    "objects": 11
+  },
+  "compileSeconds": 227.719246458,
+  "peakProcessRssBytes": 1315176448,
+  "inputSha256": "313579e0e03ba6c5ca5f130368e511c78e95c747ec247ac05ec8c4790dc1b18b",
+  "note": "Node CLI timing/memory isnot nativeGPU orrealphone performance."
+}

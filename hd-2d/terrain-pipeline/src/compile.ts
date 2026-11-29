@@ -35,7 +35,7 @@ export function validateMap(spec: MapSpec): void {
       if (section.cap !== undefined && typeof section.cap !== "boolean") fail("sceneView section cap must be boolean");
     }
   }
-  if (spec.appearance !== undefined && (!spec.appearance || spec.appearance.preset !== "cave-materials-v1" || !["proof", "cave"].includes(spec.appearance.scope))) fail("appearance must use cave-materials-v1 with proof or cave scope");
+  if (spec.appearance !== undefined && (!spec.appearance || spec.appearance.preset !== "cave-materials-v1" || !["proof", "cave"].includes(spec.appearance.scope) || (spec.appearance.stoneStyle !== undefined && spec.appearance.stoneStyle !== "bonded"))) fail("appearance must use cave-materials-v1 with proof or cave scope and an optional bonded stoneStyle");
   const ids = new Set<string>(); let objectCount = 0;
   for (const layer of spec.layers) {
     if (!layer || typeof layer.id !== "string" || !layer.id || ids.has(layer.id)) fail("layer ids must be unique non-empty strings"); ids.add(layer.id);

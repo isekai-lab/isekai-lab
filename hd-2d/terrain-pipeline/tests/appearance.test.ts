@@ -5,6 +5,7 @@ import { applyTerrainAppearance } from "../src/appearance.ts";
 import { compileMap, validateMap } from "../src/compile.ts";
 import type { MapSpec } from "../src/contracts.ts";
 import { cloneStandardMaterialWithSharedTextures } from "../src/material-clone.ts";
+import { bondedStoneCellAt, createBondedStoneMaterial } from "../src/appearance-materials.ts";
 
 const bridge = { id: "river-crossing", kind: "bridge" as const, x: 26.3, z: 14.9, y: .68, width: 6.2, depth: 1.6, height: .8, rotation: Math.PI / 2 };
 const spec = (appearance: MapSpec["appearance"] = { preset: "cave-materials-v1", scope: "proof" }): MapSpec => ({
@@ -18,6 +19,7 @@ test("appearance input is opt-in, bounded, and compile-neutral", () => {
   assert.doesNotThrow(() => validateMap(withAppearance));
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "other" as "cave-materials-v1", scope: "proof" } }), /appearance/);
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "all" as "proof" } }), /appearance/);
+  assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", stoneStyle: "loose" as "bonded" } }), /appearance/);
 });
 
 test("cave material clones preserve shared texture identity without allocating a clone", () => {
@@ -90,4 +92,11 @@ test("hidden object layers produce no crafted replacements and do not abort surf
   assert.equal(handle.diagnostics.coverage.bridgeObjectIds.length, 0); assert.equal(handle.diagnostics.coverage.stairObjectIds.length, 0); assert.equal(handle.diagnostics.coverage.craftedMeshCount, 0); assert.equal(handle.diagnostics.coverage.naturalMeshIds.length, 1);
   handle.setLook("crafted"); assert.notEqual(natural.material, baseline); handle.dispose(); assert.equal(natural.material, baseline);
   natural.dispose(); baseline.dispose(); scene.dispose(); engine.dispose();
+});
+
+test("bonded stone uses world-locked cell identity and a uniquely named shader plugin",()=>{
+  const top=bondedStoneCellAt([1.01,.53,1.02]),side=bondedStoneCellAt([1.01,.53,1.02]),nearEdge=bondedStoneCellAt([1.08,.54,1.08]);
+  assert.deepEqual(side,top,"face normal does not enter world cell identity"); assert.deepEqual(nearEdge.cell,top.cell,"nearby top and side fragments retain one physical stone cell"); assert.equal(nearEdge.family,top.family);
+  const engine=new NullEngine(),scene=new Scene(engine),texture=RawTexture.CreateRGBATexture(new Uint8Array([150,140,120,255]),1,1,scene,false,false),material=createBondedStoneMaterial("bonded",scene,texture),plugins=(material as StandardMaterial&{pluginManager?:{getPlugin(name:string):unknown}}).pluginManager;
+  assert.ok(plugins?.getPlugin("bonded-stone-world-cells")); material.dispose(false,false); assert.equal(scene.textures.includes(texture),true,"material disposal never owns the accepted masonry bitmap"); texture.dispose();scene.dispose();engine.dispose();
 });

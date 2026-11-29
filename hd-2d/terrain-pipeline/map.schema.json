@@ -42,7 +42,8 @@
       "additionalProperties": false,
       "properties": {
         "preset": { "const": "cave-materials-v1" },
-        "scope": { "enum": ["proof", "cave"] }
+        "scope": { "enum": ["proof", "cave"] },
+        "stoneStyle": { "const": "bonded" }
       }
     },
     "layers": {
@@ -543,6 +544,37 @@
                   }
                 }
               },
+              "viewCores": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "path", "radii"],
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "path": {
+                      "type": "array", "minItems": 2, "maxItems": 128,
+                      "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } }
+                    },
+                    "radii": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0 } }
+                  }
+                }
+              },
+              "rockVolumes": {
+                "type": "array",
+                "maxItems": 96,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "center", "halfSize", "roundness"],
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "center": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                    "halfSize": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0 } },
+                    "roundness": { "type": "number", "minimum": 0 },
+                    "yaw": { "type": "number" }
+                  }
+                }
+              },
               "rockMasses": {
                 "type": "array",
                 "maxItems": 16,
@@ -668,6 +700,19 @@
                       ]
                     }
                   }
+                }
+              },
+              "surfaceRelief": {
+                "type": "object",
+                "required": ["scale", "floorAmplitude", "wallAmplitude", "ceilingAmplitude"],
+                "additionalProperties": false,
+                "properties": {
+                  "scale": { "type": "number", "exclusiveMinimum": 0, "maximum": 10 },
+                  "floorAmplitude": { "type": "number", "minimum": 0 },
+                  "wallAmplitude": { "type": "number", "minimum": 0 },
+                  "ceilingAmplitude": { "type": "number", "minimum": 0 },
+                  "ridged": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "protection": { "type": "number", "minimum": 0, "maximum": 2 }
                 }
               },
               "blend": {

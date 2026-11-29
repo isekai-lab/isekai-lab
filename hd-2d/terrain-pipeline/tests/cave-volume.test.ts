@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { createHash } from "node:crypto";
 import type { CaveVolumeLayer, CompiledMesh } from "../src/contracts.ts";
-import { compileCaveVolume, sampleCaveAir, validateCaveVolume } from "../src/cave-volume.ts";
+import { compileCaveVolume, sampleCaveAir, sampleCaveViewCore, validateCaveVolume } from "../src/cave-volume.ts";
 
 const fixture = (overrides: Partial<CaveVolumeLayer> = {}): CaveVolumeLayer => ({
   id: "cavity", type: "cave-volume", domain: { min: [-4, -4, -4], max: [4, 4, 4] }, voxelSize: .8, chunkSize: 3,
@@ -160,4 +160,40 @@ test("rock sections and walkways reject malformed knots, paths, dimensions, IDs,
   assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, headroom: 11 }] })), /headroom/);
   assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, surface: "water" as "terrain" }] })), /surface/);
   assert.throws(() => validateCaveVolume(fixture({ walkways: Array.from({ length: 17 },(_,index)=>({ ...route,id:`route-${index}` })) })), /at most 16/);
+});
+
+test("3D rock volumes are unified before view cores and existing walkway constraints", () => {
+  const rock = { id:"hanging",center:[0,0,0] as [number,number,number],halfSize:[1.5,1.5,1.5] as [number,number,number],roundness:.2 };
+  const core = { id:"sight",path:[[-2,0,0],[2,0,0]] as Array<[number,number,number]>,radii:[.45,.45,.45] as [number,number,number] };
+  const base=fixture({chambers:[{id:"room",center:[0,0,0],halfSize:[3,3,3],roundness:.4}],rifts:[],rockVolumes:[rock]});
+  const opened=fixture({...base,viewCores:[core]});
+  assert.ok(sampleCaveAir(base,0,0,0,3)>0,"rock volume restores solid inside the chamber");
+  assert.ok(sampleCaveAir(opened,0,0,0,3)<0,"view core reopens rock as final authored air");
+  assert.ok(sampleCaveAir(opened,0,0,1,3)>0,"rock outside the core remains solid");
+  assert.ok(sampleCaveViewCore(opened,0,0,0)<0&&sampleCaveViewCore(opened,0,0,1)>0,"exported audit helper is a genuine 3D signed distance");
+  const constrained=fixture({...opened,walkways:[{id:"route",points:[[-1,0,0],[1,0,0]],width:1,headroom:2,surface:"terrain"}]});
+  assert.ok(sampleCaveAir(constrained,0,-.25,0,3)>0,"existing support constraint remains final after view-core air");
+  assert.ok(sampleCaveAir(constrained,0,1,0,3)<0,"existing headroom clearance remains final after support");
+});
+
+test("new cave feature budgets and relief bounds validate before allocation",()=>{
+  const volume={id:"v",center:[0,0,0] as [number,number,number],halfSize:[1,1,1] as [number,number,number],roundness:.2},core={id:"core",path:[[0,0,0],[1,0,0]] as Array<[number,number,number]>,radii:[1,1,1] as [number,number,number]};
+  assert.doesNotThrow(()=>validateCaveVolume(fixture({rockVolumes:[volume],viewCores:[core],surfaceRelief:{scale:.75,floorAmplitude:.1,wallAmplitude:.3,ceilingAmplitude:.4,ridged:.6,protection:.35}})));
+  assert.throws(()=>validateCaveVolume(fixture({rockVolumes:Array.from({length:97},(_,index)=>({...volume,id:`v-${index}`}))})),/at most 96/);
+  assert.throws(()=>validateCaveVolume(fixture({viewCores:Array.from({length:17},(_,index)=>({...core,id:`c-${index}`}))})),/at most 16/);
+  assert.throws(()=>validateCaveVolume(fixture({surfaceRelief:{scale:0,floorAmplitude:0,wallAmplitude:0,ceilingAmplitude:0}})),/scale/);
+  assert.throws(()=>validateCaveVolume(fixture({surfaceRelief:{scale:1,floorAmplitude:0,wallAmplitude:.81,ceilingAmplitude:0}})),/wallAmplitude/);
+});
+
+test("global relief refinement is deterministic, fourfold, and closed across role and chunk seams",()=>{
+  const baseline=fixture({rifts:[]}),relieved=fixture({rifts:[],surfaceRelief:{scale:.75,floorAmplitude:.1,wallAmplitude:.24,ceilingAmplitude:.3,ridged:.6,protection:.2}}),before=compileCaveVolume(baseline,71),first=compileCaveVolume(relieved,71),repeat=compileCaveVolume(relieved,71);
+  assert.deepEqual(repeat,first); assert.equal(triangles(first).length,triangles(before).length*4,"one uniform pass refines every triangle 1-to-4");
+  const edges=new Map<string,number>(),normals=new Map<string,string>();
+  for(const mesh of first)for(let index=0;index<mesh.indices.length;index+=3)for(let edge=0;edge<3;edge++){const ia=mesh.indices[index+edge],ib=mesh.indices[index+(edge+1)%3],a=pointKey(mesh.positions.slice(ia*3,ia*3+3)),b=pointKey(mesh.positions.slice(ib*3,ib*3+3)),key=a<b?`${a}|${b}`:`${b}|${a}`;edges.set(key,(edges.get(key)??0)+1);const normal=mesh.normals.slice(ia*3,ia*3+3).map(value=>value.toFixed(7)).join(":");assert.equal(normals.get(a)??normal,normal,"duplicated seam vertices share globally recomputed normals");normals.set(a,normal);}
+  assert.ok(edges.size>0);for(const count of edges.values())assert.equal(count,2,"refined geometric edges stay paired without T-junctions");
+});
+
+test("omitted new cave fields preserve exact legacy output",()=>{
+  const baseline=fixture(),empty=fixture({viewCores:[],rockVolumes:[]});
+  assert.deepEqual(compileCaveVolume(empty,83),compileCaveVolume(baseline,83));
 });

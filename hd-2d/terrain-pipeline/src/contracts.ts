@@ -53,13 +53,31 @@ export interface ObjectsLayer { id: string; type: "objects"; visible?: boolean; 
 export type CaveSurfaceRole = "floor" | "wall" | "ceiling";
 export interface CaveChamber { id: string; center: [number, number, number]; halfSize: [number, number, number]; roundness: number; yaw?: number; }
 export interface CaveRift { id: string; path: Array<[number, number, number]>; radii: [number, number, number]; }
+export interface CaveRockVolume { id: string; center: [number, number, number]; halfSize: [number, number, number]; roundness: number; yaw?: number; }
+export interface CaveSurfaceRelief {
+  /** World-space wavelength for deterministic multi-band relief. */
+  scale: number;
+  floorAmplitude: number;
+  wallAmplitude: number;
+  ceilingAmplitude: number;
+  /** Blend from smooth signed noise (0) toward angular ridged relief (1). */
+  ridged?: number;
+  /** Additional world-space margin kept still around view cores and walkways. */
+  protection?: number;
+}
 export interface CaveRockMass { id: string; footprint: Array<[number, number]>; bottom: number; top: number; bevel?: number; baseExpand?: number; section?: Array<{ at: number; offset: number }>; }
 export interface CaveWalkway { id: string; points: Array<[number, number, number]>; width: number; laneWidth?: number; headroom: number; surface: "terrain" | "clearance"; }
 export interface CaveVolumeLayer {
   id: string; type: "cave-volume"; visible?: boolean; domain: Bounds; voxelSize: number; chunkSize: number;
   chambers: CaveChamber[]; rifts: CaveRift[]; blend?: number; warp?: { amplitude: number; scale: number };
+  /** Final authored air union, applied after solid features and before walk constraints. */
+  viewCores?: CaveRift[];
+  /** Attached rounded solid volumes evaluated in the common scalar field. */
+  rockVolumes?: CaveRockVolume[];
   rockMasses?: CaveRockMass[];
   walkways?: CaveWalkway[];
+  /** Crack-free post-extraction 1-to-4 refinement and bounded geometric relief. */
+  surfaceRelief?: CaveSurfaceRelief;
   materials?: Partial<Record<CaveSurfaceRole, MaterialId>>;
 }
 export type LayerSpec = TerrainLayer | WaterLayer | ObjectsLayer | CaveVolumeLayer;
@@ -76,6 +94,7 @@ export interface SceneView {
 export interface CaveAppearance {
   preset: "cave-materials-v1";
   scope: "proof" | "cave";
+  stoneStyle?: "bonded";
 }
 export interface MapSpec {
   version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[]; sceneView?: SceneView; appearance?: CaveAppearance;

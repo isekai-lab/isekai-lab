@@ -1,0 +1,45 @@
+{
+  "accessDate": "2026-11-29 JST",
+  "queries": [
+    "site:cgworld.jp 背景 岩 洞窟 Houdini ディテール 形状 ノイズ",
+    "site:area.autodesk.jp 岩 背景 大中小 メイキング",
+    "site:ichi-up.net 岩 シルエット 大小",
+    "site:blankcoin.com 岩 描き方 亀裂 面"
+  ],
+  "sources": [
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/maya_atoz/kind_of_edge/",
+      "type": "Japanese Autodesk official creator tutorial",
+      "method": "Separate silhouette/volume-defining edges from smoothing/detail edges.",
+      "adaptation": "Small attached hangingmasses/ribs mustbreak roof/wall outline; refinement/noise only serves thosevolumes.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "type": "Japanese original rockdrawing tutorial",
+      "method": "Build silhouette andbroadlight then progressively smaller convex/concave planechanges.",
+      "adaptation": "Use clusteredchips/lenses andquiet intervals plusbounded finegeometric relief, ratherthan uniform jitter.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://ichi-up.net/2018/049",
+      "type": "Japanese creator original rockmaking process",
+      "method": "Treat complex scenery as groupedmasses before smallcracks.",
+      "adaptation": "Preserve the3D viewcore; letrockgroupsrepeat in variedsmallsizes aroundit.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "type": "Japanese backgroundartist own rocklesson",
+      "method": "Major silhouette andfacets carryform; smaller directional marks andshadow reinforce them.",
+      "adaptation": "Keepangular fractures androundededge transitions; avoidboiledsurface madeonlybysmoothnoise.",
+      "decision": "adopt"
+    }
+  ],
+  "negativeFindings": [
+    "FirstHoudini cave search mostlyreturned news/procedural toolsummaries, not usablecreator constraints. No unseenproduction recipes inferred."
+  ],
+  "referenceObservation": "Ourfrozenbenchmark has many small uneven rockribs/brokenledgeends/hangingpieces around a clear middle corridor. Currentlarge smoothceiling loops andhugeflatcaps underprovide thismedium/smallscale rhythm.",
+  "characterTransfer": "Read PIXELv4 read-only; transfer silhouette/large-to-small hierarchy andsmallview checks, notbitmapworkflow qualityclaims. No characterassets modified.",
+  "newTechniqueIsProjectInference": true
+}
