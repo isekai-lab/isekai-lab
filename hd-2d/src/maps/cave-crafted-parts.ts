@@ -200,6 +200,29 @@ function woodMember(name: string, parent: TransformNode, source: AbstractMesh, m
   return { mesh, displacement, fixedEndDisplacement };
 }
 
+/**
+ * Geometry-only adapter for renderers that already own the source transform.
+ * The caller owns the returned mesh, source proxy, material, and texture.
+ */
+export function makeCaveAgedWoodMember(name: string, parent: TransformNode, source: AbstractMesh, material: Material, seed: number): Made {
+  return woodMember(name, parent, source, material, seed, true);
+}
+
+/** Geometry-only worn stone block using an exact unit-box proxy transform. */
+export function makeCaveWornStoneBlock(name: string, parent: TransformNode, source: AbstractMesh, material: Material, seed: number): Made {
+  return stone(name, parent, source.position.clone(), source.scaling.clone(), material, seed, source.rotation.clone());
+}
+
+/** Existing accepted three-block-per-course stair treatment on an exact proxy. */
+export function makeCaveWornStairBlocks(source: AbstractMesh, parent: TransformNode, material: Material, courseHeight: number, seed: number): Made[] {
+  return stairBlocks(source, parent, material, courseHeight, seed);
+}
+
+/** Existing accepted coursed masonry treatment on an exact proxy. */
+export function makeCaveCoursedStone(source: AbstractMesh, parent: TransformNode, material: Material, seed: number): Made[] {
+  return coursed(source, parent, material, seed);
+}
+
 function offset(source: AbstractMesh, local: Vector3): Vector3 {
   return source.position.add(Vector3.TransformNormal(local, Matrix.RotationYawPitchRoll(source.rotation.y, source.rotation.x, source.rotation.z)));
 }

@@ -1,8 +1,9 @@
-import type { CaveRockMass, CaveSurfaceRole, CaveVolumeLayer, CompiledMesh, MaterialId } from "./contracts.ts";
+import type { CaveRockMass, CaveSurfaceRole, CaveVolumeLayer, CaveWalkway, CompiledMesh, MaterialId } from "./contracts.ts";
 
 const MAX_SAMPLES = 2_000_000;
 const MAX_CHAMBERS = 32, MAX_RIFTS = 16, MAX_RIFT_POINTS = 128;
 const MAX_ROCK_MASSES = 16, MAX_ROCK_POINTS = 32;
+const MAX_WALKWAYS = 16, MAX_WALKWAY_POINTS = 32, MAX_MASS_SECTION_POINTS = 12;
 const UV_DENSITY = 1.25;
 const finite = (value: unknown): value is number => typeof value === "number" && Number.isFinite(value);
 const fail = (message: string): never => { throw new Error(`CaveVolume: ${message}`); };
@@ -49,6 +50,7 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
   if (!Array.isArray(layer.chambers) || !Array.isArray(layer.rifts) || (!layer.chambers.length && !layer.rifts.length)) fail("at least one chamber or rift is required");
   if (layer.chambers.length > MAX_CHAMBERS || layer.rifts.length > MAX_RIFTS) fail(`features must not exceed ${MAX_CHAMBERS} chambers or ${MAX_RIFTS} rifts`);
   if (layer.rockMasses !== undefined && (!Array.isArray(layer.rockMasses) || layer.rockMasses.length > MAX_ROCK_MASSES)) fail(`rockMasses must be an array with at most ${MAX_ROCK_MASSES} masses`);
+  if (layer.walkways !== undefined && (!Array.isArray(layer.walkways) || layer.walkways.length > MAX_WALKWAYS)) fail(`walkways must be an array with at most ${MAX_WALKWAYS} paths`);
   const ids = new Set<string>();
   for (const chamber of layer.chambers) {
     if (!chamber || typeof chamber.id !== "string" || !chamber.id || ids.has(chamber.id)) fail("feature ids must be unique non-empty strings"); ids.add(chamber.id);
@@ -65,6 +67,20 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
     if (!finite(mass.bottom) || !finite(mass.top) || mass.top <= mass.bottom) fail(`rockMass ${mass.id} requires finite top > bottom`);
     if (!finite(bevel) || bevel < 0 || bevel > Math.min(5, halfThickness)) fail(`rockMass ${mass.id} bevel is invalid`);
     if (!finite(expand) || expand < 0 || expand > 6) fail(`rockMass ${mass.id} baseExpand must be 0..6`);
+    if (mass.section !== undefined) {
+      if (!Array.isArray(mass.section) || mass.section.length < 2 || mass.section.length > MAX_MASS_SECTION_POINTS) fail(`rockMass ${mass.id} section must contain 2..${MAX_MASS_SECTION_POINTS} points`);
+      for (let index = 0; index < mass.section.length; index++) { const knot = mass.section[index]; if (!knot || !finite(knot.at) || knot.at < 0 || knot.at > 1 || (index > 0 && knot.at <= mass.section[index-1].at) || !finite(knot.offset) || knot.offset < -12 || knot.offset > 12) fail(`rockMass ${mass.id} section must have strictly increasing finite at values and offsets in -12..12`); }
+      if (mass.section[0].at !== 0 || mass.section[mass.section.length-1].at !== 1) fail(`rockMass ${mass.id} section endpoints must be exactly 0 and 1`);
+    }
+  }
+  for (const walkway of layer.walkways ?? []) {
+    if (!walkway || typeof walkway.id !== "string" || !walkway.id || ids.has(walkway.id)) fail("feature ids must be unique non-empty strings"); ids.add(walkway.id);
+    if (!Array.isArray(walkway.points) || walkway.points.length < 2 || walkway.points.length > MAX_WALKWAY_POINTS || !walkway.points.every(vector)) fail(`walkway ${walkway.id} points must contain 2..${MAX_WALKWAY_POINTS} finite points`);
+    for (let index = 0; index + 1 < walkway.points.length; index++) if (Math.hypot(walkway.points[index+1][0]-walkway.points[index][0], walkway.points[index+1][2]-walkway.points[index][2]) < 1e-8) fail(`walkway ${walkway.id} must have nonzero XZ segments`);
+    if (!finite(walkway.width) || walkway.width <= 0 || walkway.width > 20) fail(`walkway ${walkway.id} width must be >0..20`);
+    if (walkway.laneWidth !== undefined && (!finite(walkway.laneWidth) || walkway.laneWidth <= 0 || walkway.laneWidth > walkway.width)) fail(`walkway ${walkway.id} laneWidth must be >0 and <= width`);
+    if (!finite(walkway.headroom) || walkway.headroom <= 0 || walkway.headroom > 10) fail(`walkway ${walkway.id} headroom must be >0..10`);
+    if (walkway.surface !== "terrain" && walkway.surface !== "clearance") fail(`walkway ${walkway.id} surface must be terrain or clearance`);
   }
   if (layer.blend !== undefined && (!finite(layer.blend) || layer.blend < 0 || layer.blend > 10)) fail("blend must be 0..10");
   if (layer.warp !== undefined && (!finite(layer.warp.amplitude) || layer.warp.amplitude < 0 || layer.warp.amplitude > layer.voxelSize * 2 || !finite(layer.warp.scale) || layer.warp.scale <= 0 || layer.warp.scale > 100)) fail("warp amplitude/scale is invalid");
@@ -95,9 +111,19 @@ function polygonDistance(point: Vec2, polygon: Vec2[]): number {
   return Math.sqrt(distanceSquared) * (inside ? -1 : 1);
 }
 function rockMassDistance(point: Vec3, mass: CaveRockMass): number {
-  const height = mass.top - mass.bottom, halfHeight = height / 2, centreY = (mass.top + mass.bottom) / 2, down = Math.max(0, Math.min(1, (mass.top - point[1]) / height)), expansion = (mass.baseExpand ?? 0) * down, bevel = mass.bevel ?? 0;
+  const height = mass.top - mass.bottom, halfHeight = height / 2, centreY = (mass.top + mass.bottom) / 2, at = Math.max(0, Math.min(1, (point[1] - mass.bottom) / height)), down = 1 - at, expansion = (mass.baseExpand ?? 0) * down + (mass.section ? massSectionOffset(mass.section, at) : 0), bevel = mass.bevel ?? 0;
   const horizontal = polygonDistance([point[0], point[2]], mass.footprint) - expansion + bevel, vertical = Math.abs(point[1] - centreY) - (halfHeight - bevel), ox = Math.max(horizontal, 0), oy = Math.max(vertical, 0);
   return Math.hypot(ox, oy) + Math.min(Math.max(horizontal, vertical), 0) - bevel;
+}
+function massSectionOffset(section: NonNullable<CaveRockMass["section"]>, at: number): number {
+  let index = 0; while (index + 1 < section.length - 1 && at > section[index+1].at) index++;
+  const a = section[index], b = section[index+1], raw = (at - a.at) / (b.at - a.at), t = Math.max(0, Math.min(1, raw)), eased = smooth(t);
+  return a.offset + (b.offset - a.offset) * eased;
+}
+function walkwaySample(point: Vec3, walkway: CaveWalkway): { horizontal: number; height: number } {
+  let bestDistance = Infinity, bestHeight = walkway.points[0][1];
+  for (let index = 0; index + 1 < walkway.points.length; index++) { const a = walkway.points[index], b = walkway.points[index+1], dx = b[0]-a[0], dz = b[2]-a[2], length = dx*dx+dz*dz, t = Math.max(0, Math.min(1, ((point[0]-a[0])*dx+(point[2]-a[2])*dz)/length)), qx = point[0]-a[0]-dx*t, qz = point[2]-a[2]-dz*t, distance = Math.hypot(qx,qz); if (distance < bestDistance) { bestDistance = distance; bestHeight = a[1]+(b[1]-a[1])*t; } }
+  return { horizontal: bestDistance - walkway.width / 2, height: bestHeight };
 }
 const smoothMin = (a: number, b: number, radius: number) => { if (!Number.isFinite(a)) return b; if (!Number.isFinite(b)) return a; if (!radius) return Math.min(a, b); const h = Math.max(0, Math.min(1, .5 + .5 * (b - a) / radius)); return b + (a - b) * h - radius * h * (1 - h); };
 
@@ -109,6 +135,11 @@ export function sampleCaveAir(layer: CaveVolumeLayer, x: number, y: number, z: n
   for (const chamber of layer.chambers) field = smoothMin(field, roundedBox(point, chamber.center, chamber.halfSize, chamber.roundness, chamber.yaw), blend);
   for (const rift of layer.rifts) field = smoothMin(field, riftDistance(point, rift.path, rift.radii), blend);
   if (layer.rockMasses?.length) for (const mass of layer.rockMasses) field = Math.max(field, -rockMassDistance(point, mass));
+  if (layer.walkways?.length) {
+    const authoredPoint: Vec3 = [x,y,z];
+    for (const walkway of layer.walkways) if (walkway.surface === "terrain") { const route = walkwaySample(authoredPoint, walkway), support = Math.max(route.horizontal, y - route.height); field = Math.max(field, -support); }
+    for (const walkway of layer.walkways) { const route = walkwaySample(authoredPoint, walkway), clearance = Math.max(route.horizontal, Math.abs(y - (route.height + walkway.headroom / 2)) - walkway.headroom / 2); field = Math.min(field, clearance); }
+  }
   return field;
 }
 

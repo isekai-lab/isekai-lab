@@ -11,6 +11,7 @@ validateMap(JSON.parse(await readFile(mapPath, 'utf8')));
 const bundled = await build({
   entryPoints: [resolve(root, 'src/entry.ts')], bundle: true, format: 'iife',
   platform: 'browser', target: 'es2022', minify: true, legalComments: 'inline', write: false,
+  loader: { '.png': 'dataurl', '.jpg': 'dataurl', '.jpeg': 'dataurl' },
   plugins: [{ name: 'authored-map', setup(builder) {
     builder.onResolve({ filter: /cave\.agent\.json$/ }, () => ({ path: mapPath }));
     if (process.env.TERRAIN_TEXTURE_SNAPSHOT) builder.onResolve({ filter: /textures\.ts$/ }, () => ({ path: resolve(process.env.TERRAIN_TEXTURE_SNAPSHOT) }));

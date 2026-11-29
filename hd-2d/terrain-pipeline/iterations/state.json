@@ -1,12 +1,12 @@
 {
   "objective": "Improve cave shape-making from semantic connected voids/fractures in rock, then derive continuous surfaces and optional tiled columns; preserve architectural heightfield support.",
-  "scope": "Shape/topology only. Another session owns textures/materials/lighting. No arbitrary 3D-object scatter for geology.",
+  "scope": "User-authorized integration of accepted materialcheckpoint ad5c5de into13 shape. Physical cave/walk/camera unchanged; role-based appearance/craft adapter opt-in. No arbitrary geological objectscatter.",
   "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
   "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
   "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
   "lastGapFreeCheckpoint": "target-01/candidate-02.html",
-  "activeStudy": "target-12",
-  "activeRule": "Free camera with authored reset; rock masses restored inside shared airfield",
+  "activeStudy": "target-14",
+  "activeRule": "Preserve validated13 geometry; explicit role/material/object binding, UV-domain contracts, fixedlight material comparison andsafe ownership.",
   "decisions": [
     {
       "candidate": "target-01/candidate-01.html",
@@ -77,35 +77,59 @@
       "candidate": "target-12",
       "decision": "adopt free camera/reset and shared rock-mass capability; defer natural cave art",
       "reason": "Independent images show more central/middle voids with stage retained; far shelves still do not separate clearly from broad backwall."
+    },
+    {
+      "candidate": "target-13",
+      "decision": "adopt protected-route and curved/multilevel framing capability; defer target art completion",
+      "reason": "Native images show coves/overhangs/low foreground while stage remains readable;969 sampled supports and exact closed topology pass after real route/tangency repairs. Wide mesh buffer narrows river."
+    },
+    {
+      "candidate": "target-14",
+      "decision": "adopt material/craft integration research candidate; defer overall target art",
+      "reason": "Fixedgeometry andcamera withrole-compatiblematerials/parts. Nativeactualentry lifecycle andsame13hash pass; rearwall/plates/watercompositionremain."
     }
   ],
   "nextIfStillExtruded": "Design height/boundary-driven cliff cross-section/undercut families and medium-scale planes, rather than another round of edge smoothing alone.",
   "automation": "Manual isolated terrain-pipeline study. Main map controller is managed elsewhere and untouched; no background completion claim.",
-  "status": "free camera/reset and unified rock-mass capability adopted; distant cave art deferred",
-  "selectedMap": "hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json",
-  "selectedViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html",
-  "nextBoundedTask": "後壁の大面を減らし、主経路から見て大きな棚・開口・支持岩の輪郭と空隙が深さ順に分離する構成を設計する。",
-  "userFeedback": "11interior shot approved. Checkpoint first; free developer camera and reset; form descending ledges and openings.",
+  "status": "material/craft integration candidate adopted; full target art deferred",
+  "selectedMap": "hd-2d/terrain-pipeline/iterations/target-12/cave-ledges.agent.json",
+  "selectedViewer": ".local/artifacts/terrain-shape-target-12/terrain-ledges.html",
+  "nextBoundedTask": "歩行帯を守りながら、少数の支持岩と奥の亀裂・開口を構成し、板状の棚と広い後壁・直線の水路を変える。外観はこの14を固定して比較する。",
+  "userFeedback": "Approved13 shape intent; requested integration ofmaterialreport/handoff. No newhuman approval of14 or overalltargetcompletion claimed.",
   "geometryHandoff": {
-    "mesh": ".local/artifacts/terrain-shape-target-11/generated/scene.meshes.json",
-    "manifest": ".local/artifacts/terrain-shape-target-11/generated/manifest.json",
+    "mesh": ".local/artifacts/terrain-shape-target-12/generated/scene.meshes.json",
+    "manifest": ".local/artifacts/terrain-shape-target-12/generated/manifest.json",
     "owner": "shape only; appearance owned by another session"
   },
   "selectedPathsRelativeTo": "repository root",
-  "checkpointCommit": "d7efb1d",
+  "checkpointCommit": "ef264d0",
   "testMap": "hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json",
   "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html",
-  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-12/cave-ledges.agent.json",
-  "experimentalViewer": ".local/artifacts/terrain-shape-target-12/terrain-ledges.html",
+  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-14/cave-integrated.agent.json",
+  "experimentalViewer": ".local/artifacts/terrain-material-integration-14/terrain-integrated.html",
   "experimentalGeometryHandoff": {
-    "mesh": ".local/artifacts/terrain-shape-target-12/generated/scene.meshes.json",
-    "projection": ".local/artifacts/terrain-shape-target-12/projected/cave.tmj",
-    "adoption": "rock-mass capability only; visual composition deferred"
+    "mesh": ".local/artifacts/terrain-shape-target-13/generated/scene.meshes.json",
+    "projection": ".local/artifacts/terrain-shape-target-13/projected/cave.tmj",
+    "walkNetwork": "hd-2d/terrain-pipeline/iterations/target-13/walk-network.json",
+    "adoption": "functional/shape capability only; art deferred"
   },
   "diagnosticMap": "hd-2d/terrain-pipeline/iterations/target-10/cave-section.agent.json",
   "diagnosticViewer": ".local/artifacts/terrain-shape-target-10/section-final.html",
   "visualReferenceStudy": "target-08",
   "interiorMap": "hd-2d/terrain-pipeline/iterations/target-11/cave-interior.agent.json",
   "interiorViewer": ".local/artifacts/terrain-shape-target-11/terrain-interior.html",
-  "approvedViewStudy": "target-11"
+  "approvedViewStudy": "target-12",
+  "materialSourceRole": "procedural baseline control; active appearance assets in target14/assets.json",
+  "materialCheckpointCommit": "ad5c5de",
+  "handoffDocsCommit": "d6bc419",
+  "appearanceHandoff": {
+    "preset": "cave-materials-v1",
+    "scope": "cave",
+    "adapter": "hd-2d/terrain-pipeline/src/appearance.ts",
+    "assets": "hd-2d/terrain-pipeline/iterations/target-14/assets.json",
+    "validation": "hd-2d/terrain-pipeline/iterations/target-14/validation.json",
+    "physicalGeometry": "Same13; prior mesh/columnprojection/supportevidence retained",
+    "adoption": "Localintegrationcandidate only; scopedauthoredIDs/GLSL, no arbitrarymap generalization"
+  },
+  "selectedBasis": "selectedMap/viewer retain committed userapproved12 checkpoint; experimentalMap/viewer hold newest14 integrationcandidate."
 }

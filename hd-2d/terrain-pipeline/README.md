@@ -188,3 +188,36 @@ TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/te
 ```
 
 自由カメラの試作：`http://127.0.0.1:4310/terrain-ledges.html?clean=1`、[比較・評価](iterations/target-12/index.html)。初期構図で外側の露出を確認しています。開発用カメラを洞窟の外まで移動した場合の表示を制限する機能はありません。縦画面は中央の切り取りで、横に広い経路全体を収める構図ではありません。
+
+## 道を保護し、その外側を変形する実験13
+
+`cave-volume.walkways` に `{id,points:[[x,y,z],...],width,headroom,surface}` を保存します。`width` は保護帯の全幅、各点のyは床高です。任意の `laneWidth` は歩く幅で、保護帯以下にします。表示にはこの幅を使い、メッシュのサンプリング余裕を保護帯へ持たせられます。`surface:'terrain'` は床の支えを確保し、上に歩行空間を掘ります。`'clearance'` は空間だけを確保し、橋・階段・石の足場の下を土で埋めません。道の制約は岩の変形後に適用します。省略時の既存形状は変わりません。
+
+`rockMass.section:[{at,offset},...]` は岩体の高さ別の張り出しです。`at:0` が底、`1` が上端、正のoffsetで輪郭を広げ、負で絞ります。節の間を滑らかにつなぎ、既存の `baseExpand` に加算します。上部を広げれば反り返りや天井へ続く湾曲面を作れます。歩行外の多層岩棚、壁、低い前景にも同じ共通境界を使います。
+
+13の [walk-network.json](iterations/target-13/walk-network.json) は祭壇・階段・両岸・橋を結ぶ6本の経路です。歩行レーンの足元を生成メッシュと橋・階段の支持面で、頭上を生成メッシュと空気領域でサンプルします。これは設計・支持の検証で、キャラクター操作や連続的な当たり判定を新しく実装したものではありません。
+
+確認用の `?routes=1` は水色の保護帯を表示します。通常は非表示。確認パネルの「歩行エリア」でも切り替えられ、表示だけが変わります。OBJ・形状統計・材質表示には含みません。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-13/author-freed-shapes.mjs
+TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/textures.ts node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-13/cave-free-shapes.agent.json hd-2d/dist/terrain-free-shapes.html
+```
+
+`http://127.0.0.1:4310/terrain-free-shapes.html?clean=1`、経路確認は `?clean=1&routes=1`。[比較・評価](iterations/target-13/index.html)。初期カメラと自由カメラ・リセットは維持し、質感と照明は固定しています。
+
+## 素材統合14：囲い・経路を保った外観の接続
+
+[素材レポート](../../docs/hd2d-material-report-2026-11-29.md) と [引継ぎ](../../docs/hd2d-material-terrain-handoff-2026-11-29.md) の成果を、13の地形へ接続する別候補です。[入力](iterations/target-14/cave-integrated.agent.json) の `appearance: {preset:"cave-materials-v1", scope:"cave"}` で有効になります。省略した入力の表示は従来どおりです。このpresetは現行の祭壇・橋・階段を対象とする接続試作です。
+
+```sh
+TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/textures.ts node hd-2d/terrain-pipeline/scripts/build.mjs hd-2d/terrain-pipeline/iterations/target-14/cave-integrated.agent.json hd-2d/dist/terrain-integrated.html
+```
+
+`http://127.0.0.1:4310/terrain-integrated.html?clean=1`、比較レポートは `http://127.0.0.1:4310/terrain-integrated-study.html`。自由カメラと右下のリセットは維持しています。確認パネルと `?look=baseline|surface|crafted` で、従来素材、表面素材、加工済み部品を切り替えられます。三つとも引継ぎの固定照明です。13の無照明表示との差を、そのまま素材変更の効果とは扱いません。
+
+自然な床・壁・天井は、プロジェクト製のタイル用岩・地面画像をワールド座標から三方向に投影し、上向き法線に応じて土と岩を馴染ませます。元の頂点・法線・UV・色・indexは変えません。これは自然面の役割に沿うブレンドで、任意の材質ID間の一般的なブレンド機能ではありません。RockFace/Boulderの配色atlasは専用UVのため流用せず、[使用画像と出自](iterations/target-14/assets.json) を分けて記録しています。
+
+祭壇の混在メッシュは上面を床石、側面を石組みとして描き分けます。terrain UVのworld/1.25には床の変換0.44921875を使い、人工物のワールド投影と、素材側の石材patch UVに必要な1.35の変換を分離します。橋・階段・柱の加工は元のobject寸法・位置を持つproxyから作り、支持・段の高さ・橋の固定端を維持します。新しい橋脚や任意の岩オブジェクトは追加しません。
+
+最初の接続確認は [proof入力](iterations/target-14/integration-proof.agent.json) の床一面と橋一基に限定しました。全景へ広げた後の初回の欠点と一度の石材修正は [初回記録](iterations/target-14/initial-review.json)、採否は [最終評価](iterations/target-14/review.json) に残します。撮影はtexture読込だけでなく `renderReady` と描画フレームの完了も待ちます。地形・経路は13と同一なので、13のメッシュ・列投影・969点の支持検査を継承します。最終照明、奥壁と棚の構成、スマホ実機性能は別の課題です。

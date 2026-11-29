@@ -53,11 +53,13 @@ export interface ObjectsLayer { id: string; type: "objects"; visible?: boolean; 
 export type CaveSurfaceRole = "floor" | "wall" | "ceiling";
 export interface CaveChamber { id: string; center: [number, number, number]; halfSize: [number, number, number]; roundness: number; yaw?: number; }
 export interface CaveRift { id: string; path: Array<[number, number, number]>; radii: [number, number, number]; }
-export interface CaveRockMass { id: string; footprint: Array<[number, number]>; bottom: number; top: number; bevel?: number; baseExpand?: number; }
+export interface CaveRockMass { id: string; footprint: Array<[number, number]>; bottom: number; top: number; bevel?: number; baseExpand?: number; section?: Array<{ at: number; offset: number }>; }
+export interface CaveWalkway { id: string; points: Array<[number, number, number]>; width: number; laneWidth?: number; headroom: number; surface: "terrain" | "clearance"; }
 export interface CaveVolumeLayer {
   id: string; type: "cave-volume"; visible?: boolean; domain: Bounds; voxelSize: number; chunkSize: number;
   chambers: CaveChamber[]; rifts: CaveRift[]; blend?: number; warp?: { amplitude: number; scale: number };
   rockMasses?: CaveRockMass[];
+  walkways?: CaveWalkway[];
   materials?: Partial<Record<CaveSurfaceRole, MaterialId>>;
 }
 export type LayerSpec = TerrainLayer | WaterLayer | ObjectsLayer | CaveVolumeLayer;
@@ -71,8 +73,12 @@ export interface SceneView {
   /** Retain points where dot(normal, point) + offset <= 0. */
   section?: { normal: [number, number, number]; offset: number; cap?: boolean };
 }
+export interface CaveAppearance {
+  preset: "cave-materials-v1";
+  scope: "proof" | "cave";
+}
 export interface MapSpec {
-  version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[]; sceneView?: SceneView;
+  version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[]; sceneView?: SceneView; appearance?: CaveAppearance;
 }
 
 export interface CompiledMesh {

@@ -73,3 +73,5 @@ npm run cf:with-env -- npm run cf:deploy:private
 背景の自律改善中にpass／GPGが再ロックした場合は、解除を繰り返し依頼せず、ローカルで撮影・評価・改善・検証・コミットまで進め、未配信の状態を結果に記録します。
 
 ビルド後は`hd-2d/dist/index.html`をPCのブラウザで直接開いて実験できます。スマホでは上記Cloudflare URLを利用します。WebGLに対応したブラウザが必要です。将来追加する実験も、このディレクトリの`dist/`直下へ自己完結したHTMLとして出力します。
+
+地形パイプラインと素材成果を接続した [洞窟14の手順](terrain-pipeline/README.md#素材統合14囲い経路を保った外観の接続) を追加しました。ローカル操作版は `http://127.0.0.1:4310/terrain-integrated.html?clean=1`、同じ固定照明での前後比較は `http://127.0.0.1:4310/terrain-integrated-study.html` です。

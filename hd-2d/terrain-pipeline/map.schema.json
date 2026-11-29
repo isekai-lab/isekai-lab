@@ -36,6 +36,15 @@
     "seed": {
       "type": "number"
     },
+    "appearance": {
+      "type": "object",
+      "required": ["preset", "scope"],
+      "additionalProperties": false,
+      "properties": {
+        "preset": { "const": "cave-materials-v1" },
+        "scope": { "enum": ["proof", "cave"] }
+      }
+    },
     "layers": {
       "type": "array",
       "minItems": 1,
@@ -578,6 +587,85 @@
                       "type": "number",
                       "minimum": 0,
                       "maximum": 6
+                    },
+                    "section": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 12,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "at",
+                          "offset"
+                        ],
+                        "properties": {
+                          "at": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "offset": {
+                            "type": "number",
+                            "minimum": -12,
+                            "maximum": 12
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "walkways": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "points",
+                    "width",
+                    "headroom",
+                    "surface"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "points": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 32,
+                      "items": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "width": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 20
+                    },
+                    "laneWidth": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 20,
+                      "description": "Declared/debug pedestrian lane; cave field protection continues to use width. Compiler additionally requires laneWidth <= width."
+                    },
+                    "headroom": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 10
+                    },
+                    "surface": {
+                      "enum": [
+                        "terrain",
+                        "clearance"
+                      ]
                     }
                   }
                 }

@@ -99,3 +99,65 @@ test("rock mass validation accepts concavity and rejects invalid bounds, crossin
   assert.throws(() => validateCaveVolume(fixture({ rockMasses: Array.from({ length: 17 }, (_, index) => ({ ...concave, id: `mass-${index}` })) })), /at most 16/);
   assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...concave, footprint: Array.from({ length: 33 }, (_, index) => [Math.cos(index),Math.sin(index)] as [number,number]) }] })), /3..32/);
 });
+
+test("rock section authors a smooth undercut and upper cove with outward normals", () => {
+  const mass = { id: "cove", footprint: [[-1,-1],[1,-1],[1,1],[-1,1]] as Array<[number,number]>, bottom: -2, top: 2, section: [{ at: 0, offset: 0 }, { at: .5, offset: -.75 }, { at: 1, offset: .8 }] };
+  const layer = fixture({ chambers: [{ id: "room", center: [0,0,0], halfSize: [3.5,3.5,3.5], roundness: .4 }], rifts: [], rockMasses: [mass], voxelSize: .4 });
+  assert.ok(sampleCaveAir(layer, 1.15, 0, 0, 5) < 0, "negative middle offset creates an undercut");
+  assert.ok(sampleCaveAir(layer, 1.15, 1.6, 0, 5) > 0, "positive upper offset creates a cove overhang");
+  const points = compileCaveVolume(layer, 5).flatMap(mesh => Array.from({ length: mesh.positions.length / 3 }, (_, index) => ({ p: mesh.positions.slice(index*3,index*3+3), n: mesh.normals.slice(index*3,index*3+3) }))).filter(value => value.p[0] > 0 && Math.abs(value.p[2]) < .45 && value.n[0] > .55);
+  const middle = points.filter(value => Math.abs(value.p[1]) < .35), upper = points.filter(value => value.p[1] > 1.3 && value.p[1] < 1.8);
+  assert.ok(middle.length && upper.length); assert.ok(Math.max(...upper.map(value => value.p[0])) > Math.max(...middle.map(value => value.p[0])) + .5, "compiled cove leans outward above undercut");
+  for (const value of [...middle,...upper]) assert.ok(Math.abs(Math.hypot(...value.n)-1) < 1e-8 && value.n[0] > 0, "mass normals point from rock into surrounding air");
+});
+
+test("terrain walkways support the route then clear headroom without changing outside field", () => {
+  const mass = { id: "interference", footprint: [[-2,-2],[2,-2],[2,2],[-2,2]] as Array<[number,number]>, bottom: -3, top: 3 };
+  const route = { id: "route", points: [[-2,0,0],[2,1,0]] as Array<[number,number,number]>, width: 2, laneWidth: .5, headroom: 2, surface: "terrain" as const };
+  const layer = fixture({ chambers: [{ id: "room", center: [0,0,0], halfSize: [3.5,3.5,3.5], roundness: .4 }], rifts: [], rockMasses: [mass], walkways: [route] });
+  assert.ok(sampleCaveAir(layer, 0, -1, 0, 7) > 0, "terrain walkway fills support below interpolated route height");
+  assert.ok(sampleCaveAir(layer, 0, -1, .8, 7) > 0, "field protection uses full width beyond debug-only laneWidth");
+  assert.ok(sampleCaveAir(layer, 0, 1, 0, 7) < 0, "clearance reopens rock interference above the route");
+  assert.ok(sampleCaveAir(layer, 1.8, 1, 1.8, 7) > 0, "rock outside corridor stays untouched");
+  const baseline = fixture({ chambers: [{ id: "room", center: [0,0,0], halfSize: [3.5,3.5,3.5], roundness: .4 }], rifts: [] });
+  assert.equal(sampleCaveAir(layer, -3, 0, 2.5, 7), sampleCaveAir(baseline, -3, 0, 2.5, 7), "outside field is exact when constraints do not reach it");
+  const withoutLaneMetadata = fixture({ chambers: layer.chambers, rifts: [], rockMasses: [mass], walkways: [{ ...route, laneWidth: undefined }] });
+  assert.equal(sampleCaveAir(layer, 0, -1, .8, 7), sampleCaveAir(withoutLaneMetadata, 0, -1, .8, 7), "laneWidth metadata never changes scalar sampling");
+});
+
+test("clearance-only walkways never fill air or rock below their authored interval", () => {
+  const clearance = { id: "altar-clear", points: [[-1,0,0],[1,0,0]] as Array<[number,number,number]>, width: 1, headroom: 2, surface: "clearance" as const }, baseline = fixture({ rifts: [] }), clearAir = fixture({ rifts: [], walkways: [clearance] });
+  assert.equal(sampleCaveAir(clearAir, 0, -1, 0, 13), sampleCaveAir(baseline, 0, -1, 0, 13), "clearance-only path does not create support in air below route");
+  const mass = { id: "stone", footprint: [[-1,-1],[1,-1],[1,1],[-1,1]] as Array<[number,number]>, bottom: -2, top: 3 }, blocked = fixture({ rifts: [], rockMasses: [mass] }), opened = fixture({ rifts: [], rockMasses: [mass], walkways: [clearance] });
+  assert.ok(sampleCaveAir(blocked, 0, 1, 0, 13) > 0 && sampleCaveAir(opened, 0, 1, 0, 13) < 0, "clearance cuts authored stone only in headroom");
+  assert.equal(sampleCaveAir(opened, 0, -1, 0, 13), sampleCaveAir(blocked, 0, -1, 0, 13), "clearance leaves stone below interval unchanged");
+});
+
+test("walkway and rock section omission or empty arrays preserve exact old output", () => {
+  const baseline = fixture(), empty = fixture({ walkways: [] }); assert.deepEqual(compileCaveVolume(empty, 41), compileCaveVolume(baseline, 41));
+  const mass = { id: "plain", footprint: [[-1,-1],[1,-1],[1,1],[-1,1]] as Array<[number,number]>, bottom: -1, top: 1 }, omitted = fixture({ rockMasses: [mass] }), explicit = fixture({ rockMasses: [{ ...mass, section: undefined }] });
+  assert.deepEqual(compileCaveVolume(explicit, 41), compileCaveVolume(omitted, 41));
+});
+
+test("combined walkway constraints and rock sections retain a conforming manifold", () => {
+  const layer = fixture({ chambers: [{ id: "room", center: [0,.13,0], halfSize: [2.7,2.4,2.5], roundness: .8 }], rifts: [], rockMasses: [{ id: "bank", footprint: [[1,-1.5],[3,-1.5],[3,1.5],[1,1.5]], bottom: -2, top: 1.5, section: [{ at: 0, offset: .4 }, { at: .5, offset: -.3 }, { at: 1, offset: .6 }] }], walkways: [{ id: "path", points: [[-1,0,0],[1,.3,0]], width: 1, headroom: 1.8, surface: "terrain" }] }), edges = new Map<string,number>();
+  for (const triangle of triangles(compileCaveVolume(layer, 43))) for (let edge=0;edge<3;edge++){ const a=pointKey(triangle[edge]),b=pointKey(triangle[(edge+1)%3]),key=a<b?`${a}|${b}`:`${b}|${a}`;edges.set(key,(edges.get(key)??0)+1); }
+  assert.ok(edges.size>0); for(const count of edges.values()) assert.equal(count,2,"combined scalar constraints keep paired geometric edges");
+});
+
+test("rock sections and walkways reject malformed knots, paths, dimensions, IDs, and budgets", () => {
+  const mass = { id: "mass", footprint: [[-1,-1],[1,-1],[1,1],[-1,1]] as Array<[number,number]>, bottom: -1, top: 1 };
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...mass, section: [{ at: 0, offset: 0 }] }] })), /2..12/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...mass, section: [{ at: .1, offset: 0 }, { at: 1, offset: 0 }] }] })), /endpoints/);
+  assert.throws(() => validateCaveVolume(fixture({ rockMasses: [{ ...mass, section: [{ at: 0, offset: 0 }, { at: .5, offset: 13 }, { at: 1, offset: 0 }] }] })), /offsets/);
+  const route = { id: "route", points: [[0,0,0],[1,0,0]] as Array<[number,number,number]>, width: 1, headroom: 2, surface: "terrain" as const };
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, id: "room" }] })), /feature ids/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, points: [[0,0,0],[0,1,0]] }] })), /nonzero XZ/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, width: 0 }] })), /width/);
+  assert.doesNotThrow(() => validateCaveVolume(fixture({ walkways: [{ ...route, width: 4, laneWidth: 1 }] })));
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, laneWidth: 0 }] })), /laneWidth/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, width: 1, laneWidth: 1.1 }] })), /laneWidth/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, headroom: 11 }] })), /headroom/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: [{ ...route, surface: "water" as "terrain" }] })), /surface/);
+  assert.throws(() => validateCaveVolume(fixture({ walkways: Array.from({ length: 17 },(_,index)=>({ ...route,id:`route-${index}` })) })), /at most 16/);
+});
