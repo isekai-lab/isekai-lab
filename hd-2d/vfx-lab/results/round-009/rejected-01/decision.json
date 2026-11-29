@@ -1,0 +1,19 @@
+{
+  "purpose": "Flight appearance preflight while final R9 source integration is repaired",
+  "viewerSha256": "5ccfed848408c2f92e8c887f0433796a819071220c5de5ade2d9c54e7ccf4da7",
+  "renderSourceHash": "b62325f72c6eb6c8052c9f9e744a60d0f353e359f7a6e732f4c3a64cf8bf4687",
+  "sourceSnapshot": "Exact inline bundle only. Live source under repair; not an exact source snapshot.",
+  "pending": "Independent Recipe/full evidence serializers and single-batch backwash renderer",
+  "nativeDecision": "rejected",
+  "nativeObserved": "At0.34 in native Brave WebGL2 Desktop, only old planar head visible; Console10 shader errors. Two controls both named flying-flame layers.",
+  "nativeError": "VERTEX SHADER ERROR:0:17: mix:no matching overloaded function found; ERROR:0:17:) syntax error",
+  "interpretation": "Static TypeScript/build/HTML checks did not compile GPU shader. Fix before artwork assessment.",
+  "capture": {
+    "file": "failed-curved-flight.png",
+    "time": 0.34,
+    "view": "game",
+    "seed": 31415,
+    "sha256": "2bbe2a3df648e9a87b4718f8cb31998c55093d033f58c8aa97904e3fef90ed68",
+    "conditions": "Desktop1262x645CSS DPR2 canvas1416x884, full PNG export"
+  }
+}

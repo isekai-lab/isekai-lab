@@ -1,0 +1,22 @@
+{
+  "round": "round-012",
+  "baseline": "round-011",
+  "state": "adopted",
+  "sourceOwner": "Single Sol implementation worker; parent native QA/report/archive",
+  "rootChecks": {
+    "build": "passed",
+    "test": "42/42",
+    "typecheck": "passed"
+  },
+  "remaining": [],
+  "previousCandidate": {
+    "build": "127b78df45e5",
+    "exportErrors": 0,
+    "other15ImagesMatched": 221,
+    "flightImagesMatched": 6,
+    "rejected": "smooth oval silhouette and hidden zero-scale flight parts still marked visible"
+  },
+  "currentBuild": "efdbd377e04b",
+  "decision": "candidate03 adopted after native art review and252-image verification",
+  "nativeControls": "Desktop and narrow viewport checked; normal browser restored"
+}

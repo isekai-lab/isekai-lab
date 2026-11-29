@@ -1,0 +1,20 @@
+{
+  "round": "round-011",
+  "baseline": "round-010",
+  "state": "complete",
+  "capturedBuild": "7f1b725ab047",
+  "releasedBuild": "1b48afdb53df",
+  "renderSourceHash": "0e9a06431f6adc5f9e9d74aef96b35d52a6cc9f33dd52636e5cd897f89c056b5",
+  "completed": [
+    "Compact rounded orange seed; amber core",
+    "18 inward pre-seed wisps in1batch",
+    "20tests/typecheck/build/check;root42tests/build/typecheck",
+    "252images/25firetimes/errors0;all16seek/rebuild/resources/lifecycle",
+    "Other15=221 and postlaunchfire22exact",
+    "Native集束/種火 and16→1 active gather test",
+    "375px catalog/report and.12/.49 comparison controls",
+    "Original browser preview preferences restored; latest1x playback"
+  ],
+  "remaining": [],
+  "backupPolicy": "Stopped experiments registered with local backup queue; external copy status tracked there."
+}

@@ -1,0 +1,13 @@
+{
+  "round": "round-009",
+  "baseline": "round-008",
+  "baselineBuild": "574ac2418171",
+  "baselineRenderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+  "userDirection": "Keep the accepted lower-tier fire spell. Add fine flame backwash toward the incoming projectile at contact, and actual spinning double flame layers on the flying fireball.",
+  "scope": ["Flying head geometry, axial spin and nested flame flow", "Short, fine, seeded contact backwash", "Fire-only comparison controls and actual rendering evidence"],
+  "preserve": ["Straight accelerating .22 to .46 trajectory and impact time", "Existing post-impact body burn and smoke from .72 onward", "Other15 recipes, all221 comparable images", "Fire ALPHA_ADD and smoke ALPHA_COMBINE", "Absolute-time seek/rebuild determinism and resource restoration"],
+  "artAcceptance": ["Two curved flame surfaces wrap the moving head; no extra orbiting ball", "Dense inner heat and thin broken outer flow remain legible without whiteout", "Fine flame wisps erupt from contact mainly toward negative X with irregular fan and short varied lifetimes", "Impact feels immediate; wisps rapidly stretch, lose speed and fade rather than drift as confetti", "No enlarged explosion, primitive rings, visible card edges or planar head silhouette"],
+  "study": {"schema": "vfx-lab-fire-flight-impact-study/v1", "variants": [{"flightLayers": 1, "impactBackwash": false}, {"flightLayers": 2, "impactBackwash": true}], "views": ["game", "side"], "times": [0.34, 0.475, 0.52, 0.58], "images": 16, "seed": 31415, "count": 1, "background": "dark", "bloom": true},
+  "captureConditions": "Native Brave Desktop emulation, 1262x645 CSS, DPR2, actual canvas1416x884; reload after changing device type.",
+  "limits": "Procedural rendering experiment, not physical combustion or certified phone GPU performance. User accepts R8 as a lower-tier fire spell; no tier or destructive scale upgrade requested."
+}

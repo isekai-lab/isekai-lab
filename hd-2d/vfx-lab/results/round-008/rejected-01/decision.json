@@ -1,0 +1,7 @@
+{
+  "decision": "rejected",
+  "build": "a5663f14b2d3",
+  "renderSourceHash": "a78d5059df000a080b6cba1bfc00625a4e2fbd421b6ba0005a3440d36aac99bb",
+  "reason": "Native browser renders show faceted triangular smoke surfaces, and late smoke remains too intact. Fire rotation needs stronger swept silhouette. Feature tests passing did not establish acceptable art.",
+  "capture": "20 ON/OFF captures, desktop viewport 1262x645 DPR2, canvas1416x884, seed31415"
+}

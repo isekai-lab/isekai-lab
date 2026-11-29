@@ -1,0 +1,46 @@
+{
+  "candidate01": {
+    "build": "be5e2c9a273b",
+    "GPU": "WebGL2; native Console no shader errors during all16 export",
+    "capture": "Desktop1262x645 DPR2 canvas1416x884",
+    "fullExport": "16 entries/errors0; UI restored fire-orb paused at.20",
+    "inspectionButtons": {
+      "seed": 0.2,
+      "compression": 0.49,
+      "fastFlight": 0.56,
+      "directHit": 0.608,
+      "upwardBurst": 0.8
+    },
+    "buttonUI": "all5 clicked and phase/time observed; exact input rounds.608 to.61 while evidence preserves.608",
+    "artReview": "Upright seed, tiny projectile and contact accepted; compression brightness and upper card edges need polish"
+  },
+  "finalCandidate": {
+    "build": "745a92b8a208",
+    "nativeGPU": "WebGL2; no shader errors during full16/250 capture",
+    "fullExport": "16entries/errors0; default two flight/body shells, storm and backwash enabled",
+    "phaseReview": "Actual exported images at.20/.49/.56/.608/.68/.80/.94/1.55 viewed; visible kernel above palm and unequal upward tongues adopted",
+    "manualCounts": {
+      "time": 0.8,
+      "sixteen": {
+        "sceneMeshes": 517,
+        "activeMeshes": 227
+      },
+      "restoredOne": {
+        "sceneMeshes": 52,
+        "activeMeshes": 37
+      }
+    },
+    "flightControl": "At.56 native selection one changed52→51 scene meshes; body stayed two. Return to two was not observed before native connection timeout.",
+    "inspectionButtons": "All5 native buttons verified in candidate01; unchanged bindings retained. Final03 upper-burst and fast-flight buttons also clicked.",
+    "mobileLayout": "Final400px native layout review unavailable: native app calls repeatedly timed out after successful desktop capture.",
+    "browserRestore": "Not completed due native connection timeout. Last observed frozen candidate03 at.56, paused, one flying shell, bodytwo; DevTools Desktop1262x645 open. Opening latest index starts normal1x defaults and double shells.",
+    "attemptedRecovery": "Repeated native app rebind, inventory query, bundle-ID disambiguation and alternate app query; browser host unavailable. No manual sign-in/approval step involved.",
+    "reportBrowser": "Native report buttons/mobile layout not verified after native access timed out; 92 relative links and image hashes passed the archive verifier."
+  },
+  "candidate02": {
+    "build": "57e79430d8b1",
+    "nativeGPU": "No shader errors; full16 export0errors",
+    "other15ExactlyMatched": 221,
+    "artReview": "Upper spread now wider but flat-topped; compression kernel occluded by hand. Refine those two observed issues."
+  }
+}

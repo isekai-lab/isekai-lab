@@ -1,0 +1,13 @@
+{
+  "build": "46eac93c4c98",
+  "renderSourceHash": "3b8de30339e2c0b45f97a65418d43a439a86ba357568c06652da493edaf99fa4",
+  "state": "rejected-native-shader-error",
+  "checks": {
+    "typecheck": "passed",
+    "test": "17/17",
+    "build": "passed",
+    "check": "passed"
+  },
+  "nativeError": "Backwash VERTEX SHADER ERROR0:19:active:Illegal use of reserved word; active:syntax error",
+  "observation": "Flight noise interpolation repaired, but new single-batch backwash did not compile on WebGL2. Native stage35meshes, versus74 in the preliminary renderer."
+}

@@ -1,0 +1,11 @@
+{
+  "round": "round-010",
+  "inputs": [
+    {"source": "User direction in this conversation", "use": "Hand ignition, sharp compression, tiny laser-fast projectile, explicit impact and upward explosion."},
+    {"source": "results/round-009/viewer.html and evidence.json", "use": "Controlled previous renderer; event-aligned comparison rather than misleading identical-clock comparisons."},
+    {"source": "src/math.ts, natural.ts, fire-shell.ts and main.ts", "use": "Actual size, acceleration, independent phase envelopes and material/resource behavior."}
+  ],
+  "newExternalAssets": false,
+  "newExternalResearch": false,
+  "note": "The experiment follows the user's concrete direction, using the prior source research recorded in earlier rounds. It makes no new claims about another game's internal implementation."
+}

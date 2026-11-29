@@ -36,7 +36,7 @@ for (const entry of evidence.entries) {
   if (entry.sidePng) { entry.sideCapture = await savePng(entry.sidePng, `${entry.id}-side`); delete entry.sidePng; }
   if (entry.peakSidePng) { entry.peakSideCapture = await savePng(entry.peakSidePng, `${entry.id}-peak-side`); delete entry.peakSidePng; }
   if (entry.motionSamples) {
-    if (!Array.isArray(entry.motionSamples) || entry.motionSamples.length > 16) throw new Error(`invalid motion samples: ${entry.id}`);
+    if (!Array.isArray(entry.motionSamples) || entry.motionSamples.length > 32) throw new Error(`invalid motion samples: ${entry.id}`);
     for (const [i, sample] of entry.motionSamples.entries()) {
       if (!Number.isFinite(sample.time) || sample.time < 0 || sample.time > 3) throw new Error(`invalid motion time: ${entry.id}`);
       const capture = await savePng(sample.png, `${entry.id}-motion-${i}`);

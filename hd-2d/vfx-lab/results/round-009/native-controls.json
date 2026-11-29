@@ -1,0 +1,10 @@
+{
+  "releasedBuild": "e121fe9b7ec6",
+  "releasedRenderSourceHash": "04db8d234f733416653dacea2cbcf5c3370a3c009cdbd75f04f2f0623025ccdb",
+  "capturedRendererBuild": "84c2f08489c9",
+  "catalog": "Latest standalone catalog opened;1x playback; body2/flight2/backwashON restored",
+  "independentFlightControl": "Home/select1 produced34scene meshes; End/select2 restored35; body remained2",
+  "mobileCatalog": "400x800 controls fit; backwashOFF andON toggled",
+  "report": "400x800 Side/.58 buttons changed actual image links",
+  "browserPreferences": "Original width400, full height, Mobile device type restored; added device type field hidden; device toolbarOFF; DevToolsclosed"
+}

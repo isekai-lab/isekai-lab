@@ -1,124 +1,127 @@
 {
-  "summary": "引火を、敵を包む二重の球面へ変更しました。体に近い炎と、一回り外側を流れる炎の速さ・密度・位相を分け、側面からも厚みが見える形を試しています。",
+  "summary": "上向きの種火を外し、集まる火花から小さな火球を生成。着弾後は二つの球面だけに絞り、敵の足元から全身を包む炎へ変更しました。",
   "findings": [
     {
       "id": "sigil-vector",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "sigil-ink",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "fire-orb",
-      "status": "引火を二重球面へ変更",
-      "observation": "GameだけでなくFront・Sideでも、炎が胸と頭の周囲へ回り込みます。二重では一重より外側に流れが増え、内側の模様がその隙間から見えます。被弾の反りと沈み込みにも追従します。Bloomを切っても球面上の炎を確認しました。",
-      "next": "球面由来の丸い外形はまだ読み取れます。内外二枚の表面で厚みを作る方式なので、近距離での密度や、体の凹凸へ張り付く燃焼、輪郭から離れて伸びる炎の舌は引き続き改善余地があります。実機スマートフォンのGPU性能は未測定です。"
+      "status": "集束から小球、足元から二球の全身炎",
+      "observation": "実画像で足元から全身への広がりと、頭上の炎の舌を確認しました。最初の描画候補は滑らかな楕円の輪郭と上部の赤い膜が目立ったため棄却し、輪郭の変形・隙間・明るい筋を調整しています。",
+      "next": "二つの表面による試作なので、密度が身体の凹凸へ張り付く燃焼や流体としての厚みは未再現です。下部には包囲する球面の丸みが残ります。実ゲームの背景での見え方と、実機スマートフォンのGPU性能は未検証です。"
     },
     {
       "id": "fire-flipbook",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "腰までの小さな火から、背丈を越える不均等な火柱と明るい基部へ変更した。側面でも炎が見え、煙と火の粉を伴う。",
       "next": "輪郭には既存64pxセル連番の尖った反復感が残る。より複雑な流れを持つ素材、風向き、奥行きの密度を検討する。"
     },
     {
       "id": "lightning-branch",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "短い主幹が対象を横断する時刻に上体と頭の反応が出る。直後の残光と主撃に差がある。",
       "next": "枝の形は固定。接点の焼け、再放電の位置と音を含む演出は今後の検討。"
     },
     {
       "id": "lightning-cage",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "檻の放電時刻に対象が反応する。時間差はあるが、柱と拘束輪の幾何性は残る。",
       "next": "シナリオにある逃走を阻む接点、経路が途切れて繋がる不規則さを造形へ落とし込む。"
     },
     {
       "id": "ice-burst",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "足元の予兆から短い刺突へ変わり、斜めの槍と冷気が残る。質感は第4版を継承した。",
       "next": "槍と被弾の接続、根元の凍結が進む変化、地表の破砕を追加検討する。"
     },
     {
       "id": "ice-shatter",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "胸の高さに密集した破片が鋭く飛び、被弾側の姿勢も崩れる。飛散は経過時間と重力で計算する。",
       "next": "実際の氷の包囲と亀裂から分裂する繋がり、破片の二次衝突は未実装。"
     },
     {
       "id": "heal-helix",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "heal-petals",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "portal-vortex",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "portal-runes",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "shield-fresnel",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "shield-impact",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "slash-ribbon",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     },
     {
       "id": "slash-ink",
-      "status": "第6版を継承・描画一致を確認",
+      "status": "第11版を継承・第12版で描画一致を確認",
       "observation": "目的・形・速度・出来事の順を設定し、カタログとRecipe JSONへ追加した。今回の全面的な造形改修の対象にはしていない。",
       "next": "設定を実際の形と対象の動作へ落とし込み、単独の飾りに見える箇所を改修する。"
     }
   ],
   "checks": {
-    "capturedBuild": "e09f88612d4d",
-    "renderSourceHash": "91f12d612083426ba05624da8f863ac8103710e788de94bc54f6292acfa041dc",
+    "capturedBuild": "efdbd377e04b",
+    "renderSourceHash": "d014dd99c06f6f6544671958990b256f3a3a524ce70b3efec47d2847171dd3a0",
     "experiments": 16,
-    "recordedImages": 243,
-    "shellStudyImages": 18,
+    "images": 252,
+    "motionSamples": 156,
+    "fireTimes": 25,
     "exportErrors": 0,
-    "deterministicRecipes": 16,
-    "resourcesRestored": 16,
     "other15ExactlyMatched": 221,
-    "launchAndContactExactlyMatched": 9,
+    "flightExactlyMatched": 6,
+    "postImpactFXMeshes": 2,
+    "uprightSeedFlame": false,
+    "smoke": false,
+    "determinism": 16,
+    "resourcesRestored": 16,
+    "vfxTests": "21/21",
     "vfxTypecheck": "passed",
-    "vfxTests": "14/14",
     "vfxBuild": "passed",
     "vfxCheck": "passed",
     "rootBuild": "passed",
     "rootTests": "42/42",
     "rootTypecheck": "passed",
-    "captureConditions": "Native Brave; Desktop emulation; 1262x645 CSS; DPR2; actual canvas1416x884",
-    "mobileLayout": "400x800 layer selector changed actual mesh count33/34; Desktop restored",
-    "gpuPerformance": "not measured",
-    "reportBrowser": "Game/Side and .58/.90 image switching verified; 400x800 layout checked; DevTools settings restored"
+    "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
+    "nativeControls": "recorded separately in native-controls.json",
+    "performance": "not measured"
   }
 }

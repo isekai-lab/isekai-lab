@@ -1,0 +1,40 @@
+{
+  "build": "84c2f08489c9",
+  "conditions": 16,
+  "imageHashes": "passed",
+  "visibleEnhancement": [
+    {
+      "view": "game",
+      "time": 0.34
+    },
+    {
+      "view": "game",
+      "time": 0.475
+    },
+    {
+      "view": "game",
+      "time": 0.52
+    },
+    {
+      "view": "game",
+      "time": 0.58
+    },
+    {
+      "view": "side",
+      "time": 0.34
+    },
+    {
+      "view": "side",
+      "time": 0.475
+    },
+    {
+      "view": "side",
+      "time": 0.52
+    },
+    {
+      "view": "side",
+      "time": 0.58
+    }
+  ],
+  "passed": true
+}

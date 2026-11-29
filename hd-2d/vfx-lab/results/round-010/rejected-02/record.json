@@ -1,0 +1,8 @@
+{
+  "build": "57e79430d8b1",
+  "renderSourceHash": "3324f115e108d4db6a6fd1130f3e393fb0d6a02f382a58a2e3f8c4eb9674a9dc",
+  "nativeGPU": "no shader errors; full16 export errors0",
+  "other15ExactlyMatched": 221,
+  "reason": "Compression kernel was inside the reference hand despite nonzero material opacity; upper lobe exceeded the field mask and produced a flat mushroom-like crown. Move kernel above palm and split upper flame into unequal tongues within its bounds.",
+  "rawArchive": "ignored local experiment archive retained"
+}

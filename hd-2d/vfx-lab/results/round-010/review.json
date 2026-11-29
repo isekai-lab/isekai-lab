@@ -1,0 +1,67 @@
+{
+  "summary": "手元の上向きの種火を小さな光る核へ絞り、前版の32%の直径の火球を3倍の速さで射出。胸の白熱する直撃から、頭上へ裂けて広がる炎へつなぎました。",
+  "ignition": "手の上へ細い炎がポッと現れ、上へ揺らぎます。発生位置を読むため、左に簡易的な術者を置いています。",
+  "compression": "炎が鋭く縮み、手の上に小さな白金色の核を残します。手に埋まって見えなくなった候補を、実画面から修正しました。",
+  "flight": "二重の回転する炎を全軸で前版の32%へ縮小。大きな平面の頭部は外し、80ミリ秒で一直線に加速して命中します。細い残像が進行方向を示します。",
+  "impact": "着弾点に短い白熱の閃光を出し、敵の上体が即座に反ります。後続の大きな炎を少し遅らせ、接触の一瞬を分けました。細かな吹き返しも残しています。",
+  "eruption": "胸の細い根元から上へ伸び、違う高さの炎の舌が頭上で開きます。二重の燃焼炎から、旋回する煙へ移ります。",
+  "observation": "種火・凝縮した核・小さな飛翔体・接点の光・上へ広がる炎を、別々の段階として確認できました。縮小だけでなく、前段と衝突後を対照的な大きさと速さにすることで、短い火球の通過が読みやすくなっています。",
+  "validation": "全16種・250画像、火球の23時刻を保存。再シーク・再構築・1→8→16→1件の資源復元と、0秒／3秒の復元は全16種で合格。他15種の221画像は前版と完全一致しました。各火球画像には実際の変形・可視性・合成設定・境界も記録しています。",
+  "limits": "燃焼中の外形には楕円球の名残があり、上方の細い光や炎の密度はさらに洗練できます。直撃の光は非常に短いため、低いフレームレートでは目立ち方が変わります。実機スマートフォンのGPU性能、実ゲーム内の透明物の重なり、音は未検証です。",
+  "checks": {
+    "capturedBuild": "745a92b8a208",
+    "renderSourceHash": "c5bdf6a4cbd443da78ae1ea78095a12fdca8fd8007dc77581c0233f69f2e32bf",
+    "experiments": 16,
+    "recordedImages": 250,
+    "motionSamples": 154,
+    "fireStorySamples": 23,
+    "exportErrors": 0,
+    "deterministicRecipes": 16,
+    "resourcesRestored": 16,
+    "other15ExactlyMatched": 221,
+    "headDiameterRatioToR9": 0.32,
+    "flightSeconds": 0.08,
+    "priorFlightSeconds": 0.24,
+    "averageFlightSpeedRatio": 3,
+    "vfxTests": "19/19",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "captureConditions": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
+    "gpuPerformance": "not measured",
+    "nativeControls": "final interaction review recorded separately in native-controls.json"
+  },
+  "rejected": [
+    {
+      "title": "凝縮が暗く、爆発に縦長の面が見えた",
+      "reason": "小さくなった炎が暗すぎ、爆発の上部には直線的な面の輪郭が残りました。高温の核と、広がる上部専用の炎を作り直しました。",
+      "images": [
+        {
+          "file": "rejected-01/compression-too-dark.png",
+          "label": "凝縮が読みづらい初回候補 / 0.49秒"
+        },
+        {
+          "file": "rejected-01/upburst-visible-cards.png",
+          "label": "縦長の面が見える上方爆発 / 0.80秒"
+        }
+      ]
+    },
+    {
+      "title": "高温の核が手に埋まり、炎の頂部が揃った",
+      "reason": "可視性や境界の数値が正しくても、核は手に遮られていました。核を手の上へ移し、境界で切れていた炎の頂部を、高さの異なる舌へ分けました。",
+      "images": [
+        {
+          "file": "rejected-02/kernel-hidden-in-hand.png",
+          "label": "核が手に隠れた候補 / 0.49秒"
+        },
+        {
+          "file": "rejected-02/upburst-flat-crown.png",
+          "label": "頂部が平らに揃った候補 / 0.80秒"
+        }
+      ]
+    }
+  ]
+}

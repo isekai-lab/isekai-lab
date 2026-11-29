@@ -1,0 +1,20 @@
+{
+  "round": "round-008",
+  "state": "complete",
+  "candidateBuild": "574ac2418171",
+  "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+  "implementation": "Two48-segment flame shells, monotonic accelerated angular motion, asymmetric swept tongues; one20-step procedural smoke density volume with3-octave noise. Fire additive; smoke normal alpha.",
+  "cliChecks": {
+    "vfxTests": "16/16 passed",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootTests": "42/42 passed earlier this round",
+    "rootBuild": "passed earlier this round",
+    "rootTypecheck": "passed earlier this round"
+  },
+  "nativeCompleted": "Final20 ON/OFF images and full16/243-image evidence recovered; report controls checked at Desktop and400px width; all integrity checks passed.",
+  "nativeFailure": "cgWindowNotFound on both Brave and Finder; browser access host unavailable. Asked user to restore visible Mac/Brave.",
+  "remaining": [],
+  "commitRequested": false
+}

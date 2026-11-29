@@ -1,0 +1,11 @@
+{
+  "round": "round-009",
+  "inputs": [
+    {"source": "User direction in this conversation", "use": "Very fine backward flame splash at contact; double rotating flame on the flying projectile; preserve lower-tier scale."},
+    {"source": "results/round-008/viewer.html and evidence.json", "use": "Controlled previous renderer and same-time images; preserve accepted burn and tornado smoke."},
+    {"source": "src/math.ts, natural.ts, fire-shell.ts and main.ts", "use": "Actual trajectory, timing, material blend and cleanup behavior."}
+  ],
+  "newExternalAssets": false,
+  "newExternalResearch": false,
+  "note": "This iteration experimentally follows the user's specific proposal and uses the prior primary-source research already recorded in earlier rounds. No new game-internal implementation claims are made."
+}

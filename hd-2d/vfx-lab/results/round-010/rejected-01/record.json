@@ -1,0 +1,9 @@
+{
+  "build": "be5e2c9a273b",
+  "renderSourceHash": "be2c95d92e617b3655a70311c0e64f0f65f36c91888efea71bcf831090e53905",
+  "nativeGPU": "no shader errors; full16 export errors0",
+  "other15ExactlyMatched": 221,
+  "reason": "Keep successful upright seed, tiny fast shot and explicit contact. Improve compression visibility and remove tall straight red card edges/needle silhouette at upper blast.",
+  "checks": "typecheck/test19/build/check passed; art polish required",
+  "rawArchive": "ignored local experiment archive retained"
+}

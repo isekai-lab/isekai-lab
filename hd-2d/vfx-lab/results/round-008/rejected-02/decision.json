@@ -1,0 +1,7 @@
+{
+  "decision": "rejected",
+  "build": "8b6344ad1666",
+  "renderSourceHash": "ed42a1c94a201d1d944ac30a090c8c8a55f07a8044a92e42a985e3dd2758cd7b",
+  "evidence": "20 native Desktop ON/OFF PNG, same dimensions and seed as candidate01",
+  "reason": "Higher tessellation removed the largest facets, but transparent lofts still read as layered cloth or serrated cone. This is a representation problem; switch smoke from density surfaces to a sampled 3D density field."
+}

@@ -1,0 +1,24 @@
+{
+  "round": "round-011",
+  "baseline": "round-010",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 221,
+  "preservedAttackFrames": 0,
+  "preservedAftermathFrames": 22,
+  "storyChecks": {
+    "recordedSamples": 25,
+    "preservedPostLaunchCaptures": 22,
+    "seedHeightRatio": 0.4032258064516128,
+    "coreClearsPalm": true,
+    "gatherParticles": 18,
+    "gatherMeshes": 1,
+    "gatherVertices": 144,
+    "gatherIndices": 216,
+    "particlesObservedApproaching": 7,
+    "limit": "Palette, occlusion and spark readability require image review."
+  },
+  "fireActualBlendModes": "luminous ALPHA_ADD; smoke ALPHA_COMBINE",
+  "fireLuminousRoleFamilies": 13,
+  "fireSmokeRoleFamilies": 1,
+  "passed": true
+}

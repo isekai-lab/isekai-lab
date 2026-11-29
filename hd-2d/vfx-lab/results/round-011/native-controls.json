@@ -1,0 +1,31 @@
+{
+  "build": "7f1b725ab047",
+  "nativeGPU": "WebGL2; no shader errors during full16 capture",
+  "fullExport": "252 images/errors0; state restored;25fire times",
+  "capture": "Desktop1262x645 CSS DPR2 canvas1416x884 Chrome158",
+  "exportAccessKey": "Native Control+Option+E activated the explicit exporter",
+  "visualReview": "Actual hand crops.02/.08/.12/.20/.36/.49 viewed; compact orange seed, amber kernel and pre-seed sparks adopted",
+  "gatherInspectionButton": "Native clicks changed.08→.20 with 種火, then.20→.08 with 集束; actual time and phase observed",
+  "manualLayoutReview": "375x812 Desktop emulation/Fit observed for catalog and report; no horizontal overflow in observed layout. This is viewport emulation, not phone GPU certification.",
+  "originalBrowserPreferences": "Desktop375x812; device toolbarOFF; DevToolsclosed; browser fullscreen. Dedicated VFX tab opened without modifying other tabs.",
+  "manualGatherCounts": {
+    "time": 0.08,
+    "one": {
+      "active": 23,
+      "total": 53
+    },
+    "sixteen": {
+      "active": 54,
+      "total": 533
+    },
+    "restoredOne": {
+      "active": 23,
+      "total": 53
+    },
+    "method": "Native exact-time input and keyboard count buttons",
+    "viewportNote": "Control interaction used unscaled responsive viewport; viewport was clamped to845x612 by DevTools. Full image capture separately used exact1262x645."
+  },
+  "previewScaling": "Native element coordinates were offset under Fit-to-window; selecting100% allowed precise input and keyboard control verification. Restore original Fit setting at end.",
+  "comparisonControls": "At375x612 unscaled preview, native.12 and.49 clicks changed aria-pressed/captions and actual PNG links from motion-2 to motion-3 to motion-7.",
+  "browserRestored": "Original375x812 Desktop/Fit preference restored; device toolbarOFF, DevToolsclosed; fullscreen retained. Latest catalog#fire-orb playing1x, count1/body2/flight2; other tabs preserved."
+}

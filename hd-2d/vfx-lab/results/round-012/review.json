@@ -1,0 +1,57 @@
+{
+  "summary": "上向きの種火を外し、集まる火花から小さな火球を生成。着弾後は二つの球面だけに絞り、敵の足元から全身を包む炎へ変更しました。",
+  "formation": "18個の小さな火花が手元へ集まり、そのまま暖色の小球を作ります。小球を凝縮した後、採用済みの80ミリ秒の高速直線射出へつなぎます。上向きの炎は使いません。",
+  "structure": "着弾後に生成する炎のメッシュは内球と外球の二つだけです。着弾光、炎の板、吹き返し、火の粉、煙は外しました。二つとも加算合成を使い、深度は書き込みません。",
+  "ignition": "炎の包囲範囲を床へ固定し、その中を着火位置が上昇します。0.625秒に足元、0.68秒に脚、0.80秒に頭を越え、全身を包みます。胴体の被弾の反りや沈みに引かれて根元が浮かないようにしています。",
+  "flow": "内側は火の量感、外側は隙間と別方向の流れを担当します。上部と側面に不規則な欠けと炎の舌を付け、局所的な金橙色の筋を上へ流します。全面を白くせず、赤橙の内部と明るい炎の差を残します。",
+  "observation": "実画像で足元から全身への広がりと、頭上の炎の舌を確認しました。最初の描画候補は滑らかな楕円の輪郭と上部の赤い膜が目立ったため棄却し、輪郭の変形・隙間・明るい筋を調整しています。",
+  "validation": "全16種252画像、火球25時刻を保存しました。他15種の221画像と、飛翔中の6時刻は前版と完全一致。再シーク・再構築・資源復元を全16種で検査し、着弾後の実可視メッシュが二球だけであること、床固定、着火位置の上昇も確認しています。",
+  "limits": "二つの表面による試作なので、密度が身体の凹凸へ張り付く燃焼や流体としての厚みは未再現です。下部には包囲する球面の丸みが残ります。実ゲームの背景での見え方と、実機スマートフォンのGPU性能は未検証です。",
+  "checks": {
+    "capturedBuild": "efdbd377e04b",
+    "renderSourceHash": "d014dd99c06f6f6544671958990b256f3a3a524ce70b3efec47d2847171dd3a0",
+    "experiments": 16,
+    "images": 252,
+    "motionSamples": 156,
+    "fireTimes": 25,
+    "exportErrors": 0,
+    "other15ExactlyMatched": 221,
+    "flightExactlyMatched": 6,
+    "postImpactFXMeshes": 2,
+    "uprightSeedFlame": false,
+    "smoke": false,
+    "determinism": 16,
+    "resourcesRestored": 16,
+    "vfxTests": "21/21",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
+    "nativeControls": "recorded separately in native-controls.json",
+    "performance": "not measured"
+  },
+  "rejected": [
+    {
+      "title": "初回：GPUで炎のシェーダーが動かなかった",
+      "reason": "GLSLで数値を条件式に使った箇所が実GPUでエラーになりました。型検査・ビルドの合格とは分けて扱い、修正後に全画像を撮り直しています。",
+      "images": []
+    },
+    {
+      "title": "二番目：滑らかな炎の卵に見えた",
+      "reason": "足元から立ち上がる流れは出ましたが、上部が赤い膜になり、楕円の輪郭が強く残りました。二球を保ったまま、炎の筋と輪郭の破れを調整しました。",
+      "images": [
+        {
+          "file": "rejected-02/fire-orb-motion-18.png",
+          "label": "初期の足元着火 / 0.68秒"
+        },
+        {
+          "file": "rejected-02/fire-orb-motion-20.png",
+          "label": "滑らかな輪郭が目立つ候補 / 0.94秒"
+        }
+      ]
+    }
+  ]
+}

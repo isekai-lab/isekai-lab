@@ -1,0 +1,28 @@
+{
+  "round": "round-009",
+  "baseline": "round-008",
+  "state": "complete",
+  "sourceOwner": "implementation and packaging complete",
+  "nativePreflight": "Initial shader errors fixed; final16comparison and full16/243capture succeeded; interactive controls verified",
+  "required": [],
+  "rootChecks": {
+    "build": "passed",
+    "test": "42/42",
+    "typecheck": "passed"
+  },
+  "candidateBuild": "84c2f08489c9",
+  "renderSourceHash": "15fbbfa72bbc172a78124c60addf884f488fda90f851f95cf0415134dbac8ef1",
+  "remaining": [],
+  "releasedBuild": "e121fe9b7ec6",
+  "releasedRenderSourceHash": "04db8d234f733416653dacea2cbcf5c3370a3c009cdbd75f04f2f0623025ccdb",
+  "completed": [
+    "Spinning curved double flight flames",
+    "40-wisp single-batch backward contact fan",
+    "17tests/typecheck/build/check passed",
+    "Other15=221 and acceptedburn/smoke6exact",
+    "Full16 seek/rebuild/resource/lifecycle verification",
+    "16-image interactive report and source archive",
+    "Desktop and400px layout/controls; original browser settings restored"
+  ],
+  "backupPolicy": "Frozen experiments and final round are enqueued by the completion workflow; external copy status is tracked in the local backup queue."
+}

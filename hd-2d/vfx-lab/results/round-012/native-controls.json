@@ -1,0 +1,30 @@
+{
+  "build": "efdbd377e04b",
+  "nativeGPU": "WebGL2; full16 export errors0",
+  "fullExport": "252 images/25fire times; state restored",
+  "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
+  "exportAccessKey": "Native Control+Option+E",
+  "visualReview": "Actual .20/.49/.608/.625/.68/.80/.94/1.25/1.55 PNGs reviewed; floor ignition through full-body burn and broken crown adopted",
+  "inspectionButtons": "Native 全身炎上 changed .625 to .94 FULL-BODY-FIRE; 足元着火 returned .625 GROUNDED-IGNITION",
+  "manualBurnCounts": {
+    "time": 0.94,
+    "one": {
+      "active": 22,
+      "total": 28
+    },
+    "sixteen": {
+      "active": 52,
+      "total": 133
+    },
+    "restoredOne": {
+      "active": 22,
+      "total": 28
+    },
+    "method": "Native count16 then count1 buttons",
+    "viewportNote": "100% preview, clamped845x612. Main image capture separately exact1262x645."
+  },
+  "originalBrowserPreferences": "Desktop375x812 Fit/deviceToolbarOFF/DevToolsclosed; normal window",
+  "narrowLayout": "Observed report and latest catalog at375x812 Desktop/Fit emulation: text, images and catalog controls fit the viewport. Not a phone GPU measurement.",
+  "reportButtons": "Native .625 and .94 clicks at375x612/100% changed aria-pressed, captions and actual before/after PNG links from motion-20 to17 and back20.",
+  "browserRestored": "Original Desktop375x812/Fit preference restored; device toolbarOFF; DevToolsclosed; normal window retained. Latest catalog#fire-orb playing1x/count1/body2/flight2; other tabs preserved."
+}

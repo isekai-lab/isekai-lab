@@ -1,0 +1,154 @@
+# 魔法 VFX 試作標本
+
+Babylon.js で8系統×2方式、合計16件のRPG魔法VFXを比較するオフライン研究カタログです。`index.html` はスクリプト、スタイル、テクスチャ、サムネイル、ライセンスを埋め込んだ単体ファイルで、`file://` から外部通信なしで開けます。
+
+## ビルドと検査
+
+リポジトリルートで実行します。
+
+```sh
+npm run vfx:build
+npm run vfx:typecheck
+npm run vfx:test
+npm run vfx:check
+```
+
+`vfx:check` は単体HTMLの構文、16標本、素材の出自と埋め込み、個人端末の絶対パスが混入していないことを検査します。描画の見た目やGPU性能はブラウザで別途確認します。
+
+研究ページの表示に使う画像と過去版ビューアはページと一緒に管理します。全撮影フレームを使う検査を別の作業コピーで行う場合は、`hd-2d/vfx-lab/results/<round>` のアーカイブを復元してください。[バックアップと復元](../../docs/experiment-backups.md)
+
+## ブラウザでの研究手順
+
+1. `hd-2d/vfx-lab/index.html` をChromeまたはBraveで開きます。
+2. 時刻スライダー、Seed、同時表示数、視点、明暗背景、Bloomを変えて比較します。スライダー操作時は再生を一時停止します。
+3. `研究チェックを書き出す` を一度押します。撮影中はこのタブを表示したままにします。固定Seedで各標本の0.65 / 1.25 / 2.25秒と側面を撮影し、任意シーク後・別標本を経由した再構築後の再現性、1→8→16→1件と再選択後の資源数を検査します。
+4. ダウンロードされたJSONを次のコマンドで取り込みます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <evidence.json> round-003
+node hd-2d/vfx-lab/scripts/build-research.mjs round-003
+npm run vfx:build
+```
+
+`results/review.json` があれば、次のビルドで要約、`findings`（`id`, `status`, `observation`, `next`）、`checks` を研究パネルへ埋め込みます。生成済みの `results/round-003/index.html` から過去の版も比較できます。証拠の撮影前に、そのビルドの `index.html` を対象roundの `viewer.html` へ保存してください。
+
+## 記録する値
+
+- Recipe JSON: 時刻、Seed、表示数、視点、カメラ、canvasとブラウザ寸法、シーン資源数、`renderSourceHash`
+- Evidence JSON: 16件の固定時刻PNG、側面PNG、シークと再構築の再現性、表示数ごとの資源数、ブラウザ情報
+- Benchmark: 同期的な `scene.render()` のCPU wall time。GPU時間ではありません
+
+`renderSourceHash` は `src/` と採用テクスチャの内容から計算し、サムネイルやレビュー更新では変わりません。
+
+## 素材と制限
+
+- `arcane-ink.png` と `brush-slash.png`: この研究用に生成したオリジナルAI素材。プロンプトと制限は同名の `.provenance.json` に記録しています。
+- `fire-sheet.png`: Para「Animated particle effects #2」、CC0-1.0、8×8 / 64コマ / 30fps。原典URLと変換内容は `fire-sheet.provenance.json` に記録しています。
+- Babylon.js: Apache License 2.0。ビルドしたHTMLに `node_modules/@babylonjs/core/license.md` の全文を埋め込みます。
+
+これは方式比較用の試作です。実機スマートフォンでの性能・操作、実ゲーム内での被写界深度や半透明ソートは未検証です。物理流体、画面空間屈折、破片衝突も実装していません。視覚品質の採否は固定画像と実ブラウザ再生を観察して判断します。
+
+## 初回の結果
+
+[第1版](results/round-001/index.html)では16案を撮影し、画像が見えない、粒が塊になる、方式の違いが出ない問題を記録しました。[第2版](results/round-002/index.html)では形・配置・絶対時刻の扱いを作り直し、16案すべてで再シーク・再構築後の画像一致と資源数の復元を確認しました。各版の48枚の時刻別画像、16枚の側面画像、再生できるスナップショットを保存しています。
+
+「継続候補」は次の改善に使う原型の候補です。本番アセットとしての採用や、量産速度を実証したという意味ではありません。
+
+## 自然系の改善
+
+[第3版の比較](results/round-003/index.html)は、利用者から好評だった魔法陣を保ち、炎・雷・氷の6案を改善した記録です。途中の2候補を実画面で棄却し、火球の輪郭・尾・3Dでの方向、連番の炎の上下・UV・透明境界、雷の主幹と枝、氷の面と成長を修正しました。
+
+火球は固定した交差面と小さいメッシュ核、地面の炎は大小3面の連番、雷はtube、氷は陰影のある多面体です。自然現象を物理的にシミュレーションしてはいません。煙の厚み、側面での交差面感、氷破砕の予備動作には追加改善が必要です。全16案の再現性・資源復元と、未変更10案の40枚の画像一致を記録しています。
+
+## 質感と緩急の改善
+
+[第4版](results/round-004/index.html)は、全16案の時間設計と、火・氷の質感を作り込んだ記録です。炎は流れる密度と温度色、曲面の頭部、連番の舌、遅れて上がる煙へ分け、床・人物にも暖色を当てます。氷は深い内部と明るい縁・ひび、不均等な結晶、前景での破砕、地表の冷気を組み合わせます。魔法陣の図像は保ち、回復・門・盾・斬撃にもそれぞれの時間の緩急を設けています。
+
+固定3時刻に加え、各レシピに `timingProfile` と見せ場の時刻を持ち、8〜9枚の記録列、見せ場の正面・側面、0秒と3秒の画像を保存します。比較ページの記録列は静止画の切り替えで、連続描画は保存した3Dビューアから確認できます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-004
+node hd-2d/vfx-lab/scripts/build-art-research.mjs round-004
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-004
+npm run vfx:build
+npm run vfx:check
+```
+
+`verify-art-evidence` は見せ場での再現性、資源数の復元、側面の誤撮影、0秒・3秒の背景一致、画像ハッシュと研究ページの参照先を確認します。煙の細かな渦、物理的な屈折・衝突、門や花弁の造形、実機スマホ性能は継続課題です。
+
+## 戦闘シナリオからの改善
+
+[第5版](results/round-005/index.html)では「何が起きて相手へどう作用するか」を全16種に設定しました。`src/scenarios.ts` の目的・形・速度・時刻別の出来事をカタログとRecipe JSONで読めます。造形の重点は火球の加速・直撃・延焼・大きく膨らむ煙、炎の壁、氷と雷の攻撃と被弾です。回復・門・盾・斬撃の全面的な造形改修が完了したという意味ではありません。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-005
+node hd-2d/vfx-lab/scripts/build-combat-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-005
+npm run vfx:build
+npm run vfx:check
+```
+
+火球と照明は同じ軌道関数を使います。命中直前の減速を防ぐ検査と、実際の時刻別画像による観察を併用します。物理的な流体や可燃物をシミュレーションしたものではありません。
+
+## 火球の合成と流れの比較（第6版）
+
+第5版を `224aaeb` に保存し、火球へ絞って軌道・反復・緩急を調べています。[通常／加算 × Bloomの16条件](results/round-006/blend-only/index.html)は、形・時刻・Seedを固定した比較です。発光部は `ALPHA_ADD`、煙は `ALPHA_COMBINE` を使い、実際のmaterial設定も保存します。Bloomの光と炎同士の加算は別の処理です。
+
+最終候補の記録は次の手順で作ります。撮影前にそのビルドを `results/round-006/viewer.html` へ保存し、描画ソースを固定します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-006
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs
+node hd-2d/vfx-lab/scripts/build-fireball-research.mjs
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-006
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-006
+```
+
+他15件の同じ時刻・視点の画像一致と、火球の実際の合成設定を専用スクリプトで照合します。元の画像付きJSONは `.local/artifacts/` に保存し、公開する証拠は個別PNGと整理したJSONにします。
+
+## 球面で包む引火の比較（第7版）
+
+第7版では、引火の一枚の面を球面へ置き換え、一重／二重の違いを比較します。火球の「炎の層」で切り替え、「引火の立体比較を書き出す」から同じSeed・時刻・視点の18画像を保存できます。Game／Front／Side、0.58／0.90／1.15秒を比べます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-007
+node hd-2d/vfx-lab/scripts/import-shell-study.mjs <shell-study.json> round-007
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-007 round-006
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-007
+node hd-2d/vfx-lab/scripts/build-shell-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-007
+```
+
+撮影したビルドを `results/round-007/viewer.html` へ保存し、ソースを固定してから実行します。比較ページの生成には、実画面で判定した `review.json` と `decision.json` も必要です。発射・直撃の9時刻と他15種の221画像を前回と照合し、二重化が単なる明度増加や滑らかな球の輪郭に見えないかは実画面で判断します。
+
+## 炎と煙の旋回を比較する（第8版）
+
+命中後の二重の炎から、旋回しながら広がる煙へつなぎます。「嵐の回転 ON/OFF」で角運動とねじれの有無を比較できます。OFFでも、新しい煙の形状・上昇・減衰は共通です。「炎嵐の比較を書き出す」は Game／Side、0.72／0.90／1.15／1.55／2.25秒、回転の有無の計20画像と、実際の材質・変形設定を保存します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-008
+node hd-2d/vfx-lab/scripts/import-storm-study.mjs <storm-study.json> round-008
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-008 round-007
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-008
+node hd-2d/vfx-lab/scripts/build-storm-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-008
+```
+
+撮影条件はデスクトップ種別、1262×645 CSS px、DPR2、描画canvas 1416×884に固定し、端末種別を変えた後はページを読み込み直します。途中の候補も保存し、テスト合格と煙・炎の見た目の採否を分けて記録します。見せ場は1.15秒で、炎と煙が同時に存在する状態の1→8→16→1件の資源復元も検査します。
+
+## 飛翔中の二重炎と弾着の吹き返し（第9版）
+
+飛翔中の火球を包む曲面の炎と、着弾点から飛来方向へ弾ける細い火炎を比較します。直線の加速軌道と下級魔法としての大きさは保ちます。「飛翔と弾着の比較を書き出す」は一重・吹き返しなし／二重・吹き返しあり、Game／Side、0.34／0.475／0.52／0.58秒の計16画像を保存します。比較対象の一重も新しい曲面方式です。前回の描画とは研究ページの別の比較で照合します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-009
+node hd-2d/vfx-lab/scripts/import-flight-impact-study.mjs <flight-impact-study.json> round-009
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-009 round-008
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-009
+node hd-2d/vfx-lab/scripts/build-flight-impact-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-009
+```
+
+今回は利用者の指定で飛翔・直撃を改修するため、その画像を前回と一致させる条件は使いません。他15種の221画像と、0.72秒以降の燃焼・煙の6時刻を前回と照合します。飛散の初速と減速、発生前・終了後の不在は数値でも検査し、見た目は実ブラウザで別に判断します。
+
+`archive-source.mjs` と `verify-art-evidence.mjs` の第3引数には、`src/` を持つ凍結済みのラボ複製を指定できます。次の版の開発中に過去版を記録する場合に使います。元の採用素材はラボの `assets/` と照合し、指定した描画ソースの内容ハッシュが撮影記録と一致しなければ失敗します。

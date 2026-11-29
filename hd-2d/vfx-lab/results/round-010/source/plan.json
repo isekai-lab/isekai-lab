@@ -1,0 +1,15 @@
+{
+  "round": "round-010",
+  "baseline": "round-009",
+  "baselineReleaseBuild": "e121fe9b7ec6",
+  "baselineReleaseRenderSourceHash": "04db8d234f733416653dacea2cbcf5c3370a3c009cdbd75f04f2f0623025ccdb",
+  "baselineCapturedBuild": "84c2f08489c9",
+  "baselineCapturedRenderSourceHash": "15fbbfa72bbc172a78124c60addf884f488fda90f851f95cf0415134dbac8ef1",
+  "baselineNote": "R9 release only corrected two descriptive strings after its capture; rendering code was unchanged. See round-009/ui-description-update.json.",
+  "userDirection": "A small upright flame pops at the caster's hand, contracts sharply, fires a much smaller laser-fast straight projectile, strikes visibly, then explodes upward and spreads above the target.",
+  "scope": ["Minimal reference caster and ignition/compression", "Projectile diameter about 32% of R9 on every axis; remove the previous broad planar head", "Flight 0.52 to 0.60 seconds, three times faster than R9", "A short separate contact flash and recoil", "Irregular upward spreading eruption, then burning and smoke"],
+  "preserve": ["Other 15 recipes: all 221 comparable images", "Seeded absolute-time rendering and identical 0/3 second idle", "Independent body/flight shell, backwash and storm controls", "Additive luminous flame, normal-alpha smoke", "Full exporter state restoration and 1/8/16/1 resource restoration"],
+  "artAcceptance": ["An upright flame is recognizable at a visible hand before becoming a small compressed seed", "The projectile is clearly below half size and crosses the gap without slowing or arcing", "The brief impact is visibly distinct before the larger flame eruption", "A narrow chest root opens into irregular broken flame above the head", "No retained giant head plane, simple cone, horizontal disc or repeating uniform wisps"],
+  "evidence": {"fireTimes": [0,0.08,0.20,0.36,0.44,0.49,0.515,0.52,0.535,0.55,0.56,0.58,0.595,0.60,0.608,0.625,0.68,0.80,0.94,1.25,1.55,2.25,3], "storyStatePerFrame": true, "expectedImages": 250, "capture": "Native Brave Desktop 1262x645 CSS, DPR2, canvas1416x884; reload after device type changes."},
+  "limits": "This is an authored procedural lower-tier spell study, not a physical combustion simulation or a target-device performance certification. All fire phases may change in this round."
+}

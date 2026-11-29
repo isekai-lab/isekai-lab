@@ -1,0 +1,6 @@
+{
+  "build": "fe71e561119b",
+  "decision": "rejected",
+  "reason": "Native WebGL fragment shader failed: float outer used as a ternary condition. TypeScript and build checks did not detect the GLSL type error. Corrected using mix before candidate02.",
+  "nativeShaderErrors": 10
+}

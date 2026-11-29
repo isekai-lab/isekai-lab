@@ -1,0 +1,7 @@
+{
+  "releasedBuild": "0b546c2e4ed5",
+  "capturedBuild": "745a92b8a208",
+  "renderSourceHash": "c5bdf6a4cbd443da78ae1ea78095a12fdca8fd8007dc77581c0233f69f2e32bf",
+  "viewerSha256": "d94d1eaec3b0f45bd396e4ccba091a9f8a8e364a8f5f46a0801551044011314a",
+  "change": "Only embedded thumbnails/review/result links changed after native capture; src and asset content unchanged."
+}

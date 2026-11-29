@@ -1,0 +1,26 @@
+{
+  "round": "round-008",
+  "baseline": "round-007",
+  "baselineBuild": "e09f88612d4d",
+  "baselineRenderSourceHash": "91f12d612083426ba05624da8f863ac8103710e788de94bc54f6292acfa041dc",
+  "scope": "Fire-orb ignition and smoke. Preserve straight launch/contact and other fifteen recipes.",
+  "userDirection": "Rotate the fire into a firestorm. Smoke should swirl, rise and spread like a tornado. Increase ferocity.",
+  "hypothesis": "A shared angular flow connecting the hot wrapping fire to a rising tapered smoke plume will read as a single violent event. Merely rotating three smoke cards would expose orbiting separate parts.",
+  "design": [
+    "Rapidly accelerating rotating flame shells with height-dependent twist and distinct inner/outer motion",
+    "Connected narrow-root, broad-top smoke with helical advection and a broken dispersing outline",
+    "Smoke inherits the fire's handedness and expands as angular energy loosens",
+    "Spatial density, temporal intensity and rotation are controlled separately"
+  ],
+  "acceptance": [
+    "Visible angular sweep rather than only flickering density",
+    "Connected rising smoke, no regularly spaced puffs/rings or opaque geometric cone",
+    "Short aggressive churn contrasting with a larger slower aftermath",
+    "Same-geometry storm ON/OFF comparison at five times and two views",
+    "Fire additive; smoke normal alpha; bounded resources and exact lifecycle endpoints",
+    "Active storm peak at1.15 exercises determinism and8/16 resource checks",
+    "Other fifteen recipes match221 baseline images; first9 attack frames through.49 match"
+  ],
+  "captureProtocol": "Native Brave; Desktop device type, 1262x645 CSS, DPR2, canvas1416x884. Do not use Mobile device type for the baseline equality check.",
+  "qualityDecision": "Judge actual browser motion, silhouette and energy independently of passing technical checks. Retain rejected candidates and remaining limitations."
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "shell/r11 accepted",
+    "shell/mixed rejected",
+    "storm/r11 accepted",
+    "storm/mixed rejected",
+    "flight-impact/r11 accepted",
+    "flight-impact/mixed rejected"
+  ],
+  "scope": "CLI compatibility fixtures reusing historical PNGs; not R11 rendering evidence."
+}

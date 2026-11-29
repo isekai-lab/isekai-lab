@@ -1,0 +1,12 @@
+{
+  "round": "round-011",
+  "baseline": "round-010",
+  "baselineReleasedBuild": "0b546c2e4ed5",
+  "baselineRenderSourceHash": "c5bdf6a4cbd443da78ae1ea78095a12fdca8fd8007dc77581c0233f69f2e32bf",
+  "userDirection": "The seed is too white and stretches too far upward. Make it smaller and add tiny converging sparks before or almost simultaneously with ignition.",
+  "scope": ["About half-height compact orange seed above the palm", "Smaller amber/orange compressed kernel without a white hotspot", "Staggered tiny sparks converging from a 3D volume before/at ignition; short inward accelerating trails"],
+  "preserve": ["All15 other spells and221 comparable images", "All fire captures from.52 onward, including flight/hit/explosion/burn/smoke", "Seeded stateless arbitrary seeks and0/3 identical idle", "Additive fire, normal-alpha smoke and resource restoration", "No global bloom or light change"],
+  "artAcceptance": ["Seed looks short and compact rather than a tall candle", "Core reads warm orange/gold rather than a white dot", "Several tiny distinct sparks visibly converge into the hand before or alongside seed formation", "No orbiting ring, outward confetti, large spark balls or lingering gathering sparks during flight"],
+  "evidence": {"newTimes": [0.02,0.12], "fireSamples": 25, "expectedImages": 252, "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884; reload after device changes."},
+  "limits": "Procedural visual prototype. Numeric settings and bounds do not prove the flame or tiny gathering sparks are readable; native rendering must be reviewed."
+}

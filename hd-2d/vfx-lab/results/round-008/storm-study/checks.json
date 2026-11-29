@@ -1,0 +1,48 @@
+{
+  "build": "574ac2418171",
+  "conditions": 20,
+  "imageHashes": "passed",
+  "visibleAngularFlow": [
+    {
+      "view": "game",
+      "time": 0.72
+    },
+    {
+      "view": "game",
+      "time": 0.9
+    },
+    {
+      "view": "game",
+      "time": 1.15
+    },
+    {
+      "view": "game",
+      "time": 1.55
+    },
+    {
+      "view": "game",
+      "time": 2.25
+    },
+    {
+      "view": "side",
+      "time": 0.72
+    },
+    {
+      "view": "side",
+      "time": 0.9
+    },
+    {
+      "view": "side",
+      "time": 1.15
+    },
+    {
+      "view": "side",
+      "time": 1.55
+    },
+    {
+      "view": "side",
+      "time": 2.25
+    }
+  ],
+  "passed": true
+}

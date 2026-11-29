@@ -4,15 +4,17 @@ import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
 const round=process.argv[2];assert.match(round??'',/^round-\d{3}$/);
 const root=resolve(import.meta.dirname,'..'),dir=resolve(root,'results',round),out=resolve(dir,'source');
+// A frozen renderer can be archived while the next iteration is being developed.
+const sourceRoot=process.argv[3]?resolve(process.argv[3]):root;
 const evidence=JSON.parse(await readFile(resolve(dir,'evidence.json'),'utf8'));
 async function files(dir,prefix=''){const result=[];for(const x of await readdir(dir,{withFileTypes:true})){if(x.isDirectory())result.push(...await files(resolve(dir,x.name),prefix+x.name+'/'));else if(x.isFile())result.push(prefix+x.name);}return result.sort();}
 const assetNames=['arcane-ink','fire-sheet','brush-slash'];
-const inputs=[...(await files(resolve(root,'src'))).map(x=>'src/'+x),...assetNames.map(x=>'assets/'+x+'.png')];
-const hash=createHash('sha256');for(const file of inputs){hash.update(file);hash.update(await readFile(resolve(root,file)));}
+const inputs=[...(await files(resolve(sourceRoot,'src'))).map(x=>'src/'+x),...assetNames.map(x=>'assets/'+x+'.png')];
+const hash=createHash('sha256');for(const file of inputs){hash.update(file);hash.update(await readFile(resolve(file.startsWith('src/')?sourceRoot:root,file)));}
 assert.equal(hash.digest('hex'),evidence.renderSourceHash,'capture must match current source before archiving');
 const viewer=await readFile(resolve(dir,'viewer.html'),'utf8');assert.ok(viewer.includes(evidence.build)&&viewer.includes(evidence.renderSourceHash),'viewer must be the exact captured build');
-await mkdir(out,{recursive:true});for(const name of ['src','scripts','tests'])await cp(resolve(root,name),resolve(out,name),{recursive:true});
-for(const name of ['tsconfig.json','README.md'])await cp(resolve(root,name),resolve(out,name==='README.md'?'lab-README.md':name));
+await mkdir(out,{recursive:true});for(const name of ['src','scripts','tests'])await cp(resolve(sourceRoot,name),resolve(out,name),{recursive:true});
+for(const name of ['tsconfig.json','README.md'])await cp(resolve(sourceRoot,name),resolve(out,name==='README.md'?'lab-README.md':name));
 await mkdir(resolve(out,'asset-records'),{recursive:true});const manifest=[];
 for(const name of assetNames){await cp(resolve(root,'assets',name+'.provenance.json'),resolve(out,'asset-records',name+'.provenance.json'));const bytes=await readFile(resolve(root,'assets',name+'.png'));manifest.push({file:'assets/'+name+'.png',sha256:createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length,location:'Original licensed asset retained in the lab assets directory.'});}
 await writeFile(resolve(out,'asset-records/manifest.json'),JSON.stringify(manifest,null,2)+'\n');

@@ -1,0 +1,12 @@
+{
+  "round": "round-012",
+  "baseline": "round-011",
+  "baselineReleasedBuild": "1b48afdb53df",
+  "baselineRenderSourceHash": "0e9a06431f6adc5f9e9d74aef96b35d52a6cc9f33dd52636e5cd897f89c056b5",
+  "userDirection": "Remove the upright seed flame; keep magic gathering and formation of a small fireball. Simplify all post-hit effects to two spheres only, with flame starting at enemy feet and surrounding the whole enemy.",
+  "scope": ["Gathering directly into a compact warm seed sphere; no upright flame planes", "Exactly two burning sphere surfaces after impact; no flash mesh, crown cards/ribbons, cinders, backward fan or smoke volume", "Foot-anchored full-body flames with a rising irregular ignition front", "Clear current scenario/inspection labels and truthful controls"],
+  "preserve": ["Other15 recipes and221 comparable images", "Six accepted flight captures at.52/.535/.55/.56/.58/.595", "Straight80ms shot and double flight flame", "Additive luminous materials, seeded absolute-time rendering,0/3idle and resource restoration"],
+  "artAcceptance": ["Sparks gather into a tiny warm fireball rather than a tall candle flame", "Ignition is visibly at boots before reaching torso/head", "Both flame surfaces stay rooted at the floor and surround the whole target", "Two surfaces give distinct dense inner heat and thinner broken outer flow", "No smooth translucent egg, uniform floor ring, extra card edge, smoke or lingering particle effect"],
+  "evidence": {"fireTimes": 25,"images":252,"peakTime":0.94,"capture":"Native Brave Desktop1262x645 CSS DPR2 canvas1416x884; native image review in addition to metadata checks."},
+  "limits": "Two procedural surfaces are a deliberately constrained prototype. Bounds and mesh count prove structure, not flame quality or phone GPU performance."
+}

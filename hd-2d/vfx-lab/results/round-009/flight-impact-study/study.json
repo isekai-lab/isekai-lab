@@ -1,0 +1,1881 @@
+{
+  "schema": "vfx-lab-fire-flight-impact-study/v1",
+  "source": "vfx-lab/index.html",
+  "build": "84c2f08489c9",
+  "renderSourceHash": "15fbbfa72bbc172a78124c60addf884f488fda90f851f95cf0415134dbac8ef1",
+  "renderSourceVersion": "vfx-lab-r9-fire-flight-impact",
+  "conditions": {
+    "id": "fire-orb",
+    "seed": 31415,
+    "count": 1,
+    "background": "dark",
+    "bloom": true,
+    "times": [
+      0.34,
+      0.475,
+      0.52,
+      0.58
+    ],
+    "views": [
+      "game",
+      "side"
+    ],
+    "variants": [
+      {
+        "flightLayers": 1,
+        "impactBackwash": false
+      },
+      {
+        "flightLayers": 2,
+        "impactBackwash": true
+      }
+    ],
+    "browser": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "innerWidth": 1262,
+      "innerHeight": 645,
+      "devicePixelRatio": 2
+    },
+    "canvas": {
+      "width": 1416,
+      "height": 884,
+      "clientWidth": 708,
+      "clientHeight": 442
+    }
+  },
+  "captures": [
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "game",
+      "time": 0.34,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            5.1000000000000005,
+            0,
+            0
+          ],
+          "scaling": [
+            0.88,
+            0.56,
+            0.56
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-00.png",
+      "sha256": "55654998bef1496135a5999d5e9442d130b7636e21ddef235c1615cb20174c70",
+      "bytes": 46183
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "game",
+      "time": 0.475,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.125,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-01.png",
+      "sha256": "5c932059646f9312229b4723e7ab2ad69657133c5ecda3eaffd2e56ca1313d35",
+      "bytes": 52978
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "game",
+      "time": 0.52,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.800000000000001,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-02.png",
+      "sha256": "2592ecdfbe5a78aaabe4cccc172188470e574bc6dfff144ad7b3ec023c1d2f85",
+      "bytes": 42103
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "game",
+      "time": 0.58,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            8.7,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-03.png",
+      "sha256": "273a12aea989635509f5f6159a743428c9f45ef19726c6f2cd86df20836d6994",
+      "bytes": 33537
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "side",
+      "time": 0.34,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            5.1000000000000005,
+            0,
+            0
+          ],
+          "scaling": [
+            0.88,
+            0.56,
+            0.56
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-04.png",
+      "sha256": "b85480b55c09fe59cb6aa4b47b9fa154fe3fd8374536341186098ab062ef6e5d",
+      "bytes": 28954
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "side",
+      "time": 0.475,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.125,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-05.png",
+      "sha256": "818a18e9bc201b27c2308a12a659d2c41fbc3403705a90e2ace2190bbc334047",
+      "bytes": 46937
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "side",
+      "time": 0.52,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.800000000000001,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-06.png",
+      "sha256": "ead81aab8e8ac9cff1ddab3c28dd9c599b67b765773cf1d690cf61389dadb526",
+      "bytes": 35824
+    },
+    {
+      "flightLayers": 1,
+      "impactBackwash": false,
+      "view": "side",
+      "time": 0.58,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            8.7,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-07.png",
+      "sha256": "ddc6cdd5c629a221be937af9ba8fed3754143156d3bc68abf3ea8f0eb4ae9519",
+      "bytes": 27649
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "game",
+      "time": 0.34,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            5.1000000000000005,
+            0,
+            0
+          ],
+          "scaling": [
+            0.88,
+            0.56,
+            0.56
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -3.5700000000000003,
+            0,
+            0
+          ],
+          "scaling": [
+            1.15,
+            0.72,
+            0.72
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-08.png",
+      "sha256": "2103284409beadef15adf48464d3aee77750657098ccbc5f4b97f0adafa9fe69",
+      "bytes": 49432
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "game",
+      "time": 0.475,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.125,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -4.9875,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-09.png",
+      "sha256": "77e7e1d93d2955503cafdeb9fa53f8de85b9557b216d8aa740c2217668c5ef3f",
+      "bytes": 53029
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "game",
+      "time": 0.52,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.800000000000001,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -5.46,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-10.png",
+      "sha256": "0713e41aea17968be048a342e1a334134c25bde6637dd50d7cf9867f08170f6b",
+      "bytes": 42602
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "game",
+      "time": 0.58,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            8.7,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -6.09,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-11.png",
+      "sha256": "4e153946ed8c6c0cb81deb8b9702431de800927e118c3d5e5e65803b1eff2e4d",
+      "bytes": 34835
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "side",
+      "time": 0.34,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -2.31080129965583,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            5.1000000000000005,
+            0,
+            0
+          ],
+          "scaling": [
+            0.88,
+            0.56,
+            0.56
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -1.51580129965583,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -3.5700000000000003,
+            0,
+            0
+          ],
+          "scaling": [
+            1.15,
+            0.72,
+            0.72
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-12.png",
+      "sha256": "de135d14a3741e3cf6e5a7b6658058a37f4008f135c337b27a4aa4ca725a171f",
+      "bytes": 30493
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "side",
+      "time": 0.475,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.125,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -4.9875,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-13.png",
+      "sha256": "774871a93176f33c570f9ab04dcb39f454135ad62e2540922ceb1578e21e24d0",
+      "bytes": 46965
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "side",
+      "time": 0.52,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            7.800000000000001,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -5.46,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-14.png",
+      "sha256": "6c5d90f76f88a393661e5f6b466729949bbf1a78422881ea2e0a4dab68f17730",
+      "bytes": 35927
+    },
+    {
+      "flightLayers": 2,
+      "impactBackwash": true,
+      "view": "side",
+      "time": 0.58,
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flight-shell-inner",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            8.7,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-flight-shell-outer",
+          "position": [
+            -0.26999999999999996,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            -6.09,
+            0,
+            0
+          ],
+          "scaling": [
+            0,
+            0,
+            0
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 3003,
+          "indices": 17328
+        },
+        {
+          "role": "orb-impact-backwash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 320,
+          "indices": 480
+        }
+      ],
+      "file": "capture-15.png",
+      "sha256": "2f58e3f99eb748c129dc8cb58106e262c1cfe2649f9686beb536f47e065454ae",
+      "bytes": 27665
+    }
+  ],
+  "rawSha256": "f0627d5fce78969a22d43384710d384790c49a5ce0a1edcfdf644fd448aed3f6"
+}

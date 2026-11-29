@@ -1,0 +1,7807 @@
+{
+  "schema": "vfx-lab-fire-storm-study/v1",
+  "source": "vfx-lab/index.html",
+  "build": "574ac2418171",
+  "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+  "renderSourceVersion": "vfx-lab-r8-fire-storm",
+  "conditions": {
+    "id": "fire-orb",
+    "seed": 31415,
+    "count": 1,
+    "background": "dark",
+    "bloom": true,
+    "fireBlend": "additive",
+    "fireShellLayers": 2,
+    "storms": [
+      true,
+      false
+    ],
+    "views": [
+      "game",
+      "side"
+    ],
+    "times": [
+      0.72,
+      0.9,
+      1.15,
+      1.55,
+      2.25
+    ],
+    "browser": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "renderer": "WebGL2",
+      "innerWidth": 1262,
+      "innerHeight": 645,
+      "devicePixelRatio": 2
+    },
+    "canvas": {
+      "width": 1416,
+      "height": 884,
+      "clientWidth": 708,
+      "clientHeight": 442
+    }
+  },
+  "captures": [
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "game",
+      "time": 0.72,
+      "motion": {
+        "angle": 0.8734969530010852,
+        "angularVelocity": 9.362050254612239,
+        "twist": 0.7801708545510199,
+        "rise": 0,
+        "spread": 0.156034170910204,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.18940340077131979,
+            0.13182536333870146,
+            -0.25239129113871606
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.053205632437951844,
+            0.16030947571574714,
+            -0.3525765981357545
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08207039815094319,
+            0.10024592881510971,
+            -0.17842944554914722
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.07909132588002826,
+            0.10567533197185028,
+            -0.17534023596742193
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.003932850301265722,
+            0.2853301429022197,
+            -0.2858545322837308
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.10401923823449766,
+            0.17061591269635598,
+            -0.040478944089030855
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.09205934952478856,
+            0.015326821844335703,
+            -0.030131754034897346
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0.8734969530010852,
+            0.0557333242894284
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0.5590380499206945,
+            0.044549698452024535
+          ],
+          "scaling": [
+            1.6650879038317055,
+            2.432878437265214,
+            1.1748120210368143
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31599999999999995,
+            1.2538,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9058756824442775,
+            2.35,
+            2.451832607062359
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-00.png",
+      "sha256": "32f31e25ff43bfbc89c4d0e22b0d4c1c6722019e10b2130ba63c1a187480104e",
+      "bytes": 46556
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "game",
+      "time": 0.9,
+      "motion": {
+        "angle": 2.9400000000000004,
+        "angularVelocity": 12,
+        "twist": 1,
+        "rise": 0.0382658253612864,
+        "spread": 0.22671759845970746,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5628365243822336,
+            -0.12129246204219757,
+            -0.288662185003981
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.1522673912588508,
+            -0.07308857955796644,
+            -0.4582065506912768
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3811960584092886,
+            -0.1747345820051991,
+            -0.16349598477547989
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3761545514892787,
+            -0.16554636127840727,
+            -0.15826809163717553
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.23565209949016575,
+            0.13848485721914106,
+            -0.34529228540323675
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.06627513529546558,
+            -0.05564691697539759,
+            0.0699587100031786
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08651494695805018,
+            -0.31844383995573966,
+            0.08746933932555839
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            2.9400000000000004,
+            0.10067672430234711
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            1.8816000000000004,
+            0.03595908014147561
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31418957059184627,
+            1.2551331261086776,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9465893367127918,
+            2.35,
+            2.486184752851418
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-01.png",
+      "sha256": "db732b22d327c95e1906ef3e86c7d1bd27898c36f3017725fdeb8f6af0d1c887",
+      "bytes": 50637
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "game",
+      "time": 1.15,
+      "motion": {
+        "angle": 5.9399999999999995,
+        "angularVelocity": 12,
+        "twist": 1,
+        "rise": 0.1925623824365635,
+        "spread": 0.5426420953325946,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.0814936405085027,
+            -0.752344997293446,
+            -0.3390384264835157
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.43764659083774315,
+            -0.6767525452159017,
+            -0.6049148181295023
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7966483643236569,
+            -0.8361519581445165,
+            -0.1427550670342753
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7887423648354596,
+            -0.8217431574593203,
+            -0.13455678006738891
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5684089742004872,
+            -0.3449669284518013,
+            -0.42784472029143944
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.30279509853152553,
+            -0.6494008470750551,
+            0.22334434068680276
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3345348031842149,
+            -1.0615142035669551,
+            0.2508041912150802
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            5.9399999999999995,
+            -0.11160857681341001
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            3.8015999999999996,
+            -0.06154607166431225
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.30809355057040466,
+            1.262675876919116,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.128561846911575,
+            2.35,
+            2.6397240583316415
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-02.png",
+      "sha256": "0f343050228d30581b6235e107ebcfc3560c0bc815d23efd6e386f2c20e4d715",
+      "bytes": 60623
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "game",
+      "time": 1.55,
+      "motion": {
+        "angle": 10.547415863952828,
+        "angularVelocity": 10.62590516068532,
+        "twist": 1,
+        "rise": 0.5635721359613378,
+        "spread": 1,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.9113450263105332,
+            -2.4380290536954448,
+            -0.41964041285077114
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.8942533101639712,
+            -2.3186148902685995,
+            -0.839648046030663
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4613720537866466,
+            -2.5704197599674257,
+            -0.1095695986483479
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4488828661893494,
+            -2.5476580313487824,
+            -0.09661868155573028
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.1008199737370017,
+            -1.7944897855253106,
+            -0.5599286161125638
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.6812270397092216,
+            -2.2754071352345084,
+            0.46876134978060163
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7313665731460789,
+            -2.9264267853449013,
+            0.5121399542383152
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            10.547415863952828,
+            0.11857306721751251
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            6.7503461529298106,
+            -0.013800261684207647
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.3345266077200749,
+            1.3547765502114955,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-03.png",
+      "sha256": "9dd9389fac6f44d0f8a8b985b45512efae39f932d7c876b8839062a70f85c6c7",
+      "bytes": 39635
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "game",
+      "time": 2.25,
+      "motion": {
+        "angle": 16.15806484055244,
+        "angularVelocity": 5.32918248644084,
+        "twist": 0.7546960470475702,
+        "rise": 1,
+        "spread": 1,
+        "dispersal": 0.6455367182958678
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            3.3635849514640865,
+            -7.3899761523989405,
+            -0.5606938889934682
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.69331506898487,
+            -7.193873994110818,
+            -1.2504311948576943
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.6246385103468786,
+            -7.607388413157514,
+            -0.05149502897297498
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.604128743558656,
+            -7.570009060655339,
+            -0.030227009160327722
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.0325392229259016,
+            -6.333154785403949,
+            -0.7910754337995314
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.3434829367701897,
+            -7.1229181395135495,
+            0.8982411156947494
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4258221705793406,
+            -8.192023803456305,
+            0.9694775395289763
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            16.15806484055244,
+            -0.06310836054327155
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            10.341161497953562,
+            0.05093849169913496
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.33499999999999996,
+            1.4080000000000001,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-04.png",
+      "sha256": "62970e266df119a17c149d7936ef5711b57721cb76dab578cb74906ba9ce28af",
+      "bytes": 38638
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "side",
+      "time": 0.72,
+      "motion": {
+        "angle": 0.8734969530010852,
+        "angularVelocity": 9.362050254612239,
+        "twist": 0.7801708545510199,
+        "rise": 0,
+        "spread": 0.156034170910204,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.18940340077131979,
+            0.13182536333870146,
+            -0.25239129113871606
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.053205632437951844,
+            0.16030947571574714,
+            -0.3525765981357545
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08207039815094319,
+            0.10024592881510971,
+            -0.17842944554914722
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.07909132588002826,
+            0.10567533197185028,
+            -0.17534023596742193
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.003932850301265722,
+            0.2853301429022197,
+            -0.2858545322837308
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.10401923823449766,
+            0.17061591269635598,
+            -0.040478944089030855
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.09205934952478856,
+            0.015326821844335703,
+            -0.030131754034897346
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0.8734969530010852,
+            0.0557333242894284
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0.5590380499206945,
+            0.044549698452024535
+          ],
+          "scaling": [
+            1.6650879038317055,
+            2.432878437265214,
+            1.1748120210368143
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31599999999999995,
+            1.2538,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9058756824442775,
+            2.35,
+            2.451832607062359
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-05.png",
+      "sha256": "fd1d0556cffff0b9e54b5cc8ef155473a40cd9ae70ea95e10f25689d953efe59",
+      "bytes": 41267
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "side",
+      "time": 0.9,
+      "motion": {
+        "angle": 2.9400000000000004,
+        "angularVelocity": 12,
+        "twist": 1,
+        "rise": 0.0382658253612864,
+        "spread": 0.22671759845970746,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5628365243822336,
+            -0.12129246204219757,
+            -0.288662185003981
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.1522673912588508,
+            -0.07308857955796644,
+            -0.4582065506912768
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3811960584092886,
+            -0.1747345820051991,
+            -0.16349598477547989
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3761545514892787,
+            -0.16554636127840727,
+            -0.15826809163717553
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.23565209949016575,
+            0.13848485721914106,
+            -0.34529228540323675
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.06627513529546558,
+            -0.05564691697539759,
+            0.0699587100031786
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08651494695805018,
+            -0.31844383995573966,
+            0.08746933932555839
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            2.9400000000000004,
+            0.10067672430234711
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            1.8816000000000004,
+            0.03595908014147561
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31418957059184627,
+            1.2551331261086776,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9465893367127918,
+            2.35,
+            2.486184752851418
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-06.png",
+      "sha256": "4310b7e64d7bee7e7abfb9bd5451d987ffe9ae5e9bc94538119bd43b38d958de",
+      "bytes": 46896
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "side",
+      "time": 1.15,
+      "motion": {
+        "angle": 5.9399999999999995,
+        "angularVelocity": 12,
+        "twist": 1,
+        "rise": 0.1925623824365635,
+        "spread": 0.5426420953325946,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.0814936405085027,
+            -0.752344997293446,
+            -0.3390384264835157
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.43764659083774315,
+            -0.6767525452159017,
+            -0.6049148181295023
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7966483643236569,
+            -0.8361519581445165,
+            -0.1427550670342753
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7887423648354596,
+            -0.8217431574593203,
+            -0.13455678006738891
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5684089742004872,
+            -0.3449669284518013,
+            -0.42784472029143944
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.30279509853152553,
+            -0.6494008470750551,
+            0.22334434068680276
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3345348031842149,
+            -1.0615142035669551,
+            0.2508041912150802
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            5.9399999999999995,
+            -0.11160857681341001
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            3.8015999999999996,
+            -0.06154607166431225
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.30809355057040466,
+            1.262675876919116,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.128561846911575,
+            2.35,
+            2.6397240583316415
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-07.png",
+      "sha256": "58e07c88c290750f9e76adceeb686952d8a2917143d9d1f74034128551534369",
+      "bytes": 50189
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "side",
+      "time": 1.55,
+      "motion": {
+        "angle": 10.547415863952828,
+        "angularVelocity": 10.62590516068532,
+        "twist": 1,
+        "rise": 0.5635721359613378,
+        "spread": 1,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.9113450263105332,
+            -2.4380290536954448,
+            -0.41964041285077114
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.8942533101639712,
+            -2.3186148902685995,
+            -0.839648046030663
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4613720537866466,
+            -2.5704197599674257,
+            -0.1095695986483479
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4488828661893494,
+            -2.5476580313487824,
+            -0.09661868155573028
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.1008199737370017,
+            -1.7944897855253106,
+            -0.5599286161125638
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.6812270397092216,
+            -2.2754071352345084,
+            0.46876134978060163
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7313665731460789,
+            -2.9264267853449013,
+            0.5121399542383152
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            10.547415863952828,
+            0.11857306721751251
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            6.7503461529298106,
+            -0.013800261684207647
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.3345266077200749,
+            1.3547765502114955,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-08.png",
+      "sha256": "182f40abe8d1b1d879b35ee9e147533c4acc565ceeb3626ec55ae49fba238f4b",
+      "bytes": 31611
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": true,
+      "view": "side",
+      "time": 2.25,
+      "motion": {
+        "angle": 16.15806484055244,
+        "angularVelocity": 5.32918248644084,
+        "twist": 0.7546960470475702,
+        "rise": 1,
+        "spread": 1,
+        "dispersal": 0.6455367182958678
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            3.3635849514640865,
+            -7.3899761523989405,
+            -0.5606938889934682
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.69331506898487,
+            -7.193873994110818,
+            -1.2504311948576943
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.6246385103468786,
+            -7.607388413157514,
+            -0.05149502897297498
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.604128743558656,
+            -7.570009060655339,
+            -0.030227009160327722
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.0325392229259016,
+            -6.333154785403949,
+            -0.7910754337995314
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.3434829367701897,
+            -7.1229181395135495,
+            0.8982411156947494
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4258221705793406,
+            -8.192023803456305,
+            0.9694775395289763
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            16.15806484055244,
+            -0.06310836054327155
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            10.341161497953562,
+            0.05093849169913496
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.33499999999999996,
+            1.4080000000000001,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-09.png",
+      "sha256": "5a395cb1f98135e9317f654c11f6d0235a96840b7409c422723a243ea1983ff4",
+      "bytes": 28221
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "game",
+      "time": 0.72,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0,
+        "spread": 0.156034170910204,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.18940340077131979,
+            0.13182536333870146,
+            -0.25239129113871606
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.053205632437951844,
+            0.16030947571574714,
+            -0.3525765981357545
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08207039815094319,
+            0.10024592881510971,
+            -0.17842944554914722
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.07909132588002826,
+            0.10567533197185028,
+            -0.17534023596742193
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.003932850301265722,
+            0.2853301429022197,
+            -0.2858545322837308
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.10401923823449766,
+            0.17061591269635598,
+            -0.040478944089030855
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.09205934952478856,
+            0.015326821844335703,
+            -0.030131754034897346
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.6650879038317055,
+            2.432878437265214,
+            1.1748120210368143
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31599999999999995,
+            1.2538,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9058756824442775,
+            2.35,
+            2.451832607062359
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-10.png",
+      "sha256": "ce969a6cbfebeb00fe2a9c46a6428d94cf797e8ef0891a3fdeef5cf8154748a7",
+      "bytes": 46688
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "game",
+      "time": 0.9,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.0382658253612864,
+        "spread": 0.22671759845970746,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5628365243822336,
+            -0.12129246204219757,
+            -0.288662185003981
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.1522673912588508,
+            -0.07308857955796644,
+            -0.4582065506912768
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3811960584092886,
+            -0.1747345820051991,
+            -0.16349598477547989
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3761545514892787,
+            -0.16554636127840727,
+            -0.15826809163717553
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.23565209949016575,
+            0.13848485721914106,
+            -0.34529228540323675
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.06627513529546558,
+            -0.05564691697539759,
+            0.0699587100031786
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08651494695805018,
+            -0.31844383995573966,
+            0.08746933932555839
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31418957059184627,
+            1.2551331261086776,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9465893367127918,
+            2.35,
+            2.486184752851418
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-11.png",
+      "sha256": "b87e6f84dee0d0b0009fc61cd1ab18a329e52aff3ae54e115b7de9f83cab2f4e",
+      "bytes": 50428
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "game",
+      "time": 1.15,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.1925623824365635,
+        "spread": 0.5426420953325946,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.0814936405085027,
+            -0.752344997293446,
+            -0.3390384264835157
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.43764659083774315,
+            -0.6767525452159017,
+            -0.6049148181295023
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7966483643236569,
+            -0.8361519581445165,
+            -0.1427550670342753
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7887423648354596,
+            -0.8217431574593203,
+            -0.13455678006738891
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5684089742004872,
+            -0.3449669284518013,
+            -0.42784472029143944
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.30279509853152553,
+            -0.6494008470750551,
+            0.22334434068680276
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3345348031842149,
+            -1.0615142035669551,
+            0.2508041912150802
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.30809355057040466,
+            1.262675876919116,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.128561846911575,
+            2.35,
+            2.6397240583316415
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-12.png",
+      "sha256": "4c61dc7321800a84e0c9b093c14b9ba37dbe7c54940cd30bd433e0adad494cc3",
+      "bytes": 56197
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "game",
+      "time": 1.55,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.5635721359613378,
+        "spread": 1,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.9113450263105332,
+            -2.4380290536954448,
+            -0.41964041285077114
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.8942533101639712,
+            -2.3186148902685995,
+            -0.839648046030663
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4613720537866466,
+            -2.5704197599674257,
+            -0.1095695986483479
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4488828661893494,
+            -2.5476580313487824,
+            -0.09661868155573028
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.1008199737370017,
+            -1.7944897855253106,
+            -0.5599286161125638
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.6812270397092216,
+            -2.2754071352345084,
+            0.46876134978060163
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7313665731460789,
+            -2.9264267853449013,
+            0.5121399542383152
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.3345266077200749,
+            1.3547765502114955,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-13.png",
+      "sha256": "6464b413c1b61e960dc6cf382e0239798755a9890ca30fea722da36e7e0641b1",
+      "bytes": 37638
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "game",
+      "time": 2.25,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 1,
+        "spread": 1,
+        "dispersal": 0.6455367182958678
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            3.3635849514640865,
+            -7.3899761523989405,
+            -0.5606938889934682
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.69331506898487,
+            -7.193873994110818,
+            -1.2504311948576943
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.6246385103468786,
+            -7.607388413157514,
+            -0.05149502897297498
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.604128743558656,
+            -7.570009060655339,
+            -0.030227009160327722
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.0325392229259016,
+            -6.333154785403949,
+            -0.7910754337995314
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.3434829367701897,
+            -7.1229181395135495,
+            0.8982411156947494
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4258221705793406,
+            -8.192023803456305,
+            0.9694775395289763
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.33499999999999996,
+            1.4080000000000001,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-14.png",
+      "sha256": "212e2cdc424acc0ff522a52555db47a2ad6febb60e35327df0243b8dae23a0c4",
+      "bytes": 38065
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "side",
+      "time": 0.72,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0,
+        "spread": 0.156034170910204,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.18940340077131979,
+            0.13182536333870146,
+            -0.25239129113871606
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.053205632437951844,
+            0.16030947571574714,
+            -0.3525765981357545
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08207039815094319,
+            0.10024592881510971,
+            -0.17842944554914722
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.07909132588002826,
+            0.10567533197185028,
+            -0.17534023596742193
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.003932850301265722,
+            0.2853301429022197,
+            -0.2858545322837308
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.10401923823449766,
+            0.17061591269635598,
+            -0.040478944089030855
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            -0.09205934952478856,
+            0.015326821844335703,
+            -0.030131754034897346
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31599999999999995,
+            0.1888,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.6650879038317055,
+            2.432878437265214,
+            1.1748120210368143
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31599999999999995,
+            1.2538,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9058756824442775,
+            2.35,
+            2.451832607062359
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-15.png",
+      "sha256": "16d24fa8b4abac7b2170a748ef695eab4e60972720b7cccd583b136c8cb2dac8",
+      "bytes": 38042
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "side",
+      "time": 0.9,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.0382658253612864,
+        "spread": 0.22671759845970746,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5628365243822336,
+            -0.12129246204219757,
+            -0.288662185003981
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.1522673912588508,
+            -0.07308857955796644,
+            -0.4582065506912768
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3811960584092886,
+            -0.1747345820051991,
+            -0.16349598477547989
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3761545514892787,
+            -0.16554636127840727,
+            -0.15826809163717553
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.23565209949016575,
+            0.13848485721914106,
+            -0.34529228540323675
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.06627513529546558,
+            -0.05564691697539759,
+            0.0699587100031786
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.08651494695805018,
+            -0.31844383995573966,
+            0.08746933932555839
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.31418957059184627,
+            0.18554122706532328,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.31418957059184627,
+            1.2551331261086776,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            2.9465893367127918,
+            2.35,
+            2.486184752851418
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-16.png",
+      "sha256": "edd4191bc1ee78b6d846e6f9c7ce805012a15d72d213f0fe740f87af27de8b1b",
+      "bytes": 42283
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "side",
+      "time": 1.15,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.1925623824365635,
+        "spread": 0.5426420953325946,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.0814936405085027,
+            -0.752344997293446,
+            -0.3390384264835157
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.43764659083774315,
+            -0.6767525452159017,
+            -0.6049148181295023
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7966483643236569,
+            -0.8361519581445165,
+            -0.1427550670342753
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7887423648354596,
+            -0.8217431574593203,
+            -0.13455678006738891
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.5684089742004872,
+            -0.3449669284518013,
+            -0.42784472029143944
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.30279509853152553,
+            -0.6494008470750551,
+            0.22334434068680276
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.3345348031842149,
+            -1.0615142035669551,
+            0.2508041912150802
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.30809355057040466,
+            0.1745683910267285,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.30809355057040466,
+            1.262675876919116,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.128561846911575,
+            2.35,
+            2.6397240583316415
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-17.png",
+      "sha256": "8d99f27783c41858e5e6bd1c54cb256e49be845d3dfaa980cfd299cae1d25335",
+      "bytes": 45930
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "side",
+      "time": 1.55,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 0.5635721359613378,
+        "spread": 1,
+        "dispersal": 0
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.9113450263105332,
+            -2.4380290536954448,
+            -0.41964041285077114
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.8942533101639712,
+            -2.3186148902685995,
+            -0.839648046030663
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4613720537866466,
+            -2.5704197599674257,
+            -0.1095695986483479
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4488828661893494,
+            -2.5476580313487824,
+            -0.09661868155573028
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.1008199737370017,
+            -1.7944897855253106,
+            -0.5599286161125638
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.6812270397092216,
+            -2.2754071352345084,
+            0.46876134978060163
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            0.7313665731460789,
+            -2.9264267853449013,
+            0.5121399542383152
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.3345266077200749,
+            0.22214789389613493,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.3345266077200749,
+            1.3547765502114955,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-18.png",
+      "sha256": "704a771772831df25fb0d49fdc0f37b54e997f24e0a470b10b322ee434cc877c",
+      "bytes": 27721
+    },
+    {
+      "role": "fire-storm-capture",
+      "alphaMode": 1,
+      "storm": false,
+      "view": "side",
+      "time": 2.25,
+      "motion": {
+        "angle": 0,
+        "angularVelocity": 0,
+        "twist": 0,
+        "rise": 1,
+        "spread": 1,
+        "dispersal": 0.6455367182958678
+      },
+      "parts": [
+        {
+          "role": "orb-flow",
+          "position": [
+            -1.065,
+            0.2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-flow-cross",
+          "position": [
+            -1.065,
+            0.2,
+            -0.23
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            3.3635849514640865,
+            -7.3899761523989405,
+            -0.5606938889934682
+          ],
+          "rotation": [
+            0,
+            0,
+            2.3597222015699693
+          ],
+          "scaling": [
+            1.720523720420897,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.69331506898487,
+            -7.193873994110818,
+            -1.2504311948576943
+          ],
+          "rotation": [
+            0,
+            0,
+            0.6348027825639323
+          ],
+          "scaling": [
+            0.9429306652629748,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.6246385103468786,
+            -7.607388413157514,
+            -0.05149502897297498
+          ],
+          "rotation": [
+            0,
+            0,
+            5.293213283762585
+          ],
+          "scaling": [
+            1.3765076863812282,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.604128743558656,
+            -7.570009060655339,
+            -0.030227009160327722
+          ],
+          "rotation": [
+            0,
+            0,
+            6.156068300063147
+          ],
+          "scaling": [
+            1.3669593778206035,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            2.0325392229259016,
+            -6.333154785403949,
+            -0.7910754337995314
+          ],
+          "rotation": [
+            0,
+            0,
+            0.5022794095420811
+          ],
+          "scaling": [
+            1.1008562490344047,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.3434829367701897,
+            -7.1229181395135495,
+            0.8982411156947494
+          ],
+          "rotation": [
+            0,
+            0,
+            3.599065740905848
+          ],
+          "scaling": [
+            0.7800665441201999,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-ember",
+          "position": [
+            1.4258221705793406,
+            -8.192023803456305,
+            0.9694775395289763
+          ],
+          "rotation": [
+            0,
+            0,
+            3.9672182802339835
+          ],
+          "scaling": [
+            0.8183995207538828,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            -0.02,
+            0.25,
+            -0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 7,
+          "vertices": 8,
+          "indices": 12
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-impact-flame",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 12,
+          "indices": 24
+        },
+        {
+          "role": "orb-fire-shell-inner",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.5,
+            2.25,
+            1.05
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-fire-shell-outer",
+          "position": [
+            -0.33499999999999996,
+            0.223,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1.8,
+            2.63,
+            1.27
+          ],
+          "alphaMode": 1,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 5151,
+          "indices": 30000
+        },
+        {
+          "role": "orb-storm-smoke-volume",
+          "position": [
+            -0.33499999999999996,
+            1.4080000000000001,
+            -0.22
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3.3920000000000003,
+            2.35,
+            2.8620000000000005
+          ],
+          "alphaMode": 2,
+          "disableDepthWrite": true,
+          "billboardMode": 0,
+          "vertices": 24,
+          "indices": 36
+        }
+      ],
+      "file": "capture-19.png",
+      "sha256": "d050b595b7748f59e584239a32ed040e368261b66f48564f6fd8de6e2018f4d5",
+      "bytes": 27662
+    }
+  ],
+  "rawSha256": "d51a0954270dd27d3a38de8b2723ae195d9c323a0960d51c1c1e79a142c84b9d"
+}

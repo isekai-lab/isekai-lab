@@ -1,0 +1,11 @@
+{
+  "build": "e09f88612d4d",
+  "conditions": 18,
+  "imageHashes": "passed",
+  "visibleSecondLayerAtBurnPeak": [
+    "game",
+    "front",
+    "side"
+  ],
+  "passed": true
+}

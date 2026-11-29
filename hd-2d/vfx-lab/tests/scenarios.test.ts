@@ -10,9 +10,9 @@ test('every catalog spell has its own scenario rather than falling back to anoth
 });
 test('fire orb evidence samples cover the coherent attack and aftermath windows',()=>{
  const fire=entries.find(entry=>entry.id==='fire-orb')!;
- assert.ok(fire.timing.samples.length<=16);
+ assert.equal(fire.timing.samples.length,25);
  assert.deepEqual(fire.timing.samples.map(sample=>sample.time),FIRE_ORB_EVIDENCE_SAMPLES.map(([time])=>time));
  assert.deepEqual([fire.timing.samples[0].time,fire.timing.samples.at(-1)!.time],[0,3]);
  for(let i=1;i<fire.timing.samples.length;i++)assert.ok(fire.timing.samples[i].time>fire.timing.samples[i-1].time);
- for(const required of [FIRE_ORB_TIMES.lastFlight,FIRE_ORB_TIMES.impact,FIRE_ORB_TIMES.flashPeak,FIRE_ORB_TIMES.impactPeak,FIRE_ORB_TIMES.spread,FIRE_ORB_TIMES.handoff,FIRE_ORB_TIMES.smokePeak])assert.ok(fire.timing.samples.some(sample=>sample.time===required),`missing ${required}`);
+ for(const required of [FIRE_ORB_TIMES.lastFlight,FIRE_ORB_TIMES.impact,FIRE_ORB_TIMES.flashPeak,FIRE_ORB_TIMES.spread,.80,FIRE_ORB_TIMES.burnPeak])assert.ok(fire.timing.samples.some(sample=>sample.time===required),`missing ${required}`);
 });

@@ -1,0 +1,11 @@
+{
+  "round": "round-008",
+  "baseline": "round-007",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 221,
+  "preservedAttackFrames": 9,
+  "fireActualBlendModes": "luminous ALPHA_ADD; smoke ALPHA_COMBINE",
+  "fireLuminousRoleFamilies": 6,
+  "fireSmokeRoleFamilies": 1,
+  "passed": true
+}

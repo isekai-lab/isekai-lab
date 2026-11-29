@@ -1,0 +1,47 @@
+{
+  "round": "round-012",
+  "baseline": "round-011",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 221,
+  "preservedAttackFrames": 6,
+  "preservedAftermathFrames": 0,
+  "storyChecks": {
+    "recordedSamples": 25,
+    "preservedFlightCaptures": 6,
+    "postimpactVisibleRoles": [
+      "orb-fire-shell-inner",
+      "orb-fire-shell-outer"
+    ],
+    "activeTwoSphereFramesChecked": 4,
+    "noUprightSeed": true,
+    "noSmokeOrImpactAuxiliaries": true,
+    "ignitionFront": [
+      {
+        "time": 0.608,
+        "frontY": -1.4218755043548432
+      },
+      {
+        "time": 0.625,
+        "frontY": -1.3175894286194254
+      },
+      {
+        "time": 0.68,
+        "frontY": -0.3966814146979425
+      },
+      {
+        "time": 0.8,
+        "frontY": 1.5799999999999998
+      },
+      {
+        "time": 0.94,
+        "frontY": 1.5799999999999998
+      }
+    ],
+    "fullBodyEnvelope": "floor to above helmet",
+    "limit": "World bounds prove the envelope; native images must verify flame opacity, floor clipping and rising ignition."
+  },
+  "fireActualBlendModes": "luminous ALPHA_ADD; no smoke in this recipe",
+  "fireLuminousRoleFamilies": 7,
+  "fireSmokeRoleFamilies": 0,
+  "passed": true
+}

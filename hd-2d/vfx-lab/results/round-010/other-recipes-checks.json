@@ -1,0 +1,24 @@
+{
+  "round": "round-010",
+  "baseline": "round-009",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 221,
+  "preservedAttackFrames": 0,
+  "preservedAftermathFrames": 0,
+  "storyChecks": {
+    "recordedSamples": 23,
+    "headDiameterRatios": [
+      0.32,
+      0.32,
+      0.32
+    ],
+    "seedContracts": true,
+    "contactFlashSeparate": true,
+    "upwardCrownY": 2.4976903583061913,
+    "actualPartTransformsAndBounds": "checked; bounds do not certify transparent flame silhouette"
+  },
+  "fireActualBlendModes": "luminous ALPHA_ADD; smoke ALPHA_COMBINE",
+  "fireLuminousRoleFamilies": 12,
+  "fireSmokeRoleFamilies": 1,
+  "passed": true
+}

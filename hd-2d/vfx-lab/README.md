@@ -120,3 +120,80 @@ node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-007
 ```
 
 撮影したビルドを `results/round-007/viewer.html` へ保存し、ソースを固定してから実行します。比較ページの生成には、実画面で判定した `review.json` と `decision.json` も必要です。発射・直撃の9時刻と他15種の221画像を前回と照合し、二重化が単なる明度増加や滑らかな球の輪郭に見えないかは実画面で判断します。
+
+## 炎と煙の旋回を比較する（第8版）
+
+命中後の二重の炎から、旋回しながら広がる煙へつなぎます。「嵐の回転 ON/OFF」で角運動とねじれの有無を比較できます。OFFでも、新しい煙の形状・上昇・減衰は共通です。「炎嵐の比較を書き出す」は Game／Side、0.72／0.90／1.15／1.55／2.25秒、回転の有無の計20画像と、実際の材質・変形設定を保存します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-008
+node hd-2d/vfx-lab/scripts/import-storm-study.mjs <storm-study.json> round-008
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-008 round-007
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-008
+node hd-2d/vfx-lab/scripts/build-storm-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-008
+```
+
+撮影条件はデスクトップ種別、1262×645 CSS px、DPR2、描画canvas 1416×884に固定し、端末種別を変えた後はページを読み込み直します。途中の候補も保存し、テスト合格と煙・炎の見た目の採否を分けて記録します。見せ場は1.15秒で、炎と煙が同時に存在する状態の1→8→16→1件の資源復元も検査します。
+
+## 飛翔中の二重炎と弾着の吹き返し（第9版）
+
+飛翔中の火球を包む曲面の炎と、着弾点から飛来方向へ弾ける細い火炎を比較します。直線の加速軌道と下級魔法としての大きさは保ちます。「飛翔と弾着の比較を書き出す」は一重・吹き返しなし／二重・吹き返しあり、Game／Side、0.34／0.475／0.52／0.58秒の計16画像を保存します。比較対象の一重も新しい曲面方式です。前回の描画とは研究ページの別の比較で照合します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-009
+node hd-2d/vfx-lab/scripts/import-flight-impact-study.mjs <flight-impact-study.json> round-009
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-009 round-008
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-009
+node hd-2d/vfx-lab/scripts/build-flight-impact-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-009
+```
+
+今回は利用者の指定で飛翔・直撃を改修するため、その画像を前回と一致させる条件は使いません。他15種の221画像と、0.72秒以降の燃焼・煙の6時刻を前回と照合します。飛散の初速と減速、発生前・終了後の不在は数値でも検査し、見た目は実ブラウザで別に判断します。
+
+`archive-source.mjs` と `verify-art-evidence.mjs` の第3引数には、`src/` を持つ凍結済みのラボ複製を指定できます。次の版の開発中に過去版を記録する場合に使います。元の採用素材はラボの `assets/` と照合し、指定した描画ソースの内容ハッシュが撮影記録と一致しなければ失敗します。
+
+## 種火・凝縮・高速射出・直撃・上方爆発（第10版）
+
+手元の上向きの種火を凝縮し、前版の32%の直径の火球を0.52〜0.60秒の80ミリ秒で直線射出します。直撃の短い白熱光から、頭上へ広がる炎へつなぎます。「種火」「凝縮」「高速射出」「直撃」「上方爆発」で各段階へ停止できます。術者は発生位置を示す簡易リファレンスです。
+
+通常の「研究チェックを書き出す」に、火球の23時刻と、その時刻の実際のメッシュ変形・可視性・合成設定・ワールド境界を含めました。全16種で250画像です。前版との比較は、発射時刻が変わったため飛翔中・直撃・爆発という段階を合わせて行います。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-010
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-010 round-009
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-010
+node hd-2d/vfx-lab/scripts/build-ignition-strike-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-010
+```
+
+描画ソースと撮影した単体HTMLを固定してから実行します。ページ生成には実画面の判定を記した `review.json`、`decision.json`、`native-controls.json` も用意します。検証用の撮影条件は前版と同じ Desktop 1262×645 CSS px、DPR2、canvas 1416×884です。他15種の221画像は一致させ、火球の燃焼・煙は今回の演出に合わせて変更できます。境界の数値は透明な炎の輪郭を保証しないため、実画像の判定を別に残します。
+
+## 小さな種火と、集まる火花（第11版）
+
+種火を短く丸みのある橙色へ寄せ、凝縮した核も小さな琥珀色へ変更しました。周囲から18個の火花が手元へ集まり、種火の出現前から発生して凝縮前に消えます。一つのメッシュへまとめ、Seedと絶対時刻から位置を求めます。「集束」で0.08秒へ停止できます。「研究チェックを書き出す」にはアクセスキー E も付けています。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-011
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-011 round-010
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-011
+node hd-2d/vfx-lab/scripts/build-seed-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-011
+```
+
+火球に0.02秒・0.12秒の観測を追加し、25時刻・全16種252画像にしました。各火花の実際の位置・半径も記録し、内側へ進むことを検査します。他15種の221画像に加え、火球の0.52秒以降と既存の代表画像・側面画像の計22画像を前版と照合します。比較ページの手元拡大は、保存した同じPNGをSVGで切り出した表示です。元画像へのリンクも残します。
+
+## 集束から火球へ、足元から二球の全身炎へ（第12版）
+
+上向きの種火を外し、集まる火花から小さな暖色の火球を直接生成します。着弾後の描画は内外二つの球面だけです。着弾光・炎の板・吹き返し・火の粉・煙はこの版の火球には生成しません。床に固定した包囲範囲の中を着火位置が上昇し、敵の足元から全身へ広がります。「火球生成」「足元着火」「全身炎上」で停止でき、「全身炎の層」で内球のみと二球を比較できます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-012
+node hd-2d/vfx-lab/scripts/import-shell-study.mjs <shell-study.json> round-012
+node hd-2d/vfx-lab/scripts/verify-fireball-evidence.mjs round-012 round-011
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-012
+node hd-2d/vfx-lab/scripts/build-ground-fire-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-012
+```
+
+撮影した単体HTMLを `results/round-012/viewer.html` へ保存し、実画像の判定を `review.json`、`decision.json`、`native-controls.json` に残してからページを生成します。全16種252画像・火球25時刻を維持し、見せ場は0.94秒です。他15種221画像と飛翔中の6時刻だけを前版と完全照合し、変更対象の着弾後は照合条件から外します。構造検査では補助メッシュの不在、二球の可視性、床固定、高さ方向の着火を検査します。数値の合格とは別に、実画像で足元の火と球面の輪郭を確認します。二球比較は1／2層×Game／Front／Side×0.68／0.80／1.25秒の18画像です。

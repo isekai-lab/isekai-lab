@@ -1,0 +1,53 @@
+{
+  "summary": "種火を短く丸い橙色へ整え、凝縮した核の白さを抑えました。種火が出る少し前から、18個の小さな火花が手元へ集まります。",
+  "gather": "周囲の奥行きのある範囲から、出る時刻・距離・向きをずらした小さな火花が内側へ加速します。種火の前から見え、凝縮に入る前に消えます。",
+  "seed": "種火の高さを前版の約40%へ縮め、根元を丸くして上へ間延びする形を抑えました。白に近い高温色を外し、小さくても橙色の炎として読める明るさへ調整しています。",
+  "compression": "凝縮した核は少し小さくし、白金色から琥珀色へ変更しました。手の上へ露出させた位置は保っています。",
+  "observation": "出現前の小さな火花、短い種火、小さな橙色の核を確認できました。最初の候補は火花へ二重の立ち上がり減衰が掛かって薄すぎたため、個々の寿命だけで制御する形へ直しました。",
+  "validation": "全16種252画像と火球25時刻を保存。再シーク・再構築・資源復元は全16種で合格。他15種221画像と、発射以降・代表・側面の火球22画像は前版と完全一致しています。18個の火花は一つのメッシュにまとめ、記録した解析式の半径が内側へ減ることも確認しました。",
+  "limits": "火花は意図的に小さく、実ゲームの背景の明るさやカメラ距離に応じた調整が必要です。実機スマートフォンのGPU性能や実ゲームへの組み込みは未検証です。",
+  "checks": {
+    "capturedBuild": "7f1b725ab047",
+    "renderSourceHash": "0e9a06431f6adc5f9e9d74aef96b35d52a6cc9f33dd52636e5cd897f89c056b5",
+    "experiments": 16,
+    "images": 252,
+    "motionSamples": 156,
+    "fireTimes": 25,
+    "exportErrors": 0,
+    "other15ExactlyMatched": 221,
+    "postlaunchFireExactlyMatched": 22,
+    "seedHeightRatio": 0.4032258064516128,
+    "gatherParticles": 18,
+    "gatherMeshes": 1,
+    "gatherVertices": 144,
+    "gatherIndices": 216,
+    "determinism": 16,
+    "resourcesRestored": 16,
+    "vfxTests": "20/20",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
+    "nativeControls": "recorded separately in native-controls.json",
+    "performance": "not measured"
+  },
+  "rejected": [
+    {
+      "title": "小さくしただけでは、細い蝋燭の印象が残った",
+      "reason": "初回の半分の高さでも、炎の内部の輪郭が細すぎました。また、火花は全体の出現用の減衰と個々の寿命が重なり、種火より前の段階が薄くなっていました。丸みと明るさを局所的に調整し、火花は個々の寿命で制御します。",
+      "images": [
+        {
+          "file": "rejected-01/prelude-too-faint.png",
+          "label": "出現前の火花が薄い候補 / 0.02秒"
+        },
+        {
+          "file": "rejected-01/seed-still-thin.png",
+          "label": "細い印象が残った種火 / 0.20秒"
+        }
+      ]
+    }
+  ]
+}

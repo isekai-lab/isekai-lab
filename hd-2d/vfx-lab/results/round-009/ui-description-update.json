@@ -1,0 +1,27 @@
+{
+  "capturedBuild": "84c2f08489c9",
+  "capturedRenderSourceHash": "15fbbfa72bbc172a78124c60addf884f488fda90f851f95cf0415134dbac8ef1",
+  "scope": "Two descriptive Japanese string literals only; no renderer, geometry, timing, colors, shader or state logic changed.",
+  "changes": [
+    {
+      "file": "src/catalog.ts",
+      "before": "直線飛翔の二重球面引火から、異速回転する炎と開放ロフト煙を一つの炎嵐へ繋ぐ",
+      "after": "回転する二重の飛翔炎、弾着点からの細かな吹き返し、二重球面の引火と立体密度の旋回煙"
+    },
+    {
+      "file": "src/scenarios.ts",
+      "before": "尖った飛翔、接触火炎、異速回転する二重球面。煙は細い根元・胴・広い巻き上がりを持つ二層の開放ロフト。",
+      "after": "飛翔中は進行軸を回る二重の曲面炎。着弾点から細い火炎が飛来方向へ弾ける。引火は異速回転する二重球面、煙は細い根元から広がる立体密度。"
+    }
+  ],
+  "verification": "Every source file matched the frozen captured source before update. Each updated file equals that source with exactly the single listed string replacement.",
+  "archive": "The exact captured viewer/source remain intact, including their earlier descriptive labels. Integrity verification selects that frozen source explicitly.",
+  "releasedBuild": "e121fe9b7ec6",
+  "releasedRenderSourceHash": "04db8d234f733416653dacea2cbcf5c3370a3c009cdbd75f04f2f0623025ccdb",
+  "latestHtmlSha256": "cb5c418a299cd3d730941f87b4292c9eb024b1bd65df697b7bfeceec849304e6",
+  "checks": {
+    "typecheck": "passed",
+    "tests": "17/17",
+    "build": "passed"
+  }
+}

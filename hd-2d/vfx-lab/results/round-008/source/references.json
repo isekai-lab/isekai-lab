@@ -1,0 +1,19 @@
+{
+  "round": "round-008",
+  "sources": [
+    {
+      "kind": "user-direction",
+      "title": "炎の回転と、竜巻のように拡散する煙",
+      "adopt": "炎から煙へ同じ向きの巻き上げをつなぎ、速度差と拡散を作る。"
+    },
+    {
+      "kind": "own-render-and-source",
+      "title": "第7版の二重球面と3枚の煙",
+      "path": "round-007/index.html",
+      "checked": "炎は実際の二重球面。煙は異なる大きさのカメラ向き3面が上昇・拡散するが、連続する渦の流れはない。",
+      "adopt": "二重球面の厚みと加算を保ち、回転を追加。煙は単なる公転配置ではなく、つながる渦の形から改修する。"
+    }
+  ],
+  "assetPolicy": "Original procedural geometry and shaders. No new external images or dependencies. Existing catalog asset provenance is unchanged.",
+  "limit": "Stylized game-effect experiment. No physical fluid simulation or commercial-game implementation claim."
+}

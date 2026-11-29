@@ -1,0 +1,33 @@
+{
+  "round": "round-008",
+  "baseline": "round-007",
+  "build": "574ac2418171",
+  "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+  "decision": "retain rotating two-shell body fire and procedural volumetric smoke as lower-tier spell prototype",
+  "userAcceptance": "下級火炎魔法として良さそう",
+  "scope": "Post-impact fire and smoke; flight/contact9 frames and other15 recipes preserved",
+  "observation": "二枚の煙の殻では布のような角が残り、方式を切り替えました。立体密度では角がなくなり、側面でも厚みを持つ渦になっています。利用者からは「下級火炎魔法として良さそう」と評価されました。",
+  "limits": "煙はまだ柔らかい円錐の輪郭が読み取れ、細かな巻き込みや照明による自己陰影には改善余地があります。炎も球面を元にした表面表現です。物理的な燃焼や流体計算ではなく、実機スマートフォンのGPU性能は未測定です。",
+  "checks": {
+    "capturedBuild": "574ac2418171",
+    "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+    "experiments": 16,
+    "recordedImages": 243,
+    "stormStudyImages": 20,
+    "exportErrors": 0,
+    "deterministicRecipes": 16,
+    "resourcesRestored": 16,
+    "other15ExactlyMatched": 221,
+    "launchAndContactExactlyMatched": 9,
+    "vfxTypecheck": "passed",
+    "vfxTests": "16/16",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "captureConditions": "Native Brave Desktop1262x645 CSS, DPR2, canvas1416x884",
+    "gpuPerformance": "not measured",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "reportBrowser": "Game/Side and.72/1.55 controls verified;400x800 layout observed; returned to Desktop1262x645 for next round"
+  }
+}

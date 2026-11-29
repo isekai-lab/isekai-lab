@@ -1,0 +1,26 @@
+{
+  "build": "07185a35cee1",
+  "renderSourceHash": "f78c1245593298be7f14a69ef392aaa01048e9d365f7d7abd7e1be4f1af69047",
+  "decision": "reject",
+  "reason": "球面の配置と二重化はできたが、密度に高い閾値を重ねたため、炎が暗く散った点に分解し、敵を包む量感が不足した。",
+  "captures": [
+    {
+      "file": "game-burn.png",
+      "sha256": "31449a53318094683270d61ea1b78c9dd6dea556579b8a6f71b8dfe83e796476",
+      "view": "game",
+      "time": 0.9
+    },
+    {
+      "file": "front-burn.png",
+      "sha256": "9c789644176acefd42c34a5f97bd101f8674d987b12aa17960eea51c71dabb62",
+      "view": "front",
+      "time": 0.9
+    },
+    {
+      "file": "side-burn.png",
+      "sha256": "9452408cf6f8a23f13e5a42d1ba5a3aecf697c19046dc7a55d22cb0b48b64297",
+      "view": "side",
+      "time": 0.9
+    }
+  ]
+}

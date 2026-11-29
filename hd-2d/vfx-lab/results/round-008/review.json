@@ -1,0 +1,60 @@
+{
+  "summary": "二重の炎に異なる速さの旋回を加え、同じ向きに巻き上がる煙へつなぎました。煙は薄い面の重ね合わせから、奥行きの密度を描く方式へ変更しています。",
+  "fire": "直撃の後に回転を急に立ち上げ、内側と外側の炎を異なる速さで流します。高さによるねじれと非対称な張り出しを加え、加算アルファで重ねています。",
+  "smoke": "細い根元から太い上部へ広がる密度を、奥行き方向に20回積分して描きます。内部の濃淡も旋回し、終盤は外側へ広がりながら薄く途切れます。煙は通常アルファです。",
+  "observation": "二枚の煙の殻では布のような角が残り、方式を切り替えました。立体密度では角がなくなり、側面でも厚みを持つ渦になっています。利用者からは「下級火炎魔法として良さそう」と評価されました。",
+  "validation": "発射から直撃までの9時刻と、他15種の221画像は第7版と完全一致。全16種で任意シーク・再構築の画像一致と、表示数1→8→16→1の資源復元を確認しました。回転の有無は同じ条件の20画像で比較できます。",
+  "limits": "煙はまだ柔らかい円錐の輪郭が読み取れ、細かな巻き込みや照明による自己陰影には改善余地があります。炎も球面を元にした表面表現です。物理的な燃焼や流体計算ではなく、実機スマートフォンのGPU性能は未測定です。",
+  "checks": {
+    "capturedBuild": "574ac2418171",
+    "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+    "experiments": 16,
+    "recordedImages": 243,
+    "stormStudyImages": 20,
+    "exportErrors": 0,
+    "deterministicRecipes": 16,
+    "resourcesRestored": 16,
+    "other15ExactlyMatched": 221,
+    "launchAndContactExactlyMatched": 9,
+    "vfxTypecheck": "passed",
+    "vfxTests": "16/16",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "captureConditions": "Native Brave Desktop1262x645 CSS, DPR2, canvas1416x884",
+    "gpuPerformance": "not measured",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "reportBrowser": "Game/Side and.72/1.55 controls verified;400x800 layout observed; returned to Desktop1262x645 for next round"
+  },
+  "rejected": [
+    {
+      "title": "初回：ねじった煙の面が破片に見えた",
+      "reason": "開いたロフト状の面を二重にすると、三角形の角が目立ちました。形が渦でも、煙の厚みには見えませんでした。",
+      "images": [
+        {
+          "file": "rejected-01/smoke-155.png",
+          "label": "初回 / 1.55秒"
+        },
+        {
+          "file": "rejected-01/smoke-225.png",
+          "label": "初回 / 2.25秒"
+        }
+      ]
+    },
+    {
+      "title": "分割を増やしても、布の印象が残った",
+      "reason": "面を細かくして大きな角は減りましたが、積層した布のような見え方が残りました。面の修正を続ける代わりに、立体密度の描画へ切り替えました。",
+      "images": [
+        {
+          "file": "rejected-02/smoke-155.png",
+          "label": "分割を増やした候補 / 1.55秒"
+        },
+        {
+          "file": "rejected-02/smoke-225.png",
+          "label": "分割を増やした候補 / 2.25秒"
+        }
+      ]
+    }
+  ]
+}

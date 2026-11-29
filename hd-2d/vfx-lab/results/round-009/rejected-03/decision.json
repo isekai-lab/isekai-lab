@@ -1,0 +1,8 @@
+{
+  "build": "197812d3b866",
+  "renderSourceHash": "bcdbd43d4c449bcbefc8e0c0454b3cc381eebfdcd9e890321d05b32972990465",
+  "state": "flight-accepted-backwash-polish-needed",
+  "changes": "Reserved GLSL name fixed; prior17motion/type tests unchanged and passed; build/check passed",
+  "nativeObservation": "Curved spinning flight now renders. Backwash visually buried in existing contact flame: max asymptotic travel .05-.13 world units. At.52 only181 pixels differ by>8RGB at560pxwidth; differencebbox[238,152,286,194]. Side has59 pixels changed.",
+  "next": "Keep flight unchanged; increase backward launch speed/fan only while retaining thin40wisps, exponentialdrag15 and end<=.70."
+}

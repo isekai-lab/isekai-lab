@@ -1,0 +1,64 @@
+{
+  "build": "84c2f08489c9",
+  "unchangedAcceptedFlightCaptures": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "impactDifference": [
+    {
+      "pair": [
+        1,
+        9
+      ],
+      "bbox": [
+        238,
+        154,
+        281,
+        196
+      ],
+      "pixelsOver8": 194
+    },
+    {
+      "pair": [
+        2,
+        10
+      ],
+      "bbox": [
+        226,
+        147,
+        278,
+        202
+      ],
+      "pixelsOver8": 609
+    },
+    {
+      "pair": [
+        3,
+        11
+      ],
+      "bbox": [
+        219,
+        145,
+        271,
+        207
+      ],
+      "pixelsOver8": 687
+    },
+    {
+      "pair": [
+        6,
+        14
+      ],
+      "bbox": [
+        240,
+        127,
+        293,
+        182
+      ],
+      "pixelsOver8": 322
+    }
+  ],
+  "note": "Pixel counts locate the changed effect; they are not an art score."
+}

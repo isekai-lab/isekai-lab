@@ -1,0 +1,12 @@
+{
+  "releasedBuild": "f1e31d2b7e36",
+  "capturedBuild": "efdbd377e04b",
+  "renderSourceHash": "d014dd99c06f6f6544671958990b256f3a3a524ce70b3efec47d2847171dd3a0",
+  "viewerSha256": "c3abf3ac0689d8f26be715ac40369d0df15e8dd0d50f2b4e982cb5be0c8cc18a",
+  "sourceMatchesCapture": true,
+  "changeSinceCapture": "Embedded review/thumbnails/report links only; renderer sources and assets unchanged.",
+  "nativeRelease": "Latest catalog observed at375x812, then normal browser;1x/body2/flight2",
+  "artDecision": "candidate03 adopted",
+  "rawEvidence": "candidate-03/evidence-desktop.json",
+  "backup": "Register pending after write stops"
+}

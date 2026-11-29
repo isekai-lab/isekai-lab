@@ -1,0 +1,7 @@
+{
+  "build": "a5c7cd52ab9a",
+  "renderSourceHash": "81eea6480b384373dc18a43e3e0ee1fe34a31ea80382528f902652f54117d453",
+  "nativeGPU": "No shader errors; full16/252 errors0",
+  "preservation": "221other images and22postlaunch fire images exact",
+  "reason": "Orange core accepted. Prelude is double-attenuated by global life and individual spark life; half-height flame still has a narrow shader silhouette. Improve those two local details."
+}

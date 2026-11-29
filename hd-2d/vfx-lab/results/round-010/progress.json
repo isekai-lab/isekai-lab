@@ -1,0 +1,27 @@
+{
+  "round": "round-010",
+  "baseline": "round-009",
+  "state": "complete-with-native-layout-limitation",
+  "sourceOwner": "implementation complete; source frozen and archived",
+  "rootChecks": {
+    "build": "passed",
+    "test": "42/42",
+    "typecheck": "passed"
+  },
+  "remaining": [
+    "Final400px native layout and browser preference restoration blocked by repeated native connection timeouts"
+  ],
+  "candidateBuild": "745a92b8a208",
+  "renderSourceHash": "c5bdf6a4cbd443da78ae1ea78095a12fdca8fd8007dc77581c0233f69f2e32bf",
+  "nativePreflight": "Final03 GPU rendering and250 images verified; other15exact221; manual16→1 at active eruption verified",
+  "releasedBuild": "0b546c2e4ed5",
+  "completed": [
+    "Upright hand seed and visible compression kernel",
+    "Tiny double firehead,80ms straight shot",
+    "Explicit white-hot contact before upward branching flame",
+    "19tests/typecheck/build/check and root42tests/build/typecheck",
+    "Full16 seek/rebuild/resources/lifecycle and250 image checks",
+    "Interactive23-time report, two rejected variants and exact source/viewer archive"
+  ],
+  "backupPolicy": "Stopped experiments are registered in the local backup queue; external copy status is tracked there."
+}

@@ -1,0 +1,10 @@
+{
+  "round":"round-012",
+  "inputs":[
+    {"source":"User direction in this conversation","use":"Gather and seed fireball without upright flame; exactly two post-hit sphere surfaces igniting from feet."},
+    {"source":"results/round-011/evidence.json and frozen released viewer","use":"Previous hand formation and same-time grounded-burn comparisons; preserve six flight captures and15other recipes."}
+  ],
+  "newExternalAssets":false,
+  "newExternalResearch":false,
+  "note":"Original procedural geometry/shader experiment following the user's concrete scope."
+}

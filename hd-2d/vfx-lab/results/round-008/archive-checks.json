@@ -1,0 +1,15 @@
+{
+  "round": "round-008",
+  "build": "574ac2418171",
+  "renderSourceHash": "239f7b7891d1acbf270900217facfcf1da1ff70b0c3be6d84e2b1cd04330ad6a",
+  "entries": 16,
+  "images": 243,
+  "motionSamples": 147,
+  "relativeLinks": 76,
+  "peakDeterminism": "16/16",
+  "resourcesRestored": "16/16",
+  "sideCaptureCheck": "16/16 distinct from Game",
+  "lifecycleEndpoints": "16/16 empty stages restored; peaks differ",
+  "passed": true,
+  "limit": "Integrity and reproducibility checks do not certify art quality or GPU performance."
+}

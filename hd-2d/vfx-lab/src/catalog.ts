@@ -5,7 +5,7 @@ export type Entry = { id:string; family:string; title:string; method:string; hyp
 export const entries: Entry[] = [
  ['sigil-vector','結界 / Sigil','ベクター刻印','薄い発光リングと解析的な星形ポリゴン','遠距離でも詠唱の開始点が読める','線幅は低解像度で減衰','#8ec8ff'],
  ['sigil-ink','結界 / Sigil','墨のルーン','透明インク画像を重ねる芸術的ビットマップ','手描きの不均一さで儀式感を出す','素材依存・回転で輪郭が甘い','#bd9cff'],
- ['fire-orb','炎 / Fire','火球コア','白熱核・大きな尾流・細い揺らぎを分けた飛翔火炎','ため→飛翔→衝突→煙まで3秒の質量変化を読める','流体シミュレーションではない','#ff954f'],
+ ['fire-orb','炎 / Fire','集束火球・全身炎','手の周囲の小火花を暖色の小球へ集めて凝縮し、二重炎を高速射出。着弾後は足元から二球の途切れた炎だけが全身を包む','集束→火球生成→凝縮→高速直線射出→足元着火→全身炎上を二球だけで明瞭に読み分ける','解析的な二球表面であり流体シミュレーションではない','#ff954f'],
  ['fire-flipbook','炎 / Fire','炎の壁','CC0 64コマを高さと奥行きの異なる火柱へ展開し、地割れ・火の粉・煙を重ねる','背丈を越える手描きの炎壁を矩形境界なしで保つ','主火炎はカメラ向きの面表現','#ffbc62'],
  ['lightning-branch','雷 / Lightning','分岐稲妻','太い白熱幹・細い分枝・接触火花の時間固定チューブ','強弱と伝播が一撃の方向を明確にする','枝分かれはシード固定の造形','#b7e9ff'],
  ['lightning-cage','雷 / Lightning','雷檻','芯と淡い外光を持つ七本柱・拘束環・走査火花','敵を囲む立体範囲をどの視点でも読む','近接では線密度が高い','#d3b3ff'],
@@ -25,7 +25,7 @@ export const entries: Entry[] = [
 // should be judged at its strike, while sustained spells get room to breathe.
 function timingFor(id:string):Timing {
   const peakTime=({
-    'fire-orb':.49,'fire-flipbook':1.05,'lightning-branch':.92,'lightning-cage':1.08,
+    'fire-orb':.94,'fire-flipbook':1.05,'lightning-branch':.92,'lightning-cage':1.08,
     'ice-burst':1.18,'ice-shatter':1.12,'heal-helix':1.62,'heal-petals':1.48,
     'portal-vortex':1.5,'portal-runes':1.42,'shield-fresnel':1.1,'shield-impact':1.0,
     'slash-ribbon':.96,'slash-ink':1.02,'sigil-vector':1.2,'sigil-ink':1.28,
