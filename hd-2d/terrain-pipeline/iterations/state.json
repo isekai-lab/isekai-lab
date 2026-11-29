@@ -5,8 +5,8 @@
   "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
   "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
   "lastGapFreeCheckpoint": "target-01/candidate-02.html",
-  "activeStudy": "target-14",
-  "activeRule": "Preserve validated13 geometry; explicit role/material/object binding, UV-domain contracts, fixedlight material comparison andsafe ownership.",
+  "activeStudy": "target-15",
+  "activeRule": "Keep the target-14 camera, lighting, structures and walkways. Protect the open vista in 3D while breaking up ceiling, wall and shelf silhouettes, and share the altar stone pattern across faces.",
   "decisions": [
     {
       "candidate": "target-01/candidate-01.html",
@@ -87,14 +87,19 @@
       "candidate": "target-14",
       "decision": "adopt material/craft integration research candidate; defer overall target art",
       "reason": "Fixedgeometry andcamera withrole-compatiblematerials/parts. Nativeactualentry lifecycle andsame13hash pass; rearwall/plates/watercompositionremain."
+    },
+    {
+      "candidate": "target-15",
+      "decision": "adopt the local sightline, rock and altar improvements; defer overall art parity",
+      "reason": "Independent visual review confirms smaller broken ceiling and shelf forms and more coherent altar stone across faces. Four clear sightlines, 969 walk samples and closed connected topology pass. Two horizontal dark gaps and even background texture remain."
     }
   ],
   "nextIfStillExtruded": "Design height/boundary-driven cliff cross-section/undercut families and medium-scale planes, rather than another round of edge smoothing alone.",
   "automation": "Manual isolated terrain-pipeline study. Main map controller is managed elsewhere and untouched; no background completion claim.",
-  "status": "material/craft integration candidate adopted; full target art deferred",
+  "status": "Cave detail and bonded altar study locally adopted",
   "selectedMap": "hd-2d/terrain-pipeline/iterations/target-12/cave-ledges.agent.json",
   "selectedViewer": ".local/artifacts/terrain-shape-target-12/terrain-ledges.html",
-  "nextBoundedTask": "歩行帯を守りながら、少数の支持岩と奥の亀裂・開口を構成し、板状の棚と広い後壁・直線の水路を変える。外観はこの14を固定して比較する。",
+  "nextBoundedTask": "奥壁の細かい凹凸が均質に続く箇所を落ち着かせ、短い縦の岩が密な範囲と影の中の穏やかな面の差を作る。",
   "userFeedback": "Approved13 shape intent; requested integration ofmaterialreport/handoff. No newhuman approval of14 or overalltargetcompletion claimed.",
   "geometryHandoff": {
     "mesh": ".local/artifacts/terrain-shape-target-12/generated/scene.meshes.json",
@@ -105,8 +110,8 @@
   "checkpointCommit": "ef264d0",
   "testMap": "hd-2d/terrain-pipeline/examples/cave-multilevel.agent.json",
   "testViewer": ".local/artifacts/terrain-shape-target-07/cave-multilevel.html",
-  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-14/cave-integrated.agent.json",
-  "experimentalViewer": ".local/artifacts/terrain-material-integration-14/terrain-integrated.html",
+  "experimentalMap": "hd-2d/terrain-pipeline/iterations/target-15/cave-detail.agent.json",
+  "experimentalViewer": ".local/artifacts/terrain-shape-target-15/terrain-detail.html",
   "experimentalGeometryHandoff": {
     "mesh": ".local/artifacts/terrain-shape-target-13/generated/scene.meshes.json",
     "projection": ".local/artifacts/terrain-shape-target-13/projected/cave.tmj",
@@ -131,5 +136,10 @@
     "physicalGeometry": "Same13; prior mesh/columnprojection/supportevidence retained",
     "adoption": "Localintegrationcandidate only; scopedauthoredIDs/GLSL, no arbitrarymap generalization"
   },
-  "selectedBasis": "selectedMap/viewer retain committed userapproved12 checkpoint; experimentalMap/viewer hold newest14 integrationcandidate."
+  "selectedBasis": "The selected map retains the user-approved target-12 checkpoint; the experimental viewer now opens target-15 on the target-14 camera and material basis.",
+  "detailHandoff": {
+    "review": "hd-2d/terrain-pipeline/iterations/target-15/review.md",
+    "validation": "hd-2d/terrain-pipeline/iterations/target-15/validation.json",
+    "checkpoint": "f25e5ac"
+  }
 }

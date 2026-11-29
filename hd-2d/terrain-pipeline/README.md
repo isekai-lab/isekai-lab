@@ -221,3 +221,17 @@ TERRAIN_TEXTURE_SNAPSHOT=hd-2d/terrain-pipeline/iterations/target-01/baseline/te
 祭壇の混在メッシュは上面を床石、側面を石組みとして描き分けます。terrain UVのworld/1.25には床の変換0.44921875を使い、人工物のワールド投影と、素材側の石材patch UVに必要な1.35の変換を分離します。橋・階段・柱の加工は元のobject寸法・位置を持つproxyから作り、支持・段の高さ・橋の固定端を維持します。新しい橋脚や任意の岩オブジェクトは追加しません。
 
 最初の接続確認は [proof入力](iterations/target-14/integration-proof.agent.json) の床一面と橋一基に限定しました。全景へ広げた後の初回の欠点と一度の石材修正は [初回記録](iterations/target-14/initial-review.json)、採否は [最終評価](iterations/target-14/review.json) に残します。撮影はtexture読込だけでなく `renderReady` と描画フレームの完了も待ちます。地形・経路は13と同一なので、13のメッシュ・列投影・969点の支持検査を継承します。最終照明、奥壁と棚の構成、スマホ実機性能は別の課題です。
+
+## 洞窟15：眺望コア、岩の細部と祭壇
+
+[入力](iterations/target-15/cave-detail.agent.json) は、カメラから奥、祭壇、橋へ伸びる眺望と、奥の開口を三次元の空洞として確保します。歩行帯の支持と頭上の空間は別に指定します。その外側では天井のくぼみと垂れた岩、壁の突起、棚の縁の欠けを一つの岩の境界として生成します。祭壇の上面と側面は、同じワールド座標から石の割り付け、色、目地の位置を求めます。[制作記録と比較画像](iterations/target-15/review.md)
+
+リポジトリのルートから再生成できます。ビューアの初期表示ではブラウザが地形を生成するため、端末によって待ち時間があります。
+
+```sh
+node hd-2d/terrain-pipeline/iterations/target-15/author.mjs
+node hd-2d/terrain-pipeline/iterations/target-15/compile-data.mjs
+node hd-2d/terrain-pipeline/iterations/target-15/build-viewer.mjs
+```
+
+生成先は `.local/artifacts/terrain-shape-target-15/terrain-detail.html` です。Chrome で直接開けます。マウスやタッチで動かし、右下の「視点を戻す」で比較位置へ戻せます。歩行、眺望、メッシュの検査コマンドは [検証手順](iterations/target-15/commands.md) にあります。

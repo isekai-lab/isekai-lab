@@ -12,7 +12,8 @@ type Vec3 = [number, number, number];
 type Vec2 = [number, number];
 type SurfacePoint = { position: Vec3; normal: Vec3 };
 type PreparedBox = { center: Vec3; halfSize: Vec3; roundness: number; c: number; s: number; extentX: number; extentZ: number; boundPad: number };
-type PreparedSampling = { chambers: PreparedBox[]; rockVolumes: PreparedBox[] };
+type PreparedRockMass = { source: CaveRockMass; min: Vec3; max: Vec3; boundPad: number };
+type PreparedSampling = { chambers: PreparedBox[]; rockVolumes: PreparedBox[]; rockMasses: PreparedRockMass[] };
 
 const hash = (seed: number, x: number, y: number, z: number) => { let h = (seed | 0) ^ Math.imul(x, 374761393) ^ Math.imul(y, 1103515245) ^ Math.imul(z, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
 const smooth = (value: number) => value * value * (3 - 2 * value);
@@ -114,7 +115,16 @@ function roundedBox(point: Vec3, center: Vec3, halfSize: Vec3, roundness: number
 }
 function prepareBox(source:{center:Vec3;halfSize:Vec3;roundness:number;yaw?:number}):PreparedBox{const yaw=source.yaw??0,c=Math.cos(yaw),s=Math.sin(yaw),extentX=Math.abs(c)*source.halfSize[0]+Math.abs(s)*source.halfSize[2],extentZ=Math.abs(s)*source.halfSize[0]+Math.abs(c)*source.halfSize[2],boundPad=1e-12*(1+Math.max(Math.abs(source.center[0]),Math.abs(source.center[1]),Math.abs(source.center[2]))+Math.max(extentX,source.halfSize[1],extentZ));return{center:source.center,halfSize:source.halfSize,roundness:source.roundness,c,s,extentX,extentZ,boundPad};}
 function preparedBoxDistance(point:Vec3,box:PreparedBox):number{const dx=point[0]-box.center[0],dz=point[2]-box.center[2],lx=dx*box.c+dz*box.s,ly=point[1]-box.center[1],lz=-dx*box.s+dz*box.c,qx=Math.abs(lx)-Math.max(0,box.halfSize[0]-box.roundness),qy=Math.abs(ly)-Math.max(0,box.halfSize[1]-box.roundness),qz=Math.abs(lz)-Math.max(0,box.halfSize[2]-box.roundness);return Math.hypot(Math.max(qx,0),Math.max(qy,0),Math.max(qz,0))+Math.min(Math.max(qx,qy,qz),0)-box.roundness;}
-function prepareSampling(layer:CaveVolumeLayer):PreparedSampling{return{chambers:layer.chambers.map(prepareBox),rockVolumes:(layer.rockVolumes??[]).map(prepareBox)};}
+function prepareRockMass(source: CaveRockMass): PreparedRockMass {
+  const sectionExpand = Math.max(0, ...(source.section ?? []).map(point => point.offset));
+  const expand = (source.baseExpand ?? 0) + sectionExpand;
+  const xs = source.footprint.map(point => point[0]), zs = source.footprint.map(point => point[1]);
+  const min: Vec3 = [Math.min(...xs) - expand, source.bottom, Math.min(...zs) - expand];
+  const max: Vec3 = [Math.max(...xs) + expand, source.top, Math.max(...zs) + expand];
+  const boundPad = 1e-12 * (1 + Math.max(...min.map(Math.abs), ...max.map(Math.abs)));
+  return { source, min, max, boundPad };
+}
+function prepareSampling(layer:CaveVolumeLayer):PreparedSampling{return{chambers:layer.chambers.map(prepareBox),rockVolumes:(layer.rockVolumes??[]).map(prepareBox),rockMasses:(layer.rockMasses??[]).map(prepareRockMass)};}
 function riftDistance(point: Vec3, path: Vec3[], radii: Vec3): number {
   let best = Infinity;
   for (let index = 0; index + 1 < path.length; index++) {
@@ -168,7 +178,12 @@ function sampleCaveAirPrepared(layer:CaveVolumeLayer,x:number,y:number,z:number,
   if(prepared)for(const chamber of prepared.chambers)field=smoothMin(field,preparedBoxDistance(point,chamber),blend);
   else for (const chamber of layer.chambers) field = smoothMin(field, roundedBox(point, chamber.center, chamber.halfSize, chamber.roundness, chamber.yaw), blend);
   for (const rift of layer.rifts) field = smoothMin(field, riftDistance(point, rift.path, rift.radii), blend);
-  if (layer.rockMasses?.length) for (const mass of layer.rockMasses) field = Math.max(field, -rockMassDistance(point, mass));
+  if(prepared)for(const mass of prepared.rockMasses){
+    const ox=Math.max(mass.min[0]-point[0],point[0]-mass.max[0],0),oy=Math.max(mass.min[1]-point[1],point[1]-mass.max[1],0),oz=Math.max(mass.min[2]-point[2],point[2]-mass.max[2],0);
+    if((ox!==0||oy!==0||oz!==0)&&-Math.max(0,Math.hypot(ox,oy,oz)-mass.boundPad)<=field)continue;
+    field=Math.max(field,-rockMassDistance(point,mass.source));
+  }
+  else if (layer.rockMasses?.length) for (const mass of layer.rockMasses) field = Math.max(field, -rockMassDistance(point, mass));
   if(prepared)for(const volume of prepared.rockVolumes){const ox=Math.max(Math.abs(point[0]-volume.center[0])-volume.extentX-volume.boundPad,0),oy=Math.max(Math.abs(point[1]-volume.center[1])-volume.halfSize[1]-volume.boundPad,0),oz=Math.max(Math.abs(point[2]-volume.center[2])-volume.extentZ-volume.boundPad,0);if((ox!==0||oy!==0||oz!==0)&&-Math.hypot(ox,oy,oz)<=field)continue;field=Math.max(field,-preparedBoxDistance(point,volume));}
   else if (layer.rockVolumes?.length) for (const volume of layer.rockVolumes) field = Math.max(field, -roundedBox(point, volume.center, volume.halfSize, volume.roundness, volume.yaw));
   if (layer.viewCores?.length) field = Math.min(field, sampleCaveViewCore(layer, x, y, z));

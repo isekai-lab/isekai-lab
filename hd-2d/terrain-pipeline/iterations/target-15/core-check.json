@@ -1,16 +1,16 @@
 {
   "status": "passed",
-  "scope": "3D authoredcore centers/sourceair plus actualcave mesh straight sightsegments andinnercore vertex tolerance0.35voxel; not anallray frustum/controller proof.",
+  "scope": "Authored 3D core samples, landmark visibility rays, inner core vertex clearance, and camera near-plane samples.",
   "coreSamples": [
     {
       "id": "view-main-interior",
       "count": 210,
-      "maxSource": -2.4999999999999964
+      "maxSource": -2.5
     },
     {
       "id": "view-altar",
       "count": 53,
-      "maxSource": -2.4999999999999964
+      "maxSource": -2.5
     },
     {
       "id": "view-bridge",
@@ -91,7 +91,7 @@
     0.574749865268164,
     13.574749865268164
   ],
-  "eyeAir": -2.4999999999999964,
+  "eyeAir": -2.5,
   "nearSamples": [
     {
       "aspect": 1.7777777777777777,
@@ -109,7 +109,7 @@
         8.006810803226355,
         0.7371579306916343
       ],
-      "air": -2.4931891967736384
+      "air": -2.493189196773642
     },
     {
       "aspect": 1.7777777777777777,
@@ -118,7 +118,7 @@
         7.902433462014564,
         0.7880497900176731
       ],
-      "air": -2.59756653798544
+      "air": -2.5975665379854433
     },
     {
       "aspect": 1.7777777777777777,
@@ -127,7 +127,7 @@
         8.006810803226355,
         0.8181734423564762
       ],
-      "air": -2.4931891967736384
+      "air": -2.493189196773642
     },
     {
       "aspect": 0.4612676056338028,
@@ -145,7 +145,7 @@
         8.006810803226355,
         0.7671554215314442
       ],
-      "air": -2.4931891967736384
+      "air": -2.493189196773642
     },
     {
       "aspect": 0.4612676056338028,
@@ -154,7 +154,7 @@
         7.902433462014564,
         0.7580522991778631
       ],
-      "air": -2.59756653798544
+      "air": -2.5975665379854433
     },
     {
       "aspect": 0.4612676056338028,

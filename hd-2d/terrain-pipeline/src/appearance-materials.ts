@@ -48,12 +48,20 @@ class SlopeBlendTriplanarPlugin extends MaterialPluginBase {
 vec3 slopeWeight=pow(abs(normalize(normalW)),vec3(4.0)); slopeWeight/=max(slopeWeight.x+slopeWeight.y+slopeWeight.z,0.0001); vec3 slopeWall=appearanceTriSample(slopeWallSampler,vPositionW,slopeDensity,slopeWeight); vec3 slopeTop=appearanceTriSample(slopeTopSampler,vPositionW,slopeDensity,slopeWeight); baseColor.rgb=mix(slopeWall,slopeTop,smoothstep(0.35,0.78,normalize(normalW).y));
 `};}
 }
-const BONDED_CELL: readonly [number,number,number]=[.65,.26,.6];
-const fraction=(value:number)=>value-Math.floor(value);
+const BONDED_CELL = [.72, .30, .68] as const;
+const fraction = (value: number) => value - Math.floor(value);
 /** World-locked cell identity shared by altar top and side shading. */
-export function bondedStoneCellAt(point:readonly [number,number,number]):{cell:[number,number,number];family:0|1|2}{
-  const course=Math.floor(point[1]/BONDED_CELL[1]),odd=((course%2)+2)%2,cell:[number,number,number]=[Math.floor((point[0]+odd*BONDED_CELL[0]*.5)/BONDED_CELL[0]),course,Math.floor((point[2]+odd*BONDED_CELL[2]*.5)/BONDED_CELL[2])],value=fraction(Math.sin(cell[0]*12.9898+cell[1]*78.233+cell[2]*37.719)*43758.5453);
-  return{cell,family:Math.min(2,Math.floor(value*3)) as 0|1|2};
+export function bondedStoneCellAt([x, y, z]: readonly [number, number, number]): { cell: [number, number, number]; family: 0 | 1 | 2 } {
+  const [width, height, depth] = BONDED_CELL;
+  const course = Math.floor((y + .022 * Math.sin(x * 8.7 + z * 5.3)) / height);
+  const stagger = fraction(course * .5);
+  const cell: [number, number, number] = [
+    Math.floor((x + .023 * Math.sin(z * 6.1 + y * 5.7)) / width + stagger),
+    course,
+    Math.floor((z + .022 * Math.sin(x * 7.2 - y * 5.1)) / depth + stagger),
+  ];
+  const value = fraction(Math.sin(cell[0] * 12.9898 + cell[1] * 78.233 + cell[2] * 37.719) * 43758.5453);
+  return { cell, family: Math.min(2, Math.floor(value * 3)) as 0 | 1 | 2 };
 }
 class BondedStonePlugin extends MaterialPluginBase {
   private readonly texture:Texture;
@@ -65,15 +73,50 @@ class BondedStonePlugin extends MaterialPluginBase {
   override hasTexture(texture:BaseTexture):boolean{return texture===this.texture;}
   override bindForSubMesh(_u:UniformBuffer,_s:Scene,_e:unknown,subMesh:SubMesh):void{subMesh.effect?.setTexture("bondedStoneSampler",this.texture);}
   override prepareDefines(defines:MaterialDefines):void{(defines as MaterialDefines&{APPEARANCE_BONDED_STONE:boolean}).APPEARANCE_BONDED_STONE=true;}
-  override getCustomCode(type:string,language=ShaderLanguage.GLSL):Record<string,string>|null{if(language!==ShaderLanguage.GLSL||type!=="fragment")return null;return{CUSTOM_FRAGMENT_DEFINITIONS:`uniform sampler2D bondedStoneSampler; ${triFunction}
-float bondedHash(vec3 cell){return fract(sin(dot(cell,vec3(12.9898,78.233,37.719)))*43758.5453);}
-`,CUSTOM_FRAGMENT_BEFORE_LIGHTS:`
-vec3 bondedSize=vec3(0.65,0.26,0.60); float bondedCourse=floor(vPositionW.y/bondedSize.y); float bondedOdd=mod(mod(bondedCourse,2.0)+2.0,2.0);
-vec3 bondedShift=vec3(bondedOdd*bondedSize.x*0.5,0.0,bondedOdd*bondedSize.z*0.5); vec3 bondedCell=floor((vPositionW+bondedShift)/bondedSize); vec3 bondedLocal=fract((vPositionW+bondedShift)/bondedSize);
-float bondedFamily=floor(bondedHash(bondedCell)*3.0); vec3 bondedWhite=vec3(0.76,0.73,0.66),bondedGray=vec3(0.57,0.58,0.55),bondedOchre=vec3(0.68,0.57,0.40); vec3 bondedColor=bondedFamily<1.0?bondedWhite:(bondedFamily<2.0?bondedGray:bondedOchre);
-vec3 bondedWeight=pow(abs(normalize(normalW)),vec3(6.0)); bondedWeight/=max(bondedWeight.x+bondedWeight.y+bondedWeight.z,0.0001); vec3 bondedEdge=min(bondedLocal,1.0-bondedLocal); float bondedJoint=bondedWeight.x*min(bondedEdge.y,bondedEdge.z)+bondedWeight.y*min(bondedEdge.x,bondedEdge.z)+bondedWeight.z*min(bondedEdge.x,bondedEdge.y); float bondedMortar=1.0-smoothstep(0.035,0.075,bondedJoint);
-vec3 bondedMicro=appearanceTriSample(bondedStoneSampler,vPositionW,0.42,bondedWeight); float bondedQuiet=mix(0.93,1.07,dot(bondedMicro,vec3(0.299,0.587,0.114))); baseColor.rgb=mix(bondedColor*bondedQuiet,vec3(0.29,0.28,0.25),bondedMortar*0.82);
-`};}
+  override getCustomCode(type: string, language = ShaderLanguage.GLSL): Record<string, string> | null {
+    if (language !== ShaderLanguage.GLSL || type !== "fragment") return null;
+    return {
+      CUSTOM_FRAGMENT_DEFINITIONS: `uniform sampler2D bondedStoneSampler; ${triFunction}
+float bondedHash(vec3 cell) {
+  return fract(sin(dot(cell, vec3(12.9898, 78.233, 37.719))) * 43758.5453);
+}
+`,
+      CUSTOM_FRAGMENT_BEFORE_LIGHTS: `
+// Cell coordinates are continuous at each fold. Only the presentation of the
+// joint changes with the face normal, just as a mortar line turns a corner.
+vec3 bondedPoint = vPositionW;
+vec3 bondedSize = vec3(${BONDED_CELL.join(", ")});
+vec3 bondedWarp = vec3(
+  0.023 * sin(bondedPoint.z * 6.1 + bondedPoint.y * 5.7),
+  0.022 * sin(bondedPoint.x * 8.7 + bondedPoint.z * 5.3),
+  0.022 * sin(bondedPoint.x * 7.2 - bondedPoint.y * 5.1)
+);
+vec3 bondedGrid = (bondedPoint + bondedWarp) / bondedSize;
+float bondedStagger = fract(floor(bondedGrid.y) * 0.5);
+bondedGrid.xz += vec2(bondedStagger);
+vec3 bondedCell = floor(bondedGrid);
+vec3 bondedLocal = fract(bondedGrid);
+vec3 bondedWeight = pow(abs(normalize(normalW)), vec3(6.0));
+bondedWeight /= max(bondedWeight.x + bondedWeight.y + bondedWeight.z, 0.0001);
+vec3 bondedEdge = min(bondedLocal, 1.0 - bondedLocal) * bondedSize;
+float bondedJoint = dot(bondedWeight, vec3(
+  min(bondedEdge.y, bondedEdge.z),
+  min(bondedEdge.x, bondedEdge.z),
+  min(bondedEdge.x, bondedEdge.y)
+));
+float bondedAA = clamp(fwidth(bondedJoint) * 0.6, 0.003, 0.02);
+float bondedMortar = 1.0 - smoothstep(0.009 - bondedAA, 0.020 + bondedAA, bondedJoint);
+float bondedLip = smoothstep(0.010, 0.027, bondedJoint) * (1.0 - smoothstep(0.031, 0.055, bondedJoint));
+float bondedVariation = bondedHash(bondedCell);
+vec3 bondedStone = mix(vec3(0.45, 0.40, 0.34), vec3(0.65, 0.60, 0.52), bondedVariation);
+vec3 bondedGrain = appearanceTriSample(bondedStoneSampler, bondedPoint, 0.54, bondedWeight);
+float bondedValue = dot(bondedGrain, vec3(0.299, 0.587, 0.114));
+bondedStone *= mix(0.72, 1.40, bondedValue) + bondedLip * 0.12;
+bondedStone *= mix(1.0, 0.89, bondedWeight.y);
+baseColor.rgb = mix(bondedStone, vec3(0.25, 0.23, 0.20), bondedMortar * 0.78);
+`,
+    };
+  }
 }
 const baseMaterial=(name:string,scene:Scene)=>{const material=new StandardMaterial(name,scene);material.specularColor.set(0,0,0);material.emissiveColor.set(0,0,0);return material;};
 export function createCaveTriplanarMaterial(name:string,scene:Scene,rock:Texture,earth:Texture):StandardMaterial{const material=baseMaterial(name,scene);material.backFaceCulling=false;new CaveTriplanarPlugin(material,rock,earth);return material;}

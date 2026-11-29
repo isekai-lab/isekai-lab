@@ -1,5 +1,5 @@
 import{build}from'esbuild';import{readFile,writeFile}from'node:fs/promises';import{resolve}from'node:path';import{createHash}from'node:crypto';
-const root=resolve('.'),here=import.meta.dirname,input=resolve(here,'cave-detail.agent.json'),out=resolve('.local/artifacts/terrain-shape-target-15'),raw=await readFile(input),expected=JSON.parse(await readFile(resolve(here,'expected-geometry.json'),'utf8')),sha=v=>createHash('sha256').update(v).digest('hex');
+const root=resolve('.'),here=import.meta.dirname,input=resolve(here,'cave-detail.agent.json'),out=resolve(process.env.TERRAIN_ARTIFACT_ROOT||'.local/artifacts/terrain-shape-target-15'),raw=await readFile(input),expected=JSON.parse(await readFile(resolve(here,'expected-geometry.json'),'utf8')),sha=v=>createHash('sha256').update(v).digest('hex');
 if(sha(raw)!==expected.inputSha256)throw Error('Input changed since successfulcompile-data; regeneratevalidatedmesh first');
 // Reuse the exact already-compiled input receipt instead of doing the expensive
 // scalar meshing twice. Native capture independently compares the runtime mesh SHA.

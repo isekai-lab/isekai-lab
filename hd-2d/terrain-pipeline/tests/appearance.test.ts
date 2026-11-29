@@ -94,9 +94,12 @@ test("hidden object layers produce no crafted replacements and do not abort surf
   natural.dispose(); baseline.dispose(); scene.dispose(); engine.dispose();
 });
 
-test("bonded stone uses world-locked cell identity and a uniquely named shader plugin",()=>{
-  const top=bondedStoneCellAt([1.01,.53,1.02]),side=bondedStoneCellAt([1.01,.53,1.02]),nearEdge=bondedStoneCellAt([1.08,.54,1.08]);
-  assert.deepEqual(side,top,"face normal does not enter world cell identity"); assert.deepEqual(nearEdge.cell,top.cell,"nearby top and side fragments retain one physical stone cell"); assert.equal(nearEdge.family,top.family);
+test("bonded stone continues across the altar corner and changes below the cap course",()=>{
+  const top = bondedStoneCellAt([14, 2.818, 19.525]);
+  const side = bondedStoneCellAt([14, 2.790, 19.5]);
+  const lowerCourse = bondedStoneCellAt([14, 2.50, 19.5]);
+  assert.deepEqual(side, top, "adjacent samples across the top and face share stone identity");
+  assert.notEqual(lowerCourse.cell[1], side.cell[1], "the lower course belongs to a different stone");
   const engine=new NullEngine(),scene=new Scene(engine),texture=RawTexture.CreateRGBATexture(new Uint8Array([150,140,120,255]),1,1,scene,false,false),material=createBondedStoneMaterial("bonded",scene,texture),plugins=(material as StandardMaterial&{pluginManager?:{getPlugin(name:string):unknown}}).pluginManager;
   assert.ok(plugins?.getPlugin("bonded-stone-world-cells")); material.dispose(false,false); assert.equal(scene.textures.includes(texture),true,"material disposal never owns the accepted masonry bitmap"); texture.dispose();scene.dispose();engine.dispose();
 });
