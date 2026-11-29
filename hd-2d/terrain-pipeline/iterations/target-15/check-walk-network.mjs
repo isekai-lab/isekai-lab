@@ -1,7 +1,9 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {sampleCaveAir} from '../../src/cave-volume.ts';
-const here=import.meta.dirname,spec=JSON.parse(await readFile(resolve(here,'cave-detail.agent.json'))),network=JSON.parse(await readFile(resolve(here,'walk-network.json'))),compiled=JSON.parse(await readFile(resolve('.local/artifacts/terrain-shape-target-15/generated/scene.meshes.json'))),cave=spec.layers.find(l=>l.type==='cave-volume'),objects=spec.layers.find(l=>l.type==='objects').objects,bins=new Map(),ceilingBins=new Map(),cell=2;
+const here=import.meta.dirname;
+const [inputPath=resolve(here,'cave-detail.agent.json'),meshPath=resolve('.local/artifacts/terrain-shape-target-15/generated/scene.meshes.json'),reportPath=resolve(here,'walk-check.json')]=process.argv.slice(2);
+const spec=JSON.parse(await readFile(inputPath)),network=JSON.parse(await readFile(resolve(here,'walk-network.json'))),compiled=JSON.parse(await readFile(meshPath)),cave=spec.layers.find(l=>l.type==='cave-volume'),objects=spec.layers.find(l=>l.type==='objects').objects,bins=new Map(),ceilingBins=new Map(),cell=2;
 for(const mesh of Object.values(compiled.meshes))if(mesh.material!=='water')for(let i=0;i<mesh.indices.length;i+=3){
  const ids=mesh.indices.slice(i,i+3),p=ids.map(j=>mesh.positions.slice(j*3,j*3+3)),ny=ids.reduce((s,j)=>s+mesh.normals[j*3+1],0)/3,target=ny>.25?bins:ny<-.05?ceilingBins:null;if(!target)continue;
  const minX=Math.floor(Math.min(...p.map(v=>v[0]))/cell),maxX=Math.floor(Math.max(...p.map(v=>v[0]))/cell),minZ=Math.floor(Math.min(...p.map(v=>v[2]))/cell),maxZ=Math.floor(Math.max(...p.map(v=>v[2]))/cell);
@@ -37,5 +39,5 @@ for(const path of network.paths){
  paths.push({id:path.id,samples:pathSamples,minimumClearance,maxStep,maxHeightError});
 }
 const connections=network.connections.map(([a,b])=>{const first=network.paths.find(p=>p.id===a),second=network.paths.find(p=>p.id===b);let gap=Infinity;for(const p of first.points)for(const q of second.points)gap=Math.min(gap,Math.hypot(p[0]-q[0],p[2]-q[2]));if(gap>.25)errors.push({type:'disconnected authored paths',a,b,gap});return{a,b,gap};});
-const result={status:errors.length?'failed':'passed',scope:'Generated upward mesh faces plus analytic bridge/stair deck support; sampled 1-unit lane, actual mesh ceiling and source headroom above authored floor. Not a character controller or continuous swept-capsule navigation proof.',samples,paths,connections,errorCount:errors.length,errorTypes:errors.reduce((r,e)=>(r[e.type]=(r[e.type]??0)+1,r),{}),errors:errors.slice(0,35),appearanceBasis:'Fixed14 light/assets withlocalbondedaltarstyle'};
-await writeFile(resolve(here,'walk-check.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({...result,errors:result.errors.slice(0,4)}));if(errors.length)process.exitCode=1;
+const result={status:errors.length?'failed':'passed',scope:'Generated upward mesh faces plus analytic bridge/stair deck support; sampled 1-unit lane, actual mesh ceiling and source headroom above authored floor. Not a character controller or continuous swept-capsule navigation proof.',samples,paths,connections,errorCount:errors.length,errorTypes:errors.reduce((r,e)=>(r[e.type]=(r[e.type]??0)+1,r),{}),errors:errors.slice(0,35)};
+await writeFile(reportPath,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({...result,errors:result.errors.slice(0,4)}));if(errors.length)process.exitCode=1;

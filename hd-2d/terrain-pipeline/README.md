@@ -235,3 +235,11 @@ node hd-2d/terrain-pipeline/iterations/target-15/build-viewer.mjs
 ```
 
 生成先は `.local/artifacts/terrain-shape-target-15/terrain-detail.html` です。Chrome で直接開けます。マウスやタッチで動かし、右下の「視点を戻す」で比較位置へ戻せます。歩行、眺望、メッシュの検査コマンドは [検証手順](iterations/target-15/commands.md) にあります。
+
+## 洞窟16：斜めの裂け目と段違いの岩棚
+
+洞窟15を基準に、中央奥の開口を三つの案で比較しました。`cave-volume.scenicCuts` は楔と楕円体の空洞を合成し、`ceilingY` より上の掘削を抑えます。`viewCores` の視線保護と `walkways` の支持・頭上空間は、造形用の掘削を適用した後に評価します。[比較と再生成の手順](iterations/target-16/review.md)
+
+## 洞窟17：奥の通路を斜めの断層へ
+
+洞窟16の奥に見えていた箱状の空洞と大きな岩棚を、向きが異なる裂け目と段違いの岩縁に組み直しました。画面中央奥の奥行きは `Clay mode` でも確認できます。材質表示では `appearance.depthShade` で深い自然岩の明るさを落とします。[比較と再生成の手順](iterations/target-17/review.md)

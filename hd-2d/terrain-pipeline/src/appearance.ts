@@ -201,7 +201,7 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   const rockAsset = loadTexture(caveScope ? (options.rockTextureUrl ?? null) : null, "cave-limestone-albedo-v1", options.scene, diagnostics.errors), rockTexture = rockAsset.texture;
   const earthAsset = loadTexture(caveScope ? (options.earthTextureUrl ?? null) : null, "cave-ground-albedo-v1", options.scene, diagnostics.errors), earthTexture = earthAsset.texture;
   for (const texture of [rockTexture, earthTexture]) if (texture) { texture.wrapU = Texture.WRAP_ADDRESSMODE; texture.wrapV = Texture.WRAP_ADDRESSMODE; texture.gammaSpace = true; }
-  const naturalMaterial = caveScope && rockTexture && earthTexture ? createCaveTriplanarMaterial("appearance-cave-world-triplanar", options.scene, rockTexture, earthTexture) : new StandardMaterial("appearance-cave-world-triplanar-audit", options.scene);
+  const naturalMaterial = caveScope && rockTexture && earthTexture ? createCaveTriplanarMaterial("appearance-cave-world-triplanar", options.scene, rockTexture, earthTexture, options.spec.appearance?.depthShade) : new StandardMaterial("appearance-cave-world-triplanar-audit", options.scene);
   naturalMaterial.specularColor = Color3.Black(); naturalMaterial.emissiveColor = Color3.Black(); naturalMaterial.backFaceCulling = false;
   const terrainMasonryMaterial = new StandardMaterial("appearance-cave-terrain-masonry", options.scene); terrainMasonryMaterial.diffuseColor = Color3.White(); terrainMasonryMaterial.specularColor = Color3.Black(); terrainMasonryMaterial.emissiveColor = Color3.Black();
   const masonryAsset = loadTexture(caveScope ? (options.masonryTextureUrl ?? null) : null, "masonry-terrain-v1", options.scene, diagnostics.errors), masonryTexture = masonryAsset.texture;

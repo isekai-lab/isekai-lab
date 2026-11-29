@@ -16,6 +16,8 @@ Git keeps the compiler/viewer source, schema, authored map JSON, tests, research
 | target13 protected routes / curved overhangs / low foreground | `.local/artifacts/terrain-shape-target-13` |
 | target14 accepted material/craft integration, fixed geometry | `.local/artifacts/terrain-material-integration-14` |
 | target15 protected sightlines, repeated small rock forms, continuous altar stonework | `.local/artifacts/terrain-shape-target-15` |
+| target16 comparison of sloped cave openings and staggered rock shelves | `.local/artifacts/terrain-shape-target-16` |
+| target17 rear fault, overlapping rock lips and shaded deep floor | `.local/artifacts/terrain-shape-target-17` |
 | target09 rock-minus-voids prototype (art deferred) | `.local/artifacts/terrain-shape-target-09` |
 | target08 descending vista / ceiling experiment (deferred) | `.local/artifacts/terrain-shape-target-08` |
 | target06 accepted checkpoint | `.local/artifacts/terrain-shape-target-06` |

@@ -36,6 +36,10 @@ export function validateMap(spec: MapSpec): void {
     }
   }
   if (spec.appearance !== undefined && (!spec.appearance || spec.appearance.preset !== "cave-materials-v1" || !["proof", "cave"].includes(spec.appearance.scope) || (spec.appearance.stoneStyle !== undefined && spec.appearance.stoneStyle !== "bonded"))) fail("appearance must use cave-materials-v1 with proof or cave scope and an optional bonded stoneStyle");
+  if (spec.appearance?.depthShade !== undefined) {
+    const shade = spec.appearance.depthShade;
+    if (!shade || !finite(shade.startY) || !finite(shade.fullY) || shade.fullY >= shade.startY || !finite(shade.intensity) || shade.intensity < 0 || shade.intensity > 1) fail("appearance depthShade requires finite fullY < startY and intensity 0..1");
+  }
   const ids = new Set<string>(); let objectCount = 0;
   for (const layer of spec.layers) {
     if (!layer || typeof layer.id !== "string" || !layer.id || ids.has(layer.id)) fail("layer ids must be unique non-empty strings"); ids.add(layer.id);

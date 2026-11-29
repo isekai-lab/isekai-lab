@@ -43,7 +43,17 @@
       "properties": {
         "preset": { "const": "cave-materials-v1" },
         "scope": { "enum": ["proof", "cave"] },
-        "stoneStyle": { "const": "bonded" }
+        "stoneStyle": { "const": "bonded" },
+        "depthShade": {
+          "type": "object",
+          "required": ["startY", "fullY", "intensity"],
+          "additionalProperties": false,
+          "properties": {
+            "startY": { "type": "number" },
+            "fullY": { "type": "number" },
+            "intensity": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
       }
     },
     "layers": {
@@ -557,6 +567,43 @@
                       "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } }
                     },
                     "radii": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0 } }
+                  }
+                }
+              },
+              "scenicCuts": {
+                "type": "object",
+                "required": ["ceilingY", "primitives"],
+                "properties": {
+                  "ceilingY": { "type": "number" },
+                  "primitives": {
+                    "type": "array",
+                    "maxItems": 32,
+                    "items": {
+                      "oneOf": [
+                        {
+                          "type": "object",
+                          "required": ["id", "kind", "bottom", "top", "bottomHalfSize", "topHalfSize"],
+                          "properties": {
+                            "id": { "type": "string", "minLength": 1 }, "kind": { "const": "wedge" },
+                            "bottom": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "top": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "bottomHalfSize": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "topHalfSize": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "yaw": { "type": "number" }, "roundness": { "type": "number", "minimum": 0 }
+                          }
+                        },
+                        {
+                          "type": "object",
+                          "required": ["id", "kind", "center", "radii"],
+                          "properties": {
+                            "id": { "type": "string", "minLength": 1 }, "kind": { "const": "ellipsoid" },
+                            "center": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "radii": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "yaw": { "type": "number" }
+                          }
+                        }
+                      ]
+                    }
                   }
                 }
               },

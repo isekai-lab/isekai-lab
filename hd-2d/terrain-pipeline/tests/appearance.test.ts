@@ -5,7 +5,7 @@ import { applyTerrainAppearance } from "../src/appearance.ts";
 import { compileMap, validateMap } from "../src/compile.ts";
 import type { MapSpec } from "../src/contracts.ts";
 import { cloneStandardMaterialWithSharedTextures } from "../src/material-clone.ts";
-import { bondedStoneCellAt, createBondedStoneMaterial } from "../src/appearance-materials.ts";
+import { bondedStoneCellAt, createBondedStoneMaterial, createCaveTriplanarMaterial } from "../src/appearance-materials.ts";
 
 const bridge = { id: "river-crossing", kind: "bridge" as const, x: 26.3, z: 14.9, y: .68, width: 6.2, depth: 1.6, height: .8, rotation: Math.PI / 2 };
 const spec = (appearance: MapSpec["appearance"] = { preset: "cave-materials-v1", scope: "proof" }): MapSpec => ({
@@ -20,6 +20,10 @@ test("appearance input is opt-in, bounded, and compile-neutral", () => {
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "other" as "cave-materials-v1", scope: "proof" } }), /appearance/);
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "all" as "proof" } }), /appearance/);
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", stoneStyle: "loose" as "bonded" } }), /appearance/);
+  assert.doesNotThrow(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", depthShade: { startY: 2, fullY: -3, intensity: .65 } } }));
+  assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", depthShade: { startY: 2, fullY: 2, intensity: .65 } } }), /depthShade/);
+  assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", depthShade: { startY: 2, fullY: -3, intensity: 1.1 } } }), /depthShade/);
+  assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "cave", depthShade: null as unknown as { startY: number; fullY: number; intensity: number } } }), /depthShade/);
 });
 
 test("cave material clones preserve shared texture identity without allocating a clone", () => {
@@ -102,4 +106,12 @@ test("bonded stone continues across the altar corner and changes below the cap c
   assert.notEqual(lowerCourse.cell[1], side.cell[1], "the lower course belongs to a different stone");
   const engine=new NullEngine(),scene=new Scene(engine),texture=RawTexture.CreateRGBATexture(new Uint8Array([150,140,120,255]),1,1,scene,false,false),material=createBondedStoneMaterial("bonded",scene,texture),plugins=(material as StandardMaterial&{pluginManager?:{getPlugin(name:string):unknown}}).pluginManager;
   assert.ok(plugins?.getPlugin("bonded-stone-world-cells")); material.dispose(false,false); assert.equal(scene.textures.includes(texture),true,"material disposal never owns the accepted masonry bitmap"); texture.dispose();scene.dispose();engine.dispose();
+});
+
+test("depth shade is opt-in on natural cave rock only",()=>{
+  const engine=new NullEngine(),scene=new Scene(engine),rock=RawTexture.CreateRGBATexture(new Uint8Array([150,140,120,255]),1,1,scene,false,false),earth=RawTexture.CreateRGBATexture(new Uint8Array([110,90,70,255]),1,1,scene,false,false);
+  const plain=createCaveTriplanarMaterial("plain-cave",scene,rock,earth),shaded=createCaveTriplanarMaterial("shaded-cave",scene,rock,earth,{startY:2,fullY:-3,intensity:.65}),zero=createCaveTriplanarMaterial("zero-cave",scene,rock,earth,{startY:2,fullY:-3,intensity:0});
+  const code=(material:StandardMaterial)=>(material as StandardMaterial&{pluginManager?:{getPlugin(name:string):{getCustomCode(type:string):Record<string,string>|null}|undefined}}).pluginManager?.getPlugin("cave-world-triplanar")?.getCustomCode("fragment")?.CUSTOM_FRAGMENT_BEFORE_LIGHTS ?? "";
+  assert.equal(code(plain).includes("caveDepth"),false); assert.equal(code(zero).includes("caveDepth"),false,"intensity zero retains the existing rock shader"); assert.equal(code(shaded).includes("1.0-smoothstep(caveDepthFullY,caveDepthStartY,vPositionW.y)"),true);
+  plain.dispose(false,false);shaded.dispose(false,false);zero.dispose(false,false);rock.dispose();earth.dispose();scene.dispose();engine.dispose();
 });

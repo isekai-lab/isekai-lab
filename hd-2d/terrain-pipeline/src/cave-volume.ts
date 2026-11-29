@@ -1,8 +1,9 @@
-import type { CaveRockMass, CaveSurfaceRole, CaveVolumeLayer, CaveWalkway, CompiledMesh, MaterialId } from "./contracts.ts";
+import type { CaveRockMass, CaveScenicCutPrimitive, CaveSurfaceRole, CaveVolumeLayer, CaveWalkway, CompiledMesh, MaterialId } from "./contracts.ts";
 
 const MAX_SAMPLES = 2_000_000;
 const MAX_CHAMBERS = 32, MAX_RIFTS = 16, MAX_RIFT_POINTS = 128;
 const MAX_VIEW_CORES = 16, MAX_ROCK_VOLUMES = 96;
+const MAX_SCENIC_CUTS = 32;
 const MAX_ROCK_MASSES = 16, MAX_ROCK_POINTS = 32;
 const MAX_WALKWAYS = 16, MAX_WALKWAY_POINTS = 32, MAX_MASS_SECTION_POINTS = 12;
 const UV_DENSITY = 1.25;
@@ -54,6 +55,7 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
   if (!Array.isArray(layer.chambers) || !Array.isArray(layer.rifts) || (!layer.chambers.length && !layer.rifts.length)) fail("at least one chamber or rift is required");
   if (layer.chambers.length > MAX_CHAMBERS || layer.rifts.length > MAX_RIFTS) fail(`features must not exceed ${MAX_CHAMBERS} chambers or ${MAX_RIFTS} rifts`);
   if (layer.viewCores !== undefined && (!Array.isArray(layer.viewCores) || layer.viewCores.length > MAX_VIEW_CORES)) fail(`viewCores must be an array with at most ${MAX_VIEW_CORES} cores`);
+  if (layer.scenicCuts !== undefined && (!layer.scenicCuts || !Array.isArray(layer.scenicCuts.primitives) || layer.scenicCuts.primitives.length > MAX_SCENIC_CUTS)) fail(`scenicCuts primitives must be an array with at most ${MAX_SCENIC_CUTS} cuts`);
   if (layer.rockVolumes !== undefined && (!Array.isArray(layer.rockVolumes) || layer.rockVolumes.length > MAX_ROCK_VOLUMES)) fail(`rockVolumes must be an array with at most ${MAX_ROCK_VOLUMES} volumes`);
   if (layer.rockMasses !== undefined && (!Array.isArray(layer.rockMasses) || layer.rockMasses.length > MAX_ROCK_MASSES)) fail(`rockMasses must be an array with at most ${MAX_ROCK_MASSES} masses`);
   if (layer.walkways !== undefined && (!Array.isArray(layer.walkways) || layer.walkways.length > MAX_WALKWAYS)) fail(`walkways must be an array with at most ${MAX_WALKWAYS} paths`);
@@ -69,6 +71,20 @@ export function validateCaveVolume(layer: CaveVolumeLayer): void {
   for (const core of layer.viewCores ?? []) {
     if (!core || typeof core.id !== "string" || !core.id || ids.has(core.id)) fail("feature ids must be unique non-empty strings"); ids.add(core.id);
     if (!Array.isArray(core.path) || core.path.length < 2 || core.path.length > MAX_RIFT_POINTS || !core.path.every(vector) || !vector(core.radii) || core.radii.some(value => value <= 0)) fail(`viewCore ${core.id} is invalid`);
+  }
+  if (layer.scenicCuts) {
+    const cuts = layer.scenicCuts;
+    if (!finite(cuts.ceilingY) || cuts.ceilingY < layer.domain.min[1] || cuts.ceilingY > layer.domain.max[1]) fail("scenicCuts ceilingY must be within the finite domain Y bounds");
+    for (const primitive of cuts.primitives) {
+      if (!primitive || typeof primitive.id !== "string" || !primitive.id || ids.has(primitive.id)) fail("feature ids must be unique non-empty strings"); ids.add(primitive.id);
+      if (primitive.kind === "wedge") {
+        if (!vector(primitive.bottom) || !vector(primitive.top) || !vector2(primitive.bottomHalfSize) || !vector2(primitive.topHalfSize)) fail(`scenic wedge ${primitive.id} is invalid`);
+        const height = primitive.top[1] - primitive.bottom[1], roundness = primitive.roundness ?? 0;
+        if (primitive.bottomHalfSize.some(value => value <= 0 || value > 100) || primitive.topHalfSize.some(value => value <= 0 || value > 100) || primitive.topHalfSize.some((value, axis) => value < primitive.bottomHalfSize[axis]) || !finite(height) || height <= 0 || height > 100 || (primitive.yaw !== undefined && !finite(primitive.yaw)) || !finite(roundness) || roundness < 0 || roundness > Math.min(height / 2, ...primitive.bottomHalfSize, ...primitive.topHalfSize)) fail(`scenic wedge ${primitive.id} is invalid`);
+      } else if (primitive.kind === "ellipsoid") {
+        if (!vector(primitive.center) || !vector(primitive.radii) || primitive.radii.some(value => value <= 0 || value > 100) || (primitive.yaw !== undefined && !finite(primitive.yaw))) fail(`scenic ellipsoid ${primitive.id} is invalid`);
+      } else fail("scenic cut has an unsupported kind");
+    }
   }
   for (const volume of layer.rockVolumes ?? []) {
     if (!volume || typeof volume.id !== "string" || !volume.id || ids.has(volume.id)) fail("feature ids must be unique non-empty strings"); ids.add(volume.id);
@@ -165,6 +181,23 @@ export function sampleCaveViewCore(layer: CaveVolumeLayer, x: number, y: number,
   for (const core of layer.viewCores ?? []) field = Math.min(field, riftDistance([x, y, z], core.path, core.radii));
   return field;
 }
+/** Signed field for bounded scenic air; the ceiling cap keeps these cuts inside the cave volume. */
+export function sampleCaveScenicCuts(layer: CaveVolumeLayer, x: number, y: number, z: number): number {
+  const cuts = layer.scenicCuts;
+  if (!cuts?.primitives.length) return Infinity;
+  let field = Infinity;
+  for (const primitive of cuts.primitives) field = Math.min(field, Math.max(scenicPrimitiveDistance(primitive, [x, y, z]), y - cuts.ceilingY));
+  return field;
+}
+function scenicPrimitiveDistance(primitive: CaveScenicCutPrimitive, point: Vec3): number {
+  if (primitive.kind === "ellipsoid") {
+    const yaw = primitive.yaw ?? 0, c = Math.cos(yaw), s = Math.sin(yaw), dx = point[0] - primitive.center[0], dz = point[2] - primitive.center[2], local: Vec3 = [dx*c + dz*s, point[1] - primitive.center[1], -dx*s + dz*c];
+    return (Math.hypot(...local.map((value, axis) => value / primitive.radii[axis])) - 1) * Math.min(...primitive.radii);
+  }
+  const height = primitive.top[1] - primitive.bottom[1], at = Math.max(0, Math.min(1, (point[1] - primitive.bottom[1]) / height)), centerX = primitive.bottom[0] + (primitive.top[0] - primitive.bottom[0]) * at, centerZ = primitive.bottom[2] + (primitive.top[2] - primitive.bottom[2]) * at, halfX = primitive.bottomHalfSize[0] + (primitive.topHalfSize[0] - primitive.bottomHalfSize[0]) * at, halfZ = primitive.bottomHalfSize[1] + (primitive.topHalfSize[1] - primitive.bottomHalfSize[1]) * at, roundness = primitive.roundness ?? 0, yaw = primitive.yaw ?? 0, c = Math.cos(yaw), s = Math.sin(yaw), dx = point[0] - centerX, dz = point[2] - centerZ, lx = dx*c + dz*s, lz = -dx*s + dz*c;
+  const qx = Math.abs(lx) - (halfX - roundness), qy = Math.max(primitive.bottom[1] - point[1], point[1] - primitive.top[1]) + roundness, qz = Math.abs(lz) - (halfZ - roundness);
+  return Math.hypot(Math.max(qx, 0), Math.max(qy, 0), Math.max(qz, 0)) + Math.min(Math.max(qx, qy, qz), 0) - roundness;
+}
 const smoothMin = (a: number, b: number, radius: number) => { if (!Number.isFinite(a)) return b; if (!Number.isFinite(b)) return a; if (!radius) return Math.min(a, b); const h = Math.max(0, Math.min(1, .5 + .5 * (b - a) / radius)); return b + (a - b) * h - radius * h * (1 - h); };
 
 /** Negative is authored air; positive is solid rock. */
@@ -186,6 +219,7 @@ function sampleCaveAirPrepared(layer:CaveVolumeLayer,x:number,y:number,z:number,
   else if (layer.rockMasses?.length) for (const mass of layer.rockMasses) field = Math.max(field, -rockMassDistance(point, mass));
   if(prepared)for(const volume of prepared.rockVolumes){const ox=Math.max(Math.abs(point[0]-volume.center[0])-volume.extentX-volume.boundPad,0),oy=Math.max(Math.abs(point[1]-volume.center[1])-volume.halfSize[1]-volume.boundPad,0),oz=Math.max(Math.abs(point[2]-volume.center[2])-volume.extentZ-volume.boundPad,0);if((ox!==0||oy!==0||oz!==0)&&-Math.hypot(ox,oy,oz)<=field)continue;field=Math.max(field,-preparedBoxDistance(point,volume));}
   else if (layer.rockVolumes?.length) for (const volume of layer.rockVolumes) field = Math.max(field, -roundedBox(point, volume.center, volume.halfSize, volume.roundness, volume.yaw));
+  if (layer.scenicCuts?.primitives.length) field = Math.min(field, sampleCaveScenicCuts(layer, x, y, z));
   if (layer.viewCores?.length) field = Math.min(field, sampleCaveViewCore(layer, x, y, z));
   if (layer.walkways?.length) {
     const authoredPoint: Vec3 = [x,y,z];

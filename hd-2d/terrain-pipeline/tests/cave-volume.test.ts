@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { createHash } from "node:crypto";
 import type { CaveVolumeLayer, CompiledMesh } from "../src/contracts.ts";
-import { compileCaveVolume, sampleCaveAir, sampleCaveViewCore, validateCaveVolume } from "../src/cave-volume.ts";
+import { compileCaveVolume, sampleCaveAir, sampleCaveScenicCuts, sampleCaveViewCore, validateCaveVolume } from "../src/cave-volume.ts";
 
 const fixture = (overrides: Partial<CaveVolumeLayer> = {}): CaveVolumeLayer => ({
   id: "cavity", type: "cave-volume", domain: { min: [-4, -4, -4], max: [4, 4, 4] }, voxelSize: .8, chunkSize: 3,
@@ -196,4 +196,37 @@ test("global relief refinement is deterministic, fourfold, and closed across rol
 test("omitted new cave fields preserve exact legacy output",()=>{
   const baseline=fixture(),empty=fixture({viewCores:[],rockVolumes:[]});
   assert.deepEqual(compileCaveVolume(empty,83),compileCaveVolume(baseline,83));
+});
+
+test("scenic wedges widen upward, shear in XZ, and respect authored caps", () => {
+  const rock = { id: "sealed", center: [0,0,0] as [number,number,number], halfSize: [3.5,3.5,3.5] as [number,number,number], roundness: 0 };
+  const wedge = { id: "vault", kind: "wedge" as const, bottom: [0,-1,0] as [number,number,number], top: [1,3,0] as [number,number,number], bottomHalfSize: [.25,.4] as [number,number], topHalfSize: [1.5,1.2] as [number,number], roundness: .15 };
+  const layer = fixture({ rockVolumes: [rock], scenicCuts: { ceilingY: 2.4, primitives: [wedge] } });
+  assert.ok(sampleCaveScenicCuts(layer, 0, -.8, 0) < 0, "narrow lower wedge is air");
+  assert.ok(sampleCaveScenicCuts(layer, 1.8, 2, 0) < 0, "upper wedge both widens and follows its shifted top");
+  assert.ok(sampleCaveScenicCuts(layer, -.8, 2, 0) > 0, "opposite side remains outside the tilted upper wedge");
+  assert.ok(sampleCaveAir(layer, 0, -1.3, 0, 89) > 0, "bottom cap remains solid");
+  assert.ok(sampleCaveAir(layer, 1, 2.6, 0, 89) > 0, "ceilingY caps scenic air before the exterior");
+});
+
+test("scenic primitive union restores local air before protected walk constraints", () => {
+  const rock = { id: "sealed", center: [0,0,0] as [number,number,number], halfSize: [3.5,3.5,3.5] as [number,number,number], roundness: 0 };
+  const layer = fixture({ rifts: [], rockVolumes: [rock], scenicCuts: { ceilingY: 3, primitives: [
+    { id: "left", kind: "ellipsoid", center: [-1,1,0] as [number,number,number], radii: [.45,.6,.45] as [number,number,number] },
+    { id: "right", kind: "ellipsoid", center: [1,1,0] as [number,number,number], radii: [.45,.6,.45] as [number,number,number] },
+  ] }, walkways: [{ id: "route", points: [[-2,0,0],[2,0,0]], width: 1, headroom: 2, surface: "terrain" }] });
+  assert.ok(sampleCaveAir(layer, -1, 1, 0, 97) < 0 && sampleCaveAir(layer, 1, 1, 0, 97) < 0, "both scenic primitives union into local air");
+  assert.ok(sampleCaveAir(layer, 0, -1, 0, 97) > 0, "terrain walkway support remains final after scenic air");
+  assert.ok(sampleCaveAir(layer, 0, 1, 0, 97) < 0, "walkway headroom remains final after scenic air");
+});
+
+test("scenic cuts validate bounded controls and omission preserves exact legacy meshes", () => {
+  const wedge = { id: "vault", kind: "wedge" as const, bottom: [0,-1,0] as [number,number,number], top: [1,2,0] as [number,number,number], bottomHalfSize: [.4,.4] as [number,number], topHalfSize: [1,1] as [number,number] };
+  assert.doesNotThrow(() => validateCaveVolume(fixture({ scenicCuts: { ceilingY: 3, primitives: [wedge] } })));
+  assert.throws(() => validateCaveVolume(fixture({ scenicCuts: { ceilingY: 5, primitives: [wedge] } })), /ceilingY/);
+  assert.throws(() => validateCaveVolume(fixture({ scenicCuts: { ceilingY: 3, primitives: [{ ...wedge, top: [1, 2] as unknown as [number,number,number] }] } })), /scenic wedge/);
+  assert.throws(() => validateCaveVolume(fixture({ scenicCuts: { ceilingY: 3, primitives: [{ ...wedge, topHalfSize: [.2,1] }] } })), /scenic wedge/);
+  assert.throws(() => validateCaveVolume(fixture({ scenicCuts: { ceilingY: 3, primitives: [wedge, { ...wedge }] } })), /feature ids/);
+  const baseline = fixture(), empty = fixture({ scenicCuts: { ceilingY: 3, primitives: [] } });
+  assert.deepEqual(compileCaveVolume(empty, 101), compileCaveVolume(baseline, 101));
 });

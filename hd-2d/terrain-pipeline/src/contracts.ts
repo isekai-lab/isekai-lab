@@ -67,11 +67,19 @@ export interface CaveSurfaceRelief {
 }
 export interface CaveRockMass { id: string; footprint: Array<[number, number]>; bottom: number; top: number; bevel?: number; baseExpand?: number; section?: Array<{ at: number; offset: number }>; }
 export interface CaveWalkway { id: string; points: Array<[number, number, number]>; width: number; laneWidth?: number; headroom: number; surface: "terrain" | "clearance"; }
+export type CaveScenicCutPrimitive =
+  /** A convex XZ rectangular frustum from bottom to top. `roundness` is its world-unit edge/cap radius. */
+  | { id: string; kind: "wedge"; bottom: [number, number, number]; top: [number, number, number]; bottomHalfSize: [number, number]; topHalfSize: [number, number]; yaw?: number; roundness?: number; }
+  | { id: string; kind: "ellipsoid"; center: [number, number, number]; radii: [number, number, number]; yaw?: number; };
+/** Optional scenic air, bounded above so it can broaden a vault without opening the map exterior. */
+export interface CaveScenicCuts { ceilingY: number; primitives: CaveScenicCutPrimitive[]; }
 export interface CaveVolumeLayer {
   id: string; type: "cave-volume"; visible?: boolean; domain: Bounds; voxelSize: number; chunkSize: number;
   chambers: CaveChamber[]; rifts: CaveRift[]; blend?: number; warp?: { amplitude: number; scale: number };
   /** Final authored air union, applied after solid features and before walk constraints. */
   viewCores?: CaveRift[];
+  /** Bounded naturalistic air cuts applied before protected view and walking cores. */
+  scenicCuts?: CaveScenicCuts;
   /** Attached rounded solid volumes evaluated in the common scalar field. */
   rockVolumes?: CaveRockVolume[];
   rockMasses?: CaveRockMass[];
@@ -91,10 +99,13 @@ export interface SceneView {
   /** Retain points where dot(normal, point) + offset <= 0. */
   section?: { normal: [number, number, number]; offset: number; cap?: boolean };
 }
+export interface CaveDepthShade { startY: number; fullY: number; intensity: number; }
 export interface CaveAppearance {
   preset: "cave-materials-v1";
   scope: "proof" | "cave";
   stoneStyle?: "bonded";
+  /** Darkens only the natural cave-rock material below startY, reaching full strength at fullY. */
+  depthShade?: CaveDepthShade;
 }
 export interface MapSpec {
   version?: 1; name: string; width: number; depth: number; tileSize: number; seed: number; layers: LayerSpec[]; sceneView?: SceneView; appearance?: CaveAppearance;

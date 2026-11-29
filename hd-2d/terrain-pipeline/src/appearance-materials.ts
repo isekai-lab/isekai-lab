@@ -1,5 +1,6 @@
 import { MaterialPluginBase, ShaderLanguage, StandardMaterial, Texture } from "@babylonjs/core";
 import type { BaseTexture, MaterialDefines, Scene, SubMesh, UniformBuffer } from "@babylonjs/core";
+import type { CaveDepthShade } from "./contracts.ts";
 
 const triFunction = `
 vec3 appearanceTriSample(sampler2D source, vec3 point, float density, vec3 weights) {
@@ -10,19 +11,21 @@ vec3 appearanceTriSample(sampler2D source, vec3 point, float density, vec3 weigh
 }
 `;
 class CaveTriplanarPlugin extends MaterialPluginBase {
-  private readonly rock: Texture; private readonly earth: Texture;
-  constructor(material: StandardMaterial, rock: Texture, earth: Texture) { super(material,"cave-world-triplanar",120,{APPEARANCE_CAVE_TRIPLANAR:false},true,true); this.rock=rock; this.earth=earth; }
+  private readonly rock: Texture; private readonly earth: Texture; private readonly depthShade?: CaveDepthShade;
+  constructor(material: StandardMaterial, rock: Texture, earth: Texture, depthShade?: CaveDepthShade) { super(material,"cave-world-triplanar",120,{APPEARANCE_CAVE_TRIPLANAR:false},true,true); this.rock=rock; this.earth=earth; this.depthShade=depthShade?.intensity ? depthShade : undefined; }
   override getClassName():string{return "CaveTriplanarPlugin";}
   override isCompatible(language: ShaderLanguage): boolean { return language===ShaderLanguage.GLSL; }
   override getSamplers(samplers:string[]):void { samplers.push("caveRockSampler","caveEarthSampler"); }
   override getActiveTextures(textures:BaseTexture[]):void { textures.push(this.rock,this.earth); }
   override hasTexture(texture:BaseTexture):boolean { return texture===this.rock||texture===this.earth; }
-  override bindForSubMesh(_u:UniformBuffer,_s:Scene,_e:unknown,subMesh:SubMesh):void { subMesh.effect?.setTexture("caveRockSampler",this.rock); subMesh.effect?.setTexture("caveEarthSampler",this.earth); }
+  override bindForSubMesh(_u:UniformBuffer,_s:Scene,_e:unknown,subMesh:SubMesh):void { subMesh.effect?.setTexture("caveRockSampler",this.rock); subMesh.effect?.setTexture("caveEarthSampler",this.earth); if (this.depthShade) { subMesh.effect?.setFloat("caveDepthStartY",this.depthShade.startY); subMesh.effect?.setFloat("caveDepthFullY",this.depthShade.fullY); subMesh.effect?.setFloat("caveDepthIntensity",this.depthShade.intensity); } }
+  override getUniforms():{externalUniforms:string[]}{return this.depthShade ? {externalUniforms:["caveDepthStartY","caveDepthFullY","caveDepthIntensity"]} : {externalUniforms:[]};}
   override prepareDefines(defines:MaterialDefines):void{(defines as MaterialDefines & {APPEARANCE_CAVE_TRIPLANAR:boolean}).APPEARANCE_CAVE_TRIPLANAR=true;}
-  override getCustomCode(type:string,language=ShaderLanguage.GLSL):Record<string,string>|null { if(language!==ShaderLanguage.GLSL||type!=="fragment")return null; return {CUSTOM_FRAGMENT_DEFINITIONS:`uniform sampler2D caveRockSampler; uniform sampler2D caveEarthSampler; ${triFunction}`,CUSTOM_FRAGMENT_BEFORE_LIGHTS:`
+  override getCustomCode(type:string,language=ShaderLanguage.GLSL):Record<string,string>|null { if(language!==ShaderLanguage.GLSL||type!=="fragment")return null; const depthUniforms=this.depthShade ? "uniform float caveDepthStartY; uniform float caveDepthFullY; uniform float caveDepthIntensity;" : "", depthShade=this.depthShade ? "float caveDepthFactor=1.0-smoothstep(caveDepthFullY,caveDepthStartY,vPositionW.y); baseColor.rgb*=1.0-caveDepthIntensity*caveDepthFactor;" : ""; return {CUSTOM_FRAGMENT_DEFINITIONS:`uniform sampler2D caveRockSampler; uniform sampler2D caveEarthSampler; ${depthUniforms} ${triFunction}`,CUSTOM_FRAGMENT_BEFORE_LIGHTS:`
 vec3 caveWeights=pow(abs(normalize(normalW)),vec3(4.0)); caveWeights/=max(caveWeights.x+caveWeights.y+caveWeights.z,0.0001);
 vec3 caveRock=appearanceTriSample(caveRockSampler,vPositionW,0.18,caveWeights); vec3 caveEarth=appearanceTriSample(caveEarthSampler,vPositionW,0.24,caveWeights);
 baseColor.rgb=mix(caveRock,caveEarth,smoothstep(0.35,0.78,normalize(normalW).y));
+${depthShade}
 `}; }
 }
 class SingleTextureTriplanarPlugin extends MaterialPluginBase {
@@ -119,7 +122,7 @@ baseColor.rgb = mix(bondedStone, vec3(0.25, 0.23, 0.20), bondedMortar * 0.78);
   }
 }
 const baseMaterial=(name:string,scene:Scene)=>{const material=new StandardMaterial(name,scene);material.specularColor.set(0,0,0);material.emissiveColor.set(0,0,0);return material;};
-export function createCaveTriplanarMaterial(name:string,scene:Scene,rock:Texture,earth:Texture):StandardMaterial{const material=baseMaterial(name,scene);material.backFaceCulling=false;new CaveTriplanarPlugin(material,rock,earth);return material;}
+export function createCaveTriplanarMaterial(name:string,scene:Scene,rock:Texture,earth:Texture,depthShade?:CaveDepthShade):StandardMaterial{const material=baseMaterial(name,scene);material.backFaceCulling=false;new CaveTriplanarPlugin(material,rock,earth,depthShade);return material;}
 export function createWorldTriplanarMaterial(name:string,scene:Scene,texture:Texture,density:number):StandardMaterial{const material=baseMaterial(name,scene);new SingleTextureTriplanarPlugin(material,texture,density);return material;}
 export function createSlopeBlendTriplanarMaterial(name:string,scene:Scene,wall:Texture,top:Texture,density:number):StandardMaterial{const material=baseMaterial(name,scene);new SlopeBlendTriplanarPlugin(material,wall,top,density);return material;}
 export function createBondedStoneMaterial(name:string,scene:Scene,texture:Texture):StandardMaterial{const material=baseMaterial(name,scene);new BondedStonePlugin(material,texture);return material;}
