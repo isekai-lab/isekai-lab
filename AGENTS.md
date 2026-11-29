@@ -18,6 +18,11 @@
 - 完了済みの背景反復と `art-rsi` は完了記録から定期バックアップに登録する。手動実験やキャラクターラボは、書き込みが止まった時点で `npm run backup:experiments -- enqueue <実験の相対パス>` を実行する。外部ストレージの接続状況にかかわらず、制作と登録を続けられる。
 - `npm run backup:experiments -- status` で保存状況を確認する。原本を整理するときは、同じ実験 ID でバックアップを照合し、復元と既存参照を確認する。再生成できない原本は別媒体にも保全する。[運用と復元の手順](docs/experiment-backups.md)
 
+## 魔法エフェクト制作
+
+- RPGの魔法・戦闘エフェクトの制作や改善では、[game-magic-vfx](hd-2d/skills/game-magic-vfx/SKILL.md) を読む。属性の作用、命中、緩急、材質を設計し、実画面から改善する。
+- `hd-2d/vfx-lab` では同スキルの `references/lab-workflow.md` を参照する。過去の採用形状・数値は事例として扱い、小さい変更に毎回全標本の画像再撮影を義務づけない。
+
 ## 背景マップ制作
 
 - HD-2D背景の新規制作・改善、または「街」「村」「洞窟」などのキーワードからの背景依頼には、[hd2d-background-map](hd-2d/skills/hd2d-background-map/SKILL.md) を読む。制作手順と人間の作画方法の調査を、実画面の評価から育てる。
