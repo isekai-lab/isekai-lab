@@ -1,0 +1,21 @@
+{
+  "candidate": "R14 candidate02",
+  "build": "4e73371575db",
+  "renderSourceHash": "045765ca8edbc5fc9cc0e96974e835b536f95bca26553a5a7e14bde8de9bfea2",
+  "viewerSha256": "0a4d4fb7ad04613170443270d1598e2e798244a0a2e567a83c66eba28e111241",
+  "checks": {
+    "typecheck": "passed",
+    "vfxTests": "27/27",
+    "build": "passed",
+    "staticPackage": "passed"
+  },
+  "state": "native art rejected",
+  "changes": [
+    "10 shared-seam thick cells sized for whole target",
+    "initial rupture speed9.4\u201312; strong drag/gravity; fragments clear1.9",
+    "36 uniquely faded frost fines",
+    "surface-linked branching cracks; unchanged launch"
+  ],
+  "nativeExportErrors": [],
+  "reason": "Fits whole target and bursts quickly, but open top and straight equator make the shell read as a glass bucket, not a solid ice mass. Cap upper opening as part of existing cells and break the horizontal belt."
+}

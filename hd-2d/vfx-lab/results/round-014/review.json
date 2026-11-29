@@ -1,0 +1,67 @@
+{
+  "summary": "高速の氷核を当てた後、厚い氷片が全身を包囲。一拍止めて亀裂を走らせ、閉じていた氷塊そのものを外へ砕く演出へ変更しました。",
+  "structure": "前回の吹き付ける冷気から、敵の逃げ場を塞ぐ氷塊へ変更。共通の外形から分割した厚い十片が、四方から噛み合います。肩がはみ出す三角断面を広げ、上面と不揃いな境界も同じ部品で構成しました。",
+  "timing": "氷弾は0.52〜0.60秒の高速直線を維持。0.78秒で包囲を閉じ、0.94秒まで静止。亀裂を短く走らせ、1.00秒の破砕へ大きな被弾反応を合わせます。",
+  "continuity": "包囲していた十片を、形も識別子も維持したまま破片として飛散させます。最初の候補より初速を上げ、破裂直後に勢いを集中。大きな氷片は落下して1.9秒までに消え、細かな36片も一度だけ散ります。",
+  "material": "厚い面は深い青と淡い青の通常アルファ、表面を枝分かれする亀裂と細かな欠片は加算アルファです。凍結中の塊と、破砕の瞬間の光を分けています。",
+  "observation": "正面では敵全体が氷の内側へ収まり、上面の開口も閉じました。亀裂の後、見えていた氷面が破片へ変わり、細かな欠片とともに外へ飛びます。側面でも破片の厚みと包囲の奥行きを確認しました。",
+  "validation": "発射までの16画像、火球31画像を含む他15種238画像を固定した条件で完全一致を確認しました。全16種の再構築・時刻の往復・1→8→16→1表示からの資源復元も確認しました。",
+  "limits": "屈折、背景の歪み、破片の二次衝突、音は未実装です。実ゲームの背景での見え方と、実機スマートフォンのGPU性能は未検証です。",
+  "checks": {
+    "capturedBuild": "79264383effb",
+    "renderSourceHash": "e5b9b426e23eb7f3f7b49bee97570b21c15c384e46e860ff2feee4398e63b65a",
+    "experiments": 16,
+    "images": 274,
+    "motionSamples": 178,
+    "iceTimes": 30,
+    "icePeak": 1.04,
+    "exportErrors": 0,
+    "other15ExactlyMatched": 238,
+    "fireCapturesExactlyMatched": 31,
+    "acceptedIceLaunchExactlyMatched": 16,
+    "sameClosedHullMeshesThroughRupture": 10,
+    "finiteFrostFines": 36,
+    "determinism": 16,
+    "resourcesRestored": 16,
+    "vfxTests": "27/27",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "capture": "Native Brave1262x645 CSS DPR2 canvas1416x884",
+    "nativeControls": "recorded separately in native-controls.json",
+    "performance": "not measured"
+  },
+  "rejected": [
+    {
+      "title": "候補1：細い氷塊と、ゆっくり開く破片",
+      "reason": "外形の身長は足りていても、三角断面の内側が狭く、肩や頭がはみ出しました。破砕もゆっくり開き、破片が頭の横へ長く残ったため棄却しました。",
+      "images": [
+        {
+          "file": "rejected-01/ice-burst-motion-20.png",
+          "label": "狭い断面で全身を包めていない / 0.86秒"
+        },
+        {
+          "file": "rejected-01/ice-burst-motion-27.png",
+          "label": "大きな破片が長く浮く / 1.65秒"
+        }
+      ]
+    },
+    {
+      "title": "候補2：全身を覆っても、容器に見える",
+      "reason": "幅と破砕速度は改善しましたが、開いた上面と水平な継ぎ目がガラスの容器に見えたため、上面の氷と不揃いな境界を追加します。",
+      "images": [
+        {
+          "file": "rejected-02/ice-burst-motion-20.png",
+          "label": "上面が開き、水平な継ぎ目が目立つ / 0.86秒"
+        },
+        {
+          "file": "rejected-02/ice-burst-motion-25.png",
+          "label": "包囲した部品を破片として飛ばす動きは成立 / 1.08秒"
+        }
+      ]
+    }
+  ]
+}

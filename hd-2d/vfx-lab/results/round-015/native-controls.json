@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "browser": "Brave native via cua_repl",
+  "captureViewport": [
+    1262,
+    645
+  ],
+  "captureDPR": 2,
+  "canvas": [
+    1416,
+    884
+  ],
+  "observed": {
+    "shaderCompilation": "passed after reserved identifier repair",
+    "stageSeek": [
+      0.55,
+      0.7,
+      0.88,
+      1.16,
+      1.2,
+      1.32
+    ],
+    "evidenceExport": "16 entries,0 errors; saved via native file picker",
+    "playback": "Replay at1x and0.5x, advancing time then pause, resumed with correct state",
+    "camera": "Game and Side selected; side frozen hull observed",
+    "seed": "27182 changed and restored via page reload to31415",
+    "counts": "1->8(total890)->16(total1746)->1(total141), native controls; export separately checks resource restoration",
+    "backgroundAndBloom": "UI toggled light/dark and Bloom off/on; restored",
+    "narrow": {
+      "width": 375,
+      "height": 645,
+      "layout": "canvas and stage controls fit a single narrow column",
+      "stageButton": ".55 lower-body freezing visibly paused",
+      "limitations": "Desktop emulation, not physical phone touch or GPU measurement"
+    },
+    "restored": {
+      "responsiveWidth": 1262,
+      "responsiveHeight": 645,
+      "zoom": "Fit to window",
+      "deviceType": "Desktop",
+      "devtoolsClosed": true
+    },
+    "report": {
+      "desktop": "header, actual PNGs and0.55s button visibly changed image/caption/pressed state",
+      "narrow": "375x645 single-column images/cards/text layout checked",
+      "restored": "1262x645 Fit Desktop; DevTools closed; report left open"
+    },
+    "release": "Latest standalone loaded; local-freeze scenario, stage buttons, R15 review and round-015 link present; rendering ready. Left at ice-burst auto1x, seed31415, count1, Game, dark, Bloom on, DevTools closed."
+  },
+  "pending": []
+}

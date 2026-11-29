@@ -1,0 +1,8 @@
+{
+  "capturedBuild": "79264383effb",
+  "releaseBuild": "39cf57e7ed3f",
+  "renderSourceHash": "e5b9b426e23eb7f3f7b49bee97570b21c15c384e46e860ff2feee4398e63b65a",
+  "sameRendererAsNativeCapture": true,
+  "releaseViewerSha256": "0c6e31511b884330e970fad68e765d513d5de340bdd9e03e289d914f6cf01434",
+  "changes": "Updated thumbnail/review metadata and round014 report link only; archived viewer retains exact captured build"
+}

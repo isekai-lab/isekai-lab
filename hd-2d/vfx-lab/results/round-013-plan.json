@@ -1,0 +1,73 @@
+{
+  "round": "round-013",
+  "baseline": "round-012",
+  "userDirection": "Gather magic, strike the enemy, then blast it with a frightening cold storm.",
+  "target": "ice-burst",
+  "scope": [
+    "Replace ground lance with concentrated ice nucleus and 80ms straight shot",
+    "Hard contact followed by directional icy gale across whole enemy and downstream",
+    "Dark faceted ice interiors, hard pale edges, restrained additive glints and normal-alpha mist",
+    "Finite irregular shard packets rather than repeated gentle snow",
+    "Visible enemy recoil/hunch and cold lighting; inspectable phases"
+  ],
+  "preserve": [
+    "Other15 recipes and238 comparable captures, including all31 fire-orb captures",
+    "Seeded absolute-time rendering and resource restoration",
+    "16IDs,3s loop, all0/3 empty-stage restoration",
+    "Existing source/assets provenance and standalone offline build"
+  ],
+  "story": [
+    {
+      "time": 0.08,
+      "beat": "cold motes gather at hand"
+    },
+    {
+      "time": 0.2,
+      "beat": "small asymmetric ice nucleus forms"
+    },
+    {
+      "time": 0.49,
+      "beat": "nucleus compresses"
+    },
+    {
+      "time": 0.52,
+      "beat": "launches without easing out"
+    },
+    {
+      "time": 0.6,
+      "beat": "strikes enemy"
+    },
+    {
+      "time": 0.608,
+      "beat": "hard contact and first knife gust"
+    },
+    {
+      "time": 1,
+      "beat": "icy shards and broad torn cold stream sweep the enemy"
+    },
+    {
+      "time": 1.65,
+      "beat": "last irregular gusts and frosted enemy"
+    },
+    {
+      "time": 3,
+      "beat": "all effects and pose cleared"
+    }
+  ],
+  "artAcceptance": [
+    "Gather, straight shot, contact and storm read as separate beats",
+    "Cold storm has a threatening directional silhouette, no radial flower or smooth sphere",
+    "Sharp shards travel with the wind; no soft floating snow or repeating identical loop",
+    "Pale accents retain dark icy material and enemy silhouette instead of whiteout",
+    "Game and Side view show volume without rectangular card edges"
+  ],
+  "evidence": {
+    "iceTimes": 25,
+    "images": 269,
+    "motionSamples": 173,
+    "unchangedOtherCaptures": 238,
+    "peakTime": 1,
+    "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884"
+  },
+  "limits": "Procedural art prototype, not fluid simulation or production-ready gameplay integration. Native image review judges art separately from integrity tests."
+}

@@ -1,0 +1,28 @@
+{
+  "round": "round-014",
+  "baseline": "round-012 and native R13 candidate04",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 238,
+  "fireCapturesExactlyMatched": 31,
+  "acceptedIceLaunchFramesExactlyMatched": 16,
+  "iceSamples": 30,
+  "icePeak": 1.04,
+  "assemblyPairs": 10,
+  "outwardPairs": 10,
+  "actualHullBounds": {
+    "minimumWorld": [
+      -1.5068498344658308,
+      -1.5500000017338897,
+      -1.1035177512080416
+    ],
+    "maximumWorld": [
+      0.736064476987097,
+      1.7676657769066746,
+      0.604801183857181
+    ]
+  },
+  "sameClosedCellMeshesThroughRupture": 10,
+  "mainDamageAt": 1.04,
+  "passed": true,
+  "limit": "Image preservation and state checks do not certify art quality or GPU performance. See native review separately."
+}

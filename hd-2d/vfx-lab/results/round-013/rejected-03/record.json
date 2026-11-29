@@ -1,0 +1,9 @@
+{
+  "build": "b2312c81a38e",
+  "renderSourceHash": "03ad23475be78e3aa833015a5b1b6efeb9fbaa718442091bdf95bcf6fcd60210",
+  "decision": "rejected",
+  "exportErrors": [],
+  "other15Exact": 238,
+  "fireExact": 31,
+  "reason": "Timing and direct contact are corrected but separable spatial masks still read as a softened blue rectangle. Freely spinning overbright shard shapes weaken directional pressure. Repair true3Dsupport, wind-aligned shard geometry/material, and late fog falloff."
+}

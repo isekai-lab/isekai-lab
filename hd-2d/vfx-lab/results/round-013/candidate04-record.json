@@ -1,0 +1,11 @@
+{
+  "build": "1c179ff5cead",
+  "renderSourceHash": "ac56aab9d330a927699a13a425d5bd4e39c3669a25c949e6123278184a582f5c",
+  "viewerSha256": "b747b188d4c4cf7ea54e975634a950b80800caacb9cf3c3e3230e8558e23cfd6",
+  "stage": "frozen awaiting native art review",
+  "checks": "vfx25tests/typecheck/build/check passed",
+  "nativeQA": "pending: window access unavailable",
+  "artDecision": "not yet reviewed",
+  "preview": "../../index.html#ice-burst",
+  "previewBuild": "eee99aacd6f6"
+}

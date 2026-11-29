@@ -1,0 +1,49 @@
+{
+  "round": "round-014",
+  "state": "complete-adopted",
+  "preservedBaseline": {
+    "renderer": "R13 candidate04",
+    "nativeExport": "completed,16 entries/errors0",
+    "other15ImagesExactlyMatched": 238,
+    "acceptedIceLaunchTimes": 16
+  },
+  "implementationOwner": "Single Sol worker; parent art/spec/nativeQA/report",
+  "parentChecks": {
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed"
+  },
+  "remaining": [],
+  "candidate01": {
+    "build": "5cd5611399ef",
+    "nativeExportErrors": 0,
+    "other15Exact": 238,
+    "fireExact": 31,
+    "acceptedLaunchExact": 16,
+    "art": "Narrow triangular hull leaves limbs outside; rupture opens slowly and debris floats. Fix fit, initial burst speed and actual material fade."
+  },
+  "candidate02": {
+    "build": "4e73371575db",
+    "nativeErrors": 0,
+    "other15Exact": 238,
+    "fireExact": 31,
+    "launchExact": 16,
+    "actual10cells": "continuity/fit/lateclear passed",
+    "art": "Open top and straight equator still read as container; cap and irregularseam polish required"
+  },
+  "adopted": {
+    "candidate": "04, text correction of art-adopted03",
+    "build": "79264383effb",
+    "renderSourceHash": "e5b9b426e23eb7f3f7b49bee97570b21c15c384e46e860ff2feee4398e63b65a",
+    "images": 274,
+    "iceTimes": 30,
+    "errors": 0,
+    "other15Exact": 238,
+    "fireExact": 31,
+    "launchExact": 16,
+    "textOnlyAll274ImagesExactAgainst03": true,
+    "art": "closed roof/body enclosure, still hold, cracks, same-piece burst adopted"
+  },
+  "releaseBuild": "39cf57e7ed3f",
+  "browser": "Latesticecatalog opened; normalwindow and responsive preferences restored"
+}

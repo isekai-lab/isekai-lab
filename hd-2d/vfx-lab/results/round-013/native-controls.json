@@ -1,0 +1,14 @@
+{
+  "status": "candidate04 pending",
+  "lastSuccessfulBuild": "b2312c81a38e",
+  "lastCapture": "candidate03:269PNG/errors0; Desktop1262x645 CSS DPR2 canvas1416x884",
+  "candidate04Build": "1c179ff5cead",
+  "candidate04Capture": "not performed",
+  "windowFailure": "Brave andChrome cgWindowNotFound; browser accesshost unavailable; reset didnot recover",
+  "userInput": "Asked whether Mac screen is locked/asleep; awaiting reply",
+  "originalPreferences": "Desktop375x812 Fit/deviceToolbarOFF/DevToolsclosed/normalwindow",
+  "lastKnownBrowserState": "Capture Desktop1262x645 Fit/deviceToolbarON/DevToolsopen; candidate03 viewer selected",
+  "restoration": "not completed due window access failure; restore original preferences when access returns",
+  "controls": "candidate04 desktop/narrow manual controls not yet verified",
+  "browserRecovered": "Native Brave window recovered; two reference videos reviewed; spell-enclosure redesign now takes precedence over old gale QA"
+}

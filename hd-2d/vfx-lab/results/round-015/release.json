@@ -1,0 +1,17 @@
+{
+  "round": "round-015",
+  "capturedBuild": "c0e9b442332d",
+  "releaseBuild": "2e75eb922358",
+  "renderSourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd",
+  "viewerSha256": "86c36e199204c083fda7416d53e6f693f92eed318224779dce615ffa3163d7ed",
+  "releaseSha256": "d9b948322589510066504b590c00ce721c5b89badba35d70cb8a08e6f70075ee",
+  "sameRendererAsCaptured": true,
+  "releaseChanges": "Updated research link, thumbnail and review metadata; render sources unchanged.",
+  "staticReport": {
+    "localReferences": 70,
+    "inlineScriptParses": true,
+    "japaneseStageCaptions": true
+  },
+  "validation": "28 VFX tests,42 root tests,typecheck/build/package checks,267 native images,other15 238 exact matches,native PC/375px checks",
+  "limits": "No physical-phone GPU or sound evaluation; art remains a prototype awaiting user review."
+}

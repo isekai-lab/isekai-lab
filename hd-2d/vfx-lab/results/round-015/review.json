@@ -1,0 +1,79 @@
+{
+  "round": "round-015",
+  "build": "c0e9b442332d",
+  "renderSourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd",
+  "summary": "敵の足元へ霜が付き、身体を伝って凍結。その場で成長した白濁した氷塊を一拍止め、外側と内部の氷を短い時間差で砕く演出へ変更しました。",
+  "causality": "小さな氷粒を撃つ演出を外し、術者の手元に集まる冷気を合図に、敵の身体の表面が凍る流れへ変更しました。足・脚に先に霜が付き、胴、頭へ進む様子を見せてから、大きな氷塊がその場で結晶化します。外側の部品は飛来せず、対象の位置に固定した形が下から現れます。",
+  "beats": [
+    {
+      "title": "霜が身体を伝う",
+      "description": "0.42秒に足元から始まり、0.55秒は脚、0.70秒は胴、0.80秒には頭まで広がる。敵の実形状に沿った枝状の霜。"
+    },
+    {
+      "title": "白濁した氷が閉じる",
+      "description": "0.64秒から外側の氷が結晶化。0.88秒に全身を包み、1.03秒まで静止する。内部の氷も、この段階から存在する。"
+    },
+    {
+      "title": "内部まで、一気に砕く",
+      "description": "亀裂の後、1.12秒から不規則に破砕。外側の面が開き、その奥の厚い塊が続く。短い氷粉と細片を残して消える。"
+    }
+  ],
+  "timing": "凍っていく時間、閉じ込められて止まる時間、壊れる短い時間を分けています。外側と内部の破片の離脱は約0.11秒の範囲に集中させ、破砕後は抗力と重力で落下させます。",
+  "interior": "外殻十部品の内側へ、脚から頭まで四層に分布する二十四個の厚い氷片を配置しました。凍結中から描画し、割れると同じ識別子と形状のまま飛びます。最初の開口の奥に別の氷が残ることで、前版の空洞感を弱めています。",
+  "fracture": "大きな外側の欠片、厚い内部の塊、細かな欠片、短く広がる氷粉を分けました。氷の面は通常アルファで濁りと濃淡を残し、亀裂と細かな光る欠片には加算を使っています。物理破壊の計算ではなく、形と発生時刻を個別に決めた演出です。",
+  "observation": "実ブラウザの正面では、脚が凍っている段階でも頭と胴の上部が暗く残り、霜の進行を読み取れました。0.88秒の外形は白濁で敵を遮り、1.16〜1.24秒の割れ目には内部の塊が見えます。1.32秒には大小の破片が分かれます。一方、外側の大きな平面はまだ目立ち、より細かな不規則な割れ方は今後の改良点です。",
+  "validation": "全16種を実ブラウザから書き出し、他15種238枚（火球31枚を含む）の画像が第14版と完全一致しました。今回の氷は23時刻を保存し、実メッシュ、材質の分離、保持時から破砕後までの識別子、凍結の上昇、終端での消去を検査しています。",
+  "limits": "屈折、背景の歪み、破片の二次衝突、音は未実装です。現在の訓練用ダミーに合わせた演出で、異なる体型への自動対応と実機スマートフォンのGPU性能は未検証です。",
+  "frozenTime": 0.88,
+  "fractureTime": 1.24,
+  "sequenceTimes": [
+    0.2,
+    0.42,
+    0.55,
+    0.7,
+    0.8,
+    0.88,
+    1.03,
+    1.1,
+    1.16,
+    1.2,
+    1.24,
+    1.32,
+    1.65,
+    2.3
+  ],
+  "rejected": [
+    {
+      "title": "実装の途中で見つけた問題",
+      "reason": "最初の実装には前版の氷片の収束と共有材質の透明度の問題が残っており、コード確認で棄却しました。次の描画候補は霜シェーダーの予約語が原因でコンパイルに失敗したため修正しています。これらは採用版の描画結果として扱っていません。"
+    }
+  ],
+  "checks": {
+    "capturedBuild": "c0e9b442332d",
+    "renderSourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd",
+    "experiments": 16,
+    "images": 267,
+    "motionSamples": 171,
+    "iceTimes": 23,
+    "icePeak": 1.2,
+    "exportErrors": 0,
+    "other15ExactlyMatched": 238,
+    "fireCapturesExactlyMatched": 31,
+    "retainedHullPieces": 10,
+    "retainedInternalChunks": 24,
+    "finiteFineChips": 36,
+    "finitePowderPuffs": 10,
+    "determinism": "16/16 from native export",
+    "resourcesRestored": "16/16 from native export",
+    "vfxTests": "28/28",
+    "vfxTypecheck": "passed",
+    "vfxBuild": "passed",
+    "vfxCheck": "passed",
+    "rootBuild": "passed",
+    "rootTests": "42/42",
+    "rootTypecheck": "passed",
+    "capture": "Native Brave1262x645 CSS DPR2 canvas1416x884",
+    "performance": "not measured",
+    "nativeControls": "passed: PC/375px3D controls and report layout; report frame switch on PC"
+  }
+}

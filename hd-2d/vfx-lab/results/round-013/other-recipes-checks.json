@@ -1,0 +1,21 @@
+{
+  "round": "round-013",
+  "baseline": "round-012",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 238,
+  "fireCapturesExactlyMatched": 31,
+  "iceSamples": 25,
+  "icePeak": 1,
+  "shot": "straight; nonzero launch speed; no pre-contact deceleration; actual needle oriented along flight",
+  "targetReaction": "actual transforms: absent before contact, present after contact and at peak, restored at3",
+  "actualPeakRoles": [
+    "ice-storm-shard",
+    "ice-storm-mist"
+  ],
+  "actualMistAlphaMode": "ALPHA_COMBINE; depth write disabled",
+  "actualGatherAlphaMode": "ALPHA_ADD",
+  "observedForwardPacketPairs": 38,
+  "lifecycle": "0/3 actual parts and finite storm packets absent",
+  "passed": true,
+  "limit": "Structure, trajectories and pixel preservation do not certify coldness, fear, volume or performance. Native art review is recorded separately."
+}

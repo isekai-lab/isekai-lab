@@ -1,0 +1,27 @@
+{
+  "build": "eee99aacd6f6",
+  "renderSourceHash": "ac56aab9d330a927699a13a425d5bd4e39c3669a25c949e6123278184a582f5c",
+  "candidate": "R13 candidate04 accepted launch and collision, superseded aftermath",
+  "captures": [
+    {
+      "time": 0.68,
+      "file": "baseline-ice-0.68.png",
+      "sha256": "41225c4a59164f4d47afbcbbe1f0873e7f3d506d2d0f6c2277f7db9422b3d8f5"
+    },
+    {
+      "time": 0.8,
+      "file": "baseline-ice-0.80.png",
+      "sha256": "f4459e72bde89d81a0ef1aa1574fe9a7097bcd3968ac9bb89a8e05ffd910482a"
+    },
+    {
+      "time": 1,
+      "file": "baseline-ice-1.00.png",
+      "sha256": "7c4e72694fcef1ff7a05f4b1dcca0d38ac56624632f27e87ca9d615846202e0d"
+    },
+    {
+      "time": 1.65,
+      "file": "baseline-ice-1.65.png",
+      "sha256": "897958f6ae36c3815b08f4f45b45225b09b689073cffd946ded85e7fe693d6d9"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "ice-volume-projectile-study/v1",
+  "status": "Research and next experiment specifications; renderer unchanged",
+  "baseline": {
+    "round": "round-014",
+    "build": "79264383effb",
+    "releaseBuild": "39cf57e7ed3f",
+    "renderSourceHash": "e5b9b426e23eb7f3f7b49bee97570b21c15c384e46e860ff2feee4398e63b65a",
+    "releaseViewerSha256": "0c6e31511b884330e970fad68e765d513d5de340bdd9e03e289d914f6cf01434"
+  },
+  "question": "User finds shatter lacks solid interior and the fired ice grain unconvincing. Compare references before another implementation.",
+  "codeFindings": [
+    {
+      "source": "src/ice-storm.ts:14",
+      "fact": "Outer polygons are paired with inner polygons inset to79% in XZ and90% in Y. Ten closed cells form a hollow hull, not a filled fractured solid."
+    },
+    {
+      "source": "src/ice-storm.ts:42",
+      "fact": "All ten main cells detach at1.00 with the same broad beat; 36 tiny frost pieces do not provide an intermediate chunky fragment layer."
+    },
+    {
+      "source": "src/natural.ts:226",
+      "fact": "A .07-size nucleus is compressed and replaced by one .42-long/.075-wide five-sided cone for flight."
+    },
+    {
+      "source": "src/ice-storm.ts:25",
+      "fact": "Flight .52 to.60 is80ms over2.07 scene units: about5 frames at60fps, often2–3 at30fps."
+    }
+  ],
+  "references": [
+    {
+      "id": "ff7",
+      "title": "FF7 Remake / Trophygamers All Magic Skills Showcase",
+      "url": "https://www.youtube.com/watch?v=pX6NOrie0RQ&t=48s",
+      "type": "Direct gameplay recording by a third-party player",
+      "verification": "Native Brave muted playback and paused frame stepping, approximately0:50,0:51,0:52",
+      "observed": [
+        "At0:50 Cloud is casting Blizzara; a sharply pointed ice mass appears near the target location",
+        "The mass has irregular protrusions, a strongly cloudy/bright center and variable dark/bright facets",
+        "Atapproximately0:52 the mass area contains scattered chips and a broad white cold plume; the melee sparks around Cloud are a separate effect",
+        "The enemy moves away from the ice mass in this clip"
+      ],
+      "inference": "The target-location crystallization and dense-to-fragment transition are more useful for this spell than copying a tiny physical projectile. These frames do not prove the game has no projectile or uses solid interior geometry."
+    },
+    {
+      "id": "ff10",
+      "title": "FF10 Shiva Diamond Dust / MIZUKEN",
+      "url": "https://www.youtube.com/watch?v=IncfywqhyJ0&t=242s",
+      "type": "Direct gameplay recording by a third-party player",
+      "verification": "Native Brave paused frames4:03 and4:07, plus cast4:00 and finger-snap4:05",
+      "observed": [
+        "Cloudy pale angular ice crowds around the target at4:03",
+        "At4:07 many unequally sized pale pieces overlap in depth around the enemy; visible surfaces have cloudy internal variation",
+        "Cast, frozen state and finger-snap/break are distinct dramatic beats"
+      ],
+      "inference": "Preserve the frozen-to-break contrast and opaque/cloudy depth cues at normal-spell duration. Visible shards can include plates; solid volume is an impression, not proof of the source mesh topology.",
+      "timestampNote": "The old3:12 link was broad. This review pinpoints freeze/break near4:02–4:08 in the same video."
+    },
+    {
+      "id": "lissandra",
+      "title": "Riot Games / Lissandra official abilities",
+      "url": "https://www.leagueoflegends.com/en-us/champions/lissandra/",
+      "type": "Official ability descriptions and embedded gameplay clips",
+      "verification": "Native Brave selected Ice Shard and Frozen Tomb; read both descriptions and viewed clips",
+      "observed": [
+        "Ice Shard is explicitly a spear that shatters on enemy contact and sends shards onward",
+        "Frozen Tomb freezes or encases its selected target and spreads dark ice around it",
+        "The two abilities assign distinct gameplay roles to ice as a projectile and ice as confinement"
+      ],
+      "inference": "Choose one primary job for the launch: piercing solid or causing a phase change. Avoid leaving the viewer to infer why a tiny needle creates an unrelated enclosure."
+    }
+  ],
+  "recommendedInteriorExperiment": {
+    "hypothesis": "The gap is the missing middle scale and interior density, not merely particle count.",
+    "heldState": "Cloudy dense inner ice with dark depth and pale fracture faces, unevenly translucent so the target remains partly readable. Surface gloss stays secondary.",
+    "breakSequence": "Within roughly120ms: first local fracture reveals ice behind it; chunky interior pieces release with different directions; fines and a short white ice-powder burst follow. Timings are our proposed test, not measured game timings.",
+    "continuity": "Define outer and inner fracture pieces before rupture. They should correspond to the held ice, rather than appearing as unrelated repeating particles.",
+    "acceptance": [
+      "An opened front face reveals additional ice rather than a completely empty cavity",
+      "A still frame includes large uneven pieces, thick medium chunks and small fines with clearly different sizes",
+      "The first120ms reads as one abrupt fracture, not a slow lid-opening sequence",
+      "The enemy is visibly enclosed/frosted before rupture and recognizable after clearing"
+    ]
+  },
+  "launchOptions": [
+    {
+      "id": "freeze",
+      "title": "局所凍結 — 凍結そのものを攻撃にする",
+      "recommendation": "今回の本命",
+      "story": "掌の冷気に応じ、敵の足元と身体の表面に霜が走る。内部が白濁し、結晶がせり上がって全身を封じ、亀裂から砕ける。",
+      "benefit": "温かい身体が凍った塊へ変わる過程で、冷たさと拘束を直接見せられます。",
+      "risk": "術者から敵へ作用が届く瞬間を明確にする必要があります。小粒を残す場合は、命中点から霜が走る変化で「凍結の種」と読ませます。"
+    },
+    {
+      "id": "spear",
+      "title": "氷槍 — 氷の物体を撃ち込む",
+      "story": "掌で長い結晶を育て、その同じ形を鋭く撃つ。穂先の破砕から冷気と霜が身体へ走り、氷塊になる。",
+      "benefit": "長い輪郭、濃い内部、白く硬い稜線で、氷という材質と刺す意図を伝えられます。",
+      "risk": "刺突を期待させる形なので、最初の命中と後の凍結・破砕を見分けられる演出が必要です。飛翔を0.12〜0.15秒にする案や残像は視認性のためで、命中直前には減速させません。",
+      "recommendation": "比較候補"
+    },
+    {
+      "id": "gust",
+      "title": "冷気の奔流 — 接触したところから凍らせる",
+      "story": "白い氷粉を含む冷たい流れが吹き付け、接触した面から霜と結晶が急速に広がる。",
+      "benefit": "最初に目指した冷たい嵐と、接触面から進む凍結をつなげられます。",
+      "risk": "接触した表面が凍る変化がないと、普通の霧に見えます。輪郭の四角い濃霧で画面を覆う方法には戻さず、霜の広がりを見せます。",
+      "recommendation": "比較候補"
+    }
+  ],
+  "limits": "Only research and original design specifications. No new live VFX variant, engine internals of referenced games, exact gameplay timing measurement, audio evaluation, or runtime performance claim. No game assets copied."
+}

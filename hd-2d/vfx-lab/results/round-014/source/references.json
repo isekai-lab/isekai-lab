@@ -1,0 +1,74 @@
+{
+  "topic": "Freeze enclosure and shatter after the accepted ice projectile",
+  "status": "Applied as visual references for R14; original geometry and shaders",
+  "preserve": "User approved launch through collision; preserve the existing straight fast shot",
+  "sources": [
+    {
+      "title": "FF10 全召喚獣オーバードライブ集 / MIZUKEN",
+      "url": "https://www.youtube.com/watch?v=IncfywqhyJ0&t=192s",
+      "watchFrom": "3:12",
+      "type": "Primary in-game visuals recorded by a third-party player",
+      "verification": "Native Brave playback and frame observation",
+      "observed": [
+        "Large angular ice shapes surround the enemy",
+        "The target is visible inside the assembled ice",
+        "Large thin angular fragments are visible after the break"
+      ],
+      "use": "Clear enclosed frozen state, a pause before the rupture, recognizable ice pieces",
+      "adaptation": "Use the enclosure→hold→break structure at normal-spell duration; do not reproduce the summon cinematic"
+    },
+    {
+      "title": "FF7 Remake All Magic Skills Showcase / Trophygamers",
+      "url": "https://www.youtube.com/watch?v=pX6NOrie0RQ&t=48s",
+      "watchFrom": "0:48; Blizzara selection and cast, ice block at approximately0:51",
+      "type": "Primary in-game visuals recorded by a third-party player",
+      "verification": "Native Brave playback; paused frames0:48,0:51,0:53",
+      "observed": [
+        "Blizzara is selected and cast",
+        "A large sharply faceted ice mass appears at the target area",
+        "The sequence continues into a short burst with fragments"
+      ],
+      "use": "Projectile contact followed by a distinct ice-mass event within normal combat",
+      "adaptation": "For this prototype keep the enemy enclosed during the frozen hold"
+    }
+  ],
+  "inferences": [
+    "A recognizable frozen solid before rupture gives the break material continuity",
+    "A short still hold followed by abrupt outward acceleration provides the pressure change",
+    "Use the same closed ice cells for assembly and shattering rather than replacing the whole object with unrelated particles"
+  ],
+  "proposedAfterContactSeconds": [
+    {
+      "start": 0,
+      "end": 0.18,
+      "beat": "6–10 irregular thick ice cells close from different directions"
+    },
+    {
+      "start": 0.18,
+      "end": 0.34,
+      "beat": "Cells read as one asymmetrical full-body ice mass; enemy stays frozen"
+    },
+    {
+      "start": 0.34,
+      "end": 0.4,
+      "beat": "Thin internal cracks brighten rapidly"
+    },
+    {
+      "start": 0.4,
+      "end": 0.46,
+      "beat": "Rupture with maximum initial shard velocity; main damage reaction"
+    },
+    {
+      "start": 0.46,
+      "end": 1,
+      "beat": "Large shards fall while small frost fragments clear"
+    }
+  ],
+  "implementationDirection": [
+    "One seeded pre-fractured convex ice enclosure sized around the whole enemy, not the projectile contact point",
+    "Assembly and breakup reuse the same closed cells",
+    "Deep blue interior, pale facet edges, additive cracks/glints; avoid making every face white emissive",
+    "Large uneven pieces plus fine debris; no periodic respawn loop"
+  ],
+  "limits": "Timings, inward-closing cell construction, and mesh reuse are proposed for this prototype; source code and technical implementation of the cited games were not inspected. No game assets were copied."
+}

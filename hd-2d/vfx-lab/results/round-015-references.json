@@ -1,0 +1,54 @@
+{
+  "round": "round-015",
+  "sourceStudy": "round-014/ice-volume-projectile-study.json",
+  "references": [
+    {
+      "id": "ff7",
+      "title": "FF7 Remake / Trophygamers All Magic Skills Showcase",
+      "url": "https://www.youtube.com/watch?v=pX6NOrie0RQ&t=48s",
+      "type": "Direct gameplay recording by a third-party player",
+      "verification": "Native Brave muted playback and paused frame stepping, approximately0:50,0:51,0:52",
+      "observed": [
+        "At0:50 Cloud is casting Blizzara; a sharply pointed ice mass appears near the target location",
+        "The mass has irregular protrusions, a strongly cloudy/bright center and variable dark/bright facets",
+        "Atapproximately0:52 the mass area contains scattered chips and a broad white cold plume; the melee sparks around Cloud are a separate effect",
+        "The enemy moves away from the ice mass in this clip"
+      ],
+      "inference": "The target-location crystallization and dense-to-fragment transition are more useful for this spell than copying a tiny physical projectile. These frames do not prove the game has no projectile or uses solid interior geometry."
+    },
+    {
+      "id": "ff10",
+      "title": "FF10 Shiva Diamond Dust / MIZUKEN",
+      "url": "https://www.youtube.com/watch?v=IncfywqhyJ0&t=242s",
+      "type": "Direct gameplay recording by a third-party player",
+      "verification": "Native Brave paused frames4:03 and4:07, plus cast4:00 and finger-snap4:05",
+      "observed": [
+        "Cloudy pale angular ice crowds around the target at4:03",
+        "At4:07 many unequally sized pale pieces overlap in depth around the enemy; visible surfaces have cloudy internal variation",
+        "Cast, frozen state and finger-snap/break are distinct dramatic beats"
+      ],
+      "inference": "Preserve the frozen-to-break contrast and opaque/cloudy depth cues at normal-spell duration. Visible shards can include plates; solid volume is an impression, not proof of the source mesh topology.",
+      "timestampNote": "The old3:12 link was broad. This review pinpoints freeze/break near4:02–4:08 in the same video."
+    },
+    {
+      "id": "lissandra",
+      "title": "Riot Games / Lissandra official abilities",
+      "url": "https://www.leagueoflegends.com/en-us/champions/lissandra/",
+      "type": "Official ability descriptions and embedded gameplay clips",
+      "verification": "Native Brave selected Ice Shard and Frozen Tomb; read both descriptions and viewed clips",
+      "observed": [
+        "Ice Shard is explicitly a spear that shatters on enemy contact and sends shards onward",
+        "Frozen Tomb freezes or encases its selected target and spreads dark ice around it",
+        "The two abilities assign distinct gameplay roles to ice as a projectile and ice as confinement"
+      ],
+      "inference": "Choose one primary job for the launch: piercing solid or causing a phase change. Avoid leaving the viewer to infer why a tiny needle creates an unrelated enclosure."
+    }
+  ],
+  "adoptedIdeas": [
+    "Cloudy ice mass and darker depth cues",
+    "Unequal large/medium/fine fragment tiers",
+    "Separate spear projectile purpose from target-local freeze purpose"
+  ],
+  "originalImplementation": "Procedural authored geometry/shaders and analytic absolute-time motion; no game image/video asset copied.",
+  "inferenceLimit": "Footage does not reveal internal mesh topology, true solid volume or game rendering implementation."
+}

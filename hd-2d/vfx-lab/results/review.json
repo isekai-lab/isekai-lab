@@ -1,5 +1,5 @@
 {
-  "summary": "上向きの種火を外し、集まる火花から小さな火球を生成。着弾後は二つの球面だけに絞り、敵の足元から全身を包む炎へ変更しました。",
+  "summary": "敵の足元へ霜が付き、身体を伝って凍結。その場で成長した白濁した氷塊を一拍止め、外側と内部の氷を短い時間差で砕く演出へ変更しました。",
   "findings": [
     {
       "id": "sigil-vector",
@@ -39,9 +39,9 @@
     },
     {
       "id": "ice-burst",
-      "status": "第11版を継承・第12版で描画一致を確認",
-      "observation": "足元の予兆から短い刺突へ変わり、斜めの槍と冷気が残る。質感は第4版を継承した。",
-      "next": "槍と被弾の接続、根元の凍結が進む変化、地表の破砕を追加検討する。"
+      "status": "足元からの局所凍結・内部を伴う破砕",
+      "observation": "実ブラウザの正面では、脚が凍っている段階でも頭と胴の上部が暗く残り、霜の進行を読み取れました。0.88秒の外形は白濁で敵を遮り、1.16〜1.24秒の割れ目には内部の塊が見えます。1.32秒には大小の破片が分かれます。一方、外側の大きな平面はまだ目立ち、より細かな不規則な割れ方は今後の改良点です。",
+      "next": "外側の大きな平面の割れ方と、異なる体型への対応を改良する。屈折、背景の歪み、破片の二次衝突、音は未実装です。現在の訓練用ダミーに合わせた演出で、異なる体型への自動対応と実機スマートフォンのGPU性能は未検証です。"
     },
     {
       "id": "ice-shatter",
@@ -99,29 +99,31 @@
     }
   ],
   "checks": {
-    "capturedBuild": "efdbd377e04b",
-    "renderSourceHash": "d014dd99c06f6f6544671958990b256f3a3a524ce70b3efec47d2847171dd3a0",
+    "capturedBuild": "c0e9b442332d",
+    "renderSourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd",
     "experiments": 16,
-    "images": 252,
-    "motionSamples": 156,
-    "fireTimes": 25,
+    "images": 267,
+    "motionSamples": 171,
+    "iceTimes": 23,
+    "icePeak": 1.2,
     "exportErrors": 0,
-    "other15ExactlyMatched": 221,
-    "flightExactlyMatched": 6,
-    "postImpactFXMeshes": 2,
-    "uprightSeedFlame": false,
-    "smoke": false,
-    "determinism": 16,
-    "resourcesRestored": 16,
-    "vfxTests": "21/21",
+    "other15ExactlyMatched": 238,
+    "fireCapturesExactlyMatched": 31,
+    "retainedHullPieces": 10,
+    "retainedInternalChunks": 24,
+    "finiteFineChips": 36,
+    "finitePowderPuffs": 10,
+    "determinism": "16/16 from native export",
+    "resourcesRestored": "16/16 from native export",
+    "vfxTests": "28/28",
     "vfxTypecheck": "passed",
     "vfxBuild": "passed",
     "vfxCheck": "passed",
     "rootBuild": "passed",
     "rootTests": "42/42",
     "rootTypecheck": "passed",
-    "capture": "Native Brave Desktop1262x645 CSS DPR2 canvas1416x884",
-    "nativeControls": "recorded separately in native-controls.json",
-    "performance": "not measured"
+    "capture": "Native Brave1262x645 CSS DPR2 canvas1416x884",
+    "performance": "not measured",
+    "nativeControls": "PC/375px stage seek, playback, seed, views, counts, background/Bloom; report controls recorded separately"
   }
 }

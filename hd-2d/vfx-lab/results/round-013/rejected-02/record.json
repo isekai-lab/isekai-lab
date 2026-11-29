@@ -1,0 +1,9 @@
+{
+  "build": "f2502eae6bd8",
+  "renderSourceHash": "7b356557571e899af6e2997f54702a1c3d8483c691da329277ed25ef5e3b444a",
+  "decision": "rejected",
+  "exportErrors": [],
+  "other15Exact": 238,
+  "fireExact": 31,
+  "reason": "Cold volume has a hard rectangular boundary and drifts out of the target because the spatial mask was advected with noise. Contact frames lack visible ice although target reacts. Separate fixed ragged support from advection, correct volume telemetry, begin first shard packet at contact."
+}

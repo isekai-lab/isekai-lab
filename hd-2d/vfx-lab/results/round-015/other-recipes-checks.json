@@ -1,0 +1,16 @@
+{
+  "round": "round-015",
+  "baseline": "round-014",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 238,
+  "fireCapturesExactlyMatched": 31,
+  "iceSamples": 23,
+  "icePeak": 1.2,
+  "targetFrost": "exact target meshes; branching world-space mask; bottom-up; no global body tint",
+  "outerFormation": "ten closed cells stationary at target; delayed world-y reveal; same IDs fracture",
+  "innerIce": "24 distinct normal-alpha pieces across four held layers; same IDs rupture",
+  "debris": "finite additive fines plus short normal-alpha pale powder",
+  "lifecycle": "actual effect and target overlays absent at 0/2.3/3",
+  "passed": true,
+  "limit": "Structural, pixel-preservation and browser-export checks do not certify art quality or GPU performance. Native visual review remains separate."
+}

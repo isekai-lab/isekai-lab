@@ -1,4 +1,5 @@
 import { FIRE_ORB_EVIDENCE_SAMPLES } from './math.ts';
+import { ICE_STORM_EVIDENCE_SAMPLES } from './ice-storm.ts';
 
 export type Timing={peakTime:number; samples:{time:number;label:string}[]};
 export type Entry = { id:string; family:string; title:string; method:string; hypothesis:string; limits:string; hue:string; timing:Timing };
@@ -9,7 +10,7 @@ export const entries: Entry[] = [
  ['fire-flipbook','炎 / Fire','炎の壁','CC0 64コマを高さと奥行きの異なる火柱へ展開し、地割れ・火の粉・煙を重ねる','背丈を越える手描きの炎壁を矩形境界なしで保つ','主火炎はカメラ向きの面表現','#ffbc62'],
  ['lightning-branch','雷 / Lightning','分岐稲妻','太い白熱幹・細い分枝・接触火花の時間固定チューブ','強弱と伝播が一撃の方向を明確にする','枝分かれはシード固定の造形','#b7e9ff'],
  ['lightning-cage','雷 / Lightning','雷檻','芯と淡い外光を持つ七本柱・拘束環・走査火花','敵を囲む立体範囲をどの視点でも読む','近接では線密度が高い','#d3b3ff'],
- ['ice-burst','氷 / Ice','氷晶バースト','三段階の結晶成長と小さな霜片を陰影付き多面体で描く','高さと値の差で硬い放射シルエットを作る','屈折と破片衝突は簡略化','#a8f5ff'],
+ ['ice-burst','氷 / Ice','局所凍結・破砕','術者の短い冷気の合図から敵の足元へ霜が付き、全身を濃い白濁氷が包んで静止し、同じ外殻と内氷が不規則に割れる','術者の冷気→足元からの凍結上昇→全身封氷→緊張した静止→高速の亀裂・破砕を読む','既存の訓練用ダミーへの局所演出であり、屈折・衝突・人物リグは簡略化','#a8f5ff'],
  ['ice-shatter','氷 / Ice','砕氷の尾','崩れる基部から大小の陰影付き破片と霜を時間差で飛ばす','破砕後も方向と素材感を残せる','破片衝突なし','#78b8ff'],
  ['heal-helix','回復 / Heal','回復螺旋','解析ヘリックス粒子','上昇と回復の方向性を両立','過剰に使うと画面を覆う','#8dffb4'],
  ['heal-petals','回復 / Heal','花弁の祈り','回転する花弁メッシュ','単なる緑粒子より固有性がある','花弁は平面表現','#d7ff9b'],
@@ -26,7 +27,7 @@ export const entries: Entry[] = [
 function timingFor(id:string):Timing {
   const peakTime=({
     'fire-orb':.94,'fire-flipbook':1.05,'lightning-branch':.92,'lightning-cage':1.08,
-    'ice-burst':1.18,'ice-shatter':1.12,'heal-helix':1.62,'heal-petals':1.48,
+    'ice-burst':1.20,'ice-shatter':1.12,'heal-helix':1.62,'heal-petals':1.48,
     'portal-vortex':1.5,'portal-runes':1.42,'shield-fresnel':1.1,'shield-impact':1.0,
     'slash-ribbon':.96,'slash-ink':1.02,'sigil-vector':1.2,'sigil-ink':1.28,
   } as Record<string,number>)[id] ?? 1.2;
@@ -41,13 +42,13 @@ function timingFor(id:string):Timing {
   const custom=({
     'fire-orb':FIRE_ORB_EVIDENCE_SAMPLES.map(([time])=>time),
     'fire-flipbook':[0,.2,.43,.6,1.05,1.65,2.35,3],
-    'ice-burst':[0,.2,.48,.58,1.18,1.6,2.1,3],
+    'ice-burst':[...ICE_STORM_EVIDENCE_SAMPLES],
     'ice-shatter':[0,.3,.8,1.0,1.08,1.5,2.1,3],
   } as Record<string,number[]>)[id];
   const customLabels=({
     'fire-orb':FIRE_ORB_EVIDENCE_SAMPLES.map(([,label])=>label),
     'fire-flipbook':['clear','fissure','heat gathers','columns rise','engulf','sustained wall','smoke mass','clear'],
-    'ice-burst':['clear','foot restraint','lances prime','lances strike','hold','cold weight','ground mist','clear'],
+    'ice-burst':['idle','caster gathers','cold knot','compression','cold cue','feet frost begins','cue fades','lower body frost','frost climbs','outer ice thickens','complete enclosure','frozen stillness','first cracks','cracks tense','pre-break','irregular break','inner ice reveals','fracture peak','retained ice falls','powder clears','late chips','clear','idle'],
     'ice-shatter':['clear','compression','fracture warning','burst','shard launch','ballistic fall','frost tail','clear'],
   } as Record<string,string[]>)[id];
   const frames=(custom||samples[family]).map((time,n)=>({time,label:customLabels?.[n]||labels[n]||`beat ${n+1}`}));

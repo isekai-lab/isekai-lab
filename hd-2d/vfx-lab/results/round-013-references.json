@@ -1,0 +1,19 @@
+{
+  "round": "round-013",
+  "inputs": [
+    {
+      "source": "User direction in this conversation",
+      "use": "Threatening gathered ice attack with a cold storm"
+    },
+    {
+      "source": "round-012 fireball lessons and frozen evidence",
+      "use": "Separate action beats, nondecelerating shot, simplify visual roles, actual GPU and image review"
+    },
+    {
+      "source": "round-012 ice-burst evidence",
+      "use": "Before view of ground-lance recipe being replaced"
+    }
+  ],
+  "newExternalAssets": false,
+  "newExternalResearch": false
+}

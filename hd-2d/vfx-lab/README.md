@@ -197,3 +197,54 @@ node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-012
 ```
 
 撮影した単体HTMLを `results/round-012/viewer.html` へ保存し、実画像の判定を `review.json`、`decision.json`、`native-controls.json` に残してからページを生成します。全16種252画像・火球25時刻を維持し、見せ場は0.94秒です。他15種221画像と飛翔中の6時刻だけを前版と完全照合し、変更対象の着弾後は照合条件から外します。構造検査では補助メッシュの不在、二球の可視性、床固定、高さ方向の着火を検査します。数値の合格とは別に、実画像で足元の火と球面の輪郭を確認します。二球比較は1／2層×Game／Front／Side×0.68／0.80／1.25秒の18画像です。
+
+## 集束した氷核から、敵へ吹き付ける嵐へ（第13版）
+
+`ice-burst` を地面から生える槍から、手元へ魔力を集めて撃ち込む氷嵐へ変更します。小さな氷核の生成・凝縮、80ミリ秒の高速直線射出、直撃、方向のある氷片と冷気を別々の時間の拍として作ります。加算の光と、通常アルファの冷気を分けて、敵の形と氷の暗い内部を残します。火球を含む他15種の描画は保ちます。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-013
+node hd-2d/vfx-lab/scripts/verify-ice-evidence.mjs round-013 round-012
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-013
+node hd-2d/vfx-lab/scripts/build-ice-storm-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-013
+```
+
+撮影した単体HTMLを `results/round-013/viewer.html` へ固定します。氷は25時刻、見せ場は1.00秒、全16種で269画像・173時刻です。他15種238画像（火球31画像を含む）は第12版と完全照合します。氷の実際のメッシュ可視性・材質設定と、有限な氷片の発生時刻・位置・速度を記録し、命中前の嵐の不在、命中直前の減速防止、敵の奥へ抜ける流れ、0秒と3秒の復元を検査します。見た目の冷たさ・怖さ・面の境界は、実ブラウザの画像を別に評価します。
+
+利用者から発射〜衝突は了承され、着弾後は氷塊へ封じて砕く方向へ変更します。[実動画を確認した参考例と次の演出案](results/round-013/freeze-shatter-references.html)へ、FF10のシヴァとFF7リメイクのブリザラを記録しました。第13版では氷嵐の候補4を残し、新しい包囲・破砕は次の第14版へ進めました。候補1〜3は実画面で棄却しており、その画像照合結果を候補4へ引き継ぎません。[制作の経過](results/round-013/index.html)も保存しています。
+
+
+## 氷塊で封じて、同じ氷片を砕く（第14版）
+
+`ice-burst` の発射〜直撃を維持し、着弾後を全身包囲・静止・亀裂・破砕へ変更しました。共通外形から分割した十個の厚い閉多面体を使用し、上段の五個は上面の氷も一体化しています。0.60〜0.78秒で閉じ、0.94秒まで止まり、1.00秒の破砕へ大きな被弾反応を合わせます。閉じていた実メッシュがそのまま外へ飛び、1.9秒までに消えます。細かな36片も有限で、再発生しません。
+
+[3Dと30時刻の比較記録](results/round-014/index.html)に、狭い三角断面で肩がはみ出した候補、開いた上面が容器に見えた候補と、その修正を保存します。前者は外接寸法だけの検査では見つからず、後者は閉多面体の部品を並べるだけでは氷塊として読めない例でした。接続した境界・上面・不揃いな継ぎ目を形で確認しています。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-014
+node hd-2d/vfx-lab/scripts/verify-freeze-shatter-evidence.mjs round-014 <frozen-R13-native-export-or-accepted-launch.json>
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-014
+node hd-2d/vfx-lab/scripts/build-freeze-shatter-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-014
+```
+
+全16種274画像・178時刻、氷30時刻、見せ場1.04秒です。他15種238画像（火球31画像を含む）を第12版と、氷の0.60秒以前16画像を実撮影した第13版候補4と完全照合します。実メッシュの識別子・頂点数・位置・境界を記録し、収束、静止、同じ部品の飛散、亀裂、破砕時の敵の反応、終端の消去を検査します。部品形状は閉じた面・体積・隣接境界・上面の共有頂点も単体検査します。画像一致や構造の合格と、美術としての採用は分けて記録しています。
+
+屈折、背景の歪み、破片の二次衝突、音は未実装です。スマホ幅のレイアウト確認は、実機スマートフォンのGPU性能の測定を意味しません。
+
+## 足元からの局所凍結と、内部の氷の破砕（第15版）
+
+`ice-burst` を、術者の冷気を合図に敵の足元から凍る演出へ変更しました。敵の実形状に沿う霜を先に見せ、外殻はその場に固定したまま下から結晶化させます。白濁した十個の外側の部品と、脚から頭まで四層に置いた二十四個の内部片が、保持時から同じ識別子のまま砕けます。短い氷粉と細片も有限で、繰り返し発生しません。
+
+[第15版の3D・時刻別画像・前版比較](results/round-015/index.html)に、身体の霜、白濁した包囲、内部の破片を記録しました。外側の大きな面には板状の印象が残ります。現在のダミーに合わせた試作で、任意の人物や体型へ自動適合する仕組みではありません。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-015
+node hd-2d/vfx-lab/scripts/verify-local-freeze-evidence.mjs round-015
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-015
+node hd-2d/vfx-lab/scripts/build-local-freeze-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-015
+```
+
+撮影した単体HTMLを `results/round-015/viewer.html` に固定し、実画面の判断を `review.json`、`decision.json`、`native-controls.json` に残します。全16種267画像・171時刻、氷23時刻、見せ場は1.20秒です。他15種238画像（火球31画像を含む）は第14版と完全照合します。描画の静止・上昇・保持中からの内部片・破砕後の同一性・終端消去と、各部品の材質分離を検査し、美術の判断は実画像と再生を別に確認します。撮影条件は Desktop1262×645 CSS px、DPR2、canvas1416×884です。

@@ -1,0 +1,10 @@
+{
+  "candidate": "R14 candidate01",
+  "build": "5cd5611399ef",
+  "renderSourceHash": "5613fbcef32094b219d2088cfe43f2dc802936b540cbde8b7bb330f0b3cd316a",
+  "viewerSha256": "6cb0d7e83fe6e76313b8f458072fdb81560df5b96be2feb821cd8f3e49ea1903",
+  "decision": "rejected",
+  "nativeExportErrors": [],
+  "structuralChecks": "passed; other15 238, fire31, accepted prehit16 exact",
+  "reason": "Triangular cross-section has too small inradius; shoulders/head protrude outside narrow shell. Rupture opens slowly and large plates float near head at late times. Broaden and facet enclosure, increase sudden rupture speed, shorten falling debris."
+}

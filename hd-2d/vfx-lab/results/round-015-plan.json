@@ -1,0 +1,95 @@
+{
+  "round": "round-015",
+  "status": "planned before rendering",
+  "objective": "Make freezing itself the attack: local frost advances from feet through the target, cloudy dense ice imprisons the body, then a sharp fracture reveals and breaks the interior mass.",
+  "userRequest": "局所凍結 — 凍結そのものを攻撃にする",
+  "baseline": {
+    "round": "round-014",
+    "build": "79264383effb",
+    "renderSourceHash": "e5b9b426e23eb7f3f7b49bee97570b21c15c384e46e860ff2feee4398e63b65a",
+    "research": "round-014/ice-volume-projectile-study.html"
+  },
+  "scope": [
+    "ice-burst renderer and target reaction",
+    "recipe/scenario/stage/export metadata",
+    "local freezing evidence checks",
+    "browser research catalog/report"
+  ],
+  "preserve": [
+    "all other 15 recipes including fire-orb",
+    "historical R12/R13/R14 evidence and adoption decisions",
+    "deterministic absolute-time and seed behavior",
+    "offline standalone viewer"
+  ],
+  "beats": [
+    {
+      "range": [
+        0.06,
+        0.3
+      ],
+      "action": "Cold gathers at caster hand"
+    },
+    {
+      "range": [
+        0.36,
+        0.46
+      ],
+      "action": "Restrained casting cue connects to target frost onset"
+    },
+    {
+      "range": [
+        0.42,
+        0.8
+      ],
+      "action": "Jagged frost advances from feet up body; ice crystallizes locally rather than panels flying inward"
+    },
+    {
+      "range": [
+        0.88,
+        1.03
+      ],
+      "action": "Cloudy dense prison holds still, core already present"
+    },
+    {
+      "range": [
+        1.03,
+        1.12
+      ],
+      "action": "Cracks race through mass"
+    },
+    {
+      "range": [
+        1.12,
+        1.24
+      ],
+      "action": "Irregular abrupt rupture exposes interior and releases persistent thick medium pieces, then fines and short powder"
+    },
+    {
+      "range": [
+        1.24,
+        2.3
+      ],
+      "action": "Finite fragments fall, powder clears, target readable again"
+    }
+  ],
+  "acceptance": [
+    "Frost visibly propagates bottom-up on target body before outer enclosure obscures it",
+    "Caster gesture and local onset have readable causality; no needle projectile",
+    "Ice forms in place, with cloudy core visible during frozen hold",
+    "Front opening reveals additional ice and distinct medium volumetric shards",
+    "Outer and core pieces retain identity from frozen hold through fracture",
+    "Fracture is abrupt and irregular rather than lids opening slowly",
+    "Large/medium/fine scale tiers and white powder have different roles",
+    "No repeat emitters or cycle modulo; effects absent at0 and3",
+    "Other15 match R14/R12 captured PNGs under identical conditions",
+    "PC and narrow layout + seek/replay/seed/view/export controls verified in native browser"
+  ],
+  "nonGoals": [
+    "physical fluid or fracture solver",
+    "screen-space refraction",
+    "fragment secondary collisions",
+    "sound",
+    "GPU performance certification"
+  ],
+  "decisionRule": "Tests validate mechanics and preservation; parent native visual review decides art adoption. Record rejected candidates separately."
+}

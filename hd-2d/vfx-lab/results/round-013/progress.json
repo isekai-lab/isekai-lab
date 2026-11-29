@@ -1,0 +1,49 @@
+{
+  "round": "round-013",
+  "state": "continued-in-round-014",
+  "sourceOwner": "Single Sol geometry/material/telemetry repair worker; parent art QA and records",
+  "rootChecks": {
+    "build": "passed",
+    "test": "42/42",
+    "typecheck": "passed"
+  },
+  "remaining": [],
+  "candidate01": {
+    "build": "2b93b3da0b01",
+    "exportErrors": 0,
+    "other15ImagesExactlyMatched": 238,
+    "fireCapturesExactlyMatched": 31,
+    "art": "rejected: ankle puffs/sparse jewels, vertical needle, pre-contact recoil"
+  },
+  "candidate02": {
+    "build": "f2502eae6bd8",
+    "renderSourceHash": "7b356557571e899af6e2997f54702a1c3d8483c691da329277ed25ef5e3b444a",
+    "decision": "rejected",
+    "exportErrors": [],
+    "other15Exact": 238,
+    "fireExact": 31,
+    "reason": "Cold volume has a hard rectangular boundary and drifts out of the target because the spatial mask was advected with noise. Contact frames lack visible ice although target reacts. Separate fixed ragged support from advection, correct volume telemetry, begin first shard packet at contact."
+  },
+  "candidate03": {
+    "build": "b2312c81a38e",
+    "renderSourceHash": "03ad23475be78e3aa833015a5b1b6efeb9fbaa718442091bdf95bcf6fcd60210",
+    "decision": "rejected",
+    "exportErrors": [],
+    "other15Exact": 238,
+    "fireExact": 31,
+    "reason": "Timing and direct contact are corrected but separable spatial masks still read as a softened blue rectangle. Freely spinning overbright shard shapes weaken directional pressure. Repair true3Dsupport, wind-aligned shard geometry/material, and late fog falloff."
+  },
+  "currentCandidate": {
+    "build": "1c179ff5cead",
+    "renderSourceHash": "ac56aab9d330a927699a13a425d5bd4e39c3669a25c949e6123278184a582f5c",
+    "checks": "typecheck25tests/build/check passed",
+    "native": "Captured as R14 baseline: native16 entries/errors0; other15 238 images exactly matchR12; original R13 evidence.json remains rejected03"
+  },
+  "userFeedback": {
+    "preserve": "launch throughcollision",
+    "replace": "postimpact gale with an ice enclosure followed by shattering",
+    "research": "freeze-shatter-references.html"
+  },
+  "browserAccess": "Recovered for native reference playback; videos reviewed",
+  "successor": "../round-014/index.html"
+}
