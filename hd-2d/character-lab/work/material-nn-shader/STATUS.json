@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2026-11-29",
   "project": "material-nn-shader",
-  "latest_demo": "ai-projection-001/index.html",
-  "art_decision": "User approved current AI projection appearance and adopted this route; approval recorded separately from immutable technical/art reviews.",
-  "technical_delivery": "One generated source painting;2048 inverse-baked atlases;80cached-coordinate views; offline previous/current comparison and portable material data.",
+  "latest_demo": "../../paint-viewer/index.html",
+  "art_decision": "Mesh local repair narrows small joint gaps but residual cavities, thin layers and lumpy geometry remain; not art-adoptable.",
+  "technical_delivery": "Common offline viewer compares original NEW GS, actual MC triangle mesh before and local neck/shoulder repair after; same camera, half cuts, clay and provisional vertex color.",
   "user_feedback": [
     "No character contour/outline",
     "Material-dependent shading does not seem to help this hero",
@@ -33,11 +33,11 @@
     "teacher_construction": "Current run uses four existing admitted cardinal teacher/mask pairs; front is S0-v2. These are bounded style supervision, not calibrated 3D ground truth.",
     "benchmark": "Compare against the previously accepted minimum R4 frontal fit and actual target side by side; do not treat arbitrary extra contrast as progress.",
     "later_goal": "Generalize the target painting language to unseen GS views after the full-character transformation is demonstrated.",
-    "latest_user_steering": "styleblit-001/next-direction-pattern-lighting.json",
-    "current_experiment_limit": "Shape-aware AI-authored source paint for45, static tone baked on approximate/overlapping canonicalUV. Edge gaps and unknown backs remain; lighting/GPU integration deferred.",
+    "latest_user_steering": "Switch to mesh conversion and explicit mesh hole filling after GS anatomy completion produced ring artifacts. Preserve original GS as the comparison source.",
+    "current_experiment_limit": "Established surface reconstruction/mesh repair from original flat-input GS; no failed analytic GS repair as geometry input, no replacement mannequin. Review neck/armpits plus hair and true gaps.",
     "user_approved_run": "ai-projection-001",
     "adoption_record": "ai-paint-adoption-001/adoption.json",
-    "next_priority": "Remove isolated noise/white holes/seam defects while preserving accepted strokes; then complete other views and verify temporal stability/runtime performance."
+    "next_priority": "Human review of mesh geometry and residual cavities; texture paint and further reconstruction deferred."
   },
   "acceptance": [
     "Preserve user-approved form-aware hair/cape painting in ai-projection-001.",
@@ -48,9 +48,12 @@
   ],
   "preservation": "demo-001 and historical experiment receipts remain unchanged; record human rejection separately.",
   "active_work": {
-    "run": "ai-paint-adoption-001",
-    "phase": "complete_user_approved_snapshot",
-    "old_autonomous_loop": "stopped"
+    "run": "gs-mesh-001",
+    "phase": "closed_at_user_request_partial_not_adopted",
+    "handoff": "gs-mesh-001/handoff.json",
+    "old_autonomous_loop": "stopped",
+    "closure": "gs-mesh-closure-001/closure.json",
+    "report": "docs/character-gs-mesh-repair-2026-11-29.md"
   },
   "operation_active": false,
   "previous_demo": {
@@ -254,8 +257,9 @@
   },
   "latest_user_feedback": {
     "date": "2026-11-29",
-    "run": "projection-paint-001",
-    "feedback": "Generic projected pattern ignores real hair form; AI should generate a camera-specific source painting using silhouette/model/original art."
+    "text": "変わってない。脇の下や耳の裏など、左半身に穴が集中している。右半身を切除して、左半身だけにして、回転して確認してはどうだろうか？",
+    "evidence": ".local/artifacts/material-half-body-inspect-001/browser-qa/user-evidence.json",
+    "correction": "Previous back-cape paint repair did not establish or resolve the user-reported left underarm/behind-ear defect."
   },
   "research_review": {
     "state": "research_only_no_training",
@@ -515,5 +519,130 @@
     "No unexplained waist/skin/cloth bright spots",
     "A new model must meet the accepted R4 frontal art floor before being called progress",
     "No unsupervised RGB/edge metric masquerades as dense cross-view ground truth"
-  ]
+  ],
+  "completed_all_view_paint": {
+    "demo": "all-view-paint-001/index.html",
+    "handoff": "all-view-paint-001/handoff.json",
+    "viewer_sha256": "5adee101bb4ba390a8bbc86483b70b6ba6022604fffd779b29ea994515df1c15",
+    "vertices": 33511,
+    "material": "all-view-paint-001/material-runtime/material.json",
+    "art_review": "all-view-paint-001/parent-art-review.json",
+    "old45texels": "bitwise preserved",
+    "browser": "ChromeactualGPUrender+continuouscamera observed; numericbaseline/mobileunverified",
+    "backup": {
+      "state": "registered_pending",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/all-view-paint-001",
+        ".local/artifacts/material-all-view-paint-001"
+      ],
+      "verified_by": "npm run backup:experiments -- status",
+      "note": "Both entries present as pending; external-copy completion not claimed. Frozen run/artifacts unchanged after enqueue."
+    }
+  },
+  "completed_hair_shape_audit": {
+    "report": "hair-shape-audit-001/index.html",
+    "findings": [
+      "Confirmed viewer framebuffer/CSS aspect defect",
+      "Native GS residual crown/upward lock loss precedes atlas paint",
+      "No post-reconstruction bbox cropping found; opacity-prune impact unknown"
+    ]
+  },
+  "common_viewer": {
+    "entry": "../../paint-viewer/index.html",
+    "default": "../../paint-viewer/default.paint.json",
+    "data_format": "isekai.paint-viewer v1 and isekai.mesh-viewer v1",
+    "handoff": "gs-mesh-001/handoff.json",
+    "validation": "reusable-viewer-001/validation.json",
+    "half_body_inspection": "half-body-inspect-001/handoff.json",
+    "raw_stage1_sources": {
+      "old": "868044c237e521eae19fe430be7ebdd26c015e4bee98d1f94b3738894f609275",
+      "new": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a"
+    },
+    "index_sha256": "da825715d88b73dc8f746838cc83fadf9de19b55e9849f2a5d1d93f621c4acfc",
+    "comparison": "Original source GS and separate before/after triangle meshes; adoption is not inferred from topology."
+  },
+  "completed_hole_repair": {
+    "selected": "back-reprojection-pure",
+    "parent_review": "hole-repair-001/parent-review.json",
+    "handoff": "hole-repair-001/handoff.json",
+    "geometry_changed": false,
+    "new_points": 0,
+    "artifact_metrics": ".local/artifacts/material-hole-repair-001/metrics.json",
+    "latest_user_review": "User reports unchanged underarm/behind-ear defects; prior candidate repaired a different back-cape paint artifact and must not be described as fixing these holes."
+  },
+  "completed_splat_density": {
+    "handoff": "splat-density-001/handoff.json",
+    "baseline": 33511,
+    "unpruned": 65536,
+    "result": "No visible hole repair; exact baseline preserved",
+    "historical_observation": "Old34366 illustrated-input GS shows less conspicuous underarm/neck openings; different input/geometry, not counts-only causal evidence"
+  },
+  "completed_legacy_gs_paint": {
+    "handoff": "legacy-gs-paint-001/handoff.json",
+    "points": 34366,
+    "shape_alpha_unchanged": true,
+    "source045": "built-in image_gen old-GS form-aware hair/cape edit",
+    "residual": "Body/face streaks, back colour/UV noise and inherited thin strands remain"
+  },
+  "completed_stage1_inspect": {
+    "run": "stage1-inspect-001",
+    "phase": "complete_original_saved_GS_only_viewer",
+    "handoff": "stage1-inspect-001/handoff.json",
+    "old_autonomous_loop": "stopped"
+  },
+  "completed_anatomy_gs": {
+    "handoff": "anatomy-gs-001/handoff.json",
+    "status": "anatomy-gs-001/status.json",
+    "partial_added": 421,
+    "rejected_dense_added": 868,
+    "adopted": false,
+    "next_phase_started": false,
+    "backup": {
+      "state": "registered_pending",
+      "paths": [
+        "hd-2d/character-lab/work/material-nn-shader/anatomy-gs-001",
+        ".local/artifacts/material-anatomy-gs-001",
+        ".local/artifacts/material-anatomy-gs-review-001"
+      ],
+      "verified": "queue entries and backup status; no completed external-copy claim",
+      "cli_note": "enqueue printed queued and returned1, consistent with existing CLI behavior; registry entries verified"
+    }
+  },
+  "completed_gs_mesh": {
+    "handoff": "gs-mesh-001/handoff.json",
+    "before_faces": 45270,
+    "after_faces": 45212,
+    "adopted": false,
+    "method": "Gaussian occupancy MC plus bounded local volumetric closing; explicit mesh boundary capping tried but Poisson extraction rejected.",
+    "backup": {
+      "state": "registered_pending",
+      "verified": "queue entries plus backup status complete219 pending3",
+      "entries": [
+        {
+          "completed": "2026-11-29",
+          "source": "hd-2d/character-lab/work/material-nn-shader/gs-mesh-001",
+          "state": "pending"
+        },
+        {
+          "completed": "2026-11-29",
+          "source": ".local/artifacts/material-gs-mesh-001",
+          "state": "pending"
+        },
+        {
+          "completed": "2026-11-29",
+          "source": ".local/artifacts/material-gs-mesh-review-001",
+          "state": "pending"
+        }
+      ],
+      "note": "Enqueue printed queued then returned1, matching existing CLI behavior. External copy completion not claimed."
+    }
+  },
+  "session_closure": {
+    "state": "closed_at_user_request",
+    "date": "2026-11-29",
+    "report": "docs/character-gs-mesh-repair-2026-11-29.md",
+    "evidence": "hd-2d/character-lab/work/material-nn-shader/gs-mesh-closure-001/closure.json",
+    "artAdopted": false,
+    "automaticLoop": "stopped"
+  }
 }
