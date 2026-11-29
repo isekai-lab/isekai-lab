@@ -1,0 +1,115 @@
+{
+  "round": "round-016",
+  "status": "specification fixed in parent handoff; implementation and visual validation in progress",
+  "baseline": {
+    "commit": "7d5c7fb",
+    "round": "round-015",
+    "sourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd"
+  },
+  "userRequest": "Commit accepted ice, research lightning examples, propose designs, implement proposal1 as browser-visible draft.",
+  "targetRecipe": "lightning-branch",
+  "proposals": [
+    {
+      "id": "strike",
+      "title": "案1：狙撃落雷",
+      "status": "implement this draft",
+      "story": "手元で魔力が弾け、敵の肩や足元に細い放電が走る。頭上から枝分かれした細い雷路が近づき、接続した瞬間、白い雷が全身を貫く。短い再放電と硬直、火花を残して消える。",
+      "strength": "予兆と直撃を明確に分け、単体への強い一撃を読みやすくする。",
+      "risk": "太い棒や長く残るビームにすると雷の鋭さが失われる。"
+    },
+    {
+      "id": "chain",
+      "title": "案2：連鎖雷",
+      "status": "proposal only",
+      "story": "最初の敵への命中を起点に、近い敵へ順に雷が跳ぶ。飛び先ごとに短い白光と反応が起きる。",
+      "strength": "敵の位置関係と命中順が演出になる。",
+      "risk": "複数の対象と経路の表示が必要で、一人のダミーだけでは検証が足りない。"
+    },
+    {
+      "id": "bind",
+      "title": "案3：感電拘束",
+      "status": "proposal only",
+      "story": "身体の凹凸に沿って不規則に放電し、数回の収縮で動きを奪う。最後の強い一撃で拘束を解く。",
+      "strength": "雷が身体へ作用する怖さを持続させられる。",
+      "risk": "同じ輪郭の点滅や均等な周期にすると反復が目立つ。"
+    }
+  ],
+  "beats": [
+    {
+      "range": [
+        0.04,
+        0.3
+      ],
+      "action": "small caster charge"
+    },
+    {
+      "range": [
+        0.42,
+        0.58
+      ],
+      "action": "short target contact streamers, no damage"
+    },
+    {
+      "range": [
+        0.58,
+        0.7
+      ],
+      "action": "faint branched approach from above"
+    },
+    {
+      "range": [
+        0.72,
+        0.8
+      ],
+      "action": "near-instant dominant white-core strike; contact light and reaction begin together"
+    },
+    {
+      "range": [
+        0.8,
+        0.84
+      ],
+      "action": "dark gap"
+    },
+    {
+      "range": [
+        0.84,
+        0.885
+      ],
+      "action": "weaker finite re-strike with changed offshoots"
+    },
+    {
+      "range": [
+        0.73,
+        1.12
+      ],
+      "action": "brief body crawl and finite contact sparks"
+    },
+    {
+      "range": [
+        1.12,
+        2.2
+      ],
+      "action": "release and sparse fading contact residue; all clear before3"
+    }
+  ],
+  "acceptance": [
+    "Lightning aligns with the actual dummy head/body/feet, not a cross-screen beam",
+    "One dominant irregular trunk and smaller tapered offshoots",
+    "Main flash and weaker re-strike are discrete events with a dark gap",
+    "Contact light and target reaction start at contact, never before",
+    "Brief material/target response gives environmental consequence",
+    "True3D Game and Side read; no primitive rings or floating spheres",
+    "All animation is deterministic time/seed;0 and3 empty; resources restore after counts and rebuild",
+    "Other15 recipes including R15ice and R12fire preserve actual captured PNGs",
+    "Native GLSL/runtime check before full export; PC and375px controls tested"
+  ],
+  "evidence": "<=32 branch samples plus all16 standard phases, peak/side/thumbnail/determinism/resource checks",
+  "artGate": "Parent native frame and playback review; tests alone do not certify art quality.",
+  "nonGoals": [
+    "Full weather simulation",
+    "Physical electricity solver",
+    "Audio",
+    "Actual enemy rig or health system",
+    "Implementing proposals2 or3 in this iteration"
+  ]
+}

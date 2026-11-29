@@ -1,0 +1,33 @@
+{
+  "round": "round-017",
+  "targetRecipe": "lightning-branch",
+  "baseline": "round-016",
+  "status": "specification sent before implementation",
+  "userRequest": "Retain targeted lightning tree. Remove unexplained straight line primitives; use short zigzags and point sparks around impact.",
+  "preserve": [
+    "main lightning tree geometry and material",
+    "leader/main/dark-gap/restrike timing",
+    "light/reaction timing",
+    "all other15 recipes including approved fire/ice"
+  ],
+  "change": [
+    "remove three long body wires",
+    "remove three nearly straight floor routes",
+    "replace stretched box sparks with small point-like sparks",
+    "use a few short localized zigzag arcs with individual finite staggered lifetimes"
+  ],
+  "acceptance": [
+    "old wire/floor roles and long boxes are absent from actual meshes",
+    "short arcs have clearly bent multi-segment paths, finite brief lifetime and localized size",
+    "sparks read as points and disperse once",
+    "no residual electrical geometry at.98sec and later",
+    "native PC and375px controls / visual review",
+    "other15 recipes252PNG hashes match R16, including fire31 and ice29",
+    "source freeze precedes build; capture source identity must match"
+  ],
+  "nonGoals": [
+    "change main tree",
+    "add audio",
+    "change other spells"
+  ]
+}

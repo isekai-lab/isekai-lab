@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "browser": "Native Brave via cua_repl",
+  "captureViewport": [
+    1262,
+    645
+  ],
+  "captureDPR": 2,
+  "canvas": [
+    1416,
+    884
+  ],
+  "observed": {
+    "compile": "ready, visible without runtime shader errors",
+    "baseline": ".98R16 long white wires visibly present before change",
+    "desktopStageSeek": [
+      0.76,
+      0.98
+    ],
+    "narrow": {
+      "width": 375,
+      "height": 645,
+      "stageSeek": ".76折れ線と火花 changed time/image; .98 restored empty body view",
+      "layout": "canvas/controls fit one column, no horizontal clipping",
+      "limit": "Desktop emulation; not physical phone touch or GPU performance"
+    },
+    "export": "16 entries,0 errors via native save picker"
+  },
+  "report": {
+    "desktop": "0.980 button changed pressed state and image/caption to the cleared target",
+    "narrow": "375px single-column title, hero and links fit"
+  },
+  "restoration": {
+    "width": 1262,
+    "height": 645,
+    "zoom": "Fit to window",
+    "deviceType": "Desktop",
+    "devtoolsClosed": true
+  },
+  "release": "Latest catalog ready; round-017 link and new stage buttons visible. Left at .76/Game/count1/seed31415/dark/Bloom on, DevTools closed."
+}

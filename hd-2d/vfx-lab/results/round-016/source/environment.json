@@ -1,0 +1,15 @@
+{
+  "node": "v25.6.1",
+  "dependencies": {
+    "@babylonjs/core": "9.37.2",
+    "@tsparticles/mcp-server": "4.6.0",
+    "esbuild": "0.28.2",
+    "jose": "6.1.3",
+    "tsparticles": "4.6.0",
+    "typescript": "~5.9.3",
+    "wrangler": "4.168.0"
+  },
+  "lockSha256": "e9763ba1499b22810d6ef591fdc62c1ad6a49080cb31f550e29628c23e0d3765",
+  "capturedBuild": "506ac4e3fc2c",
+  "renderSourceHash": "08349f4f75e592abd7fcc4415048a6d965ed2045fc120d9c5bee9410e72c912d"
+}

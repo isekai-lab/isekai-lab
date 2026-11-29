@@ -1,0 +1,19 @@
+{
+  "round": "round-017",
+  "sources": [
+    {
+      "title": "User feedback on R16",
+      "kind": "primary art direction in this conversation",
+      "adoption": "Remove long residual wires; retain branching strike; surrounding fragments should be short zigzags and point sparks."
+    },
+    {
+      "title": "FF7 Remake Thunder gameplay / Trophygamers showcase",
+      "url": "https://www.youtube.com/watch?v=pX6NOrie0RQ&t=75s",
+      "kind": "previously observed native video, R16 research",
+      "observation": "The R16 investigation observed a short bright targeted strike and quick return to readability at1:15–1:16.",
+      "adoption": "Make secondary contact details brief and subordinate. The localized zigzag/point choice is user art direction, not a claim about inspected game internals.",
+      "record": "../round-016-references.json"
+    }
+  ],
+  "assetPolicy": "Original procedural shapes. No game footage or textures copied."
+}

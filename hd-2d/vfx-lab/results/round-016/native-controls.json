@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "browser": "Native Brave via cua_repl",
+  "captureViewport": [
+    1262,
+    645
+  ],
+  "captureDPR": 2,
+  "canvas": [
+    1416,
+    884
+  ],
+  "observed": {
+    "shaderCompilation": "ready and visible without runtime shader error",
+    "stageSeek": [
+      0.735,
+      0.82,
+      0.85
+    ],
+    "camera": "Game and Side observed; restored Game",
+    "playback": "Replay advanced from .35 to .47 then Pause; no duration measurement claimed",
+    "export": "16 entries,0 errors; native save picker",
+    "counts": "1->8(total322)->16(total610)->1(total70)",
+    "bloom": "off/on, restored on",
+    "narrow": {
+      "width": 375,
+      "height": 645,
+      "layout": "one column, canvas and wrapped stage controls fit",
+      "stageSeek": ".735 main strike and Game button observed",
+      "limit": "desktop emulation, not a physical phone or GPU performance measurement"
+    },
+    "restored": {
+      "width": 1262,
+      "height": 645,
+      "zoom": "Fit to window",
+      "deviceType": "Desktop",
+      "devtoolsClosed": true
+    }
+  },
+  "report": {
+    "desktop": "Header/PNG pair and0.820 button observed; image source/caption/pressed state changed to the dark-gap capture",
+    "narrow": "375x645 header, single-column image and proposal cards visibly fit",
+    "release": "Latest standalone includes round-016 link and review; ready, Game/1/dark/Bloom on/seed31415; left paused at主落雷 .735 with DevTools closed"
+  },
+  "sourceIdentityRepair": "First capture build started during implementation freeze; source hash mismatch rejected. Candidate02 fixed-source export506ac4e3fc2c verified against actual source."
+}

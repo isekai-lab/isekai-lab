@@ -1,0 +1,24 @@
+{
+  "round": "round-016",
+  "build": "506ac4e3fc2c",
+  "renderSourceHash": "08349f4f75e592abd7fcc4415048a6d965ed2045fc120d9c5bee9410e72c912d",
+  "decision": "Deliver proposal1 as a reviewable first draft. User evaluation pending; not a final art-quality claim.",
+  "observation": "実画面では、細い予兆から白い主幹へ切り替わる強弱と、頭上から足元まで貫く方向が読めました。側面でも雷路は立体として残り、主撃の後の暗い間には太い主幹が消えます。火花は有限に散ります。ただし主幹の太さが均一で、身体の残留は細い固定配線のように見える部分があり、ここが次の改良点です。",
+  "limits": "案1の初稿です。枝の形はSeedで固定し、主幹と追撃も決めた経路を使います。身体の残留線は実際の敵表面への自動追従ではありません。接点の焼け、音、実ゲーム背景、異なる敵形状、実機スマートフォンのGPU性能は未検証・未実装です。",
+  "checks": {
+    "round": "round-016",
+    "baseline": "round-015",
+    "unchangedRecipes": 15,
+    "imagesExactlyMatched": 252,
+    "fireCapturesExactlyMatched": 31,
+    "iceCapturesExactlyMatched": 29,
+    "lightning": {
+      "main": 0.735,
+      "gap": 0.82,
+      "restrike": 0.85,
+      "cleanup": 2.25
+    },
+    "passed": true,
+    "limit": "Structural and pixel-preservation checks do not certify art quality or GPU performance."
+  }
+}

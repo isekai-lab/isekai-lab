@@ -1,0 +1,9 @@
+{
+  "releaseBuild": "4abd12cbd5f3",
+  "captureBuild": "506ac4e3fc2c",
+  "renderSourceHash": "08349f4f75e592abd7fcc4415048a6d965ed2045fc120d9c5bee9410e72c912d",
+  "indexSha256": "e1784aa7bc8b52f94bc916edba525a391f338ab555e02b70faad30e8d0ff089b",
+  "capturedViewerSha256": "70fbe66f4692c7777837ba810d5257aca16108fa41aa96aa02af6e2a702e45cc",
+  "sameRenderSource": true,
+  "reasonForDifferentBuild": "Latest catalog adds final review, thumbnail and R16 report link; captured viewer remains immutable."
+}

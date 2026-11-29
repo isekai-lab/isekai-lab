@@ -1,0 +1,58 @@
+{
+  "round": "round-016",
+  "researchDate": "2026-11-29",
+  "scope": "Lightning spell references, visual observations and original prototype proposals",
+  "references": [
+    {
+      "id": "ff7-thunder",
+      "title": "FF7 Remake — Thunder / Trophygamers All Magic Skills Showcase",
+      "url": "https://www.youtube.com/watch?v=pX6NOrie0RQ&t=75s",
+      "kind": "native gameplay video observation",
+      "verified": "Native Brave, muted/paused,1:15 then54 frame advances through~1:16",
+      "observation": "At1:15 the HUD identifies Thunder; a hand casting light precedes a strong pale gold/white bolt from above onto the target. By1:16 the main bolt has cleared and the target/damage read becomes visible again.",
+      "inference": "Separate a short caster cue, dominant targeted contact flash and quick return to readability. Do not retain the lightning as a slow horizontal projectile.",
+      "limits": "No game source geometry or exact frame-duration measurement. Footage is not redistributed."
+    },
+    {
+      "id": "volibear-sky-splitter",
+      "title": "Riot Games — Volibear / Sky Splitter (E)",
+      "url": "https://www.leagueoflegends.com/en-us/champions/volibear/",
+      "kind": "official ability description plus native video observation",
+      "verified": "Selected E; enabled native video controls; muted/paused at1.857s,2.254s and2.685s in the ability loop",
+      "observation": "A visible marked area and thin traces precede a blue/violet sky bolt; at~2.25s a bright white contact star, floor branches and body illumination dominate. A later frame has sparse residue and the separate shield read. The official description targets a location with lightning.",
+      "inference": "Give warning/contact/residue different area and brightness. Our single-target spell uses small contact streamers instead of copying the area indicator or shield.",
+      "limits": "Video time positions are observations of this page asset; they are not proposed timings or a source-code analysis."
+    },
+    {
+      "id": "kennen",
+      "title": "Riot Games — Kennen ability description",
+      "url": "https://www.leagueoflegends.com/en-us/champions/kennen/",
+      "kind": "official text reference only",
+      "verified": "Official page text accessed via web; no native ability video observation claimed",
+      "observation": "Ability descriptions distinguish marks, an electrical surge affecting marked targets, and a stun after repeated ability hits.",
+      "inference": "A separate future design can make repeated electrical hits and the target losing motion the main event.",
+      "limits": "The proposed binding spell is our design; this is not a recreation of Kennen mechanics or footage."
+    },
+    {
+      "id": "diablo-vfx",
+      "title": "Blizzard — Diablo IV Quarterly Update, December2021 / Visual Effects",
+      "url": "https://news.blizzard.com/en-us/article/23746639/diablo-iv-quarterly-updatedecember-2021",
+      "kind": "official VFX production explanation",
+      "verified": "Read Visual Effects Philosophy, Combat Improvements, Casting and Receiving Light, Dynamic Player Skills and Skill Driven Deaths sections",
+      "observation": "The team explains prioritizing visual reads, matching damage and receiving reactions to effects, and balancing environmental light with artistic emissivity.",
+      "inference": "Limit loud light to the strike, make nearby surfaces respond, and place recoil at actual contact. Future tiers need authored changes in duration, shape and intensity rather than uniform scaling.",
+      "limits": "A2021 development explanation; no current Diablo skill footage or implementation replicated."
+    },
+    {
+      "id": "noaa",
+      "title": "NOAA — How Lightning is Created",
+      "url": "https://www.noaa.gov/jetstream/lightning/how-lightning-is-created",
+      "kind": "physical phenomenon reference",
+      "verified": "Official NOAA summary plus NWS return-stroke and subsequent-strokes pages",
+      "observation": "A faint branching leader, connection and bright return stroke are separate stages; later strokes can reuse a channel and produce flicker.",
+      "inference": "Use a faint broken approach, a near-instant dominant flash and one finite weaker re-strike. Stretch timing for game readability; do not claim physical simulation.",
+      "limits": "Our3second stage timings are artistic choices, not natural lightning timing."
+    }
+  ],
+  "assetPolicy": "Original procedural geometry/animation only. No game frames, video files or textures copied into runtime."
+}

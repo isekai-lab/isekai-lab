@@ -1,5 +1,5 @@
 {
-  "summary": "敵の足元へ霜が付き、身体を伝って凍結。その場で成長した白濁した氷塊を一拍止め、外側と内部の氷を短い時間差で砕く演出へ変更しました。",
+  "summary": "手元の集束を外し、再生直後に敵の頭上から落雷する演出へ短縮しました。",
   "findings": [
     {
       "id": "sigil-vector",
@@ -27,9 +27,9 @@
     },
     {
       "id": "lightning-branch",
-      "status": "第11版を継承・第12版で描画一致を確認",
-      "observation": "短い主幹が対象を横断する時刻に上体と頭の反応が出る。直後の残光と主撃に差がある。",
-      "next": "枝の形は固定。接点の焼け、再放電の位置と音を含む演出は今後の検討。"
+      "status": "第18版：手元なし・頭上から即座に落雷",
+      "observation": "手元の火種に見える演出と接点の事前帯電を除去。主撃と短い追撃、局所の折れ線と点状火花を保つ。",
+      "next": "枝の密度差と主幹の強弱、音と接点の焼けは今後の検討。"
     },
     {
       "id": "lightning-cage",
@@ -99,31 +99,11 @@
     }
   ],
   "checks": {
-    "capturedBuild": "c0e9b442332d",
-    "renderSourceHash": "1405e37a6babb03542ceefc2d05cc8794c4cab8574a5f8f50b659be8570b4acd",
-    "experiments": 16,
-    "images": 267,
-    "motionSamples": 171,
-    "iceTimes": 23,
-    "icePeak": 1.2,
-    "exportErrors": 0,
-    "other15ExactlyMatched": 238,
-    "fireCapturesExactlyMatched": 31,
-    "retainedHullPieces": 10,
-    "retainedInternalChunks": 24,
-    "finiteFineChips": 36,
-    "finitePowderPuffs": 10,
-    "determinism": "16/16 from native export",
-    "resourcesRestored": "16/16 from native export",
-    "vfxTests": "28/28",
-    "vfxTypecheck": "passed",
-    "vfxBuild": "passed",
-    "vfxCheck": "passed",
-    "rootBuild": "passed",
+    "round": "round-018",
+    "vfxTests": "29/29",
     "rootTests": "42/42",
-    "rootTypecheck": "passed",
-    "capture": "Native Brave1262x645 CSS DPR2 canvas1416x884",
-    "performance": "not measured",
-    "nativeControls": "PC/375px stage seek, playback, seed, views, counts, background/Bloom; report controls recorded separately"
+    "typecheck": "passed",
+    "nativeControls": "Recorded separately in results/round-018/review.json",
+    "pixelEvidence": "R17 retained as historical evidence; no R18 all-recipe PNG recapture"
   }
 }

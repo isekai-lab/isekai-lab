@@ -15,6 +15,7 @@ import { FIRE_ORB_GATHER_COUNT, FIRE_ORB_TARGET, FIRE_ORB_TIMES, fireOrbBackwash
 import { topLeftFrameBounds } from './sprite-sheet.js';
 import { fireFlightShellLayout, fireFlightShellMaterial, fireShellAnchor, fireShellLayout, fireShellMaterial, type FireShellLayer } from './fire-shell.js';
 import { ICE_STORM_CELL_COUNT, ICE_STORM_CORE_COUNT, ICE_STORM_CRACK_COUNT, ICE_STORM_FROST_COUNT, ICE_STORM_GATHER_COUNT, ICE_STORM_PART_STARTS, ICE_STORM_POWDER_COUNT, ICE_STORM_START, ICE_STORM_TIMES, iceStormCellSample, iceStormCoreSample, iceStormCrackSample, iceStormFrostSample, iceStormGatherSample, iceStormHullCellGeometry, iceStormPowderSample, iceStormState } from './ice-storm.js';
+import { lightningChannels, lightningLocalArcSample, lightningSpark, lightningStrikeState } from './lightning-strike.js';
 
 export type NaturalId='fire-orb'|'fire-flipbook'|'lightning-branch'|'lightning-cage'|'ice-burst'|'ice-shatter';
 export type NaturalPart={mesh:Mesh;base:Vector3;emitter:number;local:number;role:string;homeScale:Vector3};
@@ -221,11 +222,15 @@ export function buildNatural(ctx:BuildContext){
     for(let k=0;k<12;k++){const smoke=MeshBuilder.CreatePlane('soft drifting wall smoke lobe',{width:1.35+(k%4)*.25,height:1.05+(k%3)*.22,sideOrientation:Mesh.DOUBLESIDE},scene);smoke.billboardMode=Mesh.BILLBOARDMODE_ALL;smoke.material=smokeBillboardMaterial(ctx,`wall smoke billboard ${k}`,hash(seed+e*79,k),k%3===0?.22:.58);ctx.add(smoke,base,e,30+k,'flip-smoke');}
   }
   if(id==='lightning-branch'){
-    const main=ctx.emissive('lightning white core','#efffff',.98),glow=ctx.emissive('lightning cyan aura',ctx.hue,.24),branch=ctx.emissive('lightning branch',ctx.hue,.82);
-    const path=jitteredPath(seed+e*97,new Vector3(-2.15,.55,0),new Vector3(1.55,.5,0),11,.48);
-    tube(ctx,'thick directed bolt aura',path,.105,glow,0,'bolt-aura');tube(ctx,'thick directed bolt core',path,.045,main,1,'bolt-core');
-    for(let k=0;k<6;k++){const from=path[2+k],dir=k%2?1:-1,end=from.add(new Vector3(.38+.18*hash(seed,k),dir*(.38+.42*hash(seed+8,k)),(hash(seed+16,k)-.5)*.85));tube(ctx,'thin forked branch',jitteredPath(seed+101+k,from,end,3,.16),.018+(k%2)*.007,branch,2+k,'bolt-branch');}
-    for(let k=0;k<9;k++){const spark=MeshBuilder.CreateSphere('contact spark',{diameter:.05+(k%3)*.025,segments:5},scene);spark.material=k%3?branch:main;ctx.add(spark,base,e,8+k,'bolt-spark');}
+    const paths=lightningChannels(seed+e*97),core=ctx.emissive('strike white core','#ffffff',1),sheath=ctx.emissive('strike blue violet sheath','#7e8cff',.72),faint=ctx.emissive('strike faint violet arcs','#8899ff',.48),hot=ctx.emissive('strike contact white','#fff6df',1);
+    for(const material of [core,sheath,faint,hot]){material.alphaMode=Constants.ALPHA_ADD;material.disableDepthWrite=true;}
+    const make=(name:string,path:{x:number;y:number;z:number}[],radius:number,material:Material,local:number,role:string)=>tube(ctx,name,path.map(p=>new Vector3(p.x,p.y,p.z)),radius,material,local,role);
+    make('vertical strike sheath',paths.main,.082,sheath,0,'strike-main-sheath');make('vertical strike white core',paths.main,.026,core,1,'strike-main-core');
+    make('secondary lower strike sheath',paths.secondary,.051,sheath,2,'strike-second-sheath');make('secondary lower strike core',paths.secondary,.016,core,3,'strike-second-core');
+    make('broken descending leader',paths.leader,.012,faint,4,'strike-leader');
+    paths.branches.forEach((path,k)=>make('tapered dead-air side branch',path,.012-k*.002,faint,5+k,'strike-branch'));
+    paths.localArcs.forEach((path,k)=>make('short localized target zigzag',path,.009-(k%3)*.0015,k%2?hot:faint,8+k,'strike-local-arc'));
+    for(let k=0;k<24;k++){const spark=MeshBuilder.CreateSphere('finite point contact spark',{diameter:.035+(k%3)*.01,segments:4},scene);spark.material=k%3?hot:faint;ctx.add(spark,base,e,16+k,'strike-spark');}
   }
   if(id==='lightning-cage'){
     const core=ctx.emissive('cage bolt core','#f2f4ff',.94),aura=ctx.emissive('cage violet aura',ctx.hue,.25);
@@ -275,8 +280,8 @@ export function animateNatural(ctx:AnimateContext){
     else if(role==='wall-base'){const q=k-42,rise=smooth(.5+q*.025,.64+q*.025,t),frame=(Math.floor(t*41)+q*13)%64,b=topLeftFrameBounds(frame,8,8,512,512,.8),material=mesh.material as ShaderMaterial,opacity=life*rise*sustain*(.8+.17*r);material.setVector4('frameRect',new Vector4(b.u0,b.v0,b.u1,b.v1));material.setFloat('time',t+q*.19);material.setFloat('opacity',opacity);mesh.position.addInPlace(new Vector3((q-2.5)*.78,-.75,-.38+(q%2)*.18));mesh.scaling.scaleInPlace(multi*(.25+.75*rise));mesh.visibility=opacity;}
   }
   if(ctx.id==='lightning-branch'){
-    const travel=smooth(.72,.91,t),flash=smooth(.885,.912,t)*(1-smooth(.955,1.0,t)),residual=smooth(1.0,1.035,t)*(1-smooth(1.55,1.82,t)),flicker=.58+.42*smooth(.45,.78,Math.sin(t*55+k*5.7)*.5+.5);mesh.position.y=-.05;mesh.scaling.scaleInPlace(multi);
-    if(role==='bolt-aura')mesh.visibility=life*(flash*.34+residual*.08)*flicker;else if(role==='bolt-core')mesh.visibility=life*(flash+residual*.18)*flicker;else if(role==='bolt-branch')mesh.visibility=life*(flash*.9+residual*.12)*flicker*smooth(.62+k*.035,.86+k*.035,travel);else{const q=k-8,u=(t*.75+hash(seed+e,q))%1;mesh.position.addInPlace(new Vector3(1.55+Math.cos(a)*u*(.15+r*.45),.45+Math.sin(a)*u*(.12+r*.35),Math.sin(a)*u*(.2+r*.35)));mesh.scaling.scaleInPlace(multi*(.45+.65*(1-u)));mesh.visibility=life*(flash+residual*.55)*(1-u)*.86;}
+    const strike=lightningStrikeState(t,seed+e*97);mesh.scaling.scaleInPlace(multi);
+    if(role==='strike-main-sheath')mesh.visibility=life*strike.main*.78;else if(role==='strike-main-core')mesh.visibility=life*strike.main;else if(role==='strike-second-sheath')mesh.visibility=life*strike.restrike*.58;else if(role==='strike-second-core')mesh.visibility=life*strike.restrike*.82;else if(role==='strike-leader')mesh.visibility=life*strike.leader*.52;else if(role==='strike-branch')mesh.visibility=life*strike.main*(.42+(k-5)*.12);else if(role==='strike-local-arc'){const sample=lightningLocalArcSample(t,seed+e*97,k-8);mesh.visibility=life*sample.life;}else if(role==='strike-spark'){const s=lightningSpark(seed+e*97,k-16,t);mesh.position.addInPlace(new Vector3(s.position.x,s.position.y,s.position.z));mesh.scaling.scaleInPlace(multi*s.scale);mesh.visibility=life*(s.active?1:0);}
   }
   if(ctx.id==='lightning-cage'){
     const form=smooth(.3,.72,t),flash=smooth(1.025,1.065,t)*(1-smooth(1.13,1.22,t)),residual=smooth(1.24,1.32,t)*(1-smooth(2.0,2.38,t)),flicker=.56+.44*smooth(.42,.75,Math.sin(t*47+k*4.3)*.5+.5);mesh.scaling.scaleInPlace(multi*form);mesh.rotation.y=(role==='cage-ring'?-.12:.1)*t;

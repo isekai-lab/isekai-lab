@@ -248,3 +248,46 @@ node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-015
 ```
 
 撮影した単体HTMLを `results/round-015/viewer.html` に固定し、実画面の判断を `review.json`、`decision.json`、`native-controls.json` に残します。全16種267画像・171時刻、氷23時刻、見せ場は1.20秒です。他15種238画像（火球31画像を含む）は第14版と完全照合します。描画の静止・上昇・保持中からの内部片・破砕後の同一性・終端消去と、各部品の材質分離を検査し、美術の判断は実画像と再生を別に確認します。撮影条件は Desktop1262×645 CSS px、DPR2、canvas1416×884です。
+
+
+## 狙撃落雷のたたき台と3案の比較（第16版）
+
+`lightning-branch` を、術者の短い帯電、敵の接点の予兆、頭上からの主落雷、暗い間、弱い追撃へ変更しました。案2の連鎖雷、案3の感電拘束は提案のみです。参考映像の観察と転用した判断を [研究記録](results/round-016-references.json)、実装範囲を [仕様](results/round-016-plan.json) に分けて残します。
+
+FF7リメイクのサンダーと、Riot公式のVolibear E映像を実ブラウザで確認しました。Kennenは公式の能力説明、Diablo IVは2021年の公式VFX制作記事、雷の接続・再放電はNOAA/NWSの説明を参照しています。ゲーム映像・テクスチャを実装へ複製せず、形状とアニメーションは独自のプロシージャル表現です。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-016
+node hd-2d/vfx-lab/scripts/verify-lightning-evidence.mjs round-016
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-016
+node hd-2d/vfx-lab/scripts/build-lightning-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-016
+```
+
+主幹と小枝、白い芯と青紫の外光、接点の火花は加算合成です。枝の形はSeedで決まる固定経路で、流体・電場の物理シミュレーションではありません。音、ゲームのダメージ処理、任意の敵形状への追従、実機スマートフォンのGPU計測は対象外です。
+
+[第16版の3D・3案の提案・参考調査・新旧比較](results/round-016/index.html)を参照してください。全16種278画像・182時刻、雷20時刻を実ブラウザで保存しました。他15種252画像（火球31画像・氷29画像）は第15版と完全一致します。主幹の均一な太さと、固定配線のように見える残留は次の美術課題です。
+
+
+## 雷の直線的な残留を消す（第17版）
+
+利用者の指示から、`lightning-branch` の長い身体の残留線と床の線、細長い箱の火花を外しました。主役の枝分かれした主落雷と追撃は保ち、接点の近くへ短命な小さい折れ線と点状の火花を出します。
+
+```sh
+node hd-2d/vfx-lab/scripts/import-evidence.mjs <browser-export.json> round-017
+node hd-2d/vfx-lab/scripts/verify-lightning-scatter-evidence.mjs round-017
+node hd-2d/vfx-lab/scripts/archive-source.mjs round-017
+node hd-2d/vfx-lab/scripts/build-lightning-scatter-research.mjs
+node hd-2d/vfx-lab/scripts/verify-art-evidence.mjs round-017
+```
+
+[制作仕様](results/round-017-plan.json)に、主役の雷路を保つ条件と、長い線を生成しない条件を記録します。FF7の参考観察は第16版の記録を継承し、今回は新しい素材を追加しません。
+
+[第17版の比較・3D再生](results/round-017/index.html)で、0.98秒の長い配線の削除と0.76〜0.88秒の局所放電を確認できます。雷20時刻、全16種278画像。他15種252画像は第16版と完全一致しました。
+
+
+## 手元を省き、頭上から落雷（第18版）
+
+`lightning-branch` の手元の帯電と接点の事前帯電を生成対象から外し、雷標本では術者を表示しません。0.02秒から頭上の予兆、0.16秒に直撃、0.28秒に短い追撃、0.42秒に消失します。主役の雷路と、第17版の短い局所折れ線・点状火花の形は保ちます。
+
+[第18版の3D再生と変更記録](results/round-018/index.html)。小さい演出整理としてPC・375px幅とコード差分、既存検査を確認します。全16種のPNGは今回再撮影せず、第17版の画像一致を第18版の実測値として扱いません。

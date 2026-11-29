@@ -1,0 +1,9 @@
+{
+  "releaseBuild": "96b964194ec8",
+  "captureBuild": "720e264faa68",
+  "renderSourceHash": "8762b802b9c231590ddaba6611bf8f25fd74e42762bc9dd35475f368ec675147",
+  "indexSha256": "37a665b5d47f4d77fd26f5f3692f020d3adbef26761075d62ca7c1f492cd6cbe",
+  "capturedViewerSha256": "64ab99de6bd6d2ebb5949e3dbd1b4d8c0326347ac9b375e5b83599b7b59c7562",
+  "sameRenderSource": true,
+  "reasonForDifferentBuild": "Latest catalog includes final R17 review, thumbnail and report link; captured viewer remains immutable."
+}
