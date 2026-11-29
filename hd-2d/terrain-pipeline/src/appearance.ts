@@ -5,6 +5,8 @@ import {
 import { makeCaveAgedWoodMember, makeCaveCoursedStone, makeCaveWornStairBlocks } from "../../src/maps/cave-crafted-parts.ts";
 import type { MapSpec, TerrainObject } from "./contracts.ts";
 import { createBondedStoneMaterial, createCaveTriplanarMaterial, createSlopeBlendTriplanarMaterial, createWorldTriplanarMaterial } from "./appearance-materials.ts";
+import { createCaveUnderstorySurface } from "./cave-vegetation-surface.ts";
+import type { CaveTrailMask } from "./cave-trail-mask.ts";
 
 export type AppearanceLook = "baseline" | "surface" | "crafted";
 export interface AppearanceDiagnostics {
@@ -42,8 +44,10 @@ export interface AppearanceDiagnostics {
 export interface AppearanceHandle {
   readonly diagnostics: AppearanceDiagnostics;
   readonly ready: Promise<void>;
+  readonly vegetationSurfaceBytes: number;
   setLook(look: AppearanceLook): void;
   setDiagnosticMode(active: boolean): void;
+  setVegetationEnabled(enabled: boolean): void;
   dispose(): void;
 }
 
@@ -60,6 +64,7 @@ interface ApplyOptions {
   rockTextureUrl?: string | null;
   earthTextureUrl?: string | null;
   masonryTextureUrl?: string | null;
+  trailMask?: CaveTrailMask;
 }
 
 const PROOF_FLOOR_ID = "cave-rock-floor-8-8-3";
@@ -168,7 +173,7 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
     invariants: { compileArraysUnchanged: true, sourceTransformsUnchanged: true, supportDescriptorUnchanged: true, lookSwitchCompiles: 0, fixedEndRingMaxDelta: 0, stairTopHeightMaxDelta: 0, pillarBoundsMaxDelta: 0 },
     resources: { materials: 0, textures: 0, craftedMeshes: 0, sourceMeshes: 0, live },
   };
-  if (!configured) return { diagnostics, ready: Promise.resolve(), setLook: () => {}, setDiagnosticMode: () => {}, dispose: () => {} };
+  if (!configured) return { diagnostics, ready: Promise.resolve(), vegetationSurfaceBytes: 0, setLook: () => {}, setDiagnosticMode: () => {}, setVegetationEnabled: () => {}, dispose: () => {} };
 
   const lightSnapshot = {
     direction: options.directionalLight.direction.clone(), directionalIntensity: options.directionalLight.intensity,
@@ -213,6 +218,11 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   sourceMasonryMaterial.specularColor = Color3.Black(); sourceMasonryMaterial.emissiveColor = Color3.Black(); craftedMasonryMaterial.specularColor = Color3.Black(); craftedMasonryMaterial.emissiveColor = Color3.Black(); craftedMasonryMaterial.diffuseTexture = craftedMasonryTexture;
   const mixedStoneMaterial = caveScope && masonryTexture && floorTexture ? createSlopeBlendTriplanarMaterial("appearance-cave-landing-slope-blend",options.scene,masonryTexture,floorTexture,.359375) : new StandardMaterial("appearance-cave-landing-slope-blend-audit",options.scene); mixedStoneMaterial.specularColor=Color3.Black(); mixedStoneMaterial.emissiveColor=Color3.Black();
 
+  const vegetation = options.spec.appearance?.vegetation && rockTexture && earthTexture
+    ? createCaveUnderstorySurface(options.scene, options.spec, options.trailMask) : undefined;
+  vegetation?.bind(naturalMaterial);
+  if (bondedStone && bondedGrain) vegetation?.bind(sourceMasonryMaterial, true);
+
   const boundTargets = [...new Set([...naturalTargets, ...floorTargets, ...masonryTargets])], originals = new Map(boundTargets.map((mesh) => [mesh, { material: mesh.material, useVertexColors: mesh.useVertexColors, hasVertexAlpha: mesh.hasVertexAlpha }]));
   const sourceMeshes = [...sourceBridge, ...sourceStairs, ...sourcePillars], originalSourceEnabled = sourceMeshes.map((mesh) => mesh.isEnabled(false));
   const compileRecords = options.terrainMeshes.map((mesh) => compiledOf(mesh)).filter((value): value is NonNullable<typeof value> => Boolean(value)).map((compiled) => ({ compiled, snapshot: [cloneNumbers(compiled.positions), cloneNumbers(compiled.normals), cloneNumbers(compiled.uvs), cloneNumbers(compiled.indices)] }));
@@ -244,14 +254,16 @@ export function applyTerrainAppearance(options: ApplyOptions): AppearanceHandle 
   bind();
   const ready = Promise.all([floorAsset.ready, woodAsset.ready, rockAsset.ready, earthAsset.ready, masonryAsset.ready, craftedMasonryAsset.ready]).then(() => { if (!disposed) diagnostics.ready = diagnostics.errors.length === 0; });
   return {
-    diagnostics, ready,
+    diagnostics, ready, vegetationSurfaceBytes: vegetation?.textureBytes ?? 0,
     setLook(next) { if (disposed || !["baseline", "surface", "crafted"].includes(next)) return; look = next; bind(); },
     setDiagnosticMode(active) { if (disposed) return; diagnosticMode = active; bind(); },
+    setVegetationEnabled(enabled) { if (!disposed) vegetation?.setEnabled(enabled); },
     dispose() {
       if (disposed) return; diagnosticMode = true; bind(); disposed = true;
       craftedMeshes.forEach((mesh) => mesh.dispose()); craftedBridge.root?.dispose(); craftedStairs.root?.dispose(); craftedPillars.root?.dispose();
       floorMaterial.diffuseTexture = null; woodMaterial.diffuseTexture = null; terrainMasonryMaterial.diffuseTexture = null; craftedMasonryMaterial.diffuseTexture = null;
       materials.forEach((material) => material.dispose(false, false)); textures.forEach((texture) => texture.dispose());
+      vegetation?.dispose();
       options.directionalLight.direction.copyFrom(lightSnapshot.direction); options.directionalLight.intensity = lightSnapshot.directionalIntensity; options.directionalLight.diffuse.copyFrom(lightSnapshot.directionalDiffuse); options.directionalLight.specular.copyFrom(lightSnapshot.directionalSpecular);
       options.hemisphericLight.direction.copyFrom(lightSnapshot.hemiDirection); options.hemisphericLight.intensity = lightSnapshot.hemiIntensity; options.hemisphericLight.diffuse.copyFrom(lightSnapshot.hemiDiffuse); options.hemisphericLight.specular.copyFrom(lightSnapshot.hemiSpecular); options.hemisphericLight.groundColor.copyFrom(lightSnapshot.ground);
       diagnostics.ready = false; diagnostics.resources = { materials: 0, textures: 0, craftedMeshes: 0, sourceMeshes: sourceMeshes.length, live };

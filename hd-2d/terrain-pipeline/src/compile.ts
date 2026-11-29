@@ -36,6 +36,10 @@ export function validateMap(spec: MapSpec): void {
     }
   }
   if (spec.appearance !== undefined && (!spec.appearance || spec.appearance.preset !== "cave-materials-v1" || !["proof", "cave"].includes(spec.appearance.scope) || (spec.appearance.stoneStyle !== undefined && spec.appearance.stoneStyle !== "bonded"))) fail("appearance must use cave-materials-v1 with proof or cave scope and an optional bonded stoneStyle");
+  if (spec.appearance?.vegetation !== undefined) {
+    const { scope, vegetation } = spec.appearance;
+    if (scope !== "cave" || !["cave-understory-v1", "cave-understory-v2", "cave-understory-v3", "cave-understory-v4"].includes(vegetation)) fail("appearance vegetation requires cave scope and a supported cave-understory version");
+  }
   if (spec.appearance?.depthShade !== undefined) {
     const shade = spec.appearance.depthShade;
     if (!shade || !finite(shade.startY) || !finite(shade.fullY) || shade.fullY >= shade.startY || !finite(shade.intensity) || shade.intensity < 0 || shade.intensity > 1) fail("appearance depthShade requires finite fullY < startY and intensity 0..1");

@@ -104,6 +104,7 @@ export interface CaveAppearance {
   preset: "cave-materials-v1";
   scope: "proof" | "cave";
   stoneStyle?: "bonded";
+  vegetation?: "cave-understory-v1" | "cave-understory-v2" | "cave-understory-v3" | "cave-understory-v4";
   /** Darkens only the natural cave-rock material below startY, reaching full strength at fullY. */
   depthShade?: CaveDepthShade;
 }

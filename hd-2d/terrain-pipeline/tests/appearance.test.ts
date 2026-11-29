@@ -16,6 +16,10 @@ const spec = (appearance: MapSpec["appearance"] = { preset: "cave-materials-v1",
 test("appearance input is opt-in, bounded, and compile-neutral", () => {
   const withAppearance = spec(), without = structuredClone(withAppearance); delete without.appearance;
   assert.deepEqual(compileMap(withAppearance), compileMap(without));
+  const withVegetation = spec({ preset: "cave-materials-v1", scope: "cave", vegetation: "cave-understory-v1" });
+  assert.deepEqual(compileMap(withVegetation), compileMap(without));
+  assert.deepEqual(compileMap(spec({ preset: "cave-materials-v1", scope: "cave", vegetation: "cave-understory-v2" })), compileMap(without));
+  assert.throws(() => validateMap(spec({ preset: "cave-materials-v1", scope: "proof", vegetation: "cave-understory-v1" })), /vegetation/);
   assert.doesNotThrow(() => validateMap(withAppearance));
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "other" as "cave-materials-v1", scope: "proof" } }), /appearance/);
   assert.throws(() => validateMap({ ...withAppearance, appearance: { preset: "cave-materials-v1", scope: "all" as "proof" } }), /appearance/);
